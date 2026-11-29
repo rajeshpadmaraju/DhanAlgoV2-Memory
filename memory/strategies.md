@@ -47,6 +47,10 @@ Lot size, daily loss cap, max trades/day, IST time window, slippage, T1/T2 profi
 `tests/test_s6_*.py` — regime, credit, strikes, integration.
 `tests/test_option_chain_cache.py`, `tests/test_bugfix_regressions.py` — regression tests for the 2026-11 fixes (cache slicing, history round-trip, per-strategy signals, S6 qty P&L, VIX parse, carryover exit, strike step). `tests/test_strategies_s1_s4.py` — characterisation tests for S1–S4 entries, guards and exit ladders (added 2026-11-30). If a strategy change is intended, update these expectations deliberately.
 
+## UI thresholds
+
+`StrategyService._rules` mirrors the engine's exit ladders from config into `StrategyDetail.rules`. If you change an exit ladder in `engine.py`, update `_rules` and `tests/test_strategy_rules.py` too.
+
 ## Frontend
 
 `/strategies` list from `GET /api/v1/strategies`; detail page uses strategy id in URL.

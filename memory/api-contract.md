@@ -77,7 +77,7 @@ Caching: Redis key `oc:lots:v2:{scrip}:{seg}:{expiry}` holds the widest ATM ± `
 | GET | `/api/v1/strategies/{id}` |
 | GET | `/api/v1/strategies/S6_IC_STRANGLE/payoff?trade_id=` — includes `max_loss_pts` (IC) and `debit_stop_loss_pts` |
 
-S6 detail carries `s6_rules`: VIX bands, spike pts, leg SL multiple, delta breach, debit multiplier, profit pct and hard exit, all from `config.py`. The UI must read thresholds from here, never hardcode them.
+S6 detail carries `s6_rules`: VIX bands, spike pts, leg SL multiple, delta breach, debit multiplier, profit pct and hard exit, all from `config.py`. S1–S4 detail carries `rules` (`StrategyRules`: T1 exit %, stop %/₹, hold cap, hard exit, pending expiry, S4 RBT thresholds). The UI must read thresholds from these, never hardcode them.
 
 Frontend mirror: `src/lib/api.ts`.
 
