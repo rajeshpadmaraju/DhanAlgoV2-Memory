@@ -1,0 +1,47 @@
+# Memory index — DhanAlgo V2 / NAlgo
+
+**AI agents: start here.** Use the keyword table to pick files; avoid whole-repo search unless the index has no match.
+
+## Keyword lookup
+
+| Keywords | File |
+|----------|------|
+| agent rules, workflow, first steps | `00-ai-instructions.md` |
+| NAlgo, overview, stack, repos, V1 vs V2 | `project-overview.md` |
+| paths, GitHub remotes, folder layout | `repos-and-paths.md` |
+| backend modules, file tree, where to edit | `codebase-map.md` |
+| startup, lifespan, uvicorn, redis, csv | `backend-lifecycle.md` |
+| ticks, candles, websocket, dhan binary feed | `data-pipeline.md` |
+| REST, websocket messages, option chain, subscriptions | `api-contract.md` |
+| routes, pages, hooks, components, zustand | `frontend-map.md` |
+| S1 S2 S3 S4 S6, paper trading, registry | `strategies.md` |
+| iron condor, strangle, VIX, regime, S6 | `s6-iron-condor-strangle.md` |
+| OI analysis, snapshots, auto-subscribe | `oi-and-auto-watch.md` |
+| env, dhan credentials, redis, cors | `environment.md` |
+| setup, test, run backend frontend | `dev-runbook.md` |
+| conventions, PR scope, tests | `coding-conventions.md` |
+| security id, NIFTY 13, BANKNIFTY 25, segments | `instruments-and-ids.md` |
+
+## Files (canonical list)
+
+- `00-ai-instructions.md` — How agents should use this repo and product repos.
+- `project-overview.md` — What NAlgo is; backend/frontend split; paper vs live.
+- `repos-and-paths.md` — GitHub names, local paths, duplicate legacy repos.
+- `codebase-map.md` — Backend `app/` module map + frontend `src/` map.
+- `backend-lifecycle.md` — `main.py` lifespan order and shutdown.
+- `data-pipeline.md` — Dhan WS → aggregator → Redis/WS broadcast.
+- `api-contract.md` — Versioned REST + `/ws/market` protocol summary.
+- `frontend-map.md` — Next.js app routes and key hooks/stores.
+- `strategies.md` — Strategy registry S1–S6 and engine overview.
+- `s6-iron-condor-strangle.md` — S6 package layout and endpoints.
+- `oi-and-auto-watch.md` — OI analysis + auto-subscribe behavior.
+- `environment.md` — Env vars (names only; values in local `.env`).
+- `dev-runbook.md` — Install, instruments CSV, run, test.
+- `coding-conventions.md` — Style and change discipline for AI edits.
+- `instruments-and-ids.md` — Default indices, segments, instrument CSV.
+
+## Maintenance log
+
+| Date | Change |
+|------|--------|
+| 2026-11-29 | Initial memory repo seeded from DhanAlgoBackendV2 + DhanAlgoV2 @ main (Jul 2026 S6 release). |

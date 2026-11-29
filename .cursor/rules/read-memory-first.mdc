@@ -1,0 +1,16 @@
+---
+description: Read DhanAlgo V2 AI memory before exploring product repos
+alwaysApply: false
+globs:
+  - "**/*"
+---
+
+# NAlgo — read memory first
+
+When working on NAlgo (DhanAlgoBackendV2 or DhanAlgoV2):
+
+1. Open the memory repo index: `DhanAlgoV2-Memory/memory/_INDEX.md` (or sibling path in workspace).
+2. Load only the memory files listed for the task.
+3. Then read specific source files from `codebase-map.md`.
+
+Do not store credentials in the memory repo. Paper trading only unless the user requests live orders.
