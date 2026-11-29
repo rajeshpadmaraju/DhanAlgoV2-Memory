@@ -46,7 +46,7 @@ Status legend: `todo` · `done` · `deferred`
 
 ## What actually landed (2026-11-29)
 
-Product-repo changes are **uncommitted** in the working trees (`main`). The user decides on commits/branches.
+Committed on `main` (2026-11-30): backend `086e8bf`, frontend `d79f2f6`.
 
 **Backend files**
 - `option_chain/service.py`: B1, B2.
