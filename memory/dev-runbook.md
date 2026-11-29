@@ -34,13 +34,63 @@ npm run dev                   # http://localhost:3000
 
 ## Running a market session (local Mac)
 
-- Dhan access token lasts about 24h. Check `GET /v2/profile` before 9:15 IST and replace `DHAN_ACCESS_TOKEN` in `.env` if needed (restart required).
-- Backend (no `--reload` during a session):
-  `nohup .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 > logs/backend.log 2>&1 &`, pid in `logs/backend.pid`, plus `caffeinate -ims -w <pid>` to keep the Mac awake.
-- Frontend: `npm run build` once, then `nohup npm start > logs/frontend.log 2>&1 &` (pid in `logs/frontend.pid`).
-- Stop: `kill $(cat logs/backend.pid)` / `kill $(cat logs/frontend.pid)`.
-- The Mac must be on AC power with the lid open. `caffeinate -s` only prevents sleep on AC.
+Paper trading still needs **live Dhan data** (WS feed + REST option chain/VIX). Only orders are simulated.
+
+### 1. Before starting: token check
+
+- The Dhan access token (JWT) lasts about **24h**. Generate it on Dhan web → DhanHQ Trading APIs, then put it in backend `.env` as `DHAN_ACCESS_TOKEN=`. Don't paste it in chat.
+- Check: `GET https://api.dhan.co/v2/profile` with `access-token` + `client-id` headers → 200, `dataPlan: Active`. A 401 `DH-901` means the token has expired.
+- The backend reads the token only at startup, so restart after replacing it.
+
+### 2. Start (plugged in, lid open)
+
+```bash
+# Backend (no --reload during a session)
+cd ~/Documents/GitHub/DhanAlgoBackendV2
+nohup .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 > logs/backend.log 2>&1 &
+echo $! > logs/backend.pid; caffeinate -ims -w $(cat logs/backend.pid) &
+
+# Frontend (run `npm run build` first if code changed)
+cd ~/Documents/GitHub/DhanAlgoV2
+nohup npm start > logs/frontend.log 2>&1 &
+echo $! > logs/frontend.pid
+```
+
+Open http://localhost:3000/strategies (API docs: http://localhost:8000/docs).
+
+### 3. Verify it is live
+
+- `curl http://127.0.0.1:8000/health` → 200.
+- `logs/backend.log` shows `Dhan feed connected` and `Tick #1: sid=13 …`.
+- `GET /api/v1/strategies` → `engine_running: true` (`market_hours: true` during 09:15–15:30).
 - Pre-market, "Intraday bootstrap empty" warnings are normal.
+
+### 4. Stop
+
+```bash
+cd ~/Documents/GitHub/DhanAlgoBackendV2 && kill $(cat logs/backend.pid)   # caffeinate exits with it
+cd ~/Documents/GitHub/DhanAlgoV2 && pkill -P $(cat logs/frontend.pid); kill $(cat logs/frontend.pid)
+lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing
+```
+
+### Timing
+
+- Entry windows (IST): S4 09:45–14:45 · S3 10:00–14:30 · S6 10:00–11:30 and 13:00–14:00 (not after 13:30 Mon) · S1 10:30–14:00 · S2 11:00–13:30. Lunch 12:00–12:30 is blocked for S1–S4. No entries after 13:00 on expiry day.
+- Hard exits: S2 14:00 · S6 14:30 · S3 14:45 · S1/S4 15:00.
+- Starting by about 09:30 misses no entries. Index candles backfill from 09:15 at startup, but strategy option-chain history starts when the backend starts.
+
+### Sleep / power
+
+- A sleeping Mac pauses everything: no data, no snapshots, no exit checks. On wake, the feed reconnects and state reloads from Redis.
+- `caffeinate -i` blocks idle sleep, and `-s` blocks system sleep **only on AC power**. **Closing the lid sleeps the Mac anyway**, unless you use clamshell mode (power + external display/keyboard), `sudo pmset -a disablesleep 1` (undo with `0`), or the Amphetamine app.
+- Long term: run on a cloud VM (e.g. AWS ap-south-1) with auto start/stop. The token is still refreshed daily by hand.
+
+### After a gap (sleep / network loss): known limitations, not built yet
+
+- Recoverable from Dhan: index/VIX/option candles via `/charts/intraday` (per-contract OI at 1-min probably, to be verified).
+- **Not** recoverable: past full option-chain snapshots (every strike's OI/IV/bid-ask). Dhan serves only the current chain.
+- The app does not backfill yet. Post-gap snapshots sit next to pre-gap ones in history, so OIM / S4's 90s buildup can misfire for a few minutes. Open trades are only re-checked at the current price.
+- Proposed fix (not approved yet): gap detection that pauses gap-sensitive indicators and notes affected exits, then a candle backfill on reconnect, then OI series rebuild.
 
 ## Verify
 
