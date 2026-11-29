@@ -80,7 +80,7 @@ Product-repo changes are **uncommitted** in the working trees (`main`). The user
 - ESLint config for the frontend (`next lint` is unconfigured and deprecated).
 - Pre-existing unused imports flagged by `ruff --select F` (11).
 - Leftover dead code in the engine (`_today_realized`, `closed_today_count`). S6 `signal_engine` still re-reads closed trades 3× per check.
-- Payoff empty-state text says \"Open a trade\" while showing a closed trade. `IronCondorPayoff` and `S6ExitMonitor` still hardcode the 100-pt wing, 2.5 VIX, 3× and 0.40 thresholds.
+- Payoff empty-state text says "Open a trade" while showing a closed trade. `IronCondorPayoff` and `S6ExitMonitor` still hardcode the 100-pt wing, 2.5 VIX, 3× and 0.40 thresholds.
 
 ## Verification
 
