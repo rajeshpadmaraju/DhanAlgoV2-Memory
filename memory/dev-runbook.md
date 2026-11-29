@@ -32,6 +32,16 @@ npm install
 npm run dev                   # http://localhost:3000
 ```
 
+## Running a market session (local Mac)
+
+- Dhan access token lasts about 24h. Check `GET /v2/profile` before 9:15 IST and replace `DHAN_ACCESS_TOKEN` in `.env` if needed (restart required).
+- Backend (no `--reload` during a session):
+  `nohup .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 > logs/backend.log 2>&1 &`, pid in `logs/backend.pid`, plus `caffeinate -ims -w <pid>` to keep the Mac awake.
+- Frontend: `npm run build` once, then `nohup npm start > logs/frontend.log 2>&1 &` (pid in `logs/frontend.pid`).
+- Stop: `kill $(cat logs/backend.pid)` / `kill $(cat logs/frontend.pid)`.
+- The Mac must be on AC power with the lid open. `caffeinate -s` only prevents sleep on AC.
+- Pre-market, "Intraday bootstrap empty" warnings are normal.
+
 ## Verify
 
 - `GET http://localhost:8000/health`
