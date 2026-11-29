@@ -18,14 +18,20 @@ Prefix: **`/api/v1`** for REST. WebSocket: **`/ws/market`** (no v1 prefix).
 { "action": "unsubscribe", "security_ids": ["35001"] }
 ```
 
-**Server → client types:** `tick`, `candle`, `candle_history`, `snapshot` (see backend README for payloads).
+**Server → client types:** `tick`, `candle`, `candle_history`, `snapshot`, `auto_subscribe_update`, `error` (see backend README for payloads).
+
+- On `subscribe` the backend sends a `snapshot` per id, plus `candle_history` for every `settings.candle_timeframes`. Indices get REST-bootstrapped history. Other segments (options) get today's Redis-cached candles plus the live bar, with no REST calls (`MarketDataService.get_cached_candles`).
+- The WS subscribe path subscribes the Dhan feed in **`quote`** mode. Frontend REST `POST /subscriptions` also uses `quote` (unified 2026-11-29).
+- Frontend `WebSocketProvider` re-sends **all** ids on every (re)connect: default `"13"`, ids subscribed this session, and the persisted watchlist (`nalgo-subscriptions`).
 
 ## Option chain
 
 | Method | Path | Body highlights |
 |--------|------|-----------------|
 | POST | `/api/v1/option-chain/expiry` | `underlying_scrip`, `underlying_seg` (e.g. `IDX_I`) |
-| POST | `/api/v1/option-chain` | `underlying_scrip`, `expiry`, `n_strikes` |
+| POST | `/api/v1/option-chain` | `underlying_scrip`, `expiry`, `n_strikes` (1–20) |
+
+Caching: Redis key `oc:lots:v2:{scrip}:{seg}:{expiry}` holds the widest ATM ± `MAX_N_STRIKES` (20) window, already OI-enriched. Each caller gets its own `n_strikes` slice (`slice_around_atm`). An `asyncio.Lock` makes concurrent cache misses share one Dhan request. `oi_change` / `oi_tick_change` are computed once per real Dhan fetch, never on cache hits.
 
 ## Subscriptions (Dhan feed)
 

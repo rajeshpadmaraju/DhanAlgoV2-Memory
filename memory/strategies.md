@@ -28,11 +28,24 @@ Lot size, daily loss cap, max trades/day, IST time window, slippage, T1/T2 profi
 - Started in `main.py` lifespan: `strategy_service.start()`.
 - Engine evaluates on live snapshots/candles from market + option chain path.
 - State/history: `modules/strategies/store.py` + models in `models.py`.
+- Redis keys:
+  - `strat:open` — open trades.
+  - `strat:pending` — pending signals.
+  - `strat:peak:{date}` — peak OI per strike.
+  - `strat:trades` — closed trades, capped.
+  - `strat:signals:{date}:{strategy}` — **per strategy** since 2026-11-29, so S6's per-tick logging can't crowd out the others.
+  - `strat:history:{date}` — engine snapshots, capped at `HISTORY_MAX` = 90, reloaded in `ensure_loaded`, so OI series survive restarts.
+  - `strat:pcr|vix|straddle:{date}`.
+- Lot size at entry comes from the instrument master for the traded contract (`lot_size_for_security_id`). `StrategyParams.lot_size` (65) is only the fallback. NIFTY = 65.
+- Strike step is inferred from the snapshot (`indicators.strike_step`, fallback 50). No hardcoded 50 in S4/S6.
+- Closed trades are loaded once per tick (`engine._closed_cache`) for entry guards.
+- Trades whose `entry_time` date ≠ today close on the next tick with `session_carryover_exit` at their **last mark**, because today's snapshot may be a different expiry.
 - REST: `modules/strategies/router.py` — list, detail, S6 payoff.
 
 ## Tests
 
 `tests/test_s6_*.py` — regime, credit, strikes, integration.
+`tests/test_option_chain_cache.py`, `tests/test_bugfix_regressions.py` — regression tests for the 2026-11 fixes (cache slicing, history round-trip, per-strategy signals, S6 qty P&L, VIX parse, carryover exit, strike step). S1–S4 signal logic still has no dedicated tests.
 
 ## Frontend
 

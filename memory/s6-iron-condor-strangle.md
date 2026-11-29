@@ -20,7 +20,7 @@ description: Strategy 6 adaptive short IC / strangle package
 | File | Role |
 |------|------|
 | `regime_classifier.py` | iron_condor vs strangle vs no_trade |
-| `vix_engine.py` | VIX inputs |
+| `vix_engine.py` | India VIX (security_id 21, resolved from instrument master) via `/marketfeed/quote`. Parses `data → IDX_I → "21"` → `last_price`, `ohlc.close` = prev close (sets `vix_change_pct`). Before 2026-11-29 the parse was broken, so S6 always skipped with `vix_unavailable`. |
 | `signal_engine.py` | entry gates (daily limits, regime) |
 | `strike_selector.py` | Strike selection |
 | `credit_calculator.py` | Short/long mid with slippage (`SLIPPAGE_PCT_S6_*`) |
@@ -28,6 +28,15 @@ description: Strategy 6 adaptive short IC / strangle package
 | `position_monitor.py` | Exit logic |
 
 Wired from `engine.py` (S6 branch) and `service.py` (detail + payoff).
+
+## Fix notes (2026-11-29)
+
+- P&L = `(credit − buyback) × trade.quantity` (was × `lot_size`).
+- Lot size comes from the instrument master (65); the config fallback is now 65 (was 75).
+- Entry is rejected with `wing_data_unavailable` if an iron-condor wing LTP is ≤ 0.
+- Exit reason is `individual_leg_sl_pe` (typo fixed).
+- `PaperTrade` carries live per-leg marks `short_ce/short_pe/long_ce/long_pe_current_ltp`, set in `apply_s6_mark`.
+- Frontend: S6 detail hides the S1/S2-only panels (open positions, pending, wall OI flow). The legs table shows live marks × quantity. The straddle chart shows the entry line only, no accumulating lines.
 
 ## API
 

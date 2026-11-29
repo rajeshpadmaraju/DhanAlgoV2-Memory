@@ -26,7 +26,11 @@ Little-endian. First byte response code: 2=Ticker, 4=Quote, 8=Full. Security ID 
 
 ## Frontend consumption
 
-- `hooks/useMarketWebSocket.tsx` — connect, subscribe actions, reconnect.
+- `hooks/useMarketWebSocket.tsx`:
+  - Connects and reconnects, and re-sends every tracked id plus persisted subscriptions on open.
+  - Dispatches messages via `useMarketStore.getState()`, so the provider does not re-render per tick.
+  - The context value is memoised.
+  - Superseded sockets (StrictMode, unmount) do not reconnect.
 - `store/marketStore.ts` — ticks, candles, snapshots per security ID.
 
 ## Option chain (separate path)
