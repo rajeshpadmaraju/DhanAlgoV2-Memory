@@ -21,6 +21,8 @@
 | setup, test, run backend frontend | `dev-runbook.md` |
 | conventions, PR scope, tests | `coding-conventions.md` |
 | security id, NIFTY 13, BANKNIFTY 25, segments | `instruments-and-ids.md` |
+| bugs, known issues, fix plan, status, backlog | `bugfix-plan-2026-11.md` |
+| plans, finalized plan, where plans live | `00-ai-instructions.md` (Plans section) |
 
 ## Files (canonical list)
 
@@ -39,9 +41,11 @@
 - `dev-runbook.md` — Install, instruments CSV, run, test.
 - `coding-conventions.md` — Style and change discipline for AI edits.
 - `instruments-and-ids.md` — Default indices, segments, instrument CSV.
+- `bugfix-plan-2026-11.md` — Approved Nov 2026 bug-fix plan (B1–B6, F1–F5) with per-item status and backlog.
 
 ## Maintenance log
 
 | Date | Change |
 |------|--------|
 | 2026-11-29 | Initial memory repo seeded from DhanAlgoBackendV2 + DhanAlgoV2 @ main (Jul 2026 S6 release). |
+| 2026-11-29 | Added `bugfix-plan-2026-11.md` (approved fix plan) and the Plans rule in `00-ai-instructions.md`. |

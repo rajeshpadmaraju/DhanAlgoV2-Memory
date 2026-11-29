@@ -29,6 +29,13 @@ metadata:
 - Python 3.12+, Next.js 15 app router, dark UI in `layout.tsx`.
 - Strategies are **paper** unless user asks for live trading integration.
 
+## Plans (user rule, 2026-11-29)
+
+- Every **finalized plan** goes into this repo as `memory/<topic>-plan-<yyyy-mm>.md`, with a status column per item. Add it to `_INDEX.md` and commit as `memory: <topic>`.
+- Update item status (`todo` → `done` / `deferred`) as work lands, and record what actually changed.
+- When a plan is fully done, set `status: done` in its frontmatter and fold any lasting architecture or contract changes into the topic files (`api-contract.md`, `strategies.md`, …).
+- Strategy work: preserve each strategy's core idea unless the user explicitly asks to change it.
+
 ## When stuck
 
 Search order: `_INDEX.md` → `codebase-map.md` → product repo grep → Dhan API docs (external).
