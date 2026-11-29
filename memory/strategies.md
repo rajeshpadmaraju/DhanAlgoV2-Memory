@@ -45,7 +45,7 @@ Lot size, daily loss cap, max trades/day, IST time window, slippage, T1/T2 profi
 ## Tests
 
 `tests/test_s6_*.py` — regime, credit, strikes, integration.
-`tests/test_option_chain_cache.py`, `tests/test_bugfix_regressions.py` — regression tests for the 2026-11 fixes (cache slicing, history round-trip, per-strategy signals, S6 qty P&L, VIX parse, carryover exit, strike step). S1–S4 signal logic still has no dedicated tests.
+`tests/test_option_chain_cache.py`, `tests/test_bugfix_regressions.py` — regression tests for the 2026-11 fixes (cache slicing, history round-trip, per-strategy signals, S6 qty P&L, VIX parse, carryover exit, strike step). `tests/test_strategies_s1_s4.py` — characterisation tests for S1–S4 entries, guards and exit ladders (added 2026-11-30). If a strategy change is intended, update these expectations deliberately.
 
 ## Frontend
 

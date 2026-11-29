@@ -39,4 +39,4 @@ From `.env.local.example`:
 
 ## Runtime data
 
-- `data/instruments.csv` — gitignored; `python -m scripts.download_instruments` or copy from old backend.
+- `data/instruments.csv` — gitignored; auto-refreshed at startup when not from today (`INSTRUMENTS_AUTO_REFRESH`, default true), or `python -m scripts.download_instruments`.

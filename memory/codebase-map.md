@@ -29,8 +29,8 @@ app/
   infrastructure/
     redis_client.py
     websocket_manager.py  # Broadcast to frontend WS clients
-scripts/download_instruments.py
-tests/test_s6_*.py
+scripts/download_instruments.py   # uses modules/instruments/downloader.py
+tests/test_s6_*.py, test_strategies_s1_s4.py, test_bugfix_regressions.py, test_option_chain_cache.py, test_instrument_downloader.py
 ```
 
 **Router registration:** `app/api/v1/__init__.py` — add new features as a module + include router.

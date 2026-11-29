@@ -17,7 +17,7 @@ cp .env.example .env          # fill Dhan + Redis
 python3.13 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"       # build-backend: setuptools.build_meta in pyproject.toml
-python -m scripts.download_instruments   # if data/ missing
+python -m scripts.download_instruments   # optional: startup auto-refreshes instruments.csv daily
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 

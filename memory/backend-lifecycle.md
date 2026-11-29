@@ -13,7 +13,7 @@ Entry: `app/main.py` — `create_app()` → module-level `app` for uvicorn.
 2. `dhan_client.connect()`
 3. `market_data_service.wire()` — registers aggregator callbacks
 4. `feed_manager.add_callback(tick_aggregator.process_tick)`
-5. `instrument_service.load_instruments()` — reads `data/instruments.csv`
+5. `refresh_if_stale` (thread; if `instruments_auto_refresh`), then `instrument_service.load_instruments()` — reads `data/instruments.csv`
 6. `market_data_service.bootstrap_default_indices()` — intraday history
 7. `feed_manager.start()` — background Dhan WS loop
 8. `feed_manager.subscribe(default_keys)` — NIFTY index keys from instruments

@@ -72,9 +72,15 @@ Committed on `main` (2026-11-30): backend `086e8bf`, frontend `d79f2f6`.
 - S6 could not trade before this fix, because VIX was never parsed. Expect the first real S6 signals and trades after deploy.
 - Signals logged earlier today under the old shared key `strat:signals:{date}` are not shown. New signals use per-strategy keys.
 
+## Follow-up batch (approved 2026-11-30)
+
+| ID | Item | Fix | Status |
+|----|------|-----|--------|
+| X1 | `data/instruments.csv` was stale: its newest weekly NIFTY expiry was 2026-06-09, so current contracts were missing and lot sizes fell back to config. | Re-downloaded the CSV. Added `app/modules/instruments/downloader.py`: at startup, `refresh_if_stale` re-downloads `instruments.csv` if its mtime is before today (IST). The download is atomic (`.part` file + rename), and on a network error the existing file is kept. Toggle with `INSTRUMENTS_AUTO_REFRESH` (default on). The script now reuses the module. | done |
+| X2 | S1–S4 had no tests. | `tests/test_strategies_s1_s4.py` (34 tests) pins current behaviour: guards (window, lunch, expiry afternoon, max open, trades/day, loss caps), S1/S2/S3/S4 entries (strike choice, slippage, T1/T2/SL, spot SL), S2 pending + expiry, S4 two-phase + flag TTL, S1/S2 exit ladder, S3/S4 scalp ladders. Also `tests/test_instrument_downloader.py` (5). **76 tests passing.** No strategy logic changed. | done |
+
 ## Out of scope / backlog (not approved yet)
 
-- `data/instruments.csv` is stale (latest download covers expiries from Jun 2026). Run `python -m scripts.download_instruments` daily, or add an auto-refresh on startup.
 - Frontend: unused deps (axios, Radix, date-fns, cva). `ExpirySelector` stale cleanup sends no WS unsubscribe. `OptionChainTable` subscribes to the whole ticks map. Auto-subscribe status polled twice. CE/PE colour inconsistency. Sidebar active match is exact. Dead store members and helpers.
 - Tests for S1–S4 signal and exit logic.
 - ESLint config for the frontend (`next lint` is unconfigured and deprecated).

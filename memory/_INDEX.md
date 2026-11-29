@@ -49,3 +49,4 @@
 |------|--------|
 | 2026-11-29 | Initial memory repo seeded from DhanAlgoBackendV2 + DhanAlgoV2 @ main (Jul 2026 S6 release). |
 | 2026-11-29 | Added `bugfix-plan-2026-11.md` (approved fix plan) and the Plans rule in `00-ai-instructions.md`. |
+| 2026-11-30 | Follow-up batch X1 (instrument auto-refresh) + X2 (S1–S4 tests) recorded in the bug-fix plan; instrument/lifecycle/runbook notes updated. |
