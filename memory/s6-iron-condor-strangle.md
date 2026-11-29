@@ -38,6 +38,10 @@ Wired from `engine.py` (S6 branch) and `service.py` (detail + payoff).
 - `PaperTrade` carries live per-leg marks `short_ce/short_pe/long_ce/long_pe_current_ltp`, set in `apply_s6_mark`.
 - Frontend: S6 detail hides the S1/S2-only panels (open positions, pending, wall OI flow). The legs table shows live marks × quantity. The straddle chart shows the entry line only, no accumulating lines.
 
+## Thresholds in the UI (2026-11-30)
+
+`StrategyDetail.s6_rules` (built from config) drives `VIXGauge`, `S6ExitMonitor` and `IronCondorPayoff`. The payoff scales its loss side by `max_loss_pts` (IC) or `debit_stop_loss_pts` (strangle). The hard exit uses `S6_PARAMS.hard_exit_minute`. The signal engine takes `closed_trades=` (the engine's per-tick cache).
+
 ## API
 
 - `GET /api/v1/strategies/S6_IC_STRANGLE/payoff?trade_id=` — payoff diagram data (router validates strategy id).

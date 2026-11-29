@@ -79,16 +79,16 @@ Committed on `main` (2026-11-30): backend `086e8bf`, frontend `d79f2f6`.
 | X1 | `data/instruments.csv` was stale: its newest weekly NIFTY expiry was 2026-06-09, so current contracts were missing and lot sizes fell back to config. | Re-downloaded the CSV. Added `app/modules/instruments/downloader.py`: at startup, `refresh_if_stale` re-downloads `instruments.csv` if its mtime is before today (IST). The download is atomic (`.part` file + rename), and on a network error the existing file is kept. Toggle with `INSTRUMENTS_AUTO_REFRESH` (default on). The script now reuses the module. | done |
 | X2 | S1–S4 had no tests. | `tests/test_strategies_s1_s4.py` (34 tests) pins current behaviour: guards (window, lunch, expiry afternoon, max open, trades/day, loss caps), S1/S2/S3/S4 entries (strike choice, slippage, T1/T2/SL, spot SL), S2 pending + expiry, S4 two-phase + flag TTL, S1/S2 exit ladder, S3/S4 scalp ladders. Also `tests/test_instrument_downloader.py` (5). **76 tests passing.** No strategy logic changed. | done |
 
+| X3 | Frontend cleanup. | Removed unused deps (axios, 7× Radix, date-fns, cva). ESLint flat config (`eslint.config.mjs`, next core-web-vitals + typescript), `npm run lint` = `eslint .` (clean). `ExpirySelector` stale cleanup also sends a WS unsubscribe, so the provider no longer re-subscribes expired contracts on reconnect. `OptionChainTable` rows are `memo` and select only their own two ticks and subscription flags, not the whole ticks map. Auto-subscribe: `useAutoSubscribePolling` is mounted once in providers, and `useAutoSubscribe` is a read-only `useShallow` selector (was polled twice on /auto-watch). Sidebar highlights nested routes. Removed dead code: optionChainStore chain/loading/error, marketStore `getLatestTick`/`getCandles`/`is_closed` param, subscriptionStore `getSecurityIds`/`clear`, utils `formatSignedNumber`/`formatLargeNumber`/`formatPct`/`epochToIST`. | done |
+| X4 | S6 hardcoded thresholds and backend leftovers. | Backend `StrategyDetail.s6_rules` (`S6Rules`: vix_low/high, vix_spike_pts, leg SL multiple, delta breach, debit multiplier, profit pct, hard_exit) is built from config. The payoff response adds `max_loss_pts` (IC) and `debit_stop_loss_pts`. `VIXGauge`, `S6ExitMonitor` and `IronCondorPayoff` read these instead of 14/18, 2.5, 3×, 0.40, 14:30, 100-pt wing. Payoff empty and closed-trade captions fixed. `hard_exit_s6` and its message use `S6_PARAMS.hard_exit_minute` (same 14:30). The S6 signal engine loads closed trades once (or takes the engine cache via `closed_trades=`). Removed engine dead code `_today_realized`/`closed_today_count`. Fixed 11 ruff F401s. New `tests/test_s6_thresholds.py`. **81 tests passing.** | done |
+
 ## Out of scope / backlog (not approved yet)
 
-- Frontend: unused deps (axios, Radix, date-fns, cva). `ExpirySelector` stale cleanup sends no WS unsubscribe. `OptionChainTable` subscribes to the whole ticks map. Auto-subscribe status polled twice. CE/PE colour inconsistency. Sidebar active match is exact. Dead store members and helpers.
-- Tests for S1–S4 signal and exit logic.
-- ESLint config for the frontend (`next lint` is unconfigured and deprecated).
-- Pre-existing unused imports flagged by `ruff --select F` (11).
-- Leftover dead code in the engine (`_today_realized`, `closed_today_count`). S6 `signal_engine` still re-reads closed trades 3× per check.
-- Payoff empty-state text says "Open a trade" while showing a closed trade. `IronCondorPayoff` and `S6ExitMonitor` still hardcode the 100-pt wing, 2.5 VIX, 3× and 0.40 thresholds.
+- CE/PE colours are deliberately semantic in two families. Option chain, auto-watch and price charts use CE green / PE red. OI analysis and strategies use CE red = resistance / PE green = support. Unifying them is a design decision for the user.
+- S3/S4 explainer prose on the strategy page still spells out thresholds (70%/30-min/14:45, 60%/₹15/10-min/15:00). Text only.
+
 
 ## Verification
 
 - Backend: `pytest` (existing 26 tests plus new regression tests for B1, B5a, B5e, B6c).
-- Frontend: `npm run type-check` and `npm run lint`.
+- Frontend: `npm run type-check`, `npm run lint` (ESLint, clean) and `npm run build`.

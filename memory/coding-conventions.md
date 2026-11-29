@@ -28,7 +28,7 @@ description: Conventions for AI and human edits on NAlgo
 ## Tests
 
 - Backend: pytest in `tests/` — add S6/strategy tests when changing signal math.
-- Frontend: `npm run type-check`, `npm run lint` as needed.
+- Frontend: `npm run type-check`, `npm run lint` (`eslint .`, flat config `eslint.config.mjs`; keep it at zero warnings), `npm run build`.
 
 ## pyproject note
 

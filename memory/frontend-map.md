@@ -30,7 +30,7 @@ Nav source: `components/layout/Sidebar.tsx` — keep in sync when adding pages.
 | `hooks/useStrategies.ts` | Strategy list/detail |
 | `hooks/useOptionChain.ts` | Chain fetch |
 | `hooks/useSubscriptions.ts` | Subscribe/unsubscribe |
-| `hooks/useAutoSubscribe.ts` | Auto-watch API |
+| `hooks/useAutoSubscribe.ts` | `useAutoSubscribePolling` (mounted once in `providers.tsx`) + read-only `useAutoSubscribe` selector |
 | `hooks/useOIHistory.ts` | OI analysis page |
 
 ## Stores (Zustand)
