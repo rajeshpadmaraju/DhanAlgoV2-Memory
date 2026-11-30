@@ -84,9 +84,23 @@ Committed on `main` (2026-11-30): backend `086e8bf`, frontend `d79f2f6`.
 | X5 | S3/S4 explainer text hardcoded thresholds. | `StrategyDetail.rules` (`StrategyRules`, S1–S4) carries the T1 exit %, stop %/₹, hold cap, hard exit, pending expiry and S4 RBT thresholds, built by `StrategyService._rules` from config. The page builds its explainer text from it (`exitLadderText`). The exit label "Profit target (50%)" is now "Profit target". `tests/test_s6_thresholds.py` was renamed to `tests/test_strategy_rules.py`. **82 tests passing.** | done |
 | X6 | CE/PE colours split across screens. | **User decision (2026-11-30): CE red / PE green app-wide** (CE = resistance, PE = support). Swapped the option chain table (headers, LTP, checkboxes), OI distribution legend + `OIChart`, auto-watch sidebar and detail, watchlist and subscribed-card badges. P&L / price-change colours (green up, red down) and sign-coloured Chg-OI bars are unchanged. | done |
 
+## Live-session fixes (from the 30 Nov session, approved 2026-12-01)
+
+See `session-2026-11-30.md` for the evidence.
+
+| # | Problem | Fix | Status |
+|---|---|---|---|
+| D1 | Post-close NIFTY print (26,150.55) got into the 15:29 candle and 2 engine snapshots at 15:30. | `nse_session`: the close is now exclusive. `is_nse_session_bucket` and `is_nse_trading_hours_now` end at 15:29:59, so no 15:30+ tick reaches candles and the engine, OI analysis and index poll stop at 15:30:00. | done |
+| D2 | False 10:27 low (25,607.2 = previous close). `_inject_index_quote_tick` took yesterday's stored NIFTY tick from Redis, stamped it with "now" and pushed it into today's candle. | New `MarketDataService._fresh_index_snapshot`: the stored tick is used only if it's from today and its price moved within 60s (`_INDEX_FROZEN_SEC`). Otherwise it fetches a REST quote. This also covers a frozen price after sleep or a feed drop. | done |
+| D3 | After a gap, the indicators compared across it (S4's false 12:55 flag). | Engine `_reset_if_gap`: if the new snapshot is more than `cfg.GAP_RESET_SEC` (120s) after the last one, it clears OI history, pending S1/S2 signals and S4 phase-1 flags. It keeps peak OI and open trades and logs a warning. This covers sleep, network loss and late restarts (Redis-restored history counts as well). The strategies simply re-warm, as after a fresh start. | done |
+| D4 | `strat:history` keeps only 90 snapshots, so a day can't be replayed. | Every engine snapshot is also appended to `data/recordings/snapshots-YYYY-MM-DD.jsonl` (setting `SNAPSHOT_RECORDING_DIR`; empty disables it; gitignored). About 750 lines per day, a few MB. | done |
+
+New `tests/test_data_gaps.py` (12 tests). **94 tests passing.** No strategy entry or exit rule changed.
+
 ## Out of scope / backlog (not approved yet)
 
-- Nothing open from the Nov 2026 analysis.
+- **Gap backfill:** refill missed candles plus per-contract OI from Dhan `/charts/intraday` (`oi: true`) on reconnect. First verify the timestamp alignment, since option bars came back stamped to 15:39. The bootstrap check only refetches when fewer than 75% of the bars are present, so a 25-minute hole isn't refilled.
+- **Strategy-design questions (user decision):** an S1 re-entry cooldown or OIM entry threshold (S1's quota was used by 10:38 on 30 Nov); an S6 credit floor scaled by days to expiry or IV (183 `credit_too_low` rejections the day before expiry).
 
 
 ## Verification

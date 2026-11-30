@@ -86,12 +86,16 @@ lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing
 - Long term: run on a cloud VM (e.g. AWS ap-south-1) with auto start/stop. The token is still refreshed daily by hand.
 - **Lid closed while traveling:** see **`travel-lid-closed-runbook.md`** (`pmset disablesleep`, hotspot, undo after 15:30).
 
-### After a gap (sleep / network loss): known limitations, not built yet
+### After a gap (sleep / network loss)
 
-- Recoverable from Dhan: index/VIX/option candles via `/charts/intraday` (per-contract OI at 1-min probably, to be verified).
-- **Not** recoverable: past full option-chain snapshots (every strike's OI/IV/bid-ask). Dhan serves only the current chain.
-- The app does not backfill yet. Post-gap snapshots sit next to pre-gap ones in history, so OIM / S4's 90s buildup can misfire for a few minutes. Open trades are only re-checked at the current price.
-- Proposed fix (not approved yet): gap detection that pauses gap-sensitive indicators and notes affected exits, then a candle backfill on reconnect, then OI series rebuild.
+- **Built (2026-12-01):** if engine snapshots are more than 120s apart, the engine logs `StrategyEngine: X-min data gap ... resetting OI history` and re-warms: about 5 snapshots (2.5 min) before S1 can signal again. Pending signals and S4 flags are dropped. Open trades are kept and checked at the current price.
+- Index chart: a frozen or stale NIFTY price is no longer stamped into new candles; a REST quote is used instead. The candles for the missed minutes are still missing (no backfill yet).
+- Recoverable from Dhan: index/VIX/option candles via `/charts/intraday` (per-contract OI at 1-min probably, to be verified). **Not** recoverable: past full option-chain snapshots.
+- Travel days: `sudo pmset -a disablesleep 1` before closing the lid, `0` after 15:30. Keep the hotspot connected.
+
+### Session recording
+
+Every engine snapshot (30s) is appended to `DhanAlgoBackendV2/data/recordings/snapshots-YYYY-MM-DD.jsonl`, which holds the full day for replay or analysis. `strat:history` in Redis is still only the last 90 snapshots.
 
 ## Verify
 
