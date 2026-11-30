@@ -19,6 +19,7 @@
 | OI analysis, snapshots, auto-subscribe | `oi-and-auto-watch.md` |
 | env, dhan credentials, redis, cors | `environment.md` |
 | setup, test, run backend frontend, market session start/stop, token, sleep/gaps | `dev-runbook.md` |
+| travel, lid closed, pmset, disablesleep, hotspot, away from desk | `travel-lid-closed-runbook.md` |
 | conventions, PR scope, tests | `coding-conventions.md` |
 | security id, NIFTY 13, BANKNIFTY 25, segments | `instruments-and-ids.md` |
 | bugs, known issues, fix plan, status, backlog | `bugfix-plan-2026-11.md` |
@@ -38,7 +39,8 @@
 - `s6-iron-condor-strangle.md` — S6 package layout and endpoints.
 - `oi-and-auto-watch.md` — OI analysis + auto-subscribe behavior.
 - `environment.md` — Env vars (names only; values in local `.env`).
-- `dev-runbook.md` — Install, instruments CSV, run, test.
+- `dev-runbook.md` — Install, instruments CSV, run, test, market session.
+- `travel-lid-closed-runbook.md` — Lid-closed travel: pmset, hotspot, reconnect limits, undo sleep.
 - `coding-conventions.md` — Style and change discipline for AI edits.
 - `instruments-and-ids.md` — Default indices, segments, instrument CSV.
 - `session-2026-11-30.md` — First live paper session: coverage, trades, anomalies, proposed fixes.
@@ -56,3 +58,4 @@
 | 2026-11-30 | X6: CE red / PE green app-wide (user decision). |
 | 2026-11-30 | X5: S1–S4 `rules` in strategy detail; explainer text config-driven. |
 | 2026-11-30 | X3 (frontend cleanup, ESLint) + X4 (S6 thresholds from config, backend leftovers) recorded; API contract/S6/frontend-map/conventions updated. |
+| 2026-12-01 | Added `travel-lid-closed-runbook.md` (pmset + hotspot travel session); linked from dev-runbook. |

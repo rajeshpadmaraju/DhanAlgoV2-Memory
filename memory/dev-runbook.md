@@ -84,6 +84,7 @@ lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing
 - A sleeping Mac pauses everything: no data, no snapshots, no exit checks. On wake, the feed reconnects and state reloads from Redis.
 - `caffeinate -i` blocks idle sleep, and `-s` blocks system sleep **only on AC power**. **Closing the lid sleeps the Mac anyway**, unless you use clamshell mode (power + external display/keyboard), `sudo pmset -a disablesleep 1` (undo with `0`), or the Amphetamine app.
 - Long term: run on a cloud VM (e.g. AWS ap-south-1) with auto start/stop. The token is still refreshed daily by hand.
+- **Lid closed while traveling:** see **`travel-lid-closed-runbook.md`** (`pmset disablesleep`, hotspot, undo after 15:30).
 
 ### After a gap (sleep / network loss): known limitations, not built yet
 
