@@ -41,6 +41,7 @@
 - `dev-runbook.md` — Install, instruments CSV, run, test.
 - `coding-conventions.md` — Style and change discipline for AI edits.
 - `instruments-and-ids.md` — Default indices, segments, instrument CSV.
+- `session-2026-11-30.md` — First live paper session: coverage, trades, anomalies, proposed fixes.
 - `bugfix-plan-2026-11.md` — Approved Nov 2026 bug-fix plan (B1–B6, F1–F5) with per-item status and backlog.
 
 ## Maintenance log
@@ -50,6 +51,7 @@
 | 2026-11-29 | Initial memory repo seeded from DhanAlgoBackendV2 + DhanAlgoV2 @ main (Jul 2026 S6 release). |
 | 2026-11-29 | Added `bugfix-plan-2026-11.md` (approved fix plan) and the Plans rule in `00-ai-instructions.md`. |
 | 2026-11-30 | Follow-up batch X1 (instrument auto-refresh) + X2 (S1–S4 tests) recorded in the bug-fix plan; instrument/lifecycle/runbook notes updated. |
+| 2026-11-30 | Added `session-2026-11-30.md` (first live session analysis). |
 | 2026-11-30 | Runbook: market-session start/verify/stop, token check, timing, sleep and data-gap limitations. |
 | 2026-11-30 | X6: CE red / PE green app-wide (user decision). |
 | 2026-11-30 | X5: S1–S4 `rules` in strategy detail; explainer text config-driven. |
