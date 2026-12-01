@@ -82,6 +82,14 @@ Still manual:
 2. **Sleep:** the job runs only while the Mac is awake. A missed 09:05 fires at the next wake (before 15:30). Lid closed overnight = no start until the lid is opened. `disablesleep` needs sudo, so it stays manual.
 3. **Overnight on charger (recommended vs bright screen all night):** Battery → **Prevent automatic sleeping on power adapter when the display is off**; Lock Screen → display off ~**10 min**. Mac stays awake, screen dark — see `daily-market-routine.md` § overnight.
 
+### 2c. Daily report and replay (added 2026-12-02)
+
+- **Report:** written automatically by the 15:35 auto-stop to `data/reports/report-YYYY-MM-DD.md`, with a notification showing trades and P&L. By hand: `scripts/backend.sh report [DATE]`.
+- **Replay** a recorded day offline (never touches Redis or the running backend):
+  `.venv/bin/python -m scripts.replay 2026-12-01` (settings from `.env`)
+  `… --limits on --lots 0` (production settings) · `… --strategies S1_FADE` · `… --set OIM_BUILD_THRESHOLD=1` (what-if on a config constant) · `--out data/reports/replay-x.md`.
+  Recordings only exist from 1 Dec 2026 (10:41–12:17); the first full day should be 2 Dec.
+
 ### 3. Verify it is live
 
 - `scripts/backend.sh status` → `launchd job: loaded`, `health: OK`, and (09:15–15:30) a last engine snapshot under a minute old.

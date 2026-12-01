@@ -97,6 +97,14 @@ See `session-2026-11-30.md` for the evidence.
 
 New `tests/test_data_gaps.py` (12 tests). **94 tests passing.** No strategy entry or exit rule changed.
 
+| # | Problem | Fix | Status |
+|---|---|---|---|
+| D5 | On connect Dhan's WS can send a days-old NIFTY value (1 Dec 01:41: 25,607.20 stamped 27 Nov). `effective_tick_epoch` re-stamped it to "now", so it could enter today's candle and the stored `tick:13`. | `nse_session.is_stale_index_tick`: an IDX_I tick whose LTT is more than 8h behind chart-now (`STALE_INDEX_TICK_SEC`) is dropped at the top of `TickAggregator.process_tick`, logged as `Dropped stale index tick`. Live index LTTs are at most 5.5h behind (real-UTC vs chart epoch). | done 2026-12-02 |
+| T1 | No end-of-day summary. | `app/modules/strategies/report.py` (pure Markdown helpers) + `scripts/daily_report.py` → `data/reports/report-YYYY-MM-DD.md` (coverage/gaps, NIFTY OHLC, VIX, P&L per strategy, trades, signal states and top reasons). `backend.sh auto-stop` runs it after the 15:35 stop and shows a notification; `backend.sh report [DATE]` by hand. | done 2026-12-02 |
+| T2 | No way to test a strategy change before going live. | `app/modules/strategies/replay.py` + `scripts/replay.py DATE [--strategies] [--limits on/off] [--lots N] [--set NAME=VALUE] [--out file]`. Feeds the recording through `StrategyEngine.process_snapshot` (the live tick was split into build + process) with an in-memory store, so Redis is never touched. VIX comes from the recording (the engine now writes `vix` into each recorded snapshot), else Dhan 1m. NIFTY 5m candles come from Dhan (cached in `data/replay_cache/`), else are built from recorded spot. **Verified:** replaying 1 Dec with live settings reproduces the 3 live S1 trades exactly. | done 2026-12-02 |
+
+`tests/test_replay_report.py` (+8). **105 tests passing.** Dhan quirk: overnight (about 03:30 IST), `/charts/intraday` returned empty for the previous day (1 Dec) while older days worked. The replay falls back to the recording.
+
 ## Out of scope / backlog (not approved yet)
 
 - **Gap backfill:** refill missed candles plus per-contract OI from Dhan `/charts/intraday` (`oi: true`) on reconnect. First verify the timestamp alignment, since option bars came back stamped to 15:39. The bootstrap check only refetches when fewer than 75% of the bars are present, so a 25-minute hole isn't refilled.
