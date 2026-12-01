@@ -63,3 +63,20 @@ Lot size, daily loss cap, max trades/day, IST time window, slippage, T1/T2 profi
 `/strategies` list from `GET /api/v1/strategies`; detail page uses strategy id in URL.
 
 Deep dive for S6: `s6-iron-condor-strangle.md`.
+
+## S1 re-entry pause (user-approved 2026-12-02)
+
+`cfg.S1_REENTRY_COOLDOWN_MIN = 15`: after an S1 trade closes, no new S1 entry for 15 minutes (`engine._in_reentry_cooldown`, checked in `_can_enter` after `max_open`, before the limits switch, so it **applies in paper-testing mode too**). It reads the latest `exit_time` in `_closed_cache`, which also holds a trade closed earlier in the same tick, so "exit and re-enter on the same tick" is blocked. 0 disables it. `tests/conftest.py` sets it to 0 for the characterisation tests; `test_s1_reentry_pause` covers it.
+
+Why: live on 30 Nov and 1 Dec, S1 exited on the first OI dip and re-entered the same setup at once. Replay sweep on 1 Dec (10:41–12:17 only, S1 only):
+
+| Pause (min) | Paper mode (no caps, 10 lots) | Live settings (caps, 2 lots) |
+|---|---|---|
+| 0 | 11 trades, −₹26,260 | 3, −₹844 |
+| 5 | 6, −₹14,138 | 3, −₹455 |
+| 10 | 5, −₹14,697 | 3, −₹10 |
+| **15 (chosen)** | **3, +₹1,125** | **3, +₹225** |
+| 20 | 3, +₹9,627 | 3, +₹1,925 |
+| 30 | 3, −₹25,331 | 3, −₹5,066 |
+
+Results are noisy: 20 beats 15 and 30 is worst, decided by which single trade lands (at 30 min, an 11:58 entry hit `sl_premium`). 15 was picked as the smallest pause that removed the churn, not the best number, to avoid overfitting 1.5 hours of data. **Re-run the sweep on full recorded days before changing it.**
