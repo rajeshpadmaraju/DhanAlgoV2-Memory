@@ -34,6 +34,8 @@ npm run dev                   # http://localhost:3000
 
 ## Running a market session (local Mac)
 
+**Short checklist:** `daily-market-routine.md` (token → `backend.sh start` → status → travel pmset → stop).
+
 Paper trading still needs **live Dhan data** (WS feed + REST option chain/VIX). Only orders are simulated.
 
 ### 1. Before starting: token check

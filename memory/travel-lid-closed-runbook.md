@@ -27,7 +27,9 @@ sudo pmset -a disablesleep 0
 
 ## Travel-day checklist
 
-1. **Start backend** using the normal runbook (`dev-runbook.md` § market session). Prefer **no `--reload`** for a live session (`nohup` + `caffeinate` pattern in runbook).
+See also **`daily-market-routine.md`** (morning → office → 15:30).
+
+1. **Start backend** with `scripts/backend.sh start` from **Mac Terminal** (`daily-market-routine.md`). Not Cursor AI.
 2. **Refresh Dhan token** in `DhanAlgoBackendV2/.env` (`DHAN_ACCESS_TOKEN`) **before** start — JWT is ~24h; backend reads it only at startup. On **expiry days** or after overnight, assume token may be dead (401 `DH-901` on profile/chain).
 3. **Before closing the lid:** `sudo pmset -a disablesleep 1` (Mac password).
 4. **Phone hotspot** on; Mac connected to it before lid close.

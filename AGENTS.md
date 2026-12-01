@@ -10,6 +10,7 @@ You are working on **NAlgo** — a personal live trading UI + backend over **Dha
 
 ## Hard rules
 
+- **Do not start/stop the trading backend** via the agent shell for live sessions. User runs `scripts/backend.sh` from **Mac Terminal** (`memory/daily-market-routine.md`). Agent may diagnose via read-only checks only unless user explicitly asks otherwise.
 - **Never** commit secrets into this memory repo or paste real tokens into docs.
 - **Paper trading** — `app/modules/strategies` does not place live Dhan orders (see `config.py` header).
 - **Backend module layout** — one feature ≈ one folder under `app/modules/<name>/` (router, service, models, store).
