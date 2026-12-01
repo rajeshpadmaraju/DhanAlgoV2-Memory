@@ -66,6 +66,21 @@ Travel days: `sudo pmset -a disablesleep 1` before closing the lid, `sudo pmset 
 
 Open http://localhost:3000/strategies (API docs: http://localhost:8000/docs).
 
+### 2b. Automatic daily schedule (added 2026-12-02)
+
+`scripts/backend.sh schedule-on` (run once, from Terminal.app) installs two LaunchAgents in `~/Library/LaunchAgents`, `com.dhanalgo.schedule-start` and `com.dhanalgo.schedule-stop`. They survive reboots; remove them with `schedule-off`.
+- **Mon–Fri 09:05 → `auto-start`:**
+  - skips dates listed in `scripts/nse_holidays.txt` (user maintains it from NSE's list);
+  - skips if it is already past 15:30 (launchd runs missed jobs on wake);
+  - checks the Dhan token (`/v2/profile`). If expired, it shows a macOS notification and doesn't start;
+  - otherwise it starts and notifies.
+- **Mon–Fri 15:35 → `auto-stop`:** stops and notifies.
+- History in `logs/schedule.log`. `status` shows the schedule state and token validity.
+
+Still manual:
+1. **The daily Dhan token (~24h).** If it's pasted the night before, it expires before the next session. Paste it in the morning, then run `scripts/backend.sh start` (or let 09:05 pick it up if pasted before then).
+2. **Sleep:** the job runs only while the Mac is awake. A missed 09:05 fires at the next wake (before 15:30). Lid closed overnight = no start until the lid is opened. `disablesleep` needs sudo, so it stays manual.
+
 ### 3. Verify it is live
 
 - `scripts/backend.sh status` → `launchd job: loaded`, `health: OK`, and (09:15–15:30) a last engine snapshot under a minute old.
