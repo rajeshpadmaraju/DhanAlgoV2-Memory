@@ -42,39 +42,40 @@ Paper trading still needs **live Dhan data** (WS feed + REST option chain/VIX). 
 - Check: `GET https://api.dhan.co/v2/profile` with `access-token` + `client-id` headers → 200, `dataPlan: Active`. A 401 `DH-901` means the token has expired.
 - The backend reads the token only at startup, so restart after replacing it.
 
-### 2. Start (plugged in, lid open)
+### 2. Start — ALWAYS from the Mac's Terminal app, never via Cursor AI / any AI agent
+
+**Why:** on 1 Dec the start command was given to Cursor's AI. The agent kills its child processes when a command returns, so every backend start died 5–40s later, silently. The last one died at 12:19, which lost the rest of the day (see `session-2026-12-01.md`).
+
+The backend runs as a **launchd job** (`scripts/backend.sh`, added 2026-12-02). It's owned by macOS, not by a terminal, so closing Terminal/Cursor doesn't stop it. It restarts by itself if it crashes (`KeepAlive`), and it runs under `caffeinate -ims`. It is **not** loaded at login; it runs only after `start`.
 
 ```bash
-# Backend (no --reload during a session). Start it ONCE: check nothing is already on :8000.
 cd ~/Documents/GitHub/DhanAlgoBackendV2
-lsof -nP -iTCP:8000 -sTCP:LISTEN && echo "ALREADY RUNNING - stop it first"
-# >> appends, one file per day: a restart must not wipe the earlier part of the session's log
-nohup .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 >> logs/backend-$(date +%F).log 2>&1 &
-echo $! > logs/backend.pid; caffeinate -ims -w $(cat logs/backend.pid) &
+scripts/backend.sh start      # ~30s to be ready
+scripts/backend.sh status     # job loaded? /health OK? last engine snapshot time
+scripts/backend.sh restart    # after pasting the new daily token into .env
+scripts/backend.sh stop       # after 15:30
+scripts/backend.sh logs       # follow logs/backend.log (appended, never truncated)
 
-# Frontend (run `npm run build` first if code changed)
-cd ~/Documents/GitHub/DhanAlgoV2
-nohup npm start > logs/frontend.log 2>&1 &
-echo $! > logs/frontend.pid
+# Frontend (optional; the engine doesn't need it). Run `npm run build` first if code changed.
+cd ~/Documents/GitHub/DhanAlgoV2 && nohup npm start >> logs/frontend.log 2>&1 &
 ```
+
+Travel days: `sudo pmset -a disablesleep 1` before closing the lid, `sudo pmset -a disablesleep 0` after 15:30 (verified working on 1 Dec). A network drop is fine: the feed reconnects by itself.
 
 Open http://localhost:3000/strategies (API docs: http://localhost:8000/docs).
 
 ### 3. Verify it is live
 
-- `curl http://127.0.0.1:8000/health` → 200.
-- `logs/backend-YYYY-MM-DD.log` shows `Dhan feed connected` and `Tick #1: sid=13 …`.
-- `GET /api/v1/strategies` → `engine_running: true` (`market_hours: true` during 09:15–15:30).
+- `scripts/backend.sh status` → `launchd job: loaded`, `health: OK`, and (09:15–15:30) a last engine snapshot under a minute old.
+- `logs/backend.log` shows `Dhan feed connected` and `Tick #1: sid=13 …`.
 - Pre-market, "Intraday bootstrap empty" warnings are normal.
-- **During the session, re-check now and then that it is still alive** (on 1 Dec it died silently at 12:19 and nobody noticed): `kill -0 $(cat logs/backend.pid) && echo alive`, and `tail -1 data/recordings/snapshots-$(date +%F).jsonl | cut -c1-40` should show a time under a minute old.
-- Startup takes about 25s (loading the instrument master) with no output. That is normal; don't restart during it.
+- Check `status` again after coming back from travel.
 
 ### 4. Stop
 
 ```bash
-cd ~/Documents/GitHub/DhanAlgoBackendV2 && kill $(cat logs/backend.pid)   # caffeinate exits with it
-cd ~/Documents/GitHub/DhanAlgoV2 && pkill -P $(cat logs/frontend.pid); kill $(cat logs/frontend.pid)
-lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing
+cd ~/Documents/GitHub/DhanAlgoBackendV2 && scripts/backend.sh stop
+lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing (stop the frontend with: pkill -f "next start")
 ```
 
 ### Timing
