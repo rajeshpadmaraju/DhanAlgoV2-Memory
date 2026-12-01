@@ -23,6 +23,8 @@ description: Paper strategy registry S1–S6 and engine
 
 Lot size, daily loss cap, max trades/day, IST time window, slippage, T1/T2 profit multiples, stop % — per-strategy overrides in `config.py`.
 
+**Daily trade-count caps are OFF while paper-testing (user decision 2026-12-02).** Setting `ENFORCE_MAX_TRADES_PER_DAY` (default `true`) is set to `false` in the local backend `.env`. `cfg.ENFORCE_MAX_TRADES_PER_DAY` gates the `max_trades_per_day` check in `engine._can_enter` (S1–S4) and in the S6 signal engine. The caps (S1 3, S2 2, S3 4, S4 5, S6 2) stay in config. Still enforced: `max_open` = 1 per strategy, per-strategy daily loss limits (S1/S2 ₹4,000, S3 ₹3,000, S4 ₹2,500, S6 ₹5,000), combined ₹18,500. **Set it back to `true` before production.**
+
 ## Runtime
 
 - Started in `main.py` lifespan: `strategy_service.start()`.
