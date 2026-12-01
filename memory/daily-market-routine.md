@@ -40,6 +40,14 @@ Avoid leaving the **screen on all night** — extra power and heat for no benefi
 2. **System Settings → Lock Screen** — set display to turn off after **~10 minutes**.
 3. Keep the Mac on the **charger** overnight with the lid **open** (or clamshell with external display if you use that).
 
+**One-shot from Terminal** (same effect as 1–2 on AC; prompts for sudo):
+
+```bash
+cd ~/Documents/GitHub/DhanAlgoBackendV2
+scripts/mac_power_for_schedule.sh
+scripts/mac_power_for_schedule.sh open-gui   # optional: open Battery + Lock Screen to verify toggles
+```
+
 Result: screen dark, system stays awake, **`com.dhanalgo.schedule-start` at 09:05** can run. Still paste the token before 09:05 — a token pasted the night before often expires before open.
 
 **Not for travel:** lid closed overnight still sleeps unless you use `sudo pmset -a disablesleep 1` (`travel-lid-closed-runbook.md`).
