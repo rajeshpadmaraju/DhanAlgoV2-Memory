@@ -21,6 +21,7 @@
 | setup, test, run backend frontend, market session start/stop, token, sleep/gaps | `dev-runbook.md` |
 | travel, lid closed, pmset, disablesleep, hotspot, away from desk | `travel-lid-closed-runbook.md` |
 | daily routine, morning, backend.sh, terminal, start status stop, office | `daily-market-routine.md` |
+| overnight, charger, display off, 09:05 schedule, battery settings | `daily-market-routine.md` |
 | conventions, PR scope, tests | `coding-conventions.md` |
 | security id, NIFTY 13, BANKNIFTY 25, segments | `instruments-and-ids.md` |
 | bugs, known issues, fix plan, status, backlog | `bugfix-plan-2026-11.md` |
@@ -64,3 +65,4 @@
 | 2026-11-30 | X3 (frontend cleanup, ESLint) + X4 (S6 thresholds from config, backend leftovers) recorded; API contract/S6/frontend-map/conventions updated. |
 | 2026-12-01 | Added `travel-lid-closed-runbook.md` (pmset + hotspot travel session); linked from dev-runbook. |
 | 2026-12-02 | Added `daily-market-routine.md` (backend.sh daily checklist); AGENTS.md: no agent start for live backend. |
+| 2026-12-02 | Overnight charger note: display off + prevent sleep on AC for 09:05 schedule. |

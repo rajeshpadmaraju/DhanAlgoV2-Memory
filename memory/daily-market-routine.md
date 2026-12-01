@@ -30,6 +30,20 @@ Expect: launchd job loaded, `/health` OK, Dhan feed / ticks in `logs/backend.log
 
 If you changed `.env` after a previous start: `scripts/backend.sh restart`.
 
+**Optional — hands-off start:** run once from Terminal: `scripts/backend.sh schedule-on` (Mon–Fri **09:05** start, **15:35** stop; see `dev-runbook.md` § 2b). You still paste a **fresh token** each morning before 09:05 (or start manually if the token job skips).
+
+## Overnight on charger (09:05 schedule, dark display)
+
+Avoid leaving the **screen on all night** — extra power and heat for no benefit (it won't damage the display, but it's wasteful). Prefer **display off, Mac still awake on power**:
+
+1. **System Settings → Battery → Options** — turn on **Prevent automatic sleeping on power adapter when the display is off** (wording may vary slightly by macOS version).
+2. **System Settings → Lock Screen** — set display to turn off after **~10 minutes**.
+3. Keep the Mac on the **charger** overnight with the lid **open** (or clamshell with external display if you use that).
+
+Result: screen dark, system stays awake, **`com.dhanalgo.schedule-start` at 09:05** can run. Still paste the token before 09:05 — a token pasted the night before often expires before open.
+
+**Not for travel:** lid closed overnight still sleeps unless you use `sudo pmset -a disablesleep 1` (`travel-lid-closed-runbook.md`).
+
 ## Travel day (commute, lid closed)
 
 Before closing the lid:

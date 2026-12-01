@@ -80,6 +80,7 @@ Open http://localhost:3000/strategies (API docs: http://localhost:8000/docs).
 Still manual:
 1. **The daily Dhan token (~24h).** If it's pasted the night before, it expires before the next session. Paste it in the morning, then run `scripts/backend.sh start` (or let 09:05 pick it up if pasted before then).
 2. **Sleep:** the job runs only while the Mac is awake. A missed 09:05 fires at the next wake (before 15:30). Lid closed overnight = no start until the lid is opened. `disablesleep` needs sudo, so it stays manual.
+3. **Overnight on charger (recommended vs bright screen all night):** Battery → **Prevent automatic sleeping on power adapter when the display is off**; Lock Screen → display off ~**10 min**. Mac stays awake, screen dark — see `daily-market-routine.md` § overnight.
 
 ### 3. Verify it is live
 
@@ -105,6 +106,7 @@ lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing (stop the 
 
 - A sleeping Mac pauses everything: no data, no snapshots, no exit checks. On wake, the feed reconnects and state reloads from Redis.
 - `caffeinate -i` blocks idle sleep, and `-s` blocks system sleep **only on AC power**. **Closing the lid sleeps the Mac anyway**, unless you use clamshell mode (power + external display/keyboard), `sudo pmset -a disablesleep 1` (undo with `0`), or the Amphetamine app.
+- **At home on charger:** prefer **display off + prevent sleep on adapter when display is off** (`daily-market-routine.md`) over leaving the screen lit overnight.
 - Long term: run on a cloud VM (e.g. AWS ap-south-1) with auto start/stop. The token is still refreshed daily by hand.
 - **Lid closed while traveling:** see **`travel-lid-closed-runbook.md`** (`pmset disablesleep`, hotspot, undo after 15:30).
 
