@@ -121,7 +121,7 @@ lsof -nP -iTCP:8000 -iTCP:3000 -sTCP:LISTEN    # should print nothing (stop the 
 ### After a gap (sleep / network loss)
 
 - **Built (2026-12-01):** if engine snapshots are more than 120s apart, the engine logs `StrategyEngine: X-min data gap ... resetting OI history` and re-warms: about 5 snapshots (2.5 min) before S1 can signal again. Pending signals and S4 flags are dropped. Open trades are kept and checked at the current price.
-- Index chart: a frozen or stale NIFTY price is no longer stamped into new candles; a REST quote is used instead. The candles for the missed minutes are still missing (no backfill yet).
+- Index chart: a frozen or stale NIFTY price is no longer stamped into new candles; a REST quote is used instead. **Missed candles are refilled from Dhan within about a minute** of the feed coming back (D6, log `Gap backfill: …`); reload the chart to see them.
 - Recoverable from Dhan: index/VIX/option candles via `/charts/intraday` (per-contract OI at 1-min probably, to be verified). **Not** recoverable: past full option-chain snapshots.
 - Travel days: `sudo pmset -a disablesleep 1` before closing the lid, `0` after 15:30. Keep the hotspot connected.
 
