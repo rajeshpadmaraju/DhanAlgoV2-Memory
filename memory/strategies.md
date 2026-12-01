@@ -23,7 +23,12 @@ description: Paper strategy registry S1–S6 and engine
 
 Lot size, daily loss cap, max trades/day, IST time window, slippage, T1/T2 profit multiples, stop % — per-strategy overrides in `config.py`.
 
-**Daily trade-count caps are OFF while paper-testing (user decision 2026-12-02).** Setting `ENFORCE_MAX_TRADES_PER_DAY` (default `true`) is set to `false` in the local backend `.env`. `cfg.ENFORCE_MAX_TRADES_PER_DAY` gates the `max_trades_per_day` check in `engine._can_enter` (S1–S4) and in the S6 signal engine. The caps (S1 3, S2 2, S3 4, S4 5, S6 2) stay in config. Still enforced: `max_open` = 1 per strategy, per-strategy daily loss limits (S1/S2 ₹4,000, S3 ₹3,000, S4 ₹2,500, S6 ₹5,000), combined ₹18,500. **Set it back to `true` before production.**
+**Paper-testing mode (user decision 2026-12-02); restore before production.** Local backend `.env`:
+- `ENFORCE_STRATEGY_LIMITS=false`: no `max_trades_per_day`, no per-strategy daily loss limit, no combined ₹18,500 halt (`engine._can_enter`; S6 `check_s6_entry_signal`). Default `true`.
+- `TRADE_LOTS_OVERRIDE=10`: every strategy (S1–S4 and S6) trades 10 lots = 650 qty; `cfg.lots_for(params)`. Default `0` = per-strategy `trade_lots` (S1–S4 2, S6 1). The T1 partial exit still takes `quantity // 2` (5 lots).
+- **Still enforced (user: "one open trade at a time is fine"):** `max_open` = 1 per strategy.
+- Config values (caps S1 3 / S2 2 / S3 4 / S4 5 / S6 2; loss limits S1/S2 ₹4,000, S3 ₹3,000, S4 ₹2,500, S6 ₹5,000) are unchanged. `tests/conftest.py` pins production behaviour, so tests don't depend on `.env`.
+- **Before production: set `ENFORCE_STRATEGY_LIMITS=true` and `TRADE_LOTS_OVERRIDE=0` (or the chosen size).**
 
 ## Runtime
 
