@@ -45,9 +45,11 @@ Paper trading still needs **live Dhan data** (WS feed + REST option chain/VIX). 
 ### 2. Start (plugged in, lid open)
 
 ```bash
-# Backend (no --reload during a session)
+# Backend (no --reload during a session). Start it ONCE: check nothing is already on :8000.
 cd ~/Documents/GitHub/DhanAlgoBackendV2
-nohup .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 > logs/backend.log 2>&1 &
+lsof -nP -iTCP:8000 -sTCP:LISTEN && echo "ALREADY RUNNING - stop it first"
+# >> appends, one file per day: a restart must not wipe the earlier part of the session's log
+nohup .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 >> logs/backend-$(date +%F).log 2>&1 &
 echo $! > logs/backend.pid; caffeinate -ims -w $(cat logs/backend.pid) &
 
 # Frontend (run `npm run build` first if code changed)
@@ -61,9 +63,11 @@ Open http://localhost:3000/strategies (API docs: http://localhost:8000/docs).
 ### 3. Verify it is live
 
 - `curl http://127.0.0.1:8000/health` → 200.
-- `logs/backend.log` shows `Dhan feed connected` and `Tick #1: sid=13 …`.
+- `logs/backend-YYYY-MM-DD.log` shows `Dhan feed connected` and `Tick #1: sid=13 …`.
 - `GET /api/v1/strategies` → `engine_running: true` (`market_hours: true` during 09:15–15:30).
 - Pre-market, "Intraday bootstrap empty" warnings are normal.
+- **During the session, re-check now and then that it is still alive** (on 1 Dec it died silently at 12:19 and nobody noticed): `kill -0 $(cat logs/backend.pid) && echo alive`, and `tail -1 data/recordings/snapshots-$(date +%F).jsonl | cut -c1-40` should show a time under a minute old.
+- Startup takes about 25s (loading the instrument master) with no output. That is normal; don't restart during it.
 
 ### 4. Stop
 
