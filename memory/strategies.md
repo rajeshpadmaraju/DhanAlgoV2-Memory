@@ -80,3 +80,12 @@ Why: live on 30 Nov and 1 Dec, S1 exited on the first OI dip and re-entered the 
 | 30 | 3, −₹25,331 | 3, −₹5,066 |
 
 Results are noisy: 20 beats 15 and 30 is worst, decided by which single trade lands (at 30 min, an 11:58 entry hit `sl_premium`). 15 was picked as the smallest pause that removed the churn, not the best number, to avoid overfitting 1.5 hours of data. **Re-run the sweep on full recorded days before changing it.**
+
+## Live-tick exits (built 2026-12-02, user-approved; first live day 2 Dec)
+
+Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on every live feed tick of the held contract:** T1 partial, trailing stop and T2 for S1/S2; T1 partial (70%/60%), T2 runner and SL premium for S3/S4; SL premium for S1/S2.
+- **Code:** the price block of each 30s ladder moved into `engine._price_exit` / `_scalp_price_exit`, which the 30s path calls in the same position (replays of 1 Dec are identical before and after). `PaperTrade.security_id` is the contract, set at entry; `_enter_trade` then calls `subscribe_hook` (set by `StrategyService` → `subscription_service.subscribe(..., mode="quote")`). `watch_open_trades()` re-subscribes after a restart. `StrategyService` registers a `tick_aggregator` tick callback → `engine.on_price_tick(sid, ltp)`. That call is a cheap filter; it queues one `_run_tick_exit` per contract and coalesces ticks to the latest price. `apply_tick_price` runs under `engine._lock`; `run_tick` holds the same lock around `process_snapshot` (not around the REST chain fetch). The exit fill is the tick LTP, `exit_time` is the wall clock, and the trade note says `Live-tick exit (reason) @ px`. The daily report marks these as "(live tick)" and counts them.
+- **Unchanged and still 30s only:** wall-collapse / false-breakout / PCR-reversal / buildup-reversal (OI-based), SL spot, hold-time and session exits, all of S6.
+- **Switch:** `TICK_EXITS_ENABLED` (default true; `.env` `TICK_EXITS_ENABLED=false` → 30s-only, as before).
+- **Can't be verified by replay** (recordings are 30s). Verify on live days: report "(live tick)" exits, and compare the exit price with the stop level.
+- Tests: `tests/test_tick_exits.py` (8). **120 tests passing.**
