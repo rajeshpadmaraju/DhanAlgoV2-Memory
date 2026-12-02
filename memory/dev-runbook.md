@@ -50,6 +50,8 @@ Paper trading still needs **live Dhan data** (WS feed + REST option chain/VIX). 
 
 The backend runs as a **launchd job** (`scripts/backend.sh`, added 2026-12-02). It's owned by macOS, not by a terminal, so closing Terminal/Cursor doesn't stop it. It restarts by itself if it crashes (`KeepAlive`), and it runs under `caffeinate -ims`. It is **not** loaded at login; it runs only after `start`.
 
+**Folder location (2026-12-03):** launchd jobs whose program or log paths are inside `~/Documents` fail with exit 78 (EX_CONFIG). This is macOS privacy protection (TCC): launchd itself can't open those paths, and Full Disk Access can't be granted to launchd. That is why the 2 Dec 09:05 auto-start failed. The backend now lives at `~/Developer/DhanAlgoBackendV2`. `~/Documents/GitHub/DhanAlgoBackendV2` is a symlink to it, so old commands still work. `backend.sh` resolves the real path with `pwd -P`, so the plists it writes never point into Documents. The `.venv` was rebuilt at the new path because venv scripts hard-code absolute paths. After any future move, rebuild the `.venv`, then re-run `schedule-on`.
+
 ```bash
 cd ~/Documents/GitHub/DhanAlgoBackendV2
 scripts/backend.sh start      # ~30s to be ready

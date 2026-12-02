@@ -9,7 +9,7 @@ description: Local paths and GitHub remotes for NAlgo V2
 
 | Role | GitHub | Local path |
 |------|--------|------------|
-| Backend | `rajeshpadmaraju/DhanAlgoBackendV2` | `/Users/rajesh/Documents/GitHub/DhanAlgoBackendV2` |
+| Backend | `rajeshpadmaraju/DhanAlgoBackendV2` | `/Users/rajesh/Developer/DhanAlgoBackendV2` (real folder since 2026-12-03; `~/Documents/GitHub/DhanAlgoBackendV2` is a symlink to it) |
 | Frontend | `rajeshpadmaraju/DhanAlgoV2` | `/Users/rajesh/Documents/GitHub/DhanAlgoV2` |
 | AI memory | `rajeshpadmaraju/DhanAlgoV2-Memory` | `/Users/rajesh/Documents/GitHub/DhanAlgoV2-Memory` |
 
