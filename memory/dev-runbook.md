@@ -145,3 +145,4 @@ Every engine snapshot (30s) is appended to `DhanAlgoBackendV2/data/recordings/sn
 | Option chain 401/403 | Refresh `DHAN_ACCESS_TOKEN` |
 | WS red | Backend running, `NEXT_PUBLIC_WS_URL` |
 | Redis errors | `redis-cli ping` |
+**Schedule tested end to end (2026-12-03 00:53):** a temporary `schedule-on 00:53 00:58` auto-started the backend from launchd (health OK) and auto-stopped it with the report written. Then it was restored with `schedule-on` (09:05 / 15:35). `scripts/backend.sh schedule-on HH:MM HH:MM` sets other times for a test; plain `schedule-on` restores the defaults. The Mac must be awake at 09:05: charger in and lid open, or `disablesleep 1`. A sleeping Mac runs the job late, on wake.
