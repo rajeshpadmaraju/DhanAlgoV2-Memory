@@ -146,3 +146,5 @@ Every engine snapshot (30s) is appended to `DhanAlgoBackendV2/data/recordings/sn
 | WS red | Backend running, `NEXT_PUBLIC_WS_URL` |
 | Redis errors | `redis-cli ping` |
 **Schedule tested end to end (2026-12-03 00:53):** a temporary `schedule-on 00:53 00:58` auto-started the backend from launchd (health OK) and auto-stopped it with the report written. Then it was restored with `schedule-on` (09:05 / 15:35). `scripts/backend.sh schedule-on HH:MM HH:MM` sets other times for a test; plain `schedule-on` restores the defaults. The Mac must be awake at 09:05: charger in and lid open, or `disablesleep 1`. A sleeping Mac runs the job late, on wake.
+
+**Branches (2026-12-03):** the scheduled backend runs whatever is checked out in `~/Developer/DhanAlgoBackendV2` when it starts at 09:05. A restart (or a crash plus KeepAlive) picks up the checked-out code at that moment. So don't switch branches during market hours. Switch before 09:05, or stop, switch, then start. The exit-fill-model work is on branches `ExitRuleV1` and `Working-BRANCH_v1` (commit 4f33b56); `main` is at 2bca8c8 (S6 warm-up only).
