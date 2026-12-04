@@ -1,0 +1,55 @@
+# Live trading on Dhan (real orders) — built 2026-12-05, NOT yet enabled
+
+The user decided on 2026-12-05 to take S1 version 2 (`S1_FADE_V2`) live on Dhan, planning 5 lots per trade from Monday 2026-12-07. Before this the backend had no order code at all (paper only). The live layer below was built that day. It is **off by default** and has never placed a real order.
+
+## How it works
+
+- The strategy engine stays the brain. It decides entries and exits exactly as in paper trading. When a trade belongs to `LIVE_STRATEGY_ID` it also tells the live broker, which places the real orders and keeps its own ledger. The paper trade and the real position are separate records.
+- Only one strategy is live. All others stay on paper. Replay and tests have no broker, so they cannot place orders.
+- **Entry:** one LIMIT BUY at ask × 1.01 (fills at the market price, never above the limit). If not filled in 5 s it is cancelled and the trade is skipped live (the paper trade still runs). Entries are never retried.
+- **Exit:** LIMIT SELL at trigger price −1.5%, then −5%, then a MARKET order (3 s per step). An exit that does not complete is retried on every engine tick (30 s) until the position is flat.
+- **T1 partial:** sells the same share of live lots as paper, rounded down (5 lots → 2 lots at T1, 3 later).
+- **Product type:** INTRADAY, so Dhan's own square-off before the close is a backstop.
+
+## Files (backend)
+
+- `app/core/dhan_orders.py` — order API client (place, cancel, get order, get by correlation id, positions, funds, profile, static IP).
+- `app/modules/live/broker.py` — `LiveBroker`, the ledger and all the safety rules.
+- `app/modules/live/service.py`, `router.py` — wiring; `GET /api/v1/live/status`, `POST /api/v1/live/halt|resume|flatten`.
+- Engine hooks in `strategies/engine.py` (shared code, all no-ops when `live_broker` is None): `_enter_trade` → `on_entry`; `_price_exit` T1 → `on_partial`; `_close` → `on_exit`; `process_snapshot` / `run_tick` → `on_tick`.
+- `scripts/live_preflight.py` — read-only morning check (token, static IP, funds, open positions, settings).
+- Ledger on disk: `data/live/state-DATE.json` and `data/live/events-DATE.jsonl` (every order request, response and fill). `touch data/live/HALT` blocks new entries.
+- Tests: `tests/test_live_broker.py` (46 tests) with `tests/fake_dhan.py`, a simulated Dhan order API.
+
+## Settings (`.env`)
+
+`LIVE_TRADING_ENABLED` (false), `LIVE_STRATEGY_ID` (S1_FADE_V2), `LIVE_LOTS` (1), `LIVE_MAX_LOTS` (5), `LIVE_MAX_ENTRIES_PER_DAY` (20), `LIVE_MAX_DAILY_LOSS` (10,000, from real fills), `LIVE_PRODUCT_TYPE` (INTRADAY), `DHAN_ORDER_BASE_URL` (production; `https://sandbox.dhan.co/v2` with a sandbox token for a dry run).
+
+## Safety rules the broker enforces
+
+1. No order unless enabled and the trade is the live strategy's.
+2. Never sell more than was really bought and is still held.
+3. An order whose reply was lost is looked up by correlation id (`{trade_id}-B1`, `-S1`…), never resent.
+4. One working order per position; a new one only after the last is final.
+5. Entry blocked when: halted, HALT file, not enough cash, funds unreadable, another live position open, daily entry cap, daily loss cap, lots above the ceiling, quantity above 1,800, after 15:10.
+6. Halts (entries stop, exits continue) on: expired token, an order that will not become final, an incomplete exit, ledger ≠ Dhan positions, internal error. A halt stays until `POST /live/resume`.
+7. 15:10 square-off of anything still held; a live position whose paper trade is gone is sold.
+
+## What the tests cover (all pass, 206 in the whole suite)
+
+Payload matches the Dhan docs; tick rounding; disabled = zero HTTP calls; other strategies place nothing; buy not filled / partly filled / rejected / refused; no cash; funds unreadable; lost reply with the order placed (no duplicate); lost request; expired token; halt and HALT file; one position at a time; daily caps; size guards; exit ladder down to market; rejected sells; partly filled sell; T1 partial then rest; duplicate exit signal; exit while the buy is working; lost reply on a sell; exit during token expiry and network outage (retried until flat); sell that cannot be cancelled; orphan position; square-off; reconcile match and mismatch; restart with an open position and with a buy in flight; events on disk without the token; new day; flatten; 40 random failure sequences never leave the account short; engine V2 trade → real orders while V1 places none; engine T1 on a live tick.
+
+## Not proven / open (as of 2026-12-05)
+
+- **Never run against real Dhan or the sandbox.** Field names come from the docs export read on 2026-12-05. Unverified in practice: status after cancelling a partly filled order, whether MARKET option orders are accepted from the API, `GET /profile` field names, error when the IP is not whitelisted.
+- **Static IP is mandatory for order APIs** (set on Dhan, locked 7 days). The machine's public IP on 2026-12-05 looked like a normal broadband address. The token had expired, so the account's whitelisted IP, funds and segments could not be checked.
+- **No exchange-side stop.** If the laptop, network or Dhan API is down, an open position has no protection until it comes back (4 Dec had an 18-minute network drop). Options: Dhan P&L-based exit (`POST /pnlExit`), or a resting stop-loss order.
+- No push alert on halt (log + status endpoint only). No frontend view of the live ledger. Daily report does not include live fills.
+- Token lasts 24 h; `GET /RenewToken` exists but is not used.
+- V2's 30-point rule was found on 4 days of data and has not run live even on paper.
+
+## Recommended path (given to the user 2026-12-05)
+
+1. Sandbox dry run of the order path.
+2. Monday: pre-flight, then live with 1 lot, not 5; watch the first trade's fills against the ledger.
+3. Raise to 5 lots only after a clean day and after V2 has shown itself against V1.
