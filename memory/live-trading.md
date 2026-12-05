@@ -48,6 +48,17 @@ Payload matches the Dhan docs; tick rounding; disabled = zero HTTP calls; other 
 - Token lasts 24 h; `GET /RenewToken` exists but is not used.
 - V2's 30-point rule was found on 4 days of data and has not run live even on paper.
 
+## Decision 2026-12-06: laptop + BHIVE office WiFi, no cloud server
+
+The user cannot pay for a server. Live trading will run on the MacBook from the BHIVE coworking space in Bangalore, whose WiFi has a static IP; the user will be there 09:15–15:30 on live days with the laptop awake. Risks explained and accepted: the IP is shared by everyone at BHIVE (Dhan wants a unique IP per person; it may be refused if another member registered it), it may change on an ISP failover, and no live trading is possible away from BHIVE.
+
+Added for this setup (2026-12-06):
+- **Network check before every live entry** (`LIVE_CHECK_IP`, default true): compares this machine's public IP (api.ipify.org) with Dhan's `GET /ip/getIP` primary/secondary; cached 60 s. Not on the whitelisted network, nothing whitelisted, or check failed → entry skipped (fail closed) and an urgent alert. Exits are never blocked by it.
+- **Mac notifications** (`osascript`): live entry, live exit with P&L, and with a sound for halts, failed exits and blocked entries.
+- 6 more tests (212 total pass).
+
+User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afternoon on several days, ask BHIVE IT about failover); register it as Primary in Dhan web (locked 7 days); daily token; `scripts.live_preflight`; then `LIVE_TRADING_ENABLED=true`, `LIVE_LOTS=1`.
+
 ## Recommended path (given to the user 2026-12-05)
 
 1. Sandbox dry run of the order path.
