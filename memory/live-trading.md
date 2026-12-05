@@ -59,6 +59,8 @@ Added for this setup (2026-12-06):
 
 User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afternoon on several days, ask BHIVE IT about failover); register it as Primary in Dhan web (locked 7 days); daily token; `scripts.live_preflight`; then `LIVE_TRADING_ENABLED=true`, `LIVE_LOTS=1`.
 
+**Update 2026-12-06:** Dhan rejected the BHIVE office IP as "IP address already in use" (another member registered it). The office route is not possible; live trading needs a dedicated static IP (free/low-cost cloud VM, or a home-broadband static IP add-on). Until then Monday runs paper only.
+
 ## Recommended path (given to the user 2026-12-05)
 
 1. Sandbox dry run of the order path.
