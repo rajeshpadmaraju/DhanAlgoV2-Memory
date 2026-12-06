@@ -28,3 +28,4 @@ Startup had been ~5 min on the VM because the instrument loader used `DataFrame.
 - The daily renewal timer (08:50, 15:40) stays OFF (`server.sh renew-on` / `renew-off`) until one manual renewal has worked. Never renew while the backend runs.
 - Until then: paste a fresh token each trading morning before 09:05 with `scripts/remote.sh token`. A token pasted the afternoon before expires mid-session.
 - Alerts: Telegram (TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID in the server .env, mode 600). See live-trading.md.
+- Deploy flow (2026-12-06): commit on Mac → `scripts/remote.sh deploy` (refuses uncommitted changes and market hours; runs server tests; writes logs/deployed.txt) → `remote.sh status` shows the deployed commit and warns if the running backend predates the deploy. Server is a copy (rsync), not a git checkout. First tracked deploy: ea146eb.
