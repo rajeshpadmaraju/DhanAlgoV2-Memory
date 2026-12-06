@@ -52,6 +52,7 @@
 - `session-2026-12-03.md` — +₹43,297 paper (S1 8 trades +36,381, S6 +6,916); first scheduled auto-start; replay says keep S1 wall-collapse exit and 15-min pause; AutoSubscribe 09:38 delay fixed; production settings +2,799.
 - `session-2026-12-04.md` — +₹5,645 gross / +₹2,495 net (charges ₹3,149); S1 first PE fades lost (−17,102), S6 +15,977, S4 first trade +3,565 live vs −19,337 replay (needs tick replay); network drop 13:40–13:58; prod ≈ −1,150 net. S1 V2 experiment copy built (`S1_FADE_V2`): V1 frozen, all fade changes go to V2.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
+- `server-gcp.md` — backend runs on a personal Google Cloud VM (Mumbai) since 2026-12-06: setup, remote.sh/server.sh, schedule, token renewal caveat.
 - `bugfix-plan-2026-11.md` — Approved Nov 2026 bug-fix plan (B1–B6, F1–F5) with per-item status and backlog.
 
 ## Maintenance log

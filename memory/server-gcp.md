@@ -1,0 +1,29 @@
+# DhanAlgo server on Google Cloud (since 2026-12-06)
+
+The backend moved from the MacBook to a VM in the user's **personal** Google Cloud project (free trial, credits until 2027-03-07). The company uses AWS only; GCP is personal, and the user gave Claude full permission to manage it.
+
+## Setup
+- VM `dhanalgo`: e2-medium (2 vCPU, 4 GB), Ubuntu 24.04, asia-south1-a (Mumbai), 30 GB disk, reserved static external IP `dhanalgo-ip` (register as Dhan primary static IP).
+- Firewall: SSH (22) only; RDP rule deleted; backend binds 127.0.0.1:8000, never public. fail2ban, chrony, unattended-upgrades on. Clock Asia/Kolkata.
+- Redis local (127.0.0.1). Python 3.12 venv. Code at `/home/dhanalgo/DhanAlgoBackendV2`, copied by rsync from the Mac checkout (`.env`, `data/`, `logs/` stay on the server).
+- Budget alert ₹3,000/month on the billing account.
+
+## Operating
+- From the Mac: `scripts/remote.sh status | start | stop | restart | logs | report | token | deploy [--force] | pull-data | tunnel | ssh`.
+  - `token`: paste the daily Dhan token, hidden, straight into the server's `.env`.
+  - `deploy`: rsync + pip + tests; refuses 09:00–15:35 IST on weekdays without `--force`; a running backend needs `restart` to pick it up.
+  - `tunnel`: `localhost:8000` on the Mac → server backend, for the frontend.
+  - `pull-data`: recordings and reports → `data/server/` on the Mac.
+- On the server: `scripts/server.sh` (systemd unit `dhanalgo-backend`; timers `dhanalgo-autostart` 09:05 and `dhanalgo-autostop` 15:35 Mon–Fri IST; auto-start skips NSE holidays and an expired token; auto-stop writes the daily report).
+- The Mac launchd schedule is OFF (only one backend may run). `scripts/backend.sh start` on the Mac is the fallback if the server is down.
+
+## Verified 2026-12-06 (Sunday)
+212 tests pass on the server. A full start took 10 s to healthy, connected the Dhan feed (NIFTY tick received), loaded all six strategies, live trading disabled, ~490 MB RAM.
+
+Startup had been ~5 min on the VM because the instrument loader used `DataFrame.iterrows` and per-row date parsing; changed to `to_dict("records")` + cached expiry parse (identical 221,032 instruments, 24 s → 1.3 s on the Mac).
+
+## Dhan token renewal (unverified, timer OFF)
+- `GET /v2/RenewToken` returns a new 24 h token and **invalidates the old one**. The first attempt on 2026-12-06 did not parse the reply, so the new token was lost and the pasted token stopped working.
+- `server.sh renew-token` now keeps the raw reply in `logs/renew-last.json`, finds the token in any reply shape, validates it, then swaps it in.
+- The daily renewal timer (08:50, 15:40) stays OFF (`server.sh renew-on` / `renew-off`) until one manual renewal has worked. Never renew while the backend runs.
+- Until then: paste a fresh token each trading morning before 09:05 with `scripts/remote.sh token`. A token pasted the afternoon before expires mid-session.
