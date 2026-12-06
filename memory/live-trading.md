@@ -68,3 +68,10 @@ User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afterno
 1. Sandbox dry run of the order path.
 2. Monday: pre-flight, then live with 1 lot, not 5; watch the first trade's fills against the ledger.
 3. Raise to 5 lots only after a clean day and after V2 has shown itself against V1.
+
+## Live trading ENABLED (2026-12-06, user's explicit instruction)
+
+- Server `.env`: `LIVE_TRADING_ENABLED=true`, `LIVE_STRATEGY_ID=S1_FADE_V2`, `LIVE_LOTS=1`. Only S1 version 2 sends real orders; S1 V1, S2, S3, S4 and S6 stay paper (still 10 lots, limits off).
+- Pre-flight on the server: token valid until 2026-12-07 15:26, static IP whitelisted (8.234.78.39 = server), F&O active, no open positions. Funds were ₹0 at the time (user adding funds); with no cash the broker skips every entry.
+- First live session: Monday 2026-12-07 (auto-start 09:05). First-ever real orders: compare Dhan app fills with `GET /api/v1/live/status` / `data/live/` on the server.
+- Gap: no phone alert yet (Mac notifications do not exist on the server). Halts and failed exits are only in `logs/backend.log` and `/live/status`. Telegram alerts recommended before raising lots.
