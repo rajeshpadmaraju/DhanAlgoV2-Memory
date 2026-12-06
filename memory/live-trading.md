@@ -61,6 +61,8 @@ User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afterno
 
 **Update 2026-12-06:** Dhan rejected the BHIVE office IP as "IP address already in use" (another member registered it). The office route is not possible; live trading needs a dedicated static IP (free/low-cost cloud VM, or a home-broadband static IP add-on). Until then Monday runs paper only.
 
+**Update 2026-12-06 (afternoon): server on Google Cloud.** AWS sign-up stalled on India identity verification, so the user chose the Google Cloud free trial (₹27,732 credits until 2027-03-07). Plan: one VM in asia-south1 (Mumbai), e2-small or e2-medium, Ubuntu 24.04, reserved static external IP registered in Dhan, firewall SSH only (no RDP, port 8000 never public). Access by a dedicated SSH key only. When the GCP trial ends (March 2027) either upgrade or move (AWS credits last until June 2027; Oracle Always Free after that); use Dhan's secondary IP slot to migrate without downtime.
+
 ## Recommended path (given to the user 2026-12-05)
 
 1. Sandbox dry run of the order path.
