@@ -44,7 +44,7 @@ Payload matches the Dhan docs; tick rounding; disabled = zero HTTP calls; other 
 - **Never run against real Dhan or the sandbox.** Field names come from the docs export read on 2026-12-05. Unverified in practice: status after cancelling a partly filled order, whether MARKET option orders are accepted from the API, `GET /profile` field names, error when the IP is not whitelisted.
 - **Static IP is mandatory for order APIs** (set on Dhan, locked 7 days). The machine's public IP on 2026-12-05 looked like a normal broadband address. The token had expired, so the account's whitelisted IP, funds and segments could not be checked.
 - **No exchange-side stop.** If the laptop, network or Dhan API is down, an open position has no protection until it comes back (4 Dec had an 18-minute network drop). Options: Dhan P&L-based exit (`POST /pnlExit`), or a resting stop-loss order.
-- No push alert on halt (log + status endpoint only). No frontend view of the live ledger. Daily report does not include live fills.
+- No frontend view of the live ledger. Daily report does not include live fills.
 - Token lasts 24 h; `GET /RenewToken` exists but is not used.
 - V2's 30-point rule was found on 4 days of data and has not run live even on paper.
 
@@ -74,4 +74,4 @@ User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afterno
 - Server `.env`: `LIVE_TRADING_ENABLED=true`, `LIVE_STRATEGY_ID=S1_FADE_V2`, `LIVE_LOTS=1`. Only S1 version 2 sends real orders; S1 V1, S2, S3, S4 and S6 stay paper (still 10 lots, limits off).
 - Pre-flight on the server: token valid until 2026-12-07 15:26, static IP whitelisted (8.234.78.39 = server), F&O active, no open positions. Funds were ₹0 at the time (user adding funds); with no cash the broker skips every entry.
 - First live session: Monday 2026-12-07 (auto-start 09:05). First-ever real orders: compare Dhan app fills with `GET /api/v1/live/status` / `data/live/` on the server.
-- Gap: no phone alert yet (Mac notifications do not exist on the server). Halts and failed exits are only in `logs/backend.log` and `/live/status`. Telegram alerts recommended before raising lots.
+- 2026-12-06: Telegram alerts connected (bot @rajesh_dhanalgo_bot, private to the user). `app/core/telegram.py` sends in a background thread (never blocks orders, never raises, token never logged). Urgent 🚨: halt, failed exit, entries blocked. Normal: each live entry/exit, "LIVE is ON" at startup. `server.sh notify` (09:05 start / 15:35 report / token expired) also goes to Telegram. Setup: `scripts/remote.sh telegram` (hidden token input; `scripts/telegram_setup.py` finds the chat, saves TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID in the server .env); `remote.sh telegram-test`. Tests blank the Telegram settings (conftest) so they never message the user. Verified end to end on the server.

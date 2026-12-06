@@ -27,3 +27,4 @@ Startup had been ~5 min on the VM because the instrument loader used `DataFrame.
 - `server.sh renew-token` now keeps the raw reply in `logs/renew-last.json`, finds the token in any reply shape, validates it, then swaps it in.
 - The daily renewal timer (08:50, 15:40) stays OFF (`server.sh renew-on` / `renew-off`) until one manual renewal has worked. Never renew while the backend runs.
 - Until then: paste a fresh token each trading morning before 09:05 with `scripts/remote.sh token`. A token pasted the afternoon before expires mid-session.
+- Alerts: Telegram (TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID in the server .env, mode 600). See live-trading.md.
