@@ -81,3 +81,8 @@ User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afterno
 - Price of the hand sale: Dhan `daySellValue/daySellQty` (fallback `sellQty×sellAvg`) minus the algo's own sells; otherwise the ref price, marked "estimated". Field names confirmed by a second review against the DhanHQ docs/SDKs; still to be seen on a real account (first hand sale: check the price is not "estimated").
 - Guards: no Dhan row for the contract ≠ sold (keeps managing it, reconcile flags mismatch); shortfall must persist on two reads `outside_confirm_sec` (2 s) apart (Dhan lagging a fresh fill); positions API failure → sells as before. Still halts: Dhan holds MORE than the ledger, or short.
 - Before this fix, a hand sell + later strategy exit would have sent a SELL for a position no longer held (option writing). Rule for the user anyway: exit early through the Live page "Sell everything" / `/live/flatten`, not the Dhan app.
+
+## 2026-12-08: 10 lots from today (user's decision)
+- First live day 7 Dec (1 lot): 9/9 entries and exits filled on the first limit order (~0.5 s confirms), live +₹1,950 gross (~+₹1,388 net) vs paper-equivalent +₹1,411: live beat paper by ₹539.
+- User asked for 10 lots from 8 Dec. Server .env: LIVE_LOTS=10, LIVE_MAX_LOTS=10, LIVE_MAX_DAILY_LOSS=20000 (was 1 / 5 / 10000; backup data/backup/env-before-10-lots-2026-12-08 on the server).
+- Funds: ₹51,474 was too little (a 10-lot trade at ₹80–125 needs ₹54k–84k). The user is adding funds toward about ₹1,00,000. The preflight funds line (₹300 assumed premium → ₹1.95L) will still FAIL; the real per-trade check is qty × ask × 1.01 × 1.02.
