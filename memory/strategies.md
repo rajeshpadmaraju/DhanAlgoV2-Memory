@@ -1,6 +1,6 @@
 ---
 name: strategies
-description: Paper strategy registry S1–S6 and engine
+description: Paper strategy registry S1–S7 and engine
 ---
 
 # Strategies (paper trading)
@@ -18,6 +18,7 @@ description: Paper strategy registry S1–S6 and engine
 | `S3_PCR_SCALP` | PCR Shift Scalp | Momentum |
 | `S4_OI_BUILDUP` | OI Buildup Alert Scalp | Momentum |
 | `S6_IC_STRANGLE` | Adaptive Short Iron Condor | Option selling |
+| `S7_EXPIRY_SCALP` | Expiry Momentum Scalp (paper only, expiry days only; built 2026-12-08) | Momentum |
 
 ## Shared parameters (`StrategyParams`)
 
@@ -89,3 +90,14 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - **Switch:** `TICK_EXITS_ENABLED` (default true; `.env` `TICK_EXITS_ENABLED=false` → 30s-only, as before).
 - **Can't be verified by replay** (recordings are 30s). Verify on live days: report "(live tick)" exits, and compare the exit price with the stop level.
 - Tests: `tests/test_tick_exits.py` (8). **120 tests passing.**
+
+## S7 Expiry Momentum Scalp (built 2026-12-08, user-approved; PAPER ONLY, expiry days only)
+- User instruction 2026-12-08: "strictly it is paper only for now just like other strategies" and "should paper trade only on expiry days". Do not make it live or run it on other days without the user asking.
+- Code: `app/modules/strategies/s7_expiry_scalp.py` (`detect`, `evaluate_exit`, `breakout`); settings `S7_*` in `strategies/config.py`; engine hooks `_detect_s7`, dispatch in `_evaluate_exits`, `_price_exit` returns None for S7. Tests `tests/test_s7_expiry_scalp.py` (20).
+- Rule: only when `snap.expiry == today`; 09:45–14:30; spot above every spot of the last 30 min → buy ATM CE, below → buy ATM PE (needs ≥ 70% of the 30-min window recorded; skips premium < ₹8). Exits on the 30s snapshot against the BID: 20% stop; 20% trail from the best price once 10% up; 10-min hold cap; 15:00. 10-min pause after an exit. One position at a time. No profit targets (`target1 = target2 = entry × 1.10` only marks where the trail starts). Live ticks update the price but never exit it (matches the backtest; a tick-level trail would behave differently and is untested).
+- Expiry afternoon and lunch are allowed (it does not use `_time_ok`).
+- Paper-only guard: `S7_EXPIRY_SCALP` is not in `live/broker.py` `SUPPORTED_STRATEGIES`; a test proves no order is sent even with `LIVE_STRATEGY_ID=S7_EXPIRY_SCALP`.
+- It is a real strategy (not an experiment copy): its P&L IS in the combined paper total.
+- Engine replay, 10 lots: 8 Dec 9 trades / 3 wins / net +29,915 (research backtest +32,377; same 9 trades, the gap is the engine's entry/exit slippage); 1 Dec 3 trades / 1 win / +33,969 (one +50.6k trade; 96 min of data); 2, 3, 4, 7 Dec no trades. S1/V2/S3 replay results unchanged by the addition.
+- Evidence is thin (one full expiry day). Next expiry: Tue 15 Dec 2026. Review after 2–3 expiry days before any talk of live.
+- Frontend: signal labels `S7_BREAK_UP/DOWN`, exit explainer and "Trail starts" mark (`StrategyRules.expiry_day_only`, `trail_pct`, `trail_arm_pct`, `cooldown_minutes`, `lookback_minutes`).

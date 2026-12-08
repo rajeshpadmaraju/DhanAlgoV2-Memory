@@ -14,7 +14,7 @@
 | ticks, candles, websocket, dhan binary feed | `data-pipeline.md` |
 | REST, websocket messages, option chain, subscriptions | `api-contract.md` |
 | routes, pages, hooks, components, zustand | `frontend-map.md` |
-| S1 S2 S3 S4 S6, paper trading, registry | `strategies.md` |
+| S1 S2 S3 S4 S6 S7, paper trading, registry | `strategies.md` |
 | iron condor, strangle, VIX, regime, S6 | `s6-iron-condor-strangle.md` |
 | OI analysis, snapshots, auto-subscribe | `oi-and-auto-watch.md` |
 | env, dhan credentials, redis, cors | `environment.md` |
@@ -37,7 +37,7 @@
 - `data-pipeline.md` — Dhan WS → aggregator → Redis/WS broadcast.
 - `api-contract.md` — Versioned REST + `/ws/market` protocol summary.
 - `frontend-map.md` — Next.js app routes and key hooks/stores.
-- `strategies.md` — Strategy registry S1–S6 and engine overview.
+- `strategies.md` — Strategy registry S1–S7 and engine overview (S7 = expiry-day momentum scalp, paper only).
 - `s6-iron-condor-strangle.md` — S6 package layout and endpoints.
 - `oi-and-auto-watch.md` — OI analysis + auto-subscribe behavior.
 - `environment.md` — Env vars (names only; values in local `.env`).
