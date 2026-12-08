@@ -91,3 +91,5 @@ User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afterno
 - Server .env: LIVE_LOTS=20, LIVE_MAX_LOTS=20; LIVE_MAX_DAILY_LOSS unchanged at 20000. Backup: data/backup/env-before-20-lots-2026-12-09. Backend was stopped; it picks this up at the 09:05 start.
 - Preflight: all PASS except funds (₹1,31,894 available; the preflight assumes a ₹300 premium → ₹3.9L). Real per-trade check = 1300 × ask × 1.01 × 1.02, so funds cover an ask up to ≈ ₹98. On 7 Dec, 6 of 9 entries were above that (₹100–110) and would be skipped; on 8 Dec all were below ₹71.
 - A 30% stop on a ₹100 premium at 1300 qty ≈ −₹39,000: one losing trade can exceed the ₹20,000 daily cap (the cap blocks new entries; it does not limit an open trade).
+- Same night: user set LIVE_MAX_DAILY_LOSS=40000.
+- Day-after-expiry premiums: ATM ask on 2–4 Dec (6–4 days to expiry) was ₹130–234, on 7 Dec ₹76–139, on 8 Dec (expiry) ₹36–71. The funds check skips the whole entry (no lot reduction), so 20 lots at ₹220 needs ≈ ₹2.95L available; with ₹1.32L every early-week entry is skipped (even 10 lots needs ≈ ₹1.47L at ₹220).
