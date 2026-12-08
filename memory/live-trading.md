@@ -86,3 +86,8 @@ User steps: confirm the BHIVE IP is stable (api.ipify.org morning/midday/afterno
 - First live day 7 Dec (1 lot): 9/9 entries and exits filled on the first limit order (~0.5 s confirms), live +₹1,950 gross (~+₹1,388 net) vs paper-equivalent +₹1,411: live beat paper by ₹539.
 - User asked for 10 lots from 8 Dec. Server .env: LIVE_LOTS=10, LIVE_MAX_LOTS=10, LIVE_MAX_DAILY_LOSS=20000 (was 1 / 5 / 10000; backup data/backup/env-before-10-lots-2026-12-08 on the server).
 - Funds: ₹51,474 was too little (a 10-lot trade at ₹80–125 needs ₹54k–84k). The user is adding funds toward about ₹1,00,000. The preflight funds line (₹300 assumed premium → ₹1.95L) will still FAIL; the real per-trade check is qty × ask × 1.01 × 1.02.
+
+## 2026-12-09: 20 lots (user's decision, asked 00:02 IST for the 9 Dec session)
+- Server .env: LIVE_LOTS=20, LIVE_MAX_LOTS=20; LIVE_MAX_DAILY_LOSS unchanged at 20000. Backup: data/backup/env-before-20-lots-2026-12-09. Backend was stopped; it picks this up at the 09:05 start.
+- Preflight: all PASS except funds (₹1,31,894 available; the preflight assumes a ₹300 premium → ₹3.9L). Real per-trade check = 1300 × ask × 1.01 × 1.02, so funds cover an ask up to ≈ ₹98. On 7 Dec, 6 of 9 entries were above that (₹100–110) and would be skipped; on 8 Dec all were below ₹71.
+- A 30% stop on a ₹100 premium at 1300 qty ≈ −₹39,000: one losing trade can exceed the ₹20,000 daily cap (the cap blocks new entries; it does not limit an open trade).
