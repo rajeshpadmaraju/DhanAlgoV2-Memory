@@ -29,3 +29,5 @@ Startup had been ~5 min on the VM because the instrument loader used `DataFrame.
 - Until then: paste a fresh token each trading morning before 09:05 with `scripts/remote.sh token`. A token pasted the afternoon before expires mid-session.
 - Alerts: Telegram (TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID in the server .env, mode 600). See live-trading.md.
 - Deploy flow (2026-12-06): commit on Mac → `scripts/remote.sh deploy` (refuses uncommitted changes and market hours; runs server tests; writes logs/deployed.txt) → `remote.sh status` shows the deployed commit and warns if the running backend predates the deploy. Server is a copy (rsync), not a git checkout. First tracked deploy: ea146eb.
+
+- 2026-12-10 01:26 IST: deployed backend commit cf7c231 (317 server tests passed). Brings to the server: rule 8 manual mode (686e61e), Telegram commands (5838b28, `TELEGRAM_COMMANDS_ENABLED=true` in server .env), S1_FADE_V3 paper with changes 1+2 (93a729b, cf7c231), `data/server/` git-ignored. Live settings unchanged: S1_FADE_V2, 20 lots, ₹40,000 cap; funds ₹3,38,792; token valid to Fri 11 Dec 01:03.
