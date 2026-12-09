@@ -102,3 +102,9 @@ User's instruction: if a sell order is waiting, don't place a new one; alert wit
 - `on_entry` of the live strategy on the opposite option type while a manual position is open → urgent "Opposite signal" alert. New live entries stay blocked by the existing "another live position is still open" rule until the position closes, then resume.
 - Engine passes {sid: (LTP, bid)} for all chain options on every tick (`engine._option_prices`). Position fields: option_type, manual, manual_since, manual_ref, manual_orders, manual_warn_level, manual_squareoff_warned (persisted).
 - Tests: tests/test_live_manual_mode.py (20, incl. a 9 Dec replay); FakeDhan: place_in_app / fill / modify / cancel_app_order, GET /orders, RMS rejects a sell that would go short counting waiting sells. Frontend Live page: "Manual (your order)" pill + amber banner.
+
+## Telegram commands (built 2026-12-09 night, user-approved incl. /sell + confirm)
+- `app/modules/live/telegram_commands.py` `TelegramCommands`: long-polls getUpdates (25 s) in the backend; started in `app/main.py` step 12 only when `TELEGRAM_COMMANDS_ENABLED=true` (server .env set true 2026-12-09 23:38, backup data/backup/env-before-telegram-commands-2026-12-09; Mac .env has no line → off; two pollers on one bot → HTTP 409).
+- Obeys only TELEGRAM_CHAT_ID; drops the backlog at start-up and any message dated before start (an old /yes never acts).
+- /status, /price, /halt (broker.halt "halted from Telegram"), /resume (warns if HALT file), /sell → "Confirm … /yes within 30 s"; any other command cancels; /yes → `broker.sell_now("telegram_sell")`: ladder priced from the latest LTP (−1.5%, −5%, market), forced like square-off, never sells qty under the user's own waiting Dhan order (rule 8), does NOT halt. Cannot buy.
+- getUpdates lines are dropped from the httpx log (RedactBotToken filter). Tests: tests/test_telegram_commands.py (18). Frontend exit label telegram_sell.
