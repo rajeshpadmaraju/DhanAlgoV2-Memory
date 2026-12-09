@@ -18,6 +18,7 @@ description: Paper strategy registry S1–S7 and engine
 | `S3_PCR_SCALP` | PCR Shift Scalp | Momentum |
 | `S4_OI_BUILDUP` | OI Buildup Alert Scalp | Momentum |
 | `S6_IC_STRANGLE` | Adaptive Short Iron Condor | Option selling |
+| `S1_FADE_V3` | OI Wall Fade v3 = v2 entries + bounce exit (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
 | `S7_EXPIRY_SCALP` | Expiry Momentum Scalp (paper only, expiry days only; built 2026-12-08) | Momentum |
 
 ## Shared parameters (`StrategyParams`)
@@ -102,3 +103,12 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - Engine replay before the cutoff (entries to 14:30), 10 lots: 8 Dec 9 trades / 3 wins / net +29,915 (research backtest +32,377; same 9 trades, the gap is the engine's entry/exit slippage); 1 Dec 3 trades / 1 win / +33,969 (one +50.6k trade; 96 min of data); 2, 3, 4, 7 Dec no trades. S1/V2/S3 replay results unchanged by the addition.
 - Evidence is thin (one full expiry day). Next expiry: Tue 15 Dec 2026. Review after 2–3 expiry days before any talk of live.
 - Frontend: signal labels `S7_BREAK_UP/DOWN`, exit explainer and "Trail starts" mark (`StrategyRules.expiry_day_only`, `trail_pct`, `trail_arm_pct`, `cooldown_minutes`, `lookback_minutes`).
+
+## S1_FADE_V3: v2 + bounce exit (built 2026-12-10, user-requested; PAPER ONLY)
+- User: "Build new strategy s1v3: copy s1 V2 logic ... so we can compare it ... make it only for paper". Do not make it live or fold it into V2 without the user asking. V2 (live, 20 lots) code and settings were not touched.
+- Code: `app/modules/strategies/s1_fade_v3.py` (own copy of V2's detect / spot_stop / structural_exit_reason + `start_bounce_wait`, `bounce_outcome`); settings `S1V3_*` in config.py (entry values are assigned FROM the V2 constants so entries stay identical); registry `experiment_of="S1_FADE"`, new `StrategyInfo.compare_with="S1_FADE_V2"` (report prints "S1_FADE_V3 vs S1_FADE_V2 (same entries, different exit)"). Tests `tests/test_s1_v3.py` (20). Not in live `SUPPORTED_STRATEGIES`.
+- Bounce exit (the only change): at the wall-collapse signal, if a market sale would be a loss AND LTP ≥ entry × (1 − `S1V3_BOUNCE_MAX_DOWN` 3%): no sale; `pending_exit_reason="wall_collapse_bounce_wait"`, limit = entry × 1.01 (`S1V3_BOUNCE_LIMIT_PCT`), stop = signal LTP × 0.95 (`S1V3_BOUNCE_STOP_PCT`), deadline 180 s (`S1V3_BOUNCE_WAIT_SEC`; 0 = V2 behaviour). Resolved on every tick and 30 s snapshot in `engine._resolve_pending_exit`: LTP ≥ limit + 0.05 (`S1V3_BOUNCE_THROUGH`) → `bounce_limit_exit` at the limit; LTP ≤ stop → `bounce_stop_exit` at market; deadline → `bounce_timeout_exit` at market. Winner, or more than 3% down → sells at once like V2.
+- Re-entry pause counts from the SIGNAL (`PaperTrade.exit_signal_time`, used by `_in_reentry_cooldown`), not the later sale. Without it the first replay showed V3 −28k vs V2 only because delayed exits shifted/missed later entries (e.g. 3 Dec 13:32 winner missed); with it V3 takes exactly V2's entries on all 7 days.
+- Replay 1-9 Dec, 10 lots, 30 s snapshots (no ticks in replay, so some fast bounces are missed): V2 +56,566 vs V3 +71,832 (**+15,265**): 01 0, 02 −1,940, 03 +3,192, 04 +7,889, 07 +402, 08 0, 09 +5,722. Tick study estimate on 37 trades: +20.7k (see exit-study-2026-12-09.md). Live engine resolves the wait on ticks.
+- Review V3 vs V2 after 1-2 weeks of paper results before considering the change for V2.
+- `.gitignore`: added `data/server/` (pull-data copies were blocking `remote.sh deploy` as uncommitted files; the 6-7 Dec files already tracked stay tracked).

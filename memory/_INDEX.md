@@ -37,7 +37,7 @@
 - `data-pipeline.md` — Dhan WS → aggregator → Redis/WS broadcast.
 - `api-contract.md` — Versioned REST + `/ws/market` protocol summary.
 - `frontend-map.md` — Next.js app routes and key hooks/stores.
-- `strategies.md` — Strategy registry S1–S7 and engine overview (S7 = expiry-day momentum scalp, paper only).
+- `strategies.md` — Strategy registry S1–S7 and engine overview (S7 = expiry-day momentum scalp, paper only; S1_FADE_V3 = V2 + bounce exit, paper only).
 - `s6-iron-condor-strangle.md` — S6 package layout and endpoints.
 - `oi-and-auto-watch.md` — OI analysis + auto-subscribe behavior.
 - `environment.md` — Env vars (names only; values in local `.env`).
