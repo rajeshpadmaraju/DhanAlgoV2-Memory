@@ -28,3 +28,19 @@ Data: engine replay of V2 (10 lots) on 1, 2, 3, 4, 7, 8, 9 Dec = 45 trades; tick
 
 ## Proposed next step (awaiting the user's decision)
 Run the refined bounce exit as a paper-only experiment copy next to V2 (V2 itself is live at 20 lots, so changing V2 changes real orders), compare for 1-2 weeks.
+
+## 10 Dec follow-up: V3 checked on ticks through the engine, with entry drift, and at 9 Dec LIVE prices
+User asked: test on the second-by-second data and on the live trades, and account for the next entry moving when the exit is later.
+- Tick-level ENGINE replay (`research/exit_study_2026-12-09/tick_replay.py`: recorded ticks fed through `apply_tick_price` between the 30 s snapshots; 10 lots). V2 reproduces the real paper day (9 Dec −14,723).
+
+| Day | V2 | V3 (pause from signal, as built) | V3 if the pause counted from the later sale (drift) |
+|---|---|---|---|
+| 3 Dec | +23,546 | +26,738 (+3,192) | +14,593 (−8,953) |
+| 4 Dec | +19,039 | +26,927 (+7,889) | +23,839 (+4,800) |
+| 7 Dec | +12,320 | +14,273 (+1,953) | +13,961 (+1,641) |
+| 8 Dec | −2,050 | −2,050 (0) | −2,050 (0) |
+| 9 Dec | −14,723 | −6,971 (+7,753) | −30,135 (−15,412) |
+| Total | +38,132 | +58,918 (**+20,786**) | +20,207 (−17,925) |
+
+- Drift is real and large but it is luck of which later trades get taken (9 Dec: late sale at 11:41 pushes the pause past V2's 11:53 winner; it then takes 11:56 CE −14.4k, 12:37 −9.8k, 12:55 −7.5k). That is why V3 counts the re-entry pause from the SIGNAL: the wait is ≤ 3 min, the pause 15 min, so V3 is flat long before the pause ends and takes exactly V2's entries (also true live: the "another live position is open" block has cleared).
+- 9 Dec at LIVE prices, 1300 qty (`live_9dec.py`; live buy prices; algo market sells = signal LTP × 0.9985, measured on that day's six real algo sells; limit filled when a tick prints 0.05 above it): actual (algo + 2 hand sells) net **+17,236**; V2 algo alone ≈ **−14,657**; V3 algo alone ≈ **−2,590** (+12,067 vs V2 alone). V3 per trade: 11:17 +1,409 (was −3,168), 11:35 −8,927 (was −5,501, no bounce), 12:30 +2,021 (was −1,446), 13:52 +2,150 (hand sale got +528). The 12:47 trade (−24,140 by the algo, 8.4% down at the signal) is not helped by V3; only the user's 12:59 hand sale saved it. V3 + that one hand sale ≈ +23,476.
