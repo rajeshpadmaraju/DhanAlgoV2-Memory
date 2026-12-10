@@ -1,0 +1,25 @@
+S7 with NO day stop, every trade (10 lots):
+   12-01 S7_BREAK_DOWN 11:03:23 25900PE   67.01 -> 11:12:30   51.69 sl_premium           net  -10,089  per lot  -1,009 | day so far  -10,089 (-1,009 per lot)
+   12-01 S7_BREAK_DOWN 11:26:43 25900PE   70.20 -> 11:36:53   60.40 hold_time_exceeded   net   -6,513  per lot    -651 | day so far  -16,602 (-1,660 per lot)
+   12-01 S7_BREAK_UP   12:05:48 25900CE   56.81 -> 12:17:15  134.97 hold_time_exceeded   net  +50,572  per lot  +5,057 | day so far  +33,969 (+3,397 per lot)
+   12-08 S7_BREAK_UP   09:46:12 25950CE   70.98 -> 09:56:21   70.42 hold_time_exceeded   net     -520  per lot     -52 | day so far     -520 (   -52 per lot)
+   12-08 S7_BREAK_UP   10:09:01 26000CE   50.05 -> 10:19:10   97.76 hold_time_exceeded   net  +30,828  per lot  +3,083 | day so far  +30,308 (+3,031 per lot)
+   12-08 S7_BREAK_UP   11:20:01 26100CE   67.18 -> 11:30:17   77.11 hold_time_exceeded   net   +6,291  per lot    +629 | day so far  +36,599 (+3,660 per lot)
+   12-08 S7_BREAK_DOWN 11:51:07 26100PE   44.42 -> 12:01:16   69.08 hold_time_exceeded   net  +15,883  per lot  +1,588 | day so far  +52,482 (+5,248 per lot)
+
+  day stop per lot  stop at 10 lots |     1 Dec trades |     8 Dec trades |     total vs no stop
+               500            5,000 |   -10,089      1 |   +52,482      4 |   +42,392    -44,059
+               750            7,500 |   -10,089      1 |   +52,482      4 |   +42,392    -44,059
+             1,000           10,000 |   -10,089      1 |   +52,482      4 |   +42,392    -44,059
+             1,010           10,100 |   -16,602      2 |   +52,482      4 |   +35,879    -50,572
+             1,100           11,000 |   -16,602      2 |   +52,482      4 |   +35,879    -50,572
+             1,250           12,500 |   -16,602      2 |   +52,482      4 |   +35,879    -50,572
+             1,500           15,000 |   -16,602      2 |   +52,482      4 |   +35,879    -50,572
+             2,000           20,000 |   +33,969      3 |   +52,482      4 |   +86,451         +0
+             2,500           25,000 |   +33,969      3 |   +52,482      4 |   +86,451         +0
+             3,000           30,000 |   +33,969      3 |   +52,482      4 |   +86,451         +0
+              none                - |   +33,969      3 |   +52,482      4 |   +86,451         +0
+
+As built now (S7 2,000 per lot, every other strategy 1,000):
+   12-01 +33,969 (3 trades) | 12-08 +52,482 (4 trades) | total +86,451
+   S7 on the 6 non-expiry days: 0 trades
