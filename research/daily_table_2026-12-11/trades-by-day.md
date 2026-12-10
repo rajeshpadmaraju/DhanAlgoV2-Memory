@@ -7,15 +7,15 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 | Day | S1 | V2 | V3 | V4 | V5 | S2 | S3 | S4 | S6 | S7 | S8 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 01 Dec | +94 | +94 | +217 | +4,189 | +173 | – | – | – | – | +33,969 | +22,718 |
-| 02 Dec | +991 | +18,970 | +22,428 | +247 | +13,494 | – | – | – | +8,722 | – | +2,599 |
-| 03 Dec | +33,291 | +23,546 | +36,820 | +29,517 | +6,458 | – | – | – | +6,689 | – | +16,049 |
-| 04 Dec | -11,118 🛑 | +19,039 | +48,985 | +41,004 | +14,702 | – | – | +3,282 | +15,757 | – | +21,506 |
-| 07 Dec | -1,668 | +12,320 | +7,980 | +18,064 | +4,668 | – | – | – | – | – | +11,958 |
+| 02 Dec | +991 | +18,970 | +22,428 | +247 | +13,494 | – | – | – | +8,722 | – | -2,352 |
+| 03 Dec | +33,291 | +23,546 | +36,820 | +29,517 | +6,458 | – | – | – | +6,689 | – | +16,797 |
+| 04 Dec | -11,118 🛑 | +19,039 | +48,985 | +41,004 | +14,702 | – | – | +3,282 | +15,757 | – | +18,936 |
+| 07 Dec | -1,668 | +12,320 | +7,980 | +18,064 | +4,668 | – | – | – | – | – | +8,459 |
 | 08 Dec | -11,834 🛑 | -2,050 | -714 | -13,820 🛑 | +1,778 | – | -5,034 | – | – | +52,482 | +26,146 |
-| 09 Dec | -7,912 | -10,591 🛑 | -2,961 | -1,580 | -10,026 🛑 | – | – | – | +9,070 | – | -19,120 🛑 |
-| 10 Dec | -10,025 🛑 | -15,224 🛑 | -15,224 🛑 | -5,829 | -13,662 🛑 | – | – | – | -3,601 | – | +4,349 |
-| **Total** | **-8,182** | **+46,105** | **+97,531** | **+71,793** | **+17,584** | – | **-5,034** | **+3,282** | **+36,638** | **+86,451** | **+86,205** |
-| Trades | 49 | 45 | 47 | 29 | 51 | 0 | 2 | 1 | 5 | 7 | 28 |
+| 09 Dec | -7,912 | -10,591 🛑 | -2,961 | -1,580 | -10,026 🛑 | – | – | – | +9,070 | – | -1,580 |
+| 10 Dec | -10,025 🛑 | -15,224 🛑 | -15,224 🛑 | -5,829 | -13,662 🛑 | – | – | – | -3,601 | – | +2,554 |
+| **Total** | **-8,182** | **+46,105** | **+97,531** | **+71,793** | **+17,584** | – | **-5,034** | **+3,282** | **+36,638** | **+86,451** | **+91,678** |
+| Trades | 49 | 45 | 47 | 29 | 51 | 0 | 2 | 1 | 5 | 7 | 29 |
 
 ## 1 Dec 2026 (expiry day; recording only 10:41-12:17)
 
@@ -134,11 +134,11 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 |---|---|---|---|---|---|---|---|---|
 | 10:56:28 | sold 26100 CE + 25100 PE | 10 | credit 106.33 | 14:30:08 | bought back 92.52 | Time exit | +8,722 | +8,722 |
 
-### S8 Adaptive Picker: 1 trade(s), 1 won, net +2,599
+### S8 Adaptive Picker: 1 trade(s), 0 won, net -2,352
 
 | Entry | Option | Lots | Bought | Exit | Sold | Why it was sold | Net ₹ | Day so far | Playbook | Market at entry |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 12:30:23 | 25550 CE | 10 | 236.30 | 12:33:25 | 240.94 | Wall collapsed | +2,599 | +2,599 | Quiet fade | RANGE |
+| 11:49:17 | 25600 CE | 10 | 219.99 | 11:52:50 | 216.96 | Wall collapsed | -2,352 | -2,352 | Quiet fade | RANGE |
 
 
 ## 3 Dec 2026
@@ -204,14 +204,14 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 |---|---|---|---|---|---|---|---|---|
 | 10:00:24 | sold 26100 CE + 25250 PE | 10 | credit 88.19 | 14:30:25 | bought back 77.55 | Time exit | +6,689 | +6,689 |
 
-### S8 Adaptive Picker: 4 trade(s), 3 won, net +16,049
+### S8 Adaptive Picker: 4 trade(s), 3 won, net +16,797
 
 | Entry | Option | Lots | Bought | Exit | Sold | Why it was sold | Net ₹ | Day so far | Playbook | Market at entry |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 11:06:22 | 25650 CE | 10 | 202.31 | 11:21:07 | 206.74 | Wall collapsed | +2,515 | +2,515 | Normal fade | RANGE |
-| 13:09:44 | 25550 CE | 10 | 227.20 | 13:17:21 | 220.09 | Wall collapsed | -5,010 | -2,495 | Normal fade | RANGE |
-| 13:32:34 | 25600 CE | 10 | 204.82 | 13:35:38 | 224.10 | Wall collapsed | +12,145 | +9,650 | Normal fade | RANGE |
-| 13:58:29 | 25600 CE | 10 | 212.11 | 14:00:43 | 222.55 | +4.9% target (limit) | +6,399 | +16,049 | Quiet fade | RANGE |
+| 13:08:43 | 25550 CE | 10 | 226.05 | 13:17:21 | 220.09 | Wall collapsed | -4,262 | -1,747 | Normal fade | RANGE |
+| 13:32:34 | 25600 CE | 10 | 204.82 | 13:35:38 | 224.10 | Wall collapsed | +12,145 | +10,398 | Normal fade | RANGE |
+| 13:58:29 | 25600 CE | 10 | 212.11 | 14:00:43 | 222.55 | +4.9% target (limit) | +6,399 | +16,797 | Quiet fade | TREND_UP |
 
 
 ## 4 Dec 2026
@@ -287,15 +287,16 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 |---|---|---|---|---|---|---|---|---|
 | 10:02:45 | sold 26050 CE + 25300 PE | 10 | credit 86.02 | 14:30:13 | bought back 61.44 | Time exit | +15,757 | +15,757 |
 
-### S8 Adaptive Picker: 5 trade(s), 4 won, net +21,506
+### S8 Adaptive Picker: 6 trade(s), 4 won, net +18,936
 
 | Entry | Option | Lots | Bought | Exit | Sold | Why it was sold | Net ₹ | Day so far | Playbook | Market at entry |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 10:30:40 | 25650 CE | 10 | 193.49 | 10:35:45 | 217.71 | Wall collapsed | +15,367 | +15,367 | Normal fade | TREND_UP |
+| 10:30:40 | 25650 CE | 10 | 193.49 | 10:35:45 | 217.71 | Wall collapsed | +15,367 | +15,367 | Normal fade | RANGE |
 | 10:50:58 | 25750 CE | 10 | 180.78 | 10:56:03 | 186.36 | Wall collapsed | +3,294 | +18,662 | Normal fade | TREND_UP |
 | 11:15:49 | 25800 CE | 10 | 163.76 | 11:30:02 | 158.48 | Wall collapsed | -3,725 | +14,937 | Quiet fade | TREND_UP |
-| 11:52:21 | 25700 PE | 10 | 133.67 | 12:07:04 | 136.16 | Wall collapsed | +1,362 | +16,299 | Normal fade | RANGE |
-| 13:33:19 | 25700 CE | 10 | 173.24 | 13:37:30 | 181.75 | +4.9% target (limit) | +5,207 | +21,506 | Quiet fade | RANGE |
+| 11:52:52 | 25750 PE | 10 | 154.12 | 12:07:04 | 158.85 | Wall collapsed | +2,784 | +17,721 | Normal fade | RANGE |
+| 13:11:30 | 25700 PE | 10 | 117.64 | 13:14:33 | 111.84 | Wall collapsed | -3,991 | +13,729 | Quiet fade | RANGE |
+| 13:33:19 | 25700 CE | 10 | 173.24 | 13:37:30 | 181.75 | +4.9% target (limit) | +5,207 | +18,936 | Quiet fade | RANGE |
 
 
 ## 7 Dec 2026
@@ -368,15 +369,15 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 | 13:32:06 | 25750 CE | 10 | 104.12 | 13:34:39 | 109.25 | +4.9% target (limit) | +3,120 | +1,956 |
 | 13:49:51 | 25750 CE | 10 | 91.18 | 13:51:41 | 95.65 | +4.9% target (limit) | +2,712 | +4,668 |
 
-### S8 Adaptive Picker: 5 trade(s), 4 won, net +11,958
+### S8 Adaptive Picker: 5 trade(s), 3 won, net +8,459
 
 | Entry | Option | Lots | Bought | Exit | Sold | Why it was sold | Net ₹ | Day so far | Playbook | Market at entry |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 10:30:26 | 25750 CE | 10 | 110.20 | 10:35:36 | 115.60 | +4.9% target (limit) | +3,286 | +3,286 | Quiet fade | RANGE |
 | 11:04:59 | 25750 CE | 10 | 129.65 | 11:16:45 | 136.05 | +4.9% target (limit) | +3,905 | +7,191 | Quiet fade | RANGE |
-| 11:43:02 | 25750 PE | 10 | 83.84 | 11:50:50 | 87.95 | +4.9% target (limit) | +2,490 | +9,681 | Quiet fade | RANGE |
-| 12:30:11 | 25750 PE | 10 | 101.25 | 12:30:28 | 106.25 | +4.9% target (limit) | +3,041 | +12,722 | Quiet fade | RANGE |
-| 12:47:26 | 25750 CE | 10 | 111.38 | 12:55:34 | 110.54 | Wall collapsed | -764 | +11,958 | Normal fade | RANGE |
+| 11:42:01 | 25750 CE | 10 | 114.64 | 11:45:04 | 113.43 | Wall collapsed | -1,009 | +6,182 | Quiet fade | RANGE |
+| 12:30:11 | 25750 PE | 10 | 101.25 | 12:30:28 | 106.25 | +4.9% target (limit) | +3,041 | +9,223 | Quiet fade | RANGE |
+| 12:47:26 | 25750 CE | 10 | 111.38 | 12:55:34 | 110.54 | Wall collapsed | -764 | +8,459 | Normal fade | RANGE |
 
 
 ## 8 Dec 2026 (expiry day)
@@ -524,14 +525,14 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 |---|---|---|---|---|---|---|---|---|
 | 10:00:28 | sold 26450 CE + 25550 PE | 10 | credit 95.62 | 14:30:17 | bought back 81.30 | Time exit | +9,070 | +9,070 |
 
-### S8 Adaptive Picker: 4 trade(s), 2 won, net -19,120
+### S8 Adaptive Picker: 4 trade(s), 2 won, net -1,580
 
 | Entry | Option | Lots | Bought | Exit | Sold | Why it was sold | Net ₹ | Day so far | Playbook | Market at entry |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 10:30:24 | 25950 PE | 10 | 175.90 | 10:44:36 | 185.99 | Wall collapsed | +6,228 | +6,228 | Normal fade | RANGE |
 | 11:24:53 | 25950 CE | 10 | 214.82 | 11:34:05 | 216.26 | Wall collapsed | +556 | +6,784 | Quiet fade | RANGE |
 | 11:49:20 | 25950 PE | 10 | 163.36 | 12:03:05 | 160.49 | Wall collapsed | -2,161 | +4,623 | Quiet fade | RANGE |
-| 12:42:13 | 25950 CE | 10 | 229.11 | 13:14:21 | 193.13 | Wall collapsed | -23,742 | -19,120 🛑 | Quiet fade | RANGE |
+| 12:40:12 | 25950 CE | 10 | 230.65 | 12:41:13 | 221.71 | Wall collapsed | -6,202 | -1,580 | Quiet fade | RANGE |
 
 
 ## 10 Dec 2026
@@ -582,10 +583,10 @@ Replay of the 8 recorded days with the rules as they stand on 11 Dec 2026: 10 pa
 |---|---|---|---|---|---|---|---|---|
 | 10:04:34 | sold 26300 CE + 25550 PE | 10 | credit 85.20 | 14:30:21 | bought back 90.39 | Time exit | -3,601 | -3,601 |
 
-### S8 Adaptive Picker: 2 trade(s), 2 won, net +4,349
+### S8 Adaptive Picker: 2 trade(s), 1 won, net +2,554
 
 | Entry | Option | Lots | Bought | Exit | Sold | Why it was sold | Net ₹ | Day so far | Playbook | Market at entry |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 12:35:10 | 25850 PE | 10 | 136.86 | 12:37:14 | 138.01 | Wall collapsed | +488 | +488 | Quiet fade | RANGE |
-| 13:10:25 | 25800 PE | 10 | 128.82 | 13:16:23 | 135.15 | +4.9% target (limit) | +3,861 | +4,349 | Quiet fade | TREND_DOWN |
+| 12:33:04 | 25850 PE | 10 | 139.62 | 12:37:14 | 138.01 | Wall collapsed | -1,307 | -1,307 | Quiet fade | RANGE |
+| 13:10:25 | 25800 PE | 10 | 128.82 | 13:16:23 | 135.15 | +4.9% target (limit) | +3,861 | +2,554 | Quiet fade | TREND_DOWN |
 

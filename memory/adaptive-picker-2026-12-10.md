@@ -83,3 +83,7 @@ S8 per day: 01 +22,718 · 02 +2,599 · 03 +16,049 · 04 +21,506 · 07 +11,958 ·
 **4. The expiry-morning result rests partly on a data gap (see profit-target-study, S7 section).** S8's 1 Dec is +22,718 as replayed and +4,095 if the last trade is priced before the gap at the end of that recording: S8's 8-day total is between **+67.6k and +86.2k**.
 
 **5. Review findings fixed on 11 Dec** (from the check agents of the interrupted workflow; session-2026-12-11.md): `StrategyDetail.context` used `Any` without importing it, which would have failed the detail page of EVERY strategy after a deploy (fixed, and `tests/test_strategy_pages.py` now builds both page endpoints for every strategy). Tests: `tests/test_context.py` 21, `tests/test_s8_adaptive.py` 32.
+
+## Update 11 Dec, later: the confirmation rule is switched OFF (user: "then revert it, why we need 2 minute if making more loses")
+`CTX_CONFIRM_SNAPSHOTS = 1` (code kept, tests run it switched on). Why it was dropped: besides stopping the RANGE/TREND flip-flop it also delayed waking up from "not moving" by 2 minutes, which moved entries by 1-2 minutes and changed outcomes by chance (9 Dec 12:40 −6,202 became 12:42 −23,742). 8 days, 10 lots, day stop on: without +91,678, 29 trades, worst day −2,352 · with +86,205, 28 trades, worst day −19,120. S8 is back to the 10 Dec numbers (section "Backtest as built on 10 Dec"). Open idea, not built: confirmation only for the side choice, and a ₹1,500 per lot loss cap per trade.
+
