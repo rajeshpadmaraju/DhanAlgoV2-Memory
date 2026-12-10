@@ -5,4 +5,5 @@
 *.key
 secrets/
 .idea/
-.vscode/
+.vscode/__pycache__/
+*.pyc
