@@ -1,0 +1,45 @@
+regime changes per day (confirmed label) / changes of 'trade or not, which side':
+  N      12-01     12-02     12-03     12-04     12-07     12-08     12-09     12-10    total
+  1    15/15     22/18     31/35     44/37     29/27     31/35     33/37     50/27      255/231
+  2     8/8      12/12     17/21     26/25     17/15     13/17     17/24     21/19      131/141
+  4     8/8      10/10     12/18     17/16     13/13      9/15     15/24     14/14       98/118
+  6     5/5      10/10     10/16     13/15     12/12      9/15     15/24     11/13       85/110
+ 10     1/1       8/8       8/14      9/13     10/10      5/11     12/21      6/13       59/91
+
+S8 result, 8 days, 10 lots, day stop on:
+confirm 1 snapshot(s) (0 min 30 s)  <- before the rule   +91,678 trades  29 win  59% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +16,797 +18,936  +8,459 +26,146  -1,580  +2,554
+confirm 2 snapshot(s) (1 min 00 s)                     +95,099 trades  28 win  61% worst       +0 days up/down 7/0 | +22,718      +0 +16,797 +16,949  +8,459 +26,146    +612  +3,419
+confirm 4 snapshot(s) (2 min 00 s)  <- built           +86,205 trades  28 win  71% worst  -19,120 days up/down 7/1 | +22,718  +2,599 +16,049 +21,506 +11,958 +26,146 -19,120  +4,349
+confirm 6 snapshot(s) (3 min 00 s)                     +84,512 trades  28 win  71% worst  -19,321 days up/down 7/1 | +22,718  +2,599 +14,807 +21,506 +11,903 +26,146 -19,321  +4,154
+confirm 10 snapshot(s) (5 min 00 s)                    +77,157 trades  26 win  62% worst  -21,072 days up/down 6/1 | +22,718      +0 +16,147 +20,143 +10,983 +26,146 -21,072  +2,092
+
+10 Dec with the rule as built: trades and what the picker did
+   12:35:10 25850PE  136.86 -> 12:37:14  138.01 wall_collapse_exit   net     +488
+       Context: RANGE (score -1: vs_mean-1 day_pos-1 pcr+1; 30m move -32, range 44, OI flow -0.1%). Playbook: QUIET (CE or PE)
+   13:10:25 25800PE  128.82 -> 13:16:23  135.15 profit_target_exit   net   +3,861
+       Context: TREND_DOWN (score -5: move60-1 vs_mean-1 day_pos-1 oi_flow-1 levels-1; 30m move -27, range 45, OI flow -5.8%). Playbook: QUIET (PE only)
+   09:15 context S8_CONTEXT stand aside: warming up: too little of the day seen yet. WARMUP (score +0: no votes; 30m move +0, range 0, OI flow +0.0%)
+   09:45 context S8_CONTEXT FADE (CE or PE): moving range (88 points in 30 min): fade walls, let winners run. RANGE (score +0: vs_mean-1 pcr+1; 30m move -34, range 88, 
+   09:56 context S8_CONTEXT FADE (PE only): moving one-way down (score -3), PE only (127 points in 30 min): fade walls, let winners run. TREND_DOWN (score -3: vs_mean-1
+   10:08 context S8_CONTEXT FADE (CE or PE): moving range (65 points in 30 min): fade walls, let winners run. RANGE (score -2: oi_flow-1 pcr-1; 30m move -12, range 65, 
+   10:14 context S8_CONTEXT QUIET (CE or PE): quiet range (60 points in 30 min): fade walls, take 4.9%. RANGE (score -1: oi_flow-1; 30m move -22, range 60, OI flow -9.3
+   10:18 context S8_CONTEXT QUIET (PE only): quiet one-way down (score -4), PE only (57 points in 30 min): fade walls, take 4.9%. TREND_DOWN (score -4: move60-1 vs_mean
+   10:27 context S8_CONTEXT FADE (PE only): moving one-way down (score -2), PE only (63 points in 30 min): fade walls, let winners run. TREND_DOWN (score -2: move60-1 v
+   10:28 context S8_CONTEXT FADE (CE or PE): moving range (67 points in 30 min): fade walls, let winners run. RANGE (score -2: move60-1 vs_mean-1 day_pos-1 pcr+1; 30m m
+   10:34 rejected S8_FADE_PE Setup skipped: NIFTY moved 30 points against the trade in 30 min (limit 21)
+   10:39 context S8_CONTEXT QUIET (CE or PE): quiet range (57 points in 30 min): fade walls, take 4.9%. RANGE (score -2: vs_mean-1 day_pos-1; 30m move -36, range 57, OI
+   10:40 rejected S8_QUIET_PE Setup skipped: NIFTY moved 44 points against the trade in 30 min (limit 21)
+   10:45 context S8_CONTEXT QUIET (PE only): quiet one-way down (score -3), PE only (56 points in 30 min): fade walls, take 4.9%. TREND_DOWN (score -3: move60-1 vs_mean
+   10:47 context S8_CONTEXT stand aside: market not moving: 40 points in 30 min, under 42. TREND_DOWN (score -2: vs_mean-1 day_pos-1 oi_flow-1 pcr+1, DEAD not yet confi
+   12:34 context S8_CONTEXT QUIET (CE or PE): quiet range (42 points in 30 min): fade walls, take 4.9%. RANGE (score -1: vs_mean-1 day_pos-1 pcr+1; 30m move -25, range 
+   12:34 rejected S8_QUIET_PE Setup skipped: NIFTY moved 25 points against the trade in 30 min (limit 21)
+   12:35 confirmed S8_QUIET_CE Trade opened: PE 25850.0 @ 136.86
+   12:48 context S8_CONTEXT stand aside: market not moving: 41 points in 30 min, under 42. RANGE (score -2: vs_mean-1 day_pos-1 pcr+1 levels-1, DEAD not yet confirmed; 
+   13:09 context S8_CONTEXT QUIET (PE only): quiet one-way down (score -5), PE only (42 points in 30 min): fade walls, take 4.9%. TREND_DOWN (score -5: move60-1 vs_mean
+   13:10 confirmed S8_QUIET_CE Trade opened: PE 25800.0 @ 128.82
+   13:16 context S8_CONTEXT stand aside: market not moving: 36 points in 30 min, under 42. TREND_DOWN (score -5: move60-1 vs_mean-1 day_pos-1 oi_flow-1 levels-1; 30m mo
+   13:16 context S8_CONTEXT QUIET (PE only): quiet one-way down (score -5), PE only (50 points in 30 min): fade walls, take 4.9%. TREND_DOWN (score -5: move60-1 vs_mean
+   13:36 context S8_CONTEXT stand aside: market not moving: 39 points in 30 min, under 42. TREND_DOWN (score -4: vs_mean-1 day_pos-1 oi_flow-1 levels-1; 30m move -26, r
+   13:53 context S8_CONTEXT QUIET (PE only): quiet one-way down (score -5), PE only (43 points in 30 min): fade walls, take 4.9%. TREND_DOWN (score -5: move60-1 vs_mean
+   14:25 context S8_CONTEXT stand aside: market not moving: 41 points in 30 min, under 42. TREND_DOWN (score -5: move60-1 vs_mean-1 day_pos-1 oi_flow-1 levels-1; 30m mo
+   15:26 context S8_CONTEXT QUIET (PE only): quiet one-way down (score -2), PE only (47 points in 30 min): fade walls, take 4.9%. TREND_DOWN (score -2: vs_mean-1 day_po

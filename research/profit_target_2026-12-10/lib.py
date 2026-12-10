@@ -73,7 +73,12 @@ async def _run(day, strategies):
 
 
 def run(day, strategies, *, target=None, through=None, day_stop=None, v4_entries=False):
-    """Replay one day. target/through/day_stop override the settings for this run only."""
+    """
+    Replay one day. target/through/day_stop override the settings for this run only.
+    day_stop sets the COMMON amount per lot; the expiry scalp keeps its own
+    cfg.S7_DAY_STOP_LOSS_PER_LOT (2,000 since 11 Dec) unless day_stop=0, which
+    switches every day stop off.
+    """
     keep = (cfg.S1V5_PROFIT_TARGET_PCT, cfg.S1V5_TARGET_THROUGH, cfg.DAY_STOP_LOSS_PER_LOT, engine_mod.StrategyEngine._enter_trade)
     if target is not None: cfg.S1V5_PROFIT_TARGET_PCT = target
     if through is not None: cfg.S1V5_TARGET_THROUGH = through

@@ -37,7 +37,7 @@
 - `data-pipeline.md` — Dhan WS → aggregator → Redis/WS broadcast.
 - `api-contract.md` — Versioned REST + `/ws/market` protocol summary.
 - `frontend-map.md` — Next.js app routes and key hooks/stores.
-- `strategies.md` — Strategy registry S1–S7 and engine overview (S7 = expiry-day momentum scalp, paper only; S1_FADE_V3 = V2 + bounce exit, paper only).
+- `strategies.md` — Strategy registry S1–S8 and engine overview (S7 = expiry-day momentum scalp; S8 = context-aware picker; V3/V4/V5 = paper trials of V2; day stop ₹1,000 per lot, S7 ₹2,000). All paper except S1_FADE_V2.
 - `s6-iron-condor-strangle.md` — S6 package layout and endpoints.
 - `oi-and-auto-watch.md` — OI analysis + auto-subscribe behavior.
 - `environment.md` — Env vars (names only; values in local `.env`).
@@ -54,8 +54,9 @@
 - `session-2026-12-08.md` — first 10-lot live day: live S1 V2 +₹1,157 gross / ≈+₹387 net, all fills first limit, live beat paper +₹2,438; paper V1 −20,274, V2 −2,050, S3 +5,560. V2 trend-filter what-if (6 days): no variant better on every day → NOT adopted; revisit after more data.
 - `session-2026-12-09.md` — first 20-lot live day: net ≈ +₹17.2k; two hand sells; Dhan rejected the algo's exit because a manual SELL limit was resting (naked-short margin) → halt; fix proposed (check /orders before selling).
 - `exit-study-2026-12-09.md` — tick-by-tick study of V2 exits: targets/trailing/tight stops/breakeven-after-dip all worse; only 'wait ≤3 min for a bounce when a SMALL loser (≤3% down) gets the wall-collapse signal' helps (+20.7k on 37 trades). Not implemented.
-- `profit-target-study-2026-12-10.md` — S1_FADE_V5 (V2 + one 4.9% limit target, paper): smoother but smaller (+14.9k vs V2 +26.3k); every target / half-exit / break-even / trailing variant tested; day stop ₹1,000 per lot on every strategy and its effect per strategy (hurts V4 and S7).
-- `adaptive-picker-2026-12-10.md` — market context (regime scorecard, OI flow, yardstick from the last 5 days) and S8_ADAPTIVE, the context-aware picker (paper): trend readings did not predict direction; backtest +91.7k, half from two expiry mornings.
+- `profit-target-study-2026-12-10.md` — S1_FADE_V5 (V2 + one 4.9% limit target, paper): smoother but smaller (+14.9k vs V2 +26.3k); every target / half-exit / break-even / trailing variant tested; day stop ₹1,000 per lot on every strategy and its effect per strategy (hurts V4; hurt S7 until S7 got its own ₹2,000 on 11 Dec); the S7 test and the 1 Dec data-gap caveat.
+- `adaptive-picker-2026-12-10.md` — market context (regime scorecard, OI flow, yardstick from the last 5 days, 2-minute confirmation of a new regime) and S8_ADAPTIVE, the context-aware picker (paper): trend readings did not predict direction; backtest +86.2k with one −19.1k day, half from two expiry mornings; what the result does and does not show.
+- `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
 - `server-gcp.md` — backend runs on a personal Google Cloud VM (Mumbai) since 2026-12-06: setup, remote.sh/server.sh, schedule, token renewal caveat.

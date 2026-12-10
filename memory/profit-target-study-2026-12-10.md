@@ -7,7 +7,7 @@ description: S1_FADE_V5 (V2 + one 4.9% limit target) and the study behind it; ta
 
 User (10 Dec): "Trades reached +3% to +8% but the targets sit at +40% and +80% ... with this 4.9% create a new version ... paper trade ... if it executes as a limit order, what happens? All the existing dates, check it."
 
-Scripts and raw outputs: `research/profit_target_2026-12-10/` (`lib.py` = tick-level engine replay harness; `a_baseline`, `b_sweep`, `c_trades`, `d_live`, `e_daystop`; `results-*.txt`). Run from the backend folder with its venv.
+Scripts and raw outputs: `research/profit_target_2026-12-10/` (`lib.py` = tick-level engine replay harness; `a_baseline`, `b_sweep`, `c_trades`, `d_live`, `e_daystop`, `f_s7_daystop` (11 Dec: S7's day stop from ₹500 to ₹3,000 per lot), `g_dec1_gap` (11 Dec: the gap at the end of the 1 Dec recording); `results-*.txt`). Run from the backend folder with its venv.
 
 ## Method
 - Full engine replay of all 8 recorded days, 10 lots. Ticks fed between the 30 s snapshots on 3, 4, 7, 8, 9, 10 Dec (as the live engine sees them); 1 and 2 Dec have only 30 s snapshots (and are partial days).
@@ -57,7 +57,7 @@ With the day stop on (see below): V2 +46,105 (45 trades), V5 +17,584 (51 trades)
 User: "Tighten the daily loss cap to about ₹1,000 per lot ... add this to every strategy, including the live ones. This is the rule should be followed."
 - Paper: `DAY_STOP_LOSS_PER_LOT` (.env, default 1000). `engine.day_stop_hit()` in `_can_enter`: once a strategy's closed trades of the day are down ₹1,000 × its lots (net of charges) it takes no new trade that day. Independent of `ENFORCE_STRATEGY_LIMITS`. An open trade is not closed by it. Logged once; daily report line "Day stop: X took no new trade after HH:MM"; `StrategyStats.day_stop_loss` / `day_stopped` → red pill on the pages.
 - Live: `LiveConfig.daily_loss_cap` = min(`LIVE_MAX_DAILY_LOSS`, ₹1,000 × `LIVE_LOTS`); urgent Telegram "Live day stop reached" when a close crosses it; `/status` shows it; Live page banner. Server `.env` set to `LIVE_MAX_DAILY_LOSS=20000` the same night (20 lots), so the rule holds even before the new code is deployed.
-- Effect on the 8 days (`e_daystop.py`, 10 lots = ₹10,000 stop):
+- Effect on the 8 days with ₹1,000 per lot on EVERY strategy, as tested on 10 Dec (`e_daystop.py`, 10 lots = ₹10,000 stop; S7 is pinned to 1,000 in that script). Since 11 Dec S7 has its own ₹2,000 per lot: see its second row and the section below.
 
 | Strategy | no stop | with stop | change | days better / worse |
 |---|---|---|---|---|
@@ -66,9 +66,28 @@ User: "Tighten the daily loss cap to about ₹1,000 per lot ... add this to ever
 | S1_FADE_V3 | +79,488 | +97,531 | +18,043 | 1 / 0 |
 | S1_FADE_V4 | +99,716 | +71,793 | **−27,922** | 0 / 1 (8 Dec +14,102 → −13,820) |
 | S1_FADE_V5 | +14,899 | +17,584 | +2,685 | 1 / 1 |
-| S7_EXPIRY_SCALP | +86,451 | +42,392 | **−44,059** | 0 / 1 (1 Dec +33,969 → −10,089) |
-| S8_ADAPTIVE | +91,678 | +91,678 | 0 | never reached |
+| S7_EXPIRY_SCALP at ₹1,000 per lot (10 Dec test; no longer the setting) | +86,451 | +42,392 | **−44,059** | 0 / 1 (1 Dec +33,969 → −10,089) |
+| S7_EXPIRY_SCALP at ₹2,000 per lot (its own stop since 11 Dec) | +86,451 | +86,451 | 0 | never reached (1 Dec was down 16,602 after two losers, then +50,572) |
+| S8_ADAPTIVE (as built on 10 Dec) | +91,678 | +91,678 | 0 | never reached |
+| S8_ADAPTIVE (11 Dec, with the 2-minute confirmation rule) | +86,205 | +86,205 | 0 | reached once, on 9 Dec, by the last trade of that day |
 | S2 / S3 / S4 / S6 | no change | | | |
 
-- "Never made a day worse" was true for V2 (the test behind the recommendation) and is NOT true for V4 and S7: both had a day where early losses were followed by the day's big winner. S7 is the structural case: one 20% stop at full size is about ₹1,000 per lot, so the day stop ends S7's day after its first losing trade. Told to the user; the rule stays on everywhere as instructed until they say otherwise.
+- "Never made a day worse" was true for V2 (the test behind the recommendation) and was NOT true for V4 and S7 at ₹1,000 per lot: both had a day where early losses were followed by the day's big winner. S7 was the structural case: one 20% stop at full size is about ₹1,000 per lot, so the common stop ended S7's day after its first losing trade. Told to the user; on 11 Dec they gave S7 its own ₹2,000 per lot (below). V4 keeps ₹1,000 (the user has not asked to change it).
 - Other stop sizes on V2: 500/lot −2.6k (2 days worse), 800-1,000 +19.8k, 1,200-1,500 +15.7k, 2,000 +6.5k.
+
+## S7's own day stop: ₹2,000 per lot (user decision, 11 Dec 2026)
+User: "For expiries ... keep 2000 per lot as a day stop. Yeah, and test it ... Only for S7 expiry scalp."
+- Code: `S7_DAY_STOP_LOSS_PER_LOT = 2000.0` in `strategies/config.py`; `cfg.day_stop_per_lot(strategy)` returns it for S7 and `DAY_STOP_LOSS_PER_LOT` for everyone else (`DAY_STOP_LOSS_PER_LOT=0` switches all off, S7 included; S7's own 0 switches only S7 off). S8's expiry-morning playbook and live trading are NOT affected (S8 trades that playbook at half size against its ₹10,000 stop, which is already ₹2,000 per lot actually traded).
+- S7's trades with no day stop, 10 lots (`f_s7_daystop.py`): 1 Dec 11:03 PE −10,089 (20% stop; −1,009 per lot), 11:26 PE −6,513 (10-min cap), 12:05 CE +50,572 → day +33,969. 8 Dec −520, +30,828, +6,291, +15,883 → +52,482.
+
+| S7 day stop per lot | 1 Dec | 8 Dec | Total |
+|---|---|---|---|
+| 500 to 1,000 | −10,089 (1 trade) | +52,482 | +42,392 |
+| 1,010 to 1,660 | −16,602 (2 trades) | +52,482 | +35,879 (worse than 1,000: takes the second loss, still misses the winner) |
+| 1,661 and up (2,000; 2,500; 3,000; none) | +33,969 (3 trades) | +52,482 | **+86,451** |
+
+- Confirmed three ways: the research harness, the official `scripts/replay.py --set S7_DAY_STOP_LOSS_PER_LOT=...`, and an independently written script (two check agents): identical trades and totals.
+- What 2,000 allows: about two fully stopped trades (a full stop cost ₹1,009 per lot at the premiums seen, 44-71; it reaches ₹2,000 per lot in ONE trade at a premium of about 154). Worst case of a day at 10 lots, since the stop only blocks NEW entries: just under −20,000 and then one more full stop ≈ −30,000 (with ₹1,000: ≈ −20,000; with no day stop: up to 8 entries fit in 09:45-12:30).
+- **The stop was never reached on the recorded days, so the test shows that 2,000 does no harm; it cannot show it protecting anything.** Margin on 1 Dec: the day was at −1,660 per lot (83% of the stop) before the winner.
+- **Data caveat (found by the review, confirmed in `g_dec1_gap.py`).** The 1 Dec recording is partial (10:41-12:17), has no bid prices, and ends in two gaps (12:09:21 → 12:14:38 → 12:17:15). The winning trade's 10-minute cap fell inside the last gap; the replay sold it on the file's last snapshot at 134.97 (+50,572). The option printed 77.95 at 12:14:38: sold there the trade is +13,327 and the day **−3,276, not +33,969**. So S7's two-day total is somewhere between **+49.2k and +86.5k**, and the gain of 2,000 over 1,000 on that day between +6.8k and +44.1k. 2,000 is better than 1,000 in both cases; the size of the benefit is not known. The same trade at half size is in S8's result (1 Dec +22,718, or +4,095 priced before the gap).
+- Sample: 7 trades on 2 expiry days, one of them partial. Next expiry: Tue 15 Dec.

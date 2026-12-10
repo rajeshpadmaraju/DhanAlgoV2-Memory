@@ -42,12 +42,12 @@ Picker (`decide()`), every snapshot:
 - Fades keep V2's hours (10:30-14:00, no 12:00-12:30) and a 15-min pause; momentum a 10-min pause. One position at a time. Signal types `S8_FADE_*`, `S8_QUIET_*`, `S8_MOMO_*` name the playbook; each trade's note records the regime; `S8_CONTEXT` log rows whenever the picker changes playbook; skipped setups logged with the reason (once per 5 min).
 - Engine: `engine.context` fed in `process_snapshot`; `_enter_trade(..., lots=)`; S8 branches in `_evaluate_exits` / `_price_exit`; `StrategyDetail.context` (page panel "Market context"). Its own strategy (not an experiment copy): counts in the paper combined total like S7. Not in live `SUPPORTED_STRATEGIES`. Tests: `tests/test_context.py` (18), `tests/test_s8_adaptive.py` (31).
 
-## Backtest, 8 days, 10 lots, day stop on (`s8_backtest.py`)
+## Backtest as built on 10 Dec, 8 days, 10 lots, day stop on (`s8_backtest.py`); SUPERSEDED by the 11 Dec section at the end
 | | Net | Trades | Win | Worst day | Days up / down |
 |---|---|---|---|---|---|
 | S1_FADE_V2 | +46,105 | 45 | 53% | −15,224 | 5 / 3 |
 | S1_FADE_V4 | +71,793 | 29 | 55% | −13,820 | 5 / 3 |
-| S7 (expiry days) | +42,392 | 5 | 60% | −10,089 | 1 / 1 |
+| S7 (expiry days; at the ₹1,000 stop of 10 Dec. With its own ₹2,000 since 11 Dec: +86,451, 7 trades, 57%, no losing day) | +42,392 | 5 | 60% | −10,089 | 1 / 1 |
 | **S8** | **+91,678** | 29 | 59% | **−2,352** | 6 / 2 |
 
 S8 per day: 01 +22,718 · 02 −2,352 · 03 +16,797 · 04 +18,936 · 07 +8,459 · 08 +26,146 · 09 −1,580 · 10 +2,554. The day stop was never reached.
@@ -59,3 +59,27 @@ S8 per day: 01 +22,718 · 02 −2,352 · 03 +16,797 · 04 +18,936 · 07 +8,459 �
 
 ## How to judge it
 Playbook by playbook and regime by regime in the daily reports, for at least 3-4 weeks. First expiry day: Tue 15 Dec (S7 and S8's momentum playbook both trade on paper). The context log is the data set for a later fitted model.
+
+## Update 11 Dec 2026: the confirmation rule, and two corrections to how the result should be read
+**1. Confirmation rule (user approved: "yes add it").** On 10 Dec the label flipped RANGE ↔ TREND_DOWN more than ten times in 50 minutes because the score sat on the −2/−3 line, so setups were allowed or blocked by chance. Now `context.py` keeps the previous regime until a new reading has held `CTX_CONFIRM_SNAPSHOTS = 4` snapshots in a row (2 minutes). `Reading.raw_regime` is the snapshot's own reading, `Reading.regime` the confirmed one (strategies act on that). The first regime after the warm-up is taken at once. "Not moving" still stops trading at once (the picker checks the 30-minute range itself); waking up needs the 2 minutes. The page shows "Reading now: X · counts after it holds 2 minutes".
+- Label changes per day, 09:45-15:00, all 8 days (`confirm_rule.py`): 255 → 98 (10 Dec: 50 → 14). Changes of "trade or not / which side": 231 → 118.
+- S8 on the 8 days by the number of snapshots needed: 1 (no rule) +91,678 · 2 +95,099 · **4 (built) +86,205** · 6 +84,512 · 10 +77,157.
+
+**2. Backtest as built now (confirmation 4, one-way market = only with the move), 10 lots, day stop on:**
+| | Net | Trades | Win | Worst day | Days up / down |
+|---|---|---|---|---|---|
+| S1_FADE_V2 | +46,105 | 45 | 53% | −15,224 | 5 / 3 |
+| S1_FADE_V4 | +71,793 | 29 | 55% | −13,820 | 5 / 3 |
+| S7 (own stop ₹2,000) | +86,451 | 7 | 57% | none | 2 / 0 |
+| **S8** | **+86,205** | 28 | 71% | **−19,120** | 7 / 1 |
+
+S8 per day: 01 +22,718 · 02 +2,599 · 03 +16,049 · 04 +21,506 · 07 +11,958 · 08 +26,146 · 09 −19,120 (day stop reached by the last trade) · 10 +4,349.
+- By playbook: MOMENTUM 7 trades +48,864 · FADE 8 trades +35,138 · QUIET 13 trades +2,203 (7 target fills). By regime at entry: RANGE 17 trades +18.5k · TREND_UP 3 trades +14.9k · TREND_DOWN 1 trade +3.9k.
+- Six normal days: +37.3k (V2 +48.1k, V4 +81.4k). Without the momentum playbook the whole 8 days make +18.8k (the fades lose on the two expiry days).
+- One-way market choices now: only with the move +86.2k (built) · ignore +92.0k · stand aside +57.6k. Inside a one-way regime: with the move 5 trades +25.2k, against 3 trades +4.7k.
+
+**3. S8's "small losing days" were partly luck (correction to the 10 Dec text above).** With the rule, the 9 Dec fade that used to enter at 12:40:12 and exit one minute later on a wall collapse (−6,202) enters at 12:42:13, just AFTER that wall-collapse moment; the next exit signal came 32 minutes later (229.11 → 193.13): **−23,742 in one trade, 2.4 times the whole day stop.** Nothing in the context was wrong at 12:42 (range, score 0); the entry was simply two minutes later. Any fade (V2 has the same trade at −13,143) can lose about ₹2,400 per lot when the wall-collapse exit is slow, and a +4.9% target next to that is a poor ratio. The day stop does not cap a single trade. Variants that happen to miss that trade show a worst day of −2k to −9k; that is timing, not design. Told to the user; a per-trade loss cap is an open question (the 9 Dec exit study found tight stops made V2 worse, so it needs its own test).
+
+**4. The expiry-morning result rests partly on a data gap (see profit-target-study, S7 section).** S8's 1 Dec is +22,718 as replayed and +4,095 if the last trade is priced before the gap at the end of that recording: S8's 8-day total is between **+67.6k and +86.2k**.
+
+**5. Review findings fixed on 11 Dec** (from the check agents of the interrupted workflow; session-2026-12-11.md): `StrategyDetail.context` used `Any` without importing it, which would have failed the detail page of EVERY strategy after a deploy (fixed, and `tests/test_strategy_pages.py` now builds both page endpoints for every strategy). Tests: `tests/test_context.py` 21, `tests/test_s8_adaptive.py` 32.

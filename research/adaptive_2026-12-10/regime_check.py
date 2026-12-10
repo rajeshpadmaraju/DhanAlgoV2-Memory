@@ -13,6 +13,9 @@ from app.modules.strategies.replay import load_recording
 REC = Path("/Users/rajesh/Developer/DhanAlgoBackendV2/data/recordings")
 DAYS = ["2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10"]
 def readings():
+    # This study describes the scorecard itself: every snapshot's own reading. The confirmation rule
+    # of 11 Dec (a new regime must hold 2 minutes) is switched off here so the saved results reproduce.
+    cfg.CTX_CONFIRM_SNAPSHOTS = 1
     ctx = MarketContext(); out = {}
     for d in DAYS:
         snaps, vix = load_recording(REC / f"snapshots-{d}.jsonl"); v = dict(vix)

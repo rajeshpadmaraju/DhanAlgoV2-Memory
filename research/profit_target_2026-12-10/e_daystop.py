@@ -1,6 +1,11 @@
-"""Step 5: the day stop (no new trade once a strategy is down 1,000 per lot for the day) on every strategy, 8 days, 10 lots."""
+"""
+Step 5: the day stop at ONE amount on every strategy (1,000 per lot, the rule of 10 Dec), 8 days, 10 lots.
+S7 got its own amount on 11 Dec (2,000); for this like-for-like table it is set to the same 1,000.
+S7 at other sizes: f_s7_daystop.py.
+"""
 import sys; sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from lib import *
+cfg.S7_DAY_STOP_LOSS_PER_LOT = 1000.0      # like for like with the other rows (see the docstring)
 print(f"{'strategy':16s} {'no stop':>9s} {'trades':>6s} {'worst day':>10s} | {'day stop':>9s} {'trades':>6s} {'worst day':>10s} | {'change':>9s} days better/worse")
 for sid in ["S1_FADE", "S1_FADE_V2", "S1_FADE_V3", "S1_FADE_V4", "S1_FADE_V5", "S2_BREAKOUT", "S3_PCR_SCALP", "S4_OI_BUILDUP", "S6_IC_STRANGLE", "S7_EXPIRY_SCALP"]:
     a = all_days(sid, day_stop=0); b = all_days(sid, day_stop=1000)

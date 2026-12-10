@@ -1,6 +1,6 @@
 ---
 name: strategies
-description: Paper strategy registry S1–S8 and engine (S8 = context-aware picker; day stop of ₹1,000 per lot on every strategy)
+description: Paper strategy registry S1–S8 and engine (S8 = context-aware picker; day stop of ₹1,000 per lot on every strategy, ₹2,000 on the S7 expiry scalp)
 ---
 
 # Strategies (paper trading)
@@ -96,6 +96,7 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - Tests: `tests/test_tick_exits.py` (8). **120 tests passing.**
 
 ## S7 Expiry Momentum Scalp (built 2026-12-08, user-approved; PAPER ONLY, expiry days only)
+- Day stop: ₹2,000 per lot (`S7_DAY_STOP_LOSS_PER_LOT`; user decision 2026-12-11: "for expiries keep 2000 per lot ... only for S7 expiry scalp"); ₹20,000 at 10 lots. Every other strategy has ₹1,000. Why: one 20% stop here is about ₹1,000 per lot, so the common stop ended S7's day after its first loser. Test and data caveat: profit-target-study-2026-12-10.md.
 - User instruction 2026-12-08: "strictly it is paper only for now just like other strategies" and "should paper trade only on expiry days". Do not make it live or run it on other days without the user asking.
 - Code: `app/modules/strategies/s7_expiry_scalp.py` (`detect`, `evaluate_exit`, `breakout`); settings `S7_*` in `strategies/config.py`; engine hooks `_detect_s7`, dispatch in `_evaluate_exits`, `_price_exit` returns None for S7. Tests `tests/test_s7_expiry_scalp.py` (20).
 - Rule: only when `snap.expiry == today`; 09:45–12:30 (no entry after 12:30: user rule added 2026-12-08 evening, `S7_PARAMS.end_minute`; the research set ran to 14:30; an open trade still runs to its own exit); spot above every spot of the last 30 min → buy ATM CE, below → buy ATM PE (needs ≥ 70% of the 30-min window recorded; skips premium < ₹8). Exits on the 30s snapshot against the BID: 20% stop; 20% trail from the best price once 10% up; 10-min hold cap; 15:00. 10-min pause after an exit. One position at a time. No profit targets (`target1 = target2 = entry × 1.10` only marks where the trail starts). Live ticks update the price but never exit it (matches the backtest; a tick-level trail would behave differently and is untested).
@@ -125,11 +126,12 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - Replay 1-10 Dec, 10 lots: V2 52 trades +25,648 (worst day −30,918) vs V4 32 trades **+83,893** (worst day −5,829). In-sample (≈100 filter variants were tried on these 8 days); see session-2026-12-10.md for what was rejected.
 - Report line wording changed to "X vs Y (the version it is a trial of)" for V3 and V4.
 
-## Day stop: ₹1,000 per lot, every strategy (user rule 2026-12-10; "this is the rule should be followed")
-- `DAY_STOP_LOSS_PER_LOT=1000` (.env / `settings.day_stop_loss_per_lot`; 0 = off). `cfg.day_stop_loss(strategy)` = that × `lots_for(params)` (₹10,000 at the server's 10 paper lots). `engine.day_stop_hit()` blocks `_can_enter` for the rest of the day once the strategy's closed trades of the day are down that much, net of charges. Always on (not tied to `ENFORCE_STRATEGY_LIMITS`). Does not close an open trade. Applies to S1_FADE too (the frozen logic is untouched; only its day ends earlier).
+## Day stop: ₹1,000 per lot on every strategy, ₹2,000 on the S7 expiry scalp (user rule 2026-12-10, "this is the rule should be followed"; S7's amount: user decision 2026-12-11)
+- `DAY_STOP_LOSS_PER_LOT=1000` (.env / `settings.day_stop_loss_per_lot`; 0 = off for every strategy, S7 included). S7 alone has its own amount: `S7_DAY_STOP_LOSS_PER_LOT = 2000` in `strategies/config.py` (a constant, not an .env setting; 0 = no day stop for S7). `cfg.day_stop_per_lot(strategy)` picks the amount; `cfg.day_stop_loss(strategy)` = that × `lots_for(params)` (₹10,000 at the server's 10 paper lots, ₹20,000 for S7). `cfg.day_pnl` / `cfg.day_stop_reached(trades, strategy, day)` are the one pure rule: `engine.day_stop_hit()` uses it on its per-tick cache to block `_can_enter` for the rest of the day, and the page stats use it on the trades the endpoint loaded (so the "Day stop reached" pill is right after a restart too). Measured on closed trades ENTERED that day, net of charges. Always on (not tied to `ENFORCE_STRATEGY_LIMITS`). Does not close an open trade, so a day can end well below the stop (seen: up to 1.9 times). Applies to S1_FADE too (the frozen logic is untouched; only its day ends earlier).
 - Live uses the same number with `LIVE_LOTS` (live-trading.md).
-- Tests `tests/test_day_stop.py` (22); `tests/conftest.py` switches it off for the characterisation tests.
-- Effect per strategy on 1-10 Dec and the two strategies it hurt (V4, S7): profit-target-study-2026-12-10.md. Do not exempt a strategy without the user saying so.
+- Tests `tests/test_day_stop.py` (30: S7's own amount, live ignores it, page stats, report wording, the live notice); `tests/test_strategy_pages.py` (14: both page endpoints for every strategy); `tests/conftest.py` switches the day stop off for the characterisation tests.
+- Effect per strategy on 1-10 Dec: profit-target-study-2026-12-10.md. At ₹1,000 per lot it hurt V4 (−27.9k) and S7 (−44.1k). 11 Dec, user: S7 gets ₹2,000 per lot; on the two recorded expiry days that stop is never reached (S7 +86,451 as replayed, the same as no stop; data caveat in the study). V4 keeps ₹1,000. Do not exempt or change a strategy without the user saying so.
+- Reports: the header of a replay and of the daily report names the amounts (`report.day_stop_setting`); the line "Day stop: X took no new trade after HH:MM" is worked out from the trades, and says "Day stop level ... but N trade(s) were entered after that" for a day traded without the rule.
 
 ## S1_FADE_V5: v2 + one 4.9% limit target (built 2026-12-10, user-requested; PAPER ONLY)
 - Everything in profit-target-study-2026-12-10.md. One line: win rate 61% and half the worst day, but +14.9k against V2's +26.3k on the 8 days, because it cuts the few big winners; it helps on choppy days and costs on big-move days.
@@ -137,5 +139,5 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 
 ## Market context + S8_ADAPTIVE (built 2026-12-10, user-requested; PAPER ONLY)
 - Everything in adaptive-picker-2026-12-10.md. `context.py` names the regime every 30 s (scorecard of six votes, thresholds scaled by a yardstick taken from the last 5 days); `s8_adaptive.py` picks: stand aside (dead / warm-up / expiry afternoon), QUIET fade with a 4.9% target, FADE on V2's exits, MOMENTUM on expiry mornings at half size; CE only / PE only in a one-way market.
-- Backtest +91.7k on 29 trades, worst day −2.4k, but +48.9k of it is 7 expiry-morning trades and everything is in-sample. Judge by playbook on paper.
+- Backtest as built on 11 Dec (2-minute confirmation of a new regime, `CTX_CONFIRM_SNAPSHOTS = 4`): +86.2k on 28 trades, 71% wins, 7 up days / 1 down, but the down day is −19.1k from ONE fade (−23.7k), +48.9k of the total is 7 expiry-morning trades, part of that rests on a data gap (total between +67.6k and +86.2k), and everything is in-sample. Judge by playbook on paper.
 - Context files on the server: `data/context/days.json`, `data/context/context-DATE.jsonl` (`CONTEXT_DIR`).

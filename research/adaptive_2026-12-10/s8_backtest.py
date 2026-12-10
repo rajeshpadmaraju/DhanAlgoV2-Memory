@@ -55,7 +55,7 @@ def row(label, pd):
 
 if __name__ == "__main__":
     for ds in (1000, 0):
-        print(f"\n######## day stop {'ON (1,000 per lot)' if ds else 'OFF'}     per day: " + " ".join(f"{d[5:]:>7s}" for d in DAYS))
+        print(f"\n######## day stop {'ON (1,000 per lot; S7 its own 2,000)' if ds else 'OFF'}     per day: " + " ".join(f"{d[5:]:>7s}" for d in DAYS))
         for sid in (V2, V4, "S7_EXPIRY_SCALP"):
             row(f"for comparison: {sid}", all_days(sid, day_stop=ds))
         base = s8_days(ds); row("S8 as built (defaults)", base)

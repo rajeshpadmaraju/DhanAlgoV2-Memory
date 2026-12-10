@@ -1,0 +1,7 @@
+last snapshots of 1 Dec: [('12:08:51', 73.05), ('12:09:21', 77.3), ('12:14:38', 77.95), ('12:17:15', 135.65)]
+   S7_EXPIRY_SCALP: open at the cut: 12:05:48 25900CE 10 lots bought 56.81, held 8.8 min, sold at 77.56 -> +13,327
+S7_EXPIRY_SCALP on 1 Dec: as replayed +33,969 (3 trades) | sold at the 12:14:38 price instead -3,276 | difference -37,245
+
+   S8_ADAPTIVE: open at the cut: 12:05:48 25900CE 5 lots bought 56.81, held 8.8 min, sold at 77.56 -> +6,640
+S8_ADAPTIVE on 1 Dec: as replayed +22,718 (3 trades) | sold at the 12:14:38 price instead +4,095 | difference -18,622
+
