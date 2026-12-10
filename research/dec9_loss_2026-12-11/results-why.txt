@@ -1,0 +1,47 @@
+S8 on 9 Dec (10 lots):
+  S8_FADE_CE  10:30:24 25950PE  175.90 -> 10:44:36  185.99 wall_collapse_exit   net   +6,228 | day so far   +6,228 | wall 26000 spot stop 26025 premium stop 123.13 target 246.26
+  S8_QUIET_PE 11:24:53 25950CE  214.82 -> 11:34:05  216.26 wall_collapse_exit   net     +556 | day so far   +6,784 | wall 25900 spot stop 25875 premium stop 150.37 target 225.35
+  S8_QUIET_CE 11:49:20 25950PE  163.36 -> 12:03:05  160.49 wall_collapse_exit   net   -2,161 | day so far   +4,623 | wall 26000 spot stop 26025 premium stop 114.35 target 171.4
+  S8_QUIET_PE 12:42:13 25950CE  229.11 -> 13:14:21  193.13 wall_collapse_exit   net  -23,742 | day so far  -19,120 | wall 25900 spot stop 25875 premium stop 160.38 target 240.35
+
+the last trade's notes:
+    Entry S8_QUIET_PE @ 25950.0 CE (spot 25958)
+    Context: RANGE (score +0: no votes; 30m move +28, range 44, OI flow -3.6%). Playbook: QUIET (CE or PE)
+    Quiet range: limit sell for the whole position resting @ 240.35 (+4.9% on the buy price)
+    Exit wall_collapse_exit @ 193.13 (market order, LTP 194.40) — P&L -23387, net -23742 after ₹355 charges
+
+minute by minute: NIFTY, the 25950CE we held, and the faded 25900 PE wall's OI
+time      NIFTY   option  vs buy   wall OI   OI score (exit when < -1)   wall-25 stop at 25875.0
+12:40:42  25957.8  226.35   -1.2%   117,616   +0
+12:41:13  25949.7  222.85   -2.7%   116,832   -2
+12:41:43  25948.3  223.95   -2.3%   116,832   -2
+12:42:13  25957.5  227.95   -0.5%   119,047   +0
+12:42:44  25962.6  228.05   -0.5%   119,047   +0
+12:43:14  25963.6  230.15   +0.5%   117,694   +0
+12:43:45  25962.0  227.20   -0.8%   117,694   +0
+12:44:15  25960.2  228.25   -0.4%   117,988   +0
+12:46:17  25947.8  219.80   -4.1%   118,431   +2
+12:48:20  25935.2  212.75   -7.1%   119,372   +2
+12:50:24  25936.5  209.05   -8.8%   119,169   +0
+12:52:30  25938.0  207.15   -9.6%   119,344   +0
+12:54:33  25932.4  207.00   -9.7%   120,886   +2
+12:56:35  25932.2  207.40   -9.5%   123,094   +2
+12:58:37  25934.2  212.15   -7.4%   124,039   +2
+13:00:38  25942.0  215.85   -5.8%   123,025   +0
+13:02:40  25931.3  210.25   -8.2%   124,811   +2
+13:04:42  25934.8  210.05   -8.3%   126,058   +2
+13:06:13  25914.0  201.05  -12.2%   126,271   +0
+13:08:15  25917.0  203.70  -11.1%   130,046   +2
+13:10:17  25918.8  205.50  -10.3%   131,826   +2
+13:12:19  25920.6  207.05   -9.6%   132,751   +2
+13:12:50  25916.5  200.25  -12.6%   132,751   +2
+13:13:20  25913.5  200.05  -12.7%   131,829   +0
+13:13:50  25907.1  194.15  -15.3%   131,829   +0
+13:14:21  25903.4  194.40  -15.1%   128,859   -2
+
+during the trade (ticks): best 234.80 (+2.5%), worst 192.15 (-16.1%); target was 240.35 (+4.9%), premium stop 160.38 (-30%)
+NIFTY at entry 25957.55 | low during the trade 25903.4
+
+V2's trades in the same window:
+   12:30:34 25950CE  211.60 -> 12:32:05  211.19 wall_collapse_exit   net     -639
+   12:47:18 25950CE  212.81 -> 13:14:21  193.13 wall_collapse_exit   net  -13,143
