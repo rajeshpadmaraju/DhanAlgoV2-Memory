@@ -54,6 +54,7 @@
 - `session-2026-12-08.md` — first 10-lot live day: live S1 V2 +₹1,157 gross / ≈+₹387 net, all fills first limit, live beat paper +₹2,438; paper V1 −20,274, V2 −2,050, S3 +5,560. V2 trend-filter what-if (6 days): no variant better on every day → NOT adopted; revisit after more data.
 - `session-2026-12-09.md` — first 20-lot live day: net ≈ +₹17.2k; two hand sells; Dhan rejected the algo's exit because a manual SELL limit was resting (naked-short margin) → halt; fix proposed (check /orders before selling).
 - `exit-study-2026-12-09.md` — tick-by-tick study of V2 exits: targets/trailing/tight stops/breakeven-after-dip all worse; only 'wait ≤3 min for a bounce when a SMALL loser (≤3% down) gets the wall-collapse signal' helps (+20.7k on 37 trades). Not implemented.
+- `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
 - `server-gcp.md` — backend runs on a personal Google Cloud VM (Mumbai) since 2026-12-06: setup, remote.sh/server.sh, schedule, token renewal caveat.
 - `bugfix-plan-2026-11.md` — Approved Nov 2026 bug-fix plan (B1–B6, F1–F5) with per-item status and backlog.

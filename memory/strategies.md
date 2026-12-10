@@ -19,6 +19,7 @@ description: Paper strategy registry S1–S7 and engine
 | `S4_OI_BUILDUP` | OI Buildup Alert Scalp | Momentum |
 | `S6_IC_STRANGLE` | Adaptive Short Iron Condor | Option selling |
 | `S1_FADE_V3` | OI Wall Fade v3 = v2 entries + bounce exit (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
+| `S1_FADE_V4` | OI Wall Fade v4 = v2 setup + exits, two extra ENTRY rules (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
 | `S7_EXPIRY_SCALP` | Expiry Momentum Scalp (paper only, expiry days only; built 2026-12-08) | Momentum |
 
 ## Shared parameters (`StrategyParams`)
@@ -114,3 +115,10 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - `.gitignore`: added `data/server/` (pull-data copies were blocking `remote.sh deploy` as uncommitted files; the 6-7 Dec files already tracked stay tracked).
 - **V3 change 2 (2026-12-10, user: "yes add it to v3 as change 2"): sell winners higher.** At the wall-collapse signal, if a market sale would be a profit: `pending_exit_reason="wall_collapse_profit_wait"`, limit = signal LTP × 1.03 (`S1V3_PROFIT_LIMIT_PCT`), stop = signal LTP × 0.97 (`S1V3_PROFIT_STOP_PCT`), up to 180 s (`S1V3_PROFIT_WAIT_SEC`; 0 = change 2 off, change 1 unaffected and vice versa). Exit reasons `profit_limit_exit` / `profit_stop_exit` / `profit_timeout_exit` (change 1 keeps `bounce_*`), so the report shows each change's result. Same machinery as change 1 (`start_bounce_wait` handles both; `_OUTCOMES`), `exit_signal_time` set, so entries still equal V2's. Works on the remaining quantity after a T1 partial.
 - Tick-level engine replay, 3/4/7/8/9 Dec, 10 lots (`research/exit_study_2026-12-09/v3c2_replay.py`): V2 +38,132 | V3 change 1 only +58,918 (+20,786) | V3 changes 1+2 **+90,110 (+51,978)**; per day vs V2: +13,273, +29,946, −4,340, +1,336, +11,762; same entries as V2 every day. By exit reason vs V2's exit of the same trade: profit_limit 13 trades +50.7k, profit_stop 6 trades −19.5k, bounce_limit 8 trades +23.7k, bounce_timeout 1 trade −2.9k. These are in-sample (the rules were chosen on these days): judge V3 on days from 10 Dec on. Tests now 26 in tests/test_s1_v3.py (317 backend tests).
+
+## S1_FADE_V4: v2 + two entry rules (built 2026-12-10 after the −38.7k live day; PAPER ONLY)
+- User asked for algorithm changes "to make more profits and cut losses and make a new strategy if required". V3 = new exits with V2's entries; V4 = new entries with V2's exits. Do not make it live or change V2 without the user asking.
+- Code: `app/modules/strategies/s1_fade_v4.py` (own copy of V2's detect/spot_stop/structural exit + `entry_block`); settings `S1V4_*` (setup values assigned from V2's); registry `experiment_of="S1_FADE"`, `compare_with="S1_FADE_V2"`; engine hooks `_detect_s1v4`, sl_spot, structural exit; replay DETECTORS; tests `tests/test_s1_v4.py` (14). Not in live `SUPPORTED_STRATEGIES`.
+- Rule 1 `S1V4_MIN_RANGE_POINTS=40` over `S1V4_RANGE_WINDOW_MIN=30`: no entry when NIFTY's 30-min high-low range is smaller (too little history also blocks). Rule 2 `S1V4_MAX_AGAINST_POINTS=20` over `S1V4_AGAINST_WINDOW_MIN=30`: no entry when NIFTY moved ≥ 20 pts against the trade (CE: fell; PE: rose) since the window began. 0 = rule off. A blocked setup ends that side's wall loop for the tick (same as the replay test) and is retried on the next snapshot.
+- Replay 1-10 Dec, 10 lots: V2 52 trades +25,648 (worst day −30,918) vs V4 32 trades **+83,893** (worst day −5,829). In-sample (≈100 filter variants were tried on these 8 days); see session-2026-12-10.md for what was rejected.
+- Report line wording changed to "X vs Y (the version it is a trial of)" for V3 and V4.
