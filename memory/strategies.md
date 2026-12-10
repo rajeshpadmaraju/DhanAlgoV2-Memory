@@ -1,6 +1,6 @@
 ---
 name: strategies
-description: Paper strategy registry S1–S7 and engine
+description: Paper strategy registry S1–S8 and engine (S8 = context-aware picker; day stop of ₹1,000 per lot on every strategy)
 ---
 
 # Strategies (paper trading)
@@ -20,7 +20,9 @@ description: Paper strategy registry S1–S7 and engine
 | `S6_IC_STRANGLE` | Adaptive Short Iron Condor | Option selling |
 | `S1_FADE_V3` | OI Wall Fade v3 = v2 entries + bounce exit (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
 | `S1_FADE_V4` | OI Wall Fade v4 = v2 setup + exits, two extra ENTRY rules (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
+| `S1_FADE_V5` | OI Wall Fade v5 = v2 setup + ONE limit target at +4.9% for the whole position (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
 | `S7_EXPIRY_SCALP` | Expiry Momentum Scalp (paper only, expiry days only; built 2026-12-08) | Momentum |
+| `S8_ADAPTIVE` | Adaptive Picker: reads the market context, picks a playbook or stands aside (paper only, its own strategy; built 2026-12-10) | Context-aware |
 
 ## Shared parameters (`StrategyParams`)
 
@@ -122,3 +124,18 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - Rule 1 `S1V4_MIN_RANGE_POINTS=40` over `S1V4_RANGE_WINDOW_MIN=30`: no entry when NIFTY's 30-min high-low range is smaller (too little history also blocks). Rule 2 `S1V4_MAX_AGAINST_POINTS=20` over `S1V4_AGAINST_WINDOW_MIN=30`: no entry when NIFTY moved ≥ 20 pts against the trade (CE: fell; PE: rose) since the window began. 0 = rule off. A blocked setup ends that side's wall loop for the tick (same as the replay test) and is retried on the next snapshot.
 - Replay 1-10 Dec, 10 lots: V2 52 trades +25,648 (worst day −30,918) vs V4 32 trades **+83,893** (worst day −5,829). In-sample (≈100 filter variants were tried on these 8 days); see session-2026-12-10.md for what was rejected.
 - Report line wording changed to "X vs Y (the version it is a trial of)" for V3 and V4.
+
+## Day stop: ₹1,000 per lot, every strategy (user rule 2026-12-10; "this is the rule should be followed")
+- `DAY_STOP_LOSS_PER_LOT=1000` (.env / `settings.day_stop_loss_per_lot`; 0 = off). `cfg.day_stop_loss(strategy)` = that × `lots_for(params)` (₹10,000 at the server's 10 paper lots). `engine.day_stop_hit()` blocks `_can_enter` for the rest of the day once the strategy's closed trades of the day are down that much, net of charges. Always on (not tied to `ENFORCE_STRATEGY_LIMITS`). Does not close an open trade. Applies to S1_FADE too (the frozen logic is untouched; only its day ends earlier).
+- Live uses the same number with `LIVE_LOTS` (live-trading.md).
+- Tests `tests/test_day_stop.py` (22); `tests/conftest.py` switches it off for the characterisation tests.
+- Effect per strategy on 1-10 Dec and the two strategies it hurt (V4, S7): profit-target-study-2026-12-10.md. Do not exempt a strategy without the user saying so.
+
+## S1_FADE_V5: v2 + one 4.9% limit target (built 2026-12-10, user-requested; PAPER ONLY)
+- Everything in profit-target-study-2026-12-10.md. One line: win rate 61% and half the worst day, but +14.9k against V2's +26.3k on the 8 days, because it cuts the few big winners; it helps on choppy days and costs on big-move days.
+- Do not make it live or fold it into V2 without the user asking.
+
+## Market context + S8_ADAPTIVE (built 2026-12-10, user-requested; PAPER ONLY)
+- Everything in adaptive-picker-2026-12-10.md. `context.py` names the regime every 30 s (scorecard of six votes, thresholds scaled by a yardstick taken from the last 5 days); `s8_adaptive.py` picks: stand aside (dead / warm-up / expiry afternoon), QUIET fade with a 4.9% target, FADE on V2's exits, MOMENTUM on expiry mornings at half size; CE only / PE only in a one-way market.
+- Backtest +91.7k on 29 trades, worst day −2.4k, but +48.9k of it is 7 expiry-morning trades and everything is in-sample. Judge by playbook on paper.
+- Context files on the server: `data/context/days.json`, `data/context/context-DATE.jsonl` (`CONTEXT_DIR`).

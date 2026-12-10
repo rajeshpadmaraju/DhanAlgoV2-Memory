@@ -1,0 +1,42 @@
+
+limit at buy +3.0%: filled in 17 of 30 live trades; real gross -9,678 -> with the limit +18,096 (+27,774), before charges
+
+limit at buy +4.9%: filled in 14 of 30 live trades; real gross -9,678 -> with the limit +5,804 (+15,483), before charges
+   12-07 10:30 25750 CE  qty   65 buy  110.25 best  +9.3% real sale wall_collapse_exit      +630 | limit 115.70 filled after  5.1 min ->     +354 (    -276)
+   12-07 10:52 25750 PE  qty   65 buy   98.65 best  +6.8% real sale wall_collapse_exit      +182 | limit 103.50 filled after  0.4 min ->     +315 (    +133)
+   12-07 11:10 25800 CE  qty   65 buy  102.40 best  +6.3% real sale wall_collapse_exit      +325 | limit 107.45 filled after  7.9 min ->     +328 (      +3)
+   12-07 11:33 25750 PE  qty   65 buy   78.25 best +22.4% real sale wall_collapse_exit      +819 | limit 82.10 filled after  3.8 min ->     +250 (    -569)
+   12-07 12:30 25750 PE  qty   65 buy  100.35 best  +6.8% real sale wall_collapse_exit      +400 | limit 105.30 filled after  0.2 min ->     +322 (     -78)
+   12-07 12:45 25750 PE  qty   65 buy   81.60 best  +2.0% real sale wall_collapse_exit       +23 | limit not reached: same result
+   12-07 13:03 25750 CE  qty   65 buy  109.00 best  +1.1% real sale wall_collapse_exit      -673 | limit not reached: same result
+   12-07 13:32 25750 CE  qty   65 buy  103.70 best  +6.6% real sale wall_collapse_exit      +234 | limit 108.80 filled after  2.1 min ->     +331 (     +97)
+   12-07 13:50 25750 PE  qty   65 buy   81.85 best  +2.2% real sale wall_collapse_exit       +10 | limit not reached: same result
+   12-07 day: real    +1,950 | with the limit    +1,261 (    -689)
+   12-08 10:30 26100 PE  qty  650 buy   52.12 best +26.5% real sale wall_collapse_exit    +4,339 | limit 54.70 filled after  3.1 min ->   +1,674 (  -2,665)
+   12-08 11:01 26100 PE  qty  650 buy   49.45 best  +8.2% real sale wall_collapse_exit    -6,711 | limit 51.90 filled after  1.1 min ->   +1,592 (  +8,304)
+   12-08 11:37 26100 CE  qty  650 buy   70.64 best  +0.5% real sale wall_collapse_exit    -1,687 | limit not reached: same result
+   12-08 11:59 26050 PE  qty  650 buy   36.00 best +71.4% real sale t2_full              +14,788 | limit 37.80 filled after  0.7 min ->   +1,170 ( -13,618)
+   12-08 12:30 26050 CE  qty  650 buy   49.83 best +11.4% real sale wall_collapse_exit    -1,232 | limit 52.30 filled after  0.4 min ->   +1,605 (  +2,837)
+   12-08 12:52 26050 CE  qty  650 buy   41.00 best  +0.0% real sale sl_premium            -8,340 | limit not reached: same result
+   12-08 day: real    +1,157 | with the limit    -3,985 (  -5,142)
+   12-09 10:30 25950 PE  qty 1300 buy  175.21 best  +8.7% real sale wall_collapse_exit   +14,037 | limit 183.80 filled after  2.4 min ->  +11,164 (  -2,873)
+   12-09 11:17 25900 PE  qty 1300 buy  150.62 best  +2.0% real sale wall_collapse_exit    -2,662 | limit not reached: same result
+   12-09 11:35 25950 PE  qty 1300 buy  163.51 best  +1.3% real sale wall_collapse_exit    -4,960 | limit not reached: same result
+   12-09 11:53 25950 PE  qty 1300 buy  154.31 best  +7.0% real sale wall_collapse_exit    +9,584 | limit 161.90 filled after  4.9 min ->   +9,873 (    +289)
+   12-09 12:30 25950 CE  qty 1300 buy  212.95 best  +2.1% real sale wall_collapse_exit      -744 | limit not reached: same result
+   12-09 12:47 25950 CE  qty 1300 buy  211.97 best  +3.1% real sale sold_outside          +2,632 | limit not reached: same result
+   12-09 13:29 25900 CE  qty 1300 buy  205.26 best  +1.8% real sale wall_collapse_exit    +3,117 | limit not reached: same result
+   12-09 13:52 25850 CE  qty 1300 buy  228.01 best  +0.8% real sale sold_outside          +1,280 | limit not reached: same result
+   12-09 day: real   +22,285 | with the limit   +19,702 (  -2,584)
+   12-10 10:34 25850 CE  qty 1300 buy  188.19 best  +6.0% real sale sold_outside          +3,650 | limit 197.45 filled after  3.9 min ->  +12,035 (  +8,385)
+   12-10 10:59 25900 CE  qty 1300 buy  168.03 best  +0.8% real sale wall_collapse_exit   -17,690 | limit not reached: same result
+   12-10 11:27 25850 PE  qty 1300 buy  142.31 best  +3.3% real sale wall_collapse_exit   -14,940 | limit not reached: same result
+   12-10 11:48 25850 CE  qty 1300 buy  190.24 best  +3.3% real sale wall_collapse_exit    +2,239 | limit not reached: same result
+   12-10 12:30 25850 PE  qty 1300 buy  137.25 best  +2.7% real sale wall_collapse_exit    +1,586 | limit not reached: same result
+   12-10 12:52 25850 PE  qty 1300 buy  138.67 best  +0.0% real sale wall_collapse_exit    -2,658 | limit not reached: same result
+   12-10 13:10 25800 PE  qty 1300 buy  128.85 best  +8.2% real sale wall_collapse_exit    -7,257 | limit 135.20 filled after  5.9 min ->   +8,255 ( +15,512)
+   12-10 day: real   -35,071 | with the limit   -11,174 ( +23,897)
+
+limit at buy +7.0%: filled in 8 of 30 live trades; real gross -9,678 -> with the limit +8,119 (+17,797), before charges
+
+limit at buy +10.0%: filled in 4 of 30 live trades; real gross -9,678 -> with the limit -18,882 (-9,204), before charges

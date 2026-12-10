@@ -1,0 +1,107 @@
+
+===== S1_FADE_V2: 52 trades, net +26,278
+ by regime at entry:
+   TREND_UP                                        7 trades, win  43%, total      -254, avg     -36 | days +/-: 1/2
+   TREND_DOWN                                      9 trades, win  44%, total   -16,434, avg  -1,826 | days +/-: 2/3
+   RANGE                                          18 trades, win  50%, total   +20,645, avg  +1,147 | days +/-: 4/3
+   DEAD                                           15 trades, win  47%, total   +22,050, avg  +1,470 | days +/-: 3/2
+   WARMUP                                          3 trades, win  67%, total      +270, avg     +90 | days +/-: 1/1
+ by regime and side:
+   trend regime, trade WITH it                     7 trades, win  29%, total    -3,805, avg    -544 | days +/-: 1/4
+   trend regime, trade AGAINST it                  9 trades, win  56%, total   -12,882, avg  -1,431 | days +/-: 2/4
+ by score x trade direction (+ = context agrees with the trade):
+   agreement -9..-3                                9 trades, win  56%, total   -12,882, avg  -1,431 | days +/-: 2/4
+   agreement -2..-1                               15 trades, win  53%, total   +11,092, avg    +739 | days +/-: 4/3
+   agreement +0..+0                               10 trades, win  50%, total   +14,987, avg  +1,499 | days +/-: 3/2
+   agreement +1..+2                               11 trades, win  45%, total   +16,887, avg  +1,535 | days +/-: 3/2
+   agreement +3..+9                                7 trades, win  29%, total    -3,805, avg    -544 | days +/-: 1/4
+ by single vote x trade direction:
+   move60 agrees                                   7 trades, win  57%, total   +27,984, avg  +3,998 | days +/-: 2/2
+   move60 neutral                                 30 trades, win  40%, total    -6,764, avg    -225 | days +/-: 4/4
+   move60 disagrees                               15 trades, win  60%, total    +5,058, avg    +337 | days +/-: 4/3
+   vs_mean agrees                                 12 trades, win  33%, total    -7,391, avg    -616 | days +/-: 3/2
+   vs_mean neutral                                24 trades, win  58%, total   +37,119, avg  +1,547 | days +/-: 4/3
+   vs_mean disagrees                              16 trades, win  44%, total    -3,450, avg    -216 | days +/-: 3/4
+   day_pos agrees                                 10 trades, win  20%, total   -16,905, avg  -1,691 | days +/-: 1/3
+   day_pos neutral                                32 trades, win  62%, total   +74,199, avg  +2,319 | days +/-: 6/1
+   day_pos disagrees                              10 trades, win  30%, total   -31,016, avg  -3,102 | days +/-: 0/4
+   oi_flow agrees                                 14 trades, win  50%, total   +35,545, avg  +2,539 | days +/-: 3/3
+   oi_flow neutral                                27 trades, win  37%, total   -18,388, avg    -681 | days +/-: 3/5
+   oi_flow disagrees                              11 trades, win  73%, total    +9,121, avg    +829 | days +/-: 4/2
+   pcr agrees                                     14 trades, win  29%, total   -23,070, avg  -1,648 | days +/-: 2/5
+   pcr neutral                                    25 trades, win  56%, total   +53,188, avg  +2,128 | days +/-: 7/1
+   pcr disagrees                                  13 trades, win  54%, total    -3,841, avg    -295 | days +/-: 4/3
+   levels agrees                                   7 trades, win  29%, total    -3,883, avg    -555 | days +/-: 1/2
+   levels neutral                                 39 trades, win  49%, total   +21,207, avg    +544 | days +/-: 5/2
+   levels disagrees                                6 trades, win  67%, total    +8,954, avg  +1,492 | days +/-: 2/1
+ by other inputs:
+   range30 < 40                                   15 trades, win  33%, total   -15,210, avg  -1,014 | days +/-: 1/4
+   range30 40-60                                  20 trades, win  45%, total    +5,046, avg    +252 | days +/-: 4/4
+   range30 >= 60                                  17 trades, win  65%, total   +36,442, avg  +2,144 | days +/-: 6/1
+   straddle shrinking >2% in 30m                  24 trades, win  58%, total   +27,069, avg  +1,128 | days +/-: 5/3
+   straddle flat                                  26 trades, win  35%, total   -18,020, avg    -693 | days +/-: 3/4
+   straddle growing >2%                            2 trades, win 100%, total   +17,228, avg  +8,614 | days +/-: 1/0
+   efficiency30 < 0.1                             23 trades, win  48%, total    +8,552, avg    +372 | days +/-: 4/3
+   efficiency30 0.1-0.2                           15 trades, win  33%, total    -1,252, avg     -83 | days +/-: 4/4
+   efficiency30 >= 0.2                            14 trades, win  64%, total   +18,977, avg  +1,356 | days +/-: 5/2
+   move30 with trade >= 20                        11 trades, win  73%, total   +52,025, avg  +4,730 | days +/-: 6/1
+   move30 within 20                               22 trades, win  36%, total   -24,375, avg  -1,108 | days +/-: 3/4
+   move30 against trade >= 20                     19 trades, win  47%, total    -1,372, avg     -72 | days +/-: 4/4
+   oi_flow30 with trade >= 5%                     14 trades, win  50%, total   +35,545, avg  +2,539 | days +/-: 3/3
+   oi_flow30 within 5%                            27 trades, win  37%, total   -18,388, avg    -681 | days +/-: 3/5
+   oi_flow30 against trade >= 5%                  11 trades, win  73%, total    +9,121, avg    +829 | days +/-: 4/2
+   day_pos: buying in the bottom third (CE) / top third (PE) 24 trades, win  50%, total   +15,321, avg    +638 | days +/-: 4/3
+   day_pos: middle third                          13 trades, win  62%, total   +21,976, avg  +1,690 | days +/-: 2/2
+   day_pos: buying CE in the top third / PE in the bottom third 15 trades, win  33%, total   -11,019, avg    -735 | days +/-: 3/3
+
+===== S1_FADE_V4: 33 trades, net +99,716
+ by regime at entry:
+   TREND_UP                                        7 trades, win  43%, total   +11,305, avg  +1,615 | days +/-: 2/1
+   TREND_DOWN                                      3 trades, win  33%, total    -3,604, avg  -1,201 | days +/-: 1/2
+   RANGE                                          18 trades, win  67%, total   +70,904, avg  +3,939 | days +/-: 5/2
+   DEAD                                            5 trades, win  60%, total   +21,111, avg  +4,222 | days +/-: 2/1
+ by regime and side:
+   trend regime, trade WITH it                     6 trades, win  33%, total    +3,287, avg    +548 | days +/-: 1/3
+   trend regime, trade AGAINST it                  4 trades, win  50%, total    +4,414, avg  +1,103 | days +/-: 2/2
+ by score x trade direction (+ = context agrees with the trade):
+   agreement -9..-3                                4 trades, win  50%, total    +4,414, avg  +1,103 | days +/-: 2/2
+   agreement -2..-1                               13 trades, win  54%, total   +25,228, avg  +1,941 | days +/-: 5/2
+   agreement +0..+0                                2 trades, win  50%, total   +11,965, avg  +5,983 | days +/-: 1/0
+   agreement +1..+2                                8 trades, win  88%, total   +54,822, avg  +6,853 | days +/-: 5/1
+   agreement +3..+9                                6 trades, win  33%, total    +3,287, avg    +548 | days +/-: 1/3
+ by single vote x trade direction:
+   move60 agrees                                   9 trades, win  67%, total   +39,953, avg  +4,439 | days +/-: 3/2
+   move60 neutral                                 19 trades, win  58%, total   +65,945, avg  +3,471 | days +/-: 5/3
+   move60 disagrees                                5 trades, win  40%, total    -6,182, avg  -1,236 | days +/-: 2/3
+   vs_mean agrees                                  9 trades, win  44%, total   +10,078, avg  +1,120 | days +/-: 3/2
+   vs_mean neutral                                19 trades, win  68%, total   +76,453, avg  +4,024 | days +/-: 6/1
+   vs_mean disagrees                               5 trades, win  40%, total   +13,185, avg  +2,637 | days +/-: 2/1
+   day_pos agrees                                  7 trades, win  29%, total      -100, avg     -14 | days +/-: 1/2
+   day_pos neutral                                23 trades, win  70%, total   +98,001, avg  +4,261 | days +/-: 6/1
+   day_pos disagrees                               3 trades, win  33%, total    +1,815, avg    +605 | days +/-: 1/2
+   oi_flow agrees                                 11 trades, win  64%, total   +54,399, avg  +4,945 | days +/-: 4/1
+   oi_flow neutral                                16 trades, win  50%, total   +42,022, avg  +2,626 | days +/-: 6/2
+   oi_flow disagrees                               6 trades, win  67%, total    +3,294, avg    +549 | days +/-: 2/2
+   pcr agrees                                      9 trades, win  56%, total   +19,507, avg  +2,167 | days +/-: 3/1
+   pcr neutral                                    13 trades, win  38%, total   +23,308, avg  +1,793 | days +/-: 4/4
+   pcr disagrees                                  11 trades, win  82%, total   +56,901, avg  +5,173 | days +/-: 6/0
+   levels agrees                                   3 trades, win   0%, total   -13,275, avg  -4,425 | days +/-: 0/2
+   levels neutral                                 24 trades, win  62%, total   +89,434, avg  +3,726 | days +/-: 4/2
+   levels disagrees                                6 trades, win  67%, total   +23,557, avg  +3,926 | days +/-: 2/0
+ by other inputs:
+   range30 40-60                                  22 trades, win  50%, total   +42,837, avg  +1,947 | days +/-: 6/2
+   range30 >= 60                                  11 trades, win  73%, total   +56,878, avg  +5,171 | days +/-: 5/0
+   straddle shrinking >2% in 30m                  17 trades, win  65%, total   +62,899, avg  +3,700 | days +/-: 6/0
+   straddle flat                                  14 trades, win  50%, total   +30,009, avg  +2,144 | days +/-: 4/2
+   straddle growing >2%                            2 trades, win  50%, total    +6,808, avg  +3,404 | days +/-: 1/0
+   efficiency30 < 0.1                             20 trades, win  60%, total   +72,120, avg  +3,606 | days +/-: 6/2
+   efficiency30 0.1-0.2                            7 trades, win  57%, total    +9,381, avg  +1,340 | days +/-: 4/2
+   efficiency30 >= 0.2                             6 trades, win  50%, total   +18,214, avg  +3,036 | days +/-: 3/1
+   move30 with trade >= 20                        14 trades, win  64%, total   +48,386, avg  +3,456 | days +/-: 5/1
+   move30 within 20                               19 trades, win  53%, total   +51,330, avg  +2,702 | days +/-: 6/2
+   oi_flow30 with trade >= 5%                     11 trades, win  64%, total   +54,399, avg  +4,945 | days +/-: 4/1
+   oi_flow30 within 5%                            16 trades, win  50%, total   +42,022, avg  +2,626 | days +/-: 6/2
+   oi_flow30 against trade >= 5%                   6 trades, win  67%, total    +3,294, avg    +549 | days +/-: 2/2
+   day_pos: buying in the bottom third (CE) / top third (PE) 10 trades, win  70%, total   +44,703, avg  +4,470 | days +/-: 5/1
+   day_pos: middle third                          12 trades, win  67%, total   +45,747, avg  +3,812 | days +/-: 4/2
+   day_pos: buying CE in the top third / PE in the bottom third 11 trades, win  36%, total    +9,266, avg    +842 | days +/-: 3/2

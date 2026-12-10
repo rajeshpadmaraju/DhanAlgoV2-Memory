@@ -1,0 +1,92 @@
+
+######## day stop ON (1,000 per lot)     per day:   12-01   12-02   12-03   12-04   12-07   12-08   12-09   12-10
+for comparison: S1_FADE_V2                             +46,105 trades  45 win  53% worst  -15,224 days up/down 5/3 |     +94 +18,970 +23,546 +19,039 +12,320  -2,050 -10,591 -15,224
+for comparison: S1_FADE_V4                             +71,793 trades  29 win  55% worst  -13,820 days up/down 5/3 |  +4,189    +247 +29,517 +41,004 +18,064 -13,820  -1,580  -5,829
+for comparison: S7_EXPIRY_SCALP                        +42,392 trades   5 win  60% worst  -10,089 days up/down 1/1 | -10,089      +0      +0      +0      +0 +52,482      +0      +0
+S8 as built (defaults)                                 +91,678 trades  29 win  59% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +16,797 +18,936  +8,459 +26,146  -1,580  +2,554
+  one-way market: stand aside                          +69,953 trades  25 win  52% worst   -2,352 days up/down 5/3 | +22,718  -2,352 +10,398  +7,470  +8,459 +26,146  -1,580  -1,307
+  one-way market: ignored (fade both sides)            +97,889 trades  30 win  60% worst   -1,580 days up/down 7/1 | +22,718    +247 +18,923 +20,421  +8,459 +26,146  -1,580  +2,554
+  no quiet playbook (every fade runs)                  +90,238 trades  29 win  52% worst   -5,374 days up/down 5/3 | +22,718  -2,352 +27,391 +13,681  +9,607 +26,146  -1,580  -5,374
+  quiet target 3%                                      +85,471 trades  31 win  65% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +14,169 +16,911  +8,494 +26,146  -1,580    +965
+  quiet target 7%                                      +92,321 trades  29 win  55% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +19,684 +13,681  +9,718 +26,146  -1,580  +4,306
+  quiet target 10%                                     +86,651 trades  29 win  52% worst   -5,374 days up/down 5/3 | +22,718  -2,352 +23,803 +13,681  +9,607 +26,146  -1,580  -5,374
+  quiet below 1.25 units                              +101,961 trades  29 win  59% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +27,391 +18,936  +8,148 +26,146  -1,580  +2,554
+  quiet below 2 units                                  +86,625 trades  29 win  59% worst   -2,514 days up/down 6/2 | +22,718  -2,352 +10,828 +20,785  +8,459 +26,146  -2,514  +2,554
+  every fade is quiet (target always)                  +84,870 trades  30 win  60% worst   -2,514 days up/down 6/2 | +22,718  -2,352 +10,828 +19,030  +8,459 +26,146  -2,514  +2,554
+  against rule off                                     +45,019 trades  32 win  44% worst  -10,534 days up/down 5/3 | +22,718  -6,069 -10,534  +4,865  +9,362 +26,146  +1,051  -2,520
+  against 0.35 units                                   +90,406 trades  28 win  64% worst   -8,703 days up/down 6/1 | +22,718      +0 +16,797 +18,936 +11,958 +26,146  -8,703  +2,554
+  against 0.75 units                                   +67,406 trades  31 win  52% worst   -2,520 days up/down 5/3 | +22,718  -2,352 +14,714  +2,478  +7,802 +26,146  -1,580  -2,520
+  dead below 0.8 units                                 +83,874 trades  39 win  56% worst   -9,159 days up/down 5/3 | +22,718  -6,275 +16,797 +30,572  +6,136 +26,146  -9,159  -3,061
+  dead below 1.2 units                                 +88,092 trades  22 win  68% worst   -4,682 days up/down 5/2 | +22,718      +0 +16,797 +21,446  +9,468 +26,146  -4,682  -3,800
+  trend needs score 2                                  +84,742 trades  29 win  55% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +12,700 +16,097  +8,459 +26,146  -1,580  +2,554
+  trend needs score 4                                  +95,827 trades  30 win  60% worst   -1,815 days up/down 6/2 | +22,718  -1,815 +18,923 +20,421  +8,459 +26,146  -1,580  +2,554
+  no momentum playbook on expiry days                  +50,204 trades  31 win  61% worst   -3,146 days up/down 5/3 |  -3,146  -2,352 +16,797 +18,936  +8,459 +10,535  -1,580  +2,554
+  momentum at full size                               +140,873 trades  29 win  59% worst   -2,352 days up/down 6/2 | +45,577  -2,352 +16,797 +18,936  +8,459 +52,482  -1,580  +2,554
+  fixed yardstick 40 (no adapting)                    +109,931 trades  32 win  62% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +16,797 +34,995 +11,108 +26,146  -1,580  +2,099
+
+  S8 defaults, by playbook:
+     MOMO    7 trades, win  57%, net   +48,864, avg  +6,981, exits {'hold_time_exceeded': 7}
+     QUIET  14 trades, win  50%, net    +5,507, avg    +393, exits {'wall_collapse_exit': 8, 'profit_target_exit': 6}
+     FADE    8 trades, win  75%, net   +37,307, avg  +4,663, exits {'wall_collapse_exit': 8}
+
+  S8 defaults, by regime at entry:
+     EXPIRY      7 trades, win  57%, net   +48,864
+     RANGE      18 trades, win  56%, net   +32,985
+     TREND_UP    3 trades, win  67%, net    +5,968
+     TREND_DOWN  1 trades, win 100%, net    +3,861
+
+  S8 defaults, every trade:
+     12-01 S8_MOMO_DOWN  5 lots 11:21:39 25900PE   67.08 -> 11:31:49   65.17 hold_time_exceeded   net     -718 | 
+     12-01 S8_MOMO_DOWN  5 lots 11:43:28 25850PE   43.79 -> 11:53:37   38.41 hold_time_exceeded   net   -1,826 | 
+     12-01 S8_MOMO_UP   5 lots 12:05:48 25900CE   56.81 -> 12:17:15  134.97 hold_time_exceeded   net  +25,262 | 
+     12-02 S8_QUIET_PE 10 lots 11:49:17 25600CE  219.99 -> 11:52:50  216.96 wall_collapse_exit   net   -2,352 | RANGE (score -1: levels-1; 30m move -18, range 41, OI flow +3.9%). Playbook: QUIE
+     12-03 S8_FADE_PE  10 lots 11:06:22 25650CE  202.31 -> 11:21:07  206.74 wall_collapse_exit   net   +2,515 | RANGE (score -1: pcr-1; 30m move +38, range 68, OI flow -1.6%). Playbook: FADE (C
+     12-03 S8_FADE_PE  10 lots 13:08:43 25550CE  226.05 -> 13:17:21  220.09 wall_collapse_exit   net   -4,262 | RANGE (score -2: vs_mean-1 pcr-1; 30m move +58, range 86, OI flow -3.0%). Playboo
+     12-03 S8_FADE_PE  10 lots 13:32:34 25600CE  204.82 -> 13:35:38  224.10 wall_collapse_exit   net  +12,145 | RANGE (score +2: move60+1 oi_flow+1; 30m move +59, range 64, OI flow +11.1%). Pla
+     12-03 S8_QUIET_PE 10 lots 13:58:29 25600CE  212.11 -> 14:00:43  222.55 profit_target_exit   net   +6,399 | TREND_UP (score +3: move60+1 oi_flow+1 pcr+1; 30m move +2, range 51, OI flow +11.
+     12-04 S8_FADE_PE  10 lots 10:30:40 25650CE  193.49 -> 10:35:45  217.71 wall_collapse_exit   net  +15,367 | RANGE (score +2: vs_mean+1 day_pos+1 oi_flow+1 pcr-1; 30m move +47, range 251, OI
+     12-04 S8_FADE_PE  10 lots 10:50:58 25750CE  180.78 -> 10:56:03  186.36 wall_collapse_exit   net   +3,294 | TREND_UP (score +5: move60+1 vs_mean+1 day_pos+1 oi_flow+1 pcr+1; 30m move +33, r
+     12-04 S8_QUIET_PE 10 lots 11:15:49 25800CE  163.76 -> 11:30:02  158.48 wall_collapse_exit   net   -3,725 | TREND_UP (score +5: move60+1 vs_mean+1 day_pos+1 oi_flow+1 pcr+1; 30m move +6, ra
+     12-04 S8_FADE_CE  10 lots 11:52:52 25750PE  154.12 -> 12:07:04  158.85 wall_collapse_exit   net   +2,784 | RANGE (score +2: vs_mean+1 day_pos+1; 30m move -54, range 96, OI flow -4.7%). Pla
+     12-04 S8_QUIET_CE 10 lots 13:11:30 25700PE  117.64 -> 13:14:33  111.84 wall_collapse_exit   net   -3,991 | RANGE (score +0: day_pos+1 pcr-1; 30m move +10, range 50, OI flow -4.6%). Playboo
+     12-04 S8_QUIET_PE 10 lots 13:33:19 25700CE  173.24 -> 13:37:30  181.75 profit_target_exit   net   +5,207 | RANGE (score +0: no votes; 30m move +16, range 58, OI flow +1.2%). Playbook: QUIE
+     12-07 S8_QUIET_PE 10 lots 10:30:26 25750CE  110.20 -> 10:35:36  115.60 profit_target_exit   net   +3,286 | RANGE (score -2: oi_flow-1 pcr-1; 30m move +6, range 58, OI flow -14.6%). Playboo
+     12-07 S8_QUIET_PE 10 lots 11:04:59 25750CE  129.65 -> 11:16:45  136.05 profit_target_exit   net   +3,905 | RANGE (score +1: vs_mean+1; 30m move +27, range 58, OI flow +4.3%). Playbook: QUI
+     12-07 S8_QUIET_PE 10 lots 11:42:01 25750CE  114.64 -> 11:45:04  113.43 wall_collapse_exit   net   -1,009 | RANGE (score +0: no votes; 30m move -20, range 50, OI flow +4.1%). Playbook: QUIE
+     12-07 S8_QUIET_CE 10 lots 12:30:11 25750PE  101.25 -> 12:30:28  106.25 profit_target_exit   net   +3,041 | RANGE (score -2: oi_flow-1 pcr-1; 30m move -2, range 62, OI flow -16.5%). Playboo
+     12-07 S8_FADE_PE  10 lots 12:47:26 25750CE  111.38 -> 12:55:34  110.54 wall_collapse_exit   net     -764 | RANGE (score -1: pcr-1; 30m move +50, range 93, OI flow -4.3%). Playbook: FADE (C
+     12-08 S8_MOMO_UP   5 lots 09:46:12 25950CE   70.98 -> 09:56:21   70.42 hold_time_exceeded   net     -284 | 
+     12-08 S8_MOMO_UP   5 lots 10:09:01 26000CE   50.05 -> 10:19:10   97.76 hold_time_exceeded   net  +15,390 | 
+     12-08 S8_MOMO_UP   5 lots 11:20:01 26100CE   67.18 -> 11:30:17   77.11 hold_time_exceeded   net   +3,122 | 
+     12-08 S8_MOMO_DOWN  5 lots 11:51:07 26100PE   44.42 -> 12:01:16   69.08 hold_time_exceeded   net   +7,918 | 
+     12-09 S8_FADE_CE  10 lots 10:30:24 25950PE  175.90 -> 10:44:36  185.99 wall_collapse_exit   net   +6,228 | RANGE (score -2: move60-1 vs_mean-1; 30m move -56, range 69, OI flow -3.2%). Play
+     12-09 S8_QUIET_PE 10 lots 11:24:53 25950CE  214.82 -> 11:34:05  216.26 wall_collapse_exit   net     +556 | RANGE (score -2: oi_flow-1 pcr-1; 30m move +36, range 49, OI flow -5.8%). Playboo
+     12-09 S8_QUIET_CE 10 lots 11:49:20 25950PE  163.36 -> 12:03:05  160.49 wall_collapse_exit   net   -2,161 | RANGE (score +1: move60+1; 30m move +19, range 51, OI flow +3.5%). Playbook: QUIE
+     12-09 S8_QUIET_PE 10 lots 12:40:12 25950CE  230.65 -> 12:41:13  221.71 wall_collapse_exit   net   -6,202 | RANGE (score -1: oi_flow-1; 30m move +33, range 44, OI flow -5.3%). Playbook: QUI
+     12-10 S8_QUIET_CE 10 lots 12:33:04 25850PE  139.62 -> 12:37:14  138.01 wall_collapse_exit   net   -1,307 | RANGE (score -2: vs_mean-1 day_pos-1; 30m move -12, range 42, OI flow -0.4%). Pla
+     12-10 S8_QUIET_CE 10 lots 13:10:25 25800PE  128.82 -> 13:16:23  135.15 profit_target_exit   net   +3,861 | TREND_DOWN (score -5: move60-1 vs_mean-1 day_pos-1 oi_flow-1 levels-1; 30m move -
+
+######## day stop OFF     per day:   12-01   12-02   12-03   12-04   12-07   12-08   12-09   12-10
+for comparison: S1_FADE_V2                             +26,278 trades  52 win  48% worst  -30,918 days up/down 5/3 |     +94 +18,970 +23,546 +19,039 +12,320  -2,050 -14,723 -30,918
+for comparison: S1_FADE_V4                             +99,716 trades  33 win  58% worst   -5,829 days up/down 6/2 |  +4,189    +247 +29,517 +41,004 +18,064 +14,102  -1,580  -5,829
+for comparison: S7_EXPIRY_SCALP                        +86,451 trades   7 win  57% worst       +0 days up/down 2/0 | +33,969      +0      +0      +0      +0 +52,482      +0      +0
+S8 as built (defaults)                                 +91,678 trades  29 win  59% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +16,797 +18,936  +8,459 +26,146  -1,580  +2,554
+  one-way market: stand aside                          +69,953 trades  25 win  52% worst   -2,352 days up/down 5/3 | +22,718  -2,352 +10,398  +7,470  +8,459 +26,146  -1,580  -1,307
+  one-way market: ignored (fade both sides)            +97,889 trades  30 win  60% worst   -1,580 days up/down 7/1 | +22,718    +247 +18,923 +20,421  +8,459 +26,146  -1,580  +2,554
+  no quiet playbook (every fade runs)                  +90,238 trades  29 win  52% worst   -5,374 days up/down 5/3 | +22,718  -2,352 +27,391 +13,681  +9,607 +26,146  -1,580  -5,374
+  quiet target 3%                                      +85,471 trades  31 win  65% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +14,169 +16,911  +8,494 +26,146  -1,580    +965
+  quiet target 7%                                      +92,321 trades  29 win  55% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +19,684 +13,681  +9,718 +26,146  -1,580  +4,306
+  quiet target 10%                                     +86,651 trades  29 win  52% worst   -5,374 days up/down 5/3 | +22,718  -2,352 +23,803 +13,681  +9,607 +26,146  -1,580  -5,374
+  quiet below 1.25 units                              +101,961 trades  29 win  59% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +27,391 +18,936  +8,148 +26,146  -1,580  +2,554
+  quiet below 2 units                                  +86,625 trades  29 win  59% worst   -2,514 days up/down 6/2 | +22,718  -2,352 +10,828 +20,785  +8,459 +26,146  -2,514  +2,554
+  every fade is quiet (target always)                  +84,870 trades  30 win  60% worst   -2,514 days up/down 6/2 | +22,718  -2,352 +10,828 +19,030  +8,459 +26,146  -2,514  +2,554
+  against rule off                                     +63,563 trades  34 win  47% worst   -6,069 days up/down 6/2 | +22,718  -6,069  +8,010  +4,865  +9,362 +26,146  +1,051  -2,520
+  against 0.35 units                                   +90,406 trades  28 win  64% worst   -8,703 days up/down 6/1 | +22,718      +0 +16,797 +18,936 +11,958 +26,146  -8,703  +2,554
+  against 0.75 units                                   +67,406 trades  31 win  52% worst   -2,520 days up/down 5/3 | +22,718  -2,352 +14,714  +2,478  +7,802 +26,146  -1,580  -2,520
+  dead below 0.8 units                                 +83,874 trades  39 win  56% worst   -9,159 days up/down 5/3 | +22,718  -6,275 +16,797 +30,572  +6,136 +26,146  -9,159  -3,061
+  dead below 1.2 units                                 +88,092 trades  22 win  68% worst   -4,682 days up/down 5/2 | +22,718      +0 +16,797 +21,446  +9,468 +26,146  -4,682  -3,800
+  trend needs score 2                                  +84,742 trades  29 win  55% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +12,700 +16,097  +8,459 +26,146  -1,580  +2,554
+  trend needs score 4                                  +95,827 trades  30 win  60% worst   -1,815 days up/down 6/2 | +22,718  -1,815 +18,923 +20,421  +8,459 +26,146  -1,580  +2,554
+  no momentum playbook on expiry days                  +50,204 trades  31 win  61% worst   -3,146 days up/down 5/3 |  -3,146  -2,352 +16,797 +18,936  +8,459 +10,535  -1,580  +2,554
+  momentum at full size                               +140,873 trades  29 win  59% worst   -2,352 days up/down 6/2 | +45,577  -2,352 +16,797 +18,936  +8,459 +52,482  -1,580  +2,554
+  fixed yardstick 40 (no adapting)                    +109,931 trades  32 win  62% worst   -2,352 days up/down 6/2 | +22,718  -2,352 +16,797 +34,995 +11,108 +26,146  -1,580  +2,099

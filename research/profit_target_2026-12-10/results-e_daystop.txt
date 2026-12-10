@@ -1,0 +1,40 @@
+strategy           no stop trades  worst day |  day stop trades  worst day |    change days better/worse
+S1_FADE            -22,048     58    -20,274 |    -8,182     49    -11,834 |   +13,867 2/0
+      12-04:   -16,544 (9 trades) ->   -11,118 (1 trades)
+      12-08:   -20,274 (6 trades) ->   -11,834 (5 trades)
+S1_FADE_V2         +26,278     52    -30,918 |   +46,105     45    -15,224 |   +19,827 2/0
+      12-09:   -14,723 (8 trades) ->   -10,591 (6 trades)
+      12-10:   -30,918 (7 trades) ->   -15,224 (2 trades)
+S1_FADE_V3         +79,488     52    -33,267 |   +97,531     47    -15,224 |   +18,043 1/0
+      12-10:   -33,267 (7 trades) ->   -15,224 (2 trades)
+S1_FADE_V4         +99,716     33     -5,829 |   +71,793     29    -13,820 |   -27,922 0/1
+      12-08:   +14,102 (6 trades) ->   -13,820 (2 trades)
+S1_FADE_V5         +14,899     57    -14,159 |   +17,584     51    -13,662 |    +2,685 1/1
+      12-09:   -14,159 (8 trades) ->   -10,026 (6 trades)
+      12-10:   -12,215 (7 trades) ->   -13,662 (3 trades)
+S2_BREAKOUT             +0      0         +0 |        +0      0         +0 |        +0 0/0
+S3_PCR_SCALP        -5,034      2     -5,034 |    -5,034      2     -5,034 |        +0 0/0
+S4_OI_BUILDUP       +3,282      1         +0 |    +3,282      1         +0 |        +0 0/0
+S6_IC_STRANGLE     +36,638      5     -3,601 |   +36,638      5     -3,601 |        +0 0/0
+S7_EXPIRY_SCALP    +86,451      7         +0 |   +42,392      5    -10,089 |   -44,059 0/1
+      12-01:   +33,969 (3 trades) ->   -10,089 (1 trades)
+
+Other stop sizes on version 2 and version 4 (per lot):
+   V2 stop   500/lot:   +23,638 (  -2,640) worst day   -10,591 days better/worse 2/2
+   V2 stop   800/lot:   +46,105 ( +19,827) worst day   -15,224 days better/worse 2/0
+   V2 stop  1000/lot:   +46,105 ( +19,827) worst day   -15,224 days better/worse 2/0
+   V2 stop  1200/lot:   +41,972 ( +15,694) worst day   -15,224 days better/worse 1/0
+   V2 stop  1500/lot:   +41,972 ( +15,694) worst day   -15,224 days better/worse 1/0
+   V2 stop  2000/lot:   +32,758 (  +6,480) worst day   -24,438 days better/worse 1/0
+   V4 stop   500/lot:   +78,534 ( -21,181) worst day    -7,079 days better/worse 0/1
+   V4 stop   800/lot:   +71,793 ( -27,922) worst day   -13,820 days better/worse 0/1
+   V4 stop  1000/lot:   +71,793 ( -27,922) worst day   -13,820 days better/worse 0/1
+   V4 stop  1200/lot:   +71,793 ( -27,922) worst day   -13,820 days better/worse 0/1
+   V4 stop  1500/lot:   +69,664 ( -30,051) worst day   -15,949 days better/worse 0/1
+   V4 stop  2000/lot:   +99,716 (      +0) worst day    -5,829 days better/worse 0/0
+   V5 stop   500/lot:   +17,584 (  +2,685) worst day   -13,662 days better/worse 1/1
+   V5 stop   800/lot:   +17,584 (  +2,685) worst day   -13,662 days better/worse 1/1
+   V5 stop  1000/lot:   +17,584 (  +2,685) worst day   -13,662 days better/worse 1/1
+   V5 stop  1200/lot:   +13,452 (  -1,447) worst day   -14,159 days better/worse 0/1
+   V5 stop  1500/lot:   +11,038 (  -3,861) worst day   -16,075 days better/worse 0/1
+   V5 stop  2000/lot:   +14,899 (      +0) worst day   -14,159 days better/worse 0/0

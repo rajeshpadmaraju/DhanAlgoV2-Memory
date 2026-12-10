@@ -1,0 +1,148 @@
+
+################ day stop OFF: V2 = +26,278 on 52 trades, per day     +94 +18,970 +23,546 +19,039 +12,320  -2,050 -14,723 -30,918
+--- A. sell EVERYTHING at +X% by a resting limit (fills one tick through)
+whole position at +1.5%                        -51,939 ( -78,216) trades  63 win  75% worst day  -25,794 | days better/worse than V2 2/6 | -10,717    -932  -5,220 -12,992    -945  +3,245 -25,794  +1,415
+whole position at +2.0%                        -25,405 ( -51,683) trades  61 win  75% worst day  -22,800 | days better/worse than V2 2/6 | -10,198  +5,502  -1,684  -4,476    +923  +4,640 -22,800  +2,688
+whole position at +2.5%                         -8,235 ( -34,513) trades  62 win  73% worst day  -21,081 | days better/worse than V2 2/6 |  -9,711  +8,161  +1,787  -2,071  +1,985  +5,937 -21,081  +6,757
+whole position at +3.0%                         +5,660 ( -20,618) trades  60 win  68% worst day  -18,246 | days better/worse than V2 2/6 |  -9,192  +9,193  +5,290  +4,449  +3,573  +7,364 -18,246  +3,228
+whole position at +4.0%                         +9,899 ( -16,379) trades  59 win  63% worst day  -16,105 | days better/worse than V2 2/6 |  -8,186 +12,923  +3,746  +5,348    +635  +5,035 -16,105  +6,504
+whole position at +4.9%                        +14,899 ( -11,378) trades  57 win  61% worst day  -14,159 | days better/worse than V2 4/4 |    +173 +13,494  +6,458 +14,702  +4,668  +1,778 -14,159 -12,215
+whole position at +6.0%                         +5,453 ( -20,824) trades  55 win  55% worst day  -22,082 | days better/worse than V2 4/4 |    -793 +14,072  +9,936  +2,186 +15,811  -1,886 -11,791 -22,082
+whole position at +7.0%                         +8,242 ( -18,036) trades  55 win  51% worst day  -21,239 | days better/worse than V2 3/5 |     +51 +15,272 +12,660  +4,489 +12,607  -2,342 -13,257 -21,239
+whole position at +8.0%                        +13,202 ( -13,076) trades  54 win  50% worst day  -20,395 | days better/worse than V2 4/4 |    +894 +16,440 +15,353  +6,824 +15,138  -8,929 -12,122 -20,395
+whole position at +10.0%                        +1,692 ( -24,585) trades  53 win  47% worst day  -30,918 | days better/worse than V2 1/5 |  +2,581 +18,775 +20,770 +11,430  +9,823 -16,045 -14,723 -30,918
+whole position at +12.0%                       +14,505 ( -11,772) trades  53 win  47% worst day  -30,918 | days better/worse than V2 2/4 |  +4,268 +21,143 +22,716 +16,069 +10,828 -14,877 -14,723 -30,918
+whole position at +15.0%                       +26,038 (    -239) trades  53 win  47% worst day  -30,918 | days better/worse than V2 4/1 |  +2,166 +18,970 +26,836 +22,179 +12,353 -10,824 -14,723 -30,918
+whole position at +20.0%                       +27,200 (    +922) trades  53 win  47% worst day  -30,918 | days better/worse than V2 2/1 |  +4,275 +18,970 +23,546 +19,039 +14,915  -7,904 -14,723 -30,918
+whole position at +30.0%                       +19,295 (  -6,983) trades  52 win  48% worst day  -30,918 | days better/worse than V2 0/1 |     +94 +18,970 +23,546 +19,039 +12,320  -9,033 -14,723 -30,918
+--- A2. fill rule at 4.9%: touch vs one tick through vs two ticks through
+4.9%, fills when LTP >= limit + 0.00           +14,899 ( -11,378) trades  57 win  61% worst day  -14,159 | days better/worse than V2 4/4 |    +173 +13,494  +6,458 +14,702  +4,668  +1,778 -14,159 -12,215
+4.9%, fills when LTP >= limit + 0.05           +14,899 ( -11,378) trades  57 win  61% worst day  -14,159 | days better/worse than V2 4/4 |    +173 +13,494  +6,458 +14,702  +4,668  +1,778 -14,159 -12,215
+4.9%, fills when LTP >= limit + 0.10            +9,364 ( -16,914) trades  56 win  61% worst day  -14,159 | days better/worse than V2 4/4 |    +173 +13,494  +6,458  +9,166  +4,668  +1,778 -14,159 -12,215
+--- A3. leave one day out: pick the best X on the other 7 days, apply it to the day left out
+   12-01: best X on the other days 15.0% -> this day   +2,166 (V2      +94)
+   12-02: best X on the other days 20.0% -> this day  +18,970 (V2  +18,970)
+   12-03: best X on the other days 4.9% -> this day   +6,458 (V2  +23,546)
+   12-04: best X on the other days 20.0% -> this day  +19,039 (V2  +19,039)
+   12-07: best X on the other days 15.0% -> this day  +12,353 (V2  +12,320)
+   12-08: best X on the other days 15.0% -> this day  -10,824 (V2   -2,050)
+   12-09: best X on the other days 20.0% -> this day  -14,723 (V2  -14,723)
+   12-10: best X on the other days 20.0% -> this day  -30,918 (V2  -30,918)
+   leave-one-out total +2,520 vs V2 +26,278
+--- B. sell HALF at +X% by the limit, the other half ...
+half at +3.0%, rest runs on v2 exits            +4,602 ( -21,676) trades  52 win  52% worst day  -23,576 | days better/worse than V2 2/6 |  +1,574 +14,011 +17,668 +15,611  +7,025 -11,178 -16,532 -23,576
+half at +3.0%, rest stop at the buy price      -12,325 ( -38,603) trades  56 win  61% worst day  -22,286 | days better/worse than V2 3/5 |  +3,537 +14,011  +7,694  +2,827    +339  +1,561 -22,286 -20,008
+half at +3.0%, rest trails 5% below best       -28,706 ( -54,984) trades  57 win  60% worst day  -21,800 | days better/worse than V2 2/6 |  -9,653 +14,011  +5,985 +19,474  -9,042  -8,997 -21,800 -18,684
+half at +3.0%, rest trails 8% below best        -9,893 ( -36,170) trades  54 win  50% worst day  -22,447 | days better/worse than V2 1/7 |  -4,721 +14,011  +6,123 +17,982  +5,263  -9,572 -16,532 -22,447
+half at +4.9%, rest runs on v2 exits           +13,741 ( -12,537) trades  52 win  54% worst day  -21,614 | days better/worse than V2 2/6 |    -573 +16,185 +19,609 +13,925 +10,706 -10,010 -14,488 -21,614
+half at +4.9%, rest stop at the buy price      +14,712 ( -11,566) trades  53 win  58% worst day  -20,226 | days better/worse than V2 2/6 |  -2,639 +16,185 +19,535 +11,781  +5,441  +2,680 -20,226 -18,045
+half at +4.9%, rest trails 5% below best       +16,329 (  -9,949) trades  56 win  62% worst day  -19,756 | days better/worse than V2 2/6 |    +196 +16,185 +19,616 +14,616  +8,951  -6,757 -19,756 -16,722
+half at +4.9%, rest trails 8% below best       +16,902 (  -9,376) trades  53 win  58% worst day  -20,485 | days better/worse than V2 3/5 |  +1,632 +16,185 +19,609 +13,925  +8,945  -8,421 -14,488 -20,485
+half at +7.0%, rest runs on v2 exits           +11,950 ( -14,328) trades  52 win  52% worst day  -26,102 | days better/worse than V2 3/5 |    +303 +17,097 +18,056 +15,004 +10,317  -8,712 -14,014 -26,102
+half at +7.0%, rest stop at the buy price      +18,596 (  -7,682) trades  53 win  53% worst day  -24,568 | days better/worse than V2 3/5 |  -1,763 +17,097 +18,056 +15,004  +4,886  +3,897 -14,014 -24,568
+half at +7.0%, rest trails 5% below best        +5,865 ( -20,413) trades  54 win  54% worst day  -23,244 | days better/worse than V2 3/5 |  +1,072 +17,097 +18,056 +10,755  +7,122 -10,979 -14,014 -23,244
+half at +7.0%, rest trails 8% below best       +10,921 ( -15,357) trades  53 win  53% worst day  -24,665 | days better/worse than V2 3/5 |  +2,507 +17,097 +18,056 +15,004  +8,556 -11,621 -14,014 -24,665
+half at +10.0%, rest runs on v2 exits           +9,795 ( -16,483) trades  52 win  48% worst day  -30,918 | days better/worse than V2 1/5 |  +1,568 +18,849 +22,111 +16,199 +11,048 -14,338 -14,723 -30,918
+half at +10.0%, rest stop at the buy price     +22,660 (  -3,617) trades  51 win  51% worst day  -30,918 | days better/worse than V2 1/5 |    -498 +18,849 +22,111 +16,199 +11,048    +594 -14,723 -30,918
+half at +10.0%, rest trails 5% below best       +3,369 ( -22,908) trades  53 win  47% worst day  -30,918 | days better/worse than V2 1/5 |  +2,337 +18,849 +22,111 +11,949 +10,192 -16,427 -14,723 -30,918
+half at +10.0%, rest trails 8% below best       +6,685 ( -19,593) trades  53 win  49% worst day  -30,918 | days better/worse than V2 1/5 |  +3,773 +18,849 +22,111 +16,199  +9,287 -17,891 -14,723 -30,918
+--- C. NO target; once the trade is +X% up, protect it
+after +3.0%: stop at the buy price             -18,199 ( -44,477) trades  56 win  25% worst day  -26,232 | days better/worse than V2 3/4 |  +4,133 +18,970 +10,543  -4,805  -2,438  +5,412 -26,232 -23,782
+after +3.0%: stop at buy +1%                   -23,749 ( -50,027) trades  58 win  41% worst day  -23,871 | days better/worse than V2 2/5 |  +4,775 +18,970  +8,663  +1,951    -382 -12,138 -23,871 -21,719
+after +3.0%: stop at buy +2%                   -20,537 ( -46,815) trades  58 win  60% worst day  -23,546 | days better/worse than V2 2/5 |  +4,775 +18,970  -1,217  +8,973  +2,679 -11,327 -23,546 -19,844
+after +3.0%: trail 3% below best               -42,359 ( -68,636) trades  57 win  44% worst day  -23,196 | days better/worse than V2 1/6 |  -4,510 +18,970  +2,761  -6,957  -3,776  -9,122 -23,196 -16,529
+after +3.0%: trail 5% below best               -30,324 ( -56,601) trades  57 win  37% worst day  -25,259 | days better/worse than V2 2/5 | -11,006 +18,970  +7,124 +23,516 -12,173 -10,360 -25,259 -21,135
+after +3.0%: trail 8% below best                -2,086 ( -28,364) trades  54 win  43% worst day  -28,660 | days better/worse than V2 2/4 |  -7,332 +18,970  +7,425 +23,781  +8,798 -10,344 -14,723 -28,660
+after +4.9%: stop at the buy price             +12,860 ( -13,417) trades  53 win  36% worst day  -26,200 | days better/worse than V2 2/5 |  -4,039 +18,970 +23,375 +14,750  +4,373  +5,412 -26,200 -23,782
+after +4.9%: stop at buy +1%                    +8,322 ( -17,956) trades  55 win  45% worst day  -24,357 | days better/worse than V2 3/4 |  -3,396 +18,970 +24,407 +23,133  +4,519 -13,234 -24,357 -21,719
+after +4.9%: stop at buy +2%                   +18,710 (  -7,568) trades  54 win  56% worst day  -22,904 | days better/worse than V2 3/4 |  -3,396 +18,970 +25,763 +24,937  +7,738 -12,553 -22,904 -19,844
+after +4.9%: trail 3% below best                +4,560 ( -21,718) trades  55 win  58% worst day  -19,933 | days better/worse than V2 2/5 |  +2,218 +18,970 +21,695  +5,729  +4,165 -11,756 -19,933 -16,529
+after +4.9%: trail 5% below best                +9,391 ( -16,887) trades  56 win  46% worst day  -25,259 | days better/worse than V2 2/5 |  +2,218 +18,970 +23,538 +14,900  +5,249  -9,091 -25,259 -21,135
+after +4.9%: trail 8% below best               +19,407 (  -6,871) trades  53 win  49% worst day  -28,660 | days better/worse than V2 2/2 |  +2,782 +18,970 +23,546 +19,039  +8,798 -10,344 -14,723 -28,660
+after +7.0%: stop at the buy price             +23,242 (  -3,036) trades  53 win  43% worst day  -27,850 | days better/worse than V2 2/2 |  -4,039 +18,970 +23,546 +19,039  +2,887  +5,412 -14,723 -27,850
+after +7.0%: stop at buy +1%                    +4,955 ( -21,323) trades  53 win  45% worst day  -26,688 | days better/worse than V2 1/3 |  -3,396 +18,970 +23,546 +19,039  +4,915 -16,707 -14,723 -26,688
+after +7.0%: stop at buy +2%                    +7,108 ( -19,169) trades  53 win  51% worst day  -26,267 | days better/worse than V2 1/3 |  -3,396 +18,970 +23,546 +19,039  +5,557 -15,617 -14,723 -26,267
+after +7.0%: trail 3% below best                +5,665 ( -20,612) trades  54 win  50% worst day  -23,496 | days better/worse than V2 2/5 |  +2,218 +18,970 +18,577 +13,544  +4,132 -11,700 -16,579 -23,496
+after +7.0%: trail 5% below best                +7,397 ( -18,881) trades  54 win  54% worst day  -25,203 | days better/worse than V2 2/3 |  +2,218 +18,970 +23,546 +10,540  +5,557 -13,509 -14,723 -25,203
+after +7.0%: trail 8% below best               +17,233 (  -9,044) trades  53 win  49% worst day  -28,044 | days better/worse than V2 2/2 |  +2,782 +18,970 +23,546 +19,039  +8,798 -13,134 -14,723 -28,044
+--- D. version 4's entry rules + the target
+V4 as built (no target)                        +99,716 ( +73,438) trades  33 win  58% worst day   -5,829 | days better/worse than V2 7/1 |  +4,189    +247 +29,517 +41,004 +18,064 +14,102  -1,580  -5,829
+V4 entries + whole position at +3.0%            +9,414 ( -16,864) trades  38 win  71% worst day   -5,158 | days better/worse than V2 3/5 |  +1,659    +247  +8,244  +1,199  +7,400  -5,158  -4,687    +509
+V4 entries + whole position at +4.9%           +55,067 ( +28,789) trades  36 win  72% worst day   -2,514 | days better/worse than V2 5/3 |  +2,827    +247 +12,428 +30,277 +11,419  -1,717  -2,514  +2,099
+V4 entries + whole position at +7.0%           +66,267 ( +39,989) trades  34 win  71% worst day     -114 | days better/worse than V2 6/2 |  +4,124    +247 +18,631 +22,724 +14,153  +2,651    -114  +3,850
+V4 entries + whole position at +10.0%          +64,958 ( +38,680) trades  33 win  61% worst day   -8,617 | days better/worse than V2 6/2 |  +5,973    +247 +26,741 +32,456 +15,567  -8,617  -1,580  -5,829
+V4 entries + whole position at +15.0%          +86,591 ( +60,313) trades  33 win  58% worst day   -5,829 | days better/worse than V2 6/2 |    +716    +247 +32,807 +47,031 +18,097  -4,898  -1,580  -5,829
+
+################ day stop 1,000 per lot ON: V2 = +46,105 on 45 trades, per day     +94 +18,970 +23,546 +19,039 +12,320  -2,050 -10,591 -15,224
+--- A. sell EVERYTHING at +X% by a resting limit (fills one tick through)
+whole position at +1.5%                        -52,440 ( -98,545) trades  51 win  73% worst day  -21,661 | days better/worse than V2 2/6 | -11,030    -932 -10,449 -12,083    -945  +3,245 -21,661  +1,415
+whole position at +2.0%                        -21,748 ( -67,852) trades  58 win  76% worst day  -18,667 | days better/worse than V2 2/6 | -10,673  +5,502  -1,684  -4,476    +923  +4,640 -18,667  +2,688
+whole position at +2.5%                         -4,708 ( -50,812) trades  59 win  73% worst day  -16,948 | days better/worse than V2 2/6 | -10,316  +8,161  +1,787  -2,071  +1,985  +5,937 -16,948  +6,757
+whole position at +3.0%                         +9,792 ( -36,312) trades  58 win  69% worst day  -14,113 | days better/worse than V2 2/6 |  -9,192  +9,193  +5,290  +4,449  +3,573  +7,364 -14,113  +3,228
+whole position at +4.0%                        +14,031 ( -32,073) trades  57 win  63% worst day  -11,972 | days better/worse than V2 2/6 |  -8,186 +12,923  +3,746  +5,348    +635  +5,035 -11,972  +6,504
+whole position at +4.9%                        +17,584 ( -28,520) trades  51 win  65% worst day  -13,662 | days better/worse than V2 4/4 |    +173 +13,494  +6,458 +14,702  +4,668  +1,778 -10,026 -13,662
+whole position at +6.0%                        +12,312 ( -33,793) trades  50 win  58% worst day  -15,224 | days better/worse than V2 2/5 |    -793 +14,072  +9,936  +2,186 +15,811  -1,886 -11,791 -15,224
+whole position at +7.0%                        +14,257 ( -31,848) trades  50 win  54% worst day  -15,224 | days better/worse than V2 1/6 |     +51 +15,272 +12,660  +4,489 +12,607  -2,342 -13,257 -15,224
+whole position at +8.0%                        +18,373 ( -27,731) trades  49 win  53% worst day  -15,224 | days better/worse than V2 2/5 |    +894 +16,440 +15,353  +6,824 +15,138  -8,929 -12,122 -15,224
+whole position at +10.0%                       +21,519 ( -24,585) trades  46 win  52% worst day  -16,045 | days better/worse than V2 1/5 |  +2,581 +18,775 +20,770 +11,430  +9,823 -16,045 -10,591 -15,224
+whole position at +12.0%                       +34,332 ( -11,772) trades  46 win  52% worst day  -15,224 | days better/worse than V2 2/4 |  +4,268 +21,143 +22,716 +16,069 +10,828 -14,877 -10,591 -15,224
+whole position at +15.0%                       +45,865 (    -239) trades  46 win  52% worst day  -15,224 | days better/worse than V2 4/1 |  +2,166 +18,970 +26,836 +22,179 +12,353 -10,824 -10,591 -15,224
+whole position at +20.0%                       +47,026 (    +922) trades  46 win  52% worst day  -15,224 | days better/worse than V2 2/1 |  +4,275 +18,970 +23,546 +19,039 +14,915  -7,904 -10,591 -15,224
+whole position at +30.0%                       +39,122 (  -6,983) trades  45 win  53% worst day  -15,224 | days better/worse than V2 0/1 |     +94 +18,970 +23,546 +19,039 +12,320  -9,033 -10,591 -15,224
+--- A2. fill rule at 4.9%: touch vs one tick through vs two ticks through
+4.9%, fills when LTP >= limit + 0.00           +17,584 ( -28,520) trades  51 win  65% worst day  -13,662 | days better/worse than V2 4/4 |    +173 +13,494  +6,458 +14,702  +4,668  +1,778 -10,026 -13,662
+4.9%, fills when LTP >= limit + 0.05           +17,584 ( -28,520) trades  51 win  65% worst day  -13,662 | days better/worse than V2 4/4 |    +173 +13,494  +6,458 +14,702  +4,668  +1,778 -10,026 -13,662
+4.9%, fills when LTP >= limit + 0.10           +12,049 ( -34,055) trades  50 win  64% worst day  -13,662 | days better/worse than V2 4/4 |    +173 +13,494  +6,458  +9,166  +4,668  +1,778 -10,026 -13,662
+--- A3. leave one day out: pick the best X on the other 7 days, apply it to the day left out
+   12-01: best X on the other days 15.0% -> this day   +2,166 (V2      +94)
+   12-02: best X on the other days 20.0% -> this day  +18,970 (V2  +18,970)
+   12-03: best X on the other days 20.0% -> this day  +23,546 (V2  +23,546)
+   12-04: best X on the other days 20.0% -> this day  +19,039 (V2  +19,039)
+   12-07: best X on the other days 15.0% -> this day  +12,353 (V2  +12,320)
+   12-08: best X on the other days 15.0% -> this day  -10,824 (V2   -2,050)
+   12-09: best X on the other days 20.0% -> this day  -10,591 (V2  -10,591)
+   12-10: best X on the other days 20.0% -> this day  -15,224 (V2  -15,224)
+   leave-one-out total +39,436 vs V2 +46,105
+--- B. sell HALF at +X% by the limit, the other half ...
+half at +3.0%, rest runs on v2 exits           +21,283 ( -24,821) trades  45 win  58% worst day  -12,399 | days better/worse than V2 2/6 |  +1,574 +14,011 +17,668 +15,611  +7,025 -11,178 -12,399 -11,027
+half at +3.0%, rest stop at the buy price      -25,442 ( -71,547) trades  47 win  62% worst day  -18,207 | days better/worse than V2 2/6 |  +3,537 +14,011 -11,356  +2,827    +339  +1,561 -18,154 -18,207
+half at +3.0%, rest trails 5% below best       -47,237 ( -93,342) trades  41 win  56% worst day  -18,207 | days better/worse than V2 1/7 |  -9,653 +14,011 -13,147 +19,474 -10,525 -11,523 -17,667 -18,207
+half at +3.0%, rest trails 8% below best       -15,173 ( -61,278) trades  41 win  49% worst day  -13,001 | days better/worse than V2 1/7 |  -4,721 +14,011 -13,001 +17,982  +5,263 -10,973 -12,399 -11,336
+half at +4.9%, rest runs on v2 exits           +20,414 ( -25,691) trades  46 win  59% worst day  -19,074 | days better/worse than V2 1/7 |    -573 +16,185 +19,609 +13,925 +10,706 -10,010 -10,356 -19,074
+half at +4.9%, rest stop at the buy price      +19,850 ( -26,255) trades  47 win  62% worst day  -17,040 | days better/worse than V2 1/7 |  -2,639 +16,185 +19,535 +11,781  +5,441  +2,680 -16,094 -17,040
+half at +4.9%, rest trails 5% below best       +15,702 ( -30,403) trades  45 win  62% worst day  -17,040 | days better/worse than V2 1/7 |    +196 +16,185 +19,616 +14,616  +8,951 -11,199 -15,623 -17,040
+half at +4.9%, rest trails 8% below best       +29,124 ( -16,981) trades  43 win  60% worst day  -10,649 | days better/worse than V2 3/5 |  +1,632 +16,185 +19,609 +13,925  +8,945 -10,649 -10,356 -10,168
+half at +7.0%, rest runs on v2 exits           +22,828 ( -23,277) trades  47 win  55% worst day  -15,224 | days better/worse than V2 1/6 |    +303 +17,097 +18,056 +15,004 +10,317  -8,712 -14,014 -15,224
+half at +7.0%, rest stop at the buy price      +27,939 ( -18,165) trades  48 win  56% worst day  -15,224 | days better/worse than V2 1/6 |  -1,763 +17,097 +18,056 +15,004  +4,886  +3,897 -14,014 -15,224
+half at +7.0%, rest trails 5% below best       +14,022 ( -32,082) trades  45 win  56% worst day  -15,224 | days better/worse than V2 1/6 |  +1,072 +17,097 +18,056 +10,755  +7,122 -10,842 -14,014 -15,224
+half at +7.0%, rest trails 8% below best       +21,691 ( -24,413) trades  45 win  56% worst day  -15,224 | days better/worse than V2 1/6 |  +2,507 +17,097 +18,056 +15,004  +8,556 -10,292 -14,014 -15,224
+half at +10.0%, rest runs on v2 exits          +29,621 ( -16,483) trades  45 win  53% worst day  -15,224 | days better/worse than V2 1/5 |  +1,568 +18,849 +22,111 +16,199 +11,048 -14,338 -10,591 -15,224
+half at +10.0%, rest stop at the buy price     +42,487 (  -3,617) trades  44 win  57% worst day  -15,224 | days better/worse than V2 1/5 |    -498 +18,849 +22,111 +16,199 +11,048    +594 -10,591 -15,224
+half at +10.0%, rest trails 5% below best      +23,196 ( -22,908) trades  46 win  52% worst day  -16,427 | days better/worse than V2 1/5 |  +2,337 +18,849 +22,111 +11,949 +10,192 -16,427 -10,591 -15,224
+half at +10.0%, rest trails 8% below best      +26,512 ( -19,593) trades  46 win  54% worst day  -17,891 | days better/worse than V2 1/5 |  +3,773 +18,849 +22,111 +16,199  +9,287 -17,891 -10,591 -15,224
+--- C. NO target; once the trade is +X% up, protect it
+after +3.0%: stop at the buy price             -33,539 ( -79,644) trades  41 win  24% worst day  -22,099 | days better/worse than V2 3/4 |  +4,133 +18,970 -16,288 -10,072  -2,438  +5,412 -22,099 -11,156
+after +3.0%: stop at buy +1%                   -43,147 ( -89,251) trades  40 win  38% worst day  -19,738 | days better/worse than V2 2/5 |  +4,775 +18,970 -13,511 -10,851    -382 -12,155 -19,738 -10,254
+after +3.0%: stop at buy +2%                   -25,117 ( -71,221) trades  44 win  61% worst day  -19,414 | days better/worse than V2 1/6 |  +4,775 +18,970 -11,221  +8,973  +2,679 -11,863 -19,414 -18,015
+after +3.0%: trail 3% below best               -60,937 (-107,041) trades  38 win  37% worst day  -19,063 | days better/worse than V2 0/7 |  -4,510 +18,970 -13,511 -10,647  -3,776 -10,929 -19,063 -17,470
+after +3.0%: trail 5% below best               -36,949 ( -83,054) trades  34 win  32% worst day  -21,126 | days better/worse than V2 2/5 | -10,625 +18,970 -13,036 +23,516 -11,628 -11,863 -21,126 -11,156
+after +3.0%: trail 8% below best                -5,885 ( -51,990) trades  40 win  48% worst day  -15,840 | days better/worse than V2 1/5 |  -7,332 +18,970 -12,744 +23,781  +8,798 -10,927 -10,591 -15,840
+after +4.9%: stop at the buy price             +29,619 ( -16,486) trades  46 win  39% worst day  -22,067 | days better/worse than V2 2/5 |  -4,039 +18,970 +23,375 +14,750  +4,373  +5,412 -22,067 -11,156
+after +4.9%: stop at buy +1%                   +24,998 ( -21,106) trades  43 win  51% worst day  -20,225 | days better/worse than V2 3/4 |  -3,396 +18,970 +24,407 +23,133  +4,519 -12,155 -20,225 -10,254
+after +4.9%: stop at buy +2%                   +25,361 ( -20,743) trades  43 win  60% worst day  -18,771 | days better/worse than V2 2/5 |  -3,396 +18,970 +25,763 +24,937  +7,738 -11,863 -18,771 -18,015
+after +4.9%: trail 3% below best                +8,579 ( -37,526) trades  44 win  59% worst day  -17,470 | days better/worse than V2 1/6 |  +2,218 +18,970 +21,695  +5,729  +4,165 -10,929 -15,800 -17,470
+after +4.9%: trail 5% below best               +20,730 ( -25,375) trades  44 win  48% worst day  -21,126 | days better/worse than V2 2/5 |  +2,218 +18,970 +23,538 +14,900  +5,249 -11,863 -21,126 -11,156
+after +4.9%: trail 8% below best               +35,777 ( -10,328) trades  43 win  56% worst day  -15,840 | days better/worse than V2 1/3 |  +2,782 +18,970 +23,546 +19,039  +8,798 -10,927 -10,591 -15,840
+after +7.0%: stop at the buy price             +40,000 (  -6,104) trades  46 win  48% worst day  -15,224 | days better/worse than V2 1/2 |  -4,039 +18,970 +23,546 +19,039  +2,887  +5,412 -10,591 -15,224
+after +7.0%: stop at buy +1%                   +25,104 ( -21,000) trades  42 win  50% worst day  -15,224 | days better/worse than V2 0/3 |  -3,396 +18,970 +23,546 +19,039  +4,915 -12,155 -10,591 -15,224
+after +7.0%: stop at buy +2%                   +26,038 ( -20,066) trades  42 win  55% worst day  -15,224 | days better/worse than V2 0/3 |  -3,396 +18,970 +23,546 +19,039  +5,557 -11,863 -10,591 -15,224
+after +7.0%: trail 3% below best               +18,842 ( -27,262) trades  43 win  51% worst day  -15,224 | days better/worse than V2 1/5 |  +2,218 +18,970 +18,577 +13,544  +4,132 -10,929 -12,446 -15,224
+after +7.0%: trail 5% below best               +23,154 ( -22,950) trades  43 win  56% worst day  -15,224 | days better/worse than V2 1/3 |  +2,218 +18,970 +23,546 +10,540  +5,557 -11,863 -10,591 -15,224
+after +7.0%: trail 8% below best               +36,393 (  -9,711) trades  43 win  56% worst day  -15,224 | days better/worse than V2 1/2 |  +2,782 +18,970 +23,546 +19,039  +8,798 -10,927 -10,591 -15,224
+--- D. version 4's entry rules + the target
+V4 as built (no target)                        +71,793 ( +25,689) trades  29 win  55% worst day  -13,820 | days better/worse than V2 6/2 |  +4,189    +247 +29,517 +41,004 +18,064 -13,820  -1,580  -5,829
+V4 entries + whole position at +3.0%            +9,414 ( -36,691) trades  38 win  71% worst day   -5,158 | days better/worse than V2 3/5 |  +1,659    +247  +8,244  +1,199  +7,400  -5,158  -4,687    +509
+V4 entries + whole position at +4.9%           +55,067 (  +8,963) trades  36 win  72% worst day   -2,514 | days better/worse than V2 5/3 |  +2,827    +247 +12,428 +30,277 +11,419  -1,717  -2,514  +2,099
+V4 entries + whole position at +7.0%           +66,267 ( +20,162) trades  34 win  71% worst day     -114 | days better/worse than V2 6/2 |  +4,124    +247 +18,631 +22,724 +14,153  +2,651    -114  +3,850
+V4 entries + whole position at +10.0%          +59,755 ( +13,650) trades  29 win  59% worst day  -13,820 | days better/worse than V2 6/2 |  +5,973    +247 +26,741 +32,456 +15,567 -13,820  -1,580  -5,829
+V4 entries + whole position at +15.0%          +77,669 ( +31,564) trades  29 win  55% worst day  -13,820 | days better/worse than V2 6/2 |    +716    +247 +32,807 +47,031 +18,097 -13,820  -1,580  -5,829

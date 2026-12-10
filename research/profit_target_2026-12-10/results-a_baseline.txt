@@ -1,0 +1,154 @@
+tick days: ['03', '04', '07', '08', '09', '10']
+
+===== NO day stop =====
+day    V2 trades    V2 net | V5 trades    V5 net      diff   V5 exits
+12-01          3       +94 |         4      +173       +79   {'wall_collapse_exit': 1, 'profit_target_exit': 3}
+12-02          5   +18,970 |         5   +13,494    -5,475   {'wall_collapse_exit': 3, 'profit_target_exit': 2}
+12-03          6   +23,546 |         6    +6,458   -17,089   {'wall_collapse_exit': 4, 'profit_target_exit': 2}
+12-04          8   +19,039 |         9   +14,702    -4,337   {'profit_target_exit': 6, 'wall_collapse_exit': 3}
+12-07          9   +12,320 |        10    +4,668    -7,652   {'profit_target_exit': 7, 'wall_collapse_exit': 3}
+12-08          6    -2,050 |         8    +1,778    +3,828   {'profit_target_exit': 6, 'wall_collapse_exit': 2}
+12-09          8   -14,723 |         8   -14,159      +564   {'profit_target_exit': 2, 'wall_collapse_exit': 6}
+12-10          7   -30,918 |         7   -12,215   +18,704   {'profit_target_exit': 2, 'wall_collapse_exit': 5}
+TOTAL         52   +26,278 |        57   +14,899   -11,378
+  V2: win rate 48%, avg win +5,780, avg loss -4,378, worst day -30,918, best day +23,546, days up/down 5/3
+  V5: win rate 61%, avg win +3,453, avg loss -4,817, worst day -14,159, best day +14,702, days up/down 6/2
+
+  2026-12-01
+    V2 10:43:35 25950CE   54.40 -> 10:51:43   46.91 wall_collapse_exit   net   -4,990
+    V2 11:06:55 25900CE   65.00 -> 11:14:01   67.71 wall_collapse_exit   net   +1,611
+    V2 11:29:15 25850CE   64.52 -> 11:45:30   70.10 wall_collapse_exit   net   +3,473
+    V5 10:43:35 25950CE   54.40 -> 10:51:43   46.91 wall_collapse_exit   net   -4,990
+    V5 11:06:55 25900CE   65.00 -> 11:12:30   68.20 profit_target_exit   net   +1,929
+    V5 11:28:45 25850CE   65.07 -> 11:31:18   68.30 profit_target_exit   net   +1,948
+    V5 11:46:31 25900CE   43.89 -> 11:49:34   46.05 profit_target_exit   net   +1,286
+
+  2026-12-02
+    V2 10:57:28 25600CE  215.72 -> 11:01:01  221.93 wall_collapse_exit   net   +3,649
+    V2 11:42:41 25600PE  181.08 -> 11:50:48  199.50 wall_collapse_exit   net  +11,624
+    V2 12:30:23 25550CE  236.30 -> 12:33:25  240.94 wall_collapse_exit   net   +2,599
+    V2 13:06:53 25650PE  196.63 -> 13:09:25  191.44 wall_collapse_exit   net   -3,717
+    V2 13:24:39 25650PE  183.11 -> 13:26:41  191.04 wall_collapse_exit   net   +4,815
+    V5 10:57:28 25600CE  215.72 -> 11:01:01  221.93 wall_collapse_exit   net   +3,649
+    V5 11:42:41 25600PE  181.08 -> 11:47:15  190.00 profit_target_exit   net   +5,461
+    V5 12:30:23 25550CE  236.30 -> 12:33:25  240.94 wall_collapse_exit   net   +2,599
+    V5 13:06:53 25650PE  196.63 -> 13:09:25  191.44 wall_collapse_exit   net   -3,717
+    V5 13:24:39 25650PE  183.11 -> 13:25:40  192.10 profit_target_exit   net   +5,503
+
+  2026-12-03
+    V2 10:43:33 25550CE  217.88 -> 10:49:38  219.80 wall_collapse_exit   net     +863
+    V2 11:06:22 25650CE  202.31 -> 11:21:07  206.74 wall_collapse_exit   net   +2,515
+    V2 11:49:33 25550CE  219.19 -> 11:51:04  209.25 wall_collapse_exit   net   -6,834
+    V2 13:07:42 25550CE  222.78 -> 13:17:21  220.09 wall_collapse_exit   net   -2,136
+    V2 13:32:34 25600CE  204.82 -> 13:35:38  224.10 wall_collapse_exit   net  +12,145
+    V2 13:58:29 25600CE  212.11 -> 14:03:33  238.88 wall_collapse_exit   net  +16,993
+    V5 10:43:33 25550CE  217.88 -> 10:49:38  219.80 wall_collapse_exit   net     +863
+    V5 11:06:22 25650CE  202.31 -> 11:21:07  206.74 wall_collapse_exit   net   +2,515
+    V5 11:49:33 25550CE  219.19 -> 11:51:04  209.25 wall_collapse_exit   net   -6,834
+    V5 13:07:42 25550CE  222.78 -> 13:10:54  233.70 profit_target_exit   net   +6,694
+    V5 13:25:58 25550CE  234.84 -> 13:26:29  230.57 wall_collapse_exit   net   -3,179
+    V5 13:58:29 25600CE  212.11 -> 14:00:43  222.55 profit_target_exit   net   +6,399
+
+  2026-12-04
+    V2 10:30:40 25650CE  193.49 -> 10:35:45  217.71 wall_collapse_exit   net  +15,367
+    V2 10:50:58 25750CE  180.78 -> 10:56:03  186.36 wall_collapse_exit   net   +3,294
+    V2 11:15:49 25800CE  163.76 -> 11:30:02  158.48 wall_collapse_exit   net   -3,725
+    V2 11:45:15 25750CE  170.85 -> 11:51:20  153.93 wall_collapse_exit   net  -11,287
+    V2 12:30:25 25700CE  173.87 -> 12:36:30  182.43 wall_collapse_exit   net   +5,238
+    V2 12:51:44 25650CE  187.71 -> 12:52:15  184.35 wall_collapse_exit   net   -2,516
+    V2 13:07:27 25700CE  162.94 -> 13:11:30  183.00 wall_collapse_exit   net  +12,716
+    V2 13:33:19 25700CE  173.24 -> 13:38:23  173.65 wall_collapse_exit   net      -48
+    V5 10:30:40 25650CE  193.49 -> 10:33:27  203.00 profit_target_exit   net   +5,824
+    V5 10:50:28 25750CE  183.89 -> 10:51:58  192.95 profit_target_exit   net   +5,547
+    V5 11:07:12 25750CE  183.21 -> 11:08:28  192.20 profit_target_exit   net   +5,503
+    V5 11:25:28 25800CE  163.71 -> 11:30:02  158.48 wall_collapse_exit   net   -3,692
+    V5 11:45:15 25750CE  170.85 -> 11:51:20  153.93 wall_collapse_exit   net  -11,287
+    V5 12:30:25 25700CE  173.87 -> 12:36:28  182.40 profit_target_exit   net   +5,219
+    V5 12:51:44 25650CE  187.71 -> 12:52:15  184.35 wall_collapse_exit   net   -2,516
+    V5 13:07:27 25700CE  162.94 -> 13:09:28  170.95 profit_target_exit   net   +4,898
+    V5 13:33:19 25700CE  173.24 -> 13:37:30  181.75 profit_target_exit   net   +5,207
+
+  2026-12-07
+    V2 10:30:26 25750CE  110.20 -> 10:37:03  117.78 wall_collapse_exit   net   +4,701
+    V2 10:52:17 25750PE   99.34 -> 10:54:50  100.62 wall_collapse_exit   net     +630
+    V2 11:10:03 25800CE  101.88 -> 11:18:10  107.26 wall_collapse_exit   net   +3,286
+    V2 11:33:24 25750PE   78.46 -> 12:03:19   90.20 wall_collapse_exit   net   +7,448
+    V2 12:30:11 25750PE  101.25 -> 12:30:42  105.77 wall_collapse_exit   net   +2,729
+    V2 12:45:55 25750PE   82.36 -> 12:48:26   81.34 wall_collapse_exit   net     -836
+    V2 13:03:40 25750CE  109.14 -> 13:16:52   98.33 wall_collapse_exit   net   -7,228
+    V2 13:32:06 25750CE  104.12 -> 13:35:39  107.51 wall_collapse_exit   net   +1,992
+    V2 13:50:51 25750PE   82.21 -> 13:55:55   81.86 wall_collapse_exit   net     -401
+    V5 10:30:26 25750CE  110.20 -> 10:35:36  115.60 profit_target_exit   net   +3,286
+    V5 10:50:46 25750PE   97.38 -> 10:52:41  102.20 profit_target_exit   net   +2,930
+    V5 11:08:01 25800CE   97.28 -> 11:09:34  102.05 profit_target_exit   net   +2,897
+    V5 11:24:47 25750CE  125.25 -> 11:33:54  113.75 wall_collapse_exit   net   -7,701
+    V5 11:49:07 25750PE   82.36 -> 11:50:48   86.40 profit_target_exit   net   +2,447
+    V5 12:30:11 25750PE  101.25 -> 12:30:28  106.25 profit_target_exit   net   +3,041
+    V5 12:45:55 25750PE   82.36 -> 12:48:26   81.34 wall_collapse_exit   net     -836
+    V5 13:03:40 25750CE  109.14 -> 13:16:52   98.33 wall_collapse_exit   net   -7,228
+    V5 13:32:06 25750CE  104.12 -> 13:34:39  109.25 profit_target_exit   net   +3,120
+    V5 13:49:51 25750CE   91.18 -> 13:51:41   95.65 profit_target_exit   net   +2,712
+
+  2026-12-08
+    V2 10:30:20 26100PE   53.21 -> 10:39:58   58.56 wall_collapse_exit   net   +3,342
+    V2 11:01:15 26100PE   49.65 -> 11:22:04   39.45 wall_collapse_exit   net   -6,741
+    V2 11:37:25 26100CE   71.15 -> 11:44:31   68.11 wall_collapse_exit   net   -2,129
+    V2 11:59:44 26050PE   36.00 -> 12:08:58   64.80 t2_full              net  +13,887
+    V2 12:30:08 26050CE   50.80 -> 12:37:24   47.96 wall_collapse_exit   net   -1,968
+    V2 12:52:38 26050CE   41.20 -> 12:59:00   28.36 sl_premium           net   -8,441
+    V5 10:30:20 26100PE   53.21 -> 10:33:31   55.85 profit_target_exit   net   +1,584
+    V5 10:48:34 26050CE   75.07 -> 10:48:56   78.75 profit_target_exit   net   +2,225
+    V5 11:05:19 26100PE   46.73 -> 11:05:26   49.05 profit_target_exit   net   +1,386
+    V5 11:23:05 26100PE   38.84 -> 11:23:45   40.75 profit_target_exit   net   +1,132
+    V5 11:38:56 26100CE   62.46 -> 11:39:33   65.55 profit_target_exit   net   +1,861
+    V5 11:54:40 26100CE   46.63 -> 11:56:11   41.86 wall_collapse_exit   net   -3,214
+    V5 12:30:08 26050CE   50.80 -> 12:30:33   53.30 profit_target_exit   net   +1,496
+    V5 12:46:02 26050PE   50.25 -> 12:50:36   43.21 wall_collapse_exit   net   -4,692
+
+  2026-12-09
+    V2 10:30:24 25950PE  175.90 -> 10:44:36  185.99 wall_collapse_exit   net   +6,228
+    V2 11:17:10 25900PE  152.94 -> 11:19:43  148.93 wall_collapse_exit   net   -2,884
+    V2 11:35:06 25950PE  164.27 -> 11:38:09  159.60 wall_collapse_exit   net   -3,330
+    V2 11:53:23 25950PE  155.15 -> 12:03:05  160.49 wall_collapse_exit   net   +3,178
+    V2 12:30:34 25950CE  211.60 -> 12:32:05  211.19 wall_collapse_exit   net     -639
+    V2 12:47:18 25950CE  212.81 -> 13:14:21  193.13 wall_collapse_exit   net  -13,143
+    V2 13:29:37 25900CE  206.25 -> 13:31:38  207.08 wall_collapse_exit   net     +173
+    V2 13:52:26 25850CE  229.32 -> 14:00:36  223.30 wall_collapse_exit   net   -4,306
+    V5 10:30:24 25950PE  175.90 -> 10:32:56  184.55 profit_target_exit   net   +5,293
+    V5 11:17:10 25900PE  152.94 -> 11:19:43  148.93 wall_collapse_exit   net   -2,884
+    V5 11:35:06 25950PE  164.27 -> 11:38:09  159.60 wall_collapse_exit   net   -3,330
+    V5 11:53:23 25950PE  155.15 -> 11:58:22  162.80 profit_target_exit   net   +4,677
+    V5 12:30:34 25950CE  211.60 -> 12:32:05  211.19 wall_collapse_exit   net     -639
+    V5 12:47:18 25950CE  212.81 -> 13:14:21  193.13 wall_collapse_exit   net  -13,143
+    V5 13:29:37 25900CE  206.25 -> 13:31:38  207.08 wall_collapse_exit   net     +173
+    V5 13:52:26 25850CE  229.32 -> 14:00:36  223.30 wall_collapse_exit   net   -4,306
+
+  2026-12-10
+    V2 10:34:32 25850CE  189.04 -> 10:43:40  181.74 wall_collapse_exit   net   -5,074
+    V2 10:59:57 25900CE  169.17 -> 11:12:09  154.00 wall_collapse_exit   net  -10,149
+    V2 11:27:23 25850PE  143.06 -> 11:33:00  129.27 wall_collapse_exit   net   -9,214
+    V2 11:48:17 25850CE  190.87 -> 11:50:19  191.16 wall_collapse_exit   net     -153
+    V2 12:30:28 25850PE  137.79 -> 12:37:14  138.01 wall_collapse_exit   net     -117
+    V2 12:52:40 25850PE  139.39 -> 12:55:12  136.49 wall_collapse_exit   net   -2,143
+    V2 13:10:25 25800PE  128.82 -> 13:24:41  122.93 wall_collapse_exit   net   -4,067
+    V5 10:34:32 25850CE  189.04 -> 10:38:31  198.35 profit_target_exit   net   +5,701
+    V5 10:59:57 25900CE  169.17 -> 11:12:09  154.00 wall_collapse_exit   net  -10,149
+    V5 11:27:23 25850PE  143.06 -> 11:33:00  129.27 wall_collapse_exit   net   -9,214
+    V5 11:48:17 25850CE  190.87 -> 11:50:19  191.16 wall_collapse_exit   net     -153
+    V5 12:30:28 25850PE  137.79 -> 12:37:14  138.01 wall_collapse_exit   net     -117
+    V5 12:52:40 25850PE  139.39 -> 12:55:12  136.49 wall_collapse_exit   net   -2,143
+    V5 13:10:25 25800PE  128.82 -> 13:16:23  135.15 profit_target_exit   net   +3,861
+
+===== WITH day stop 1,000/lot =====
+day    V2 trades    V2 net | V5 trades    V5 net      diff   V5 exits
+12-01          3       +94 |         4      +173       +79   {'wall_collapse_exit': 1, 'profit_target_exit': 3}
+12-02          5   +18,970 |         5   +13,494    -5,475   {'wall_collapse_exit': 3, 'profit_target_exit': 2}
+12-03          6   +23,546 |         6    +6,458   -17,089   {'wall_collapse_exit': 4, 'profit_target_exit': 2}
+12-04          8   +19,039 |         9   +14,702    -4,337   {'profit_target_exit': 6, 'wall_collapse_exit': 3}
+12-07          9   +12,320 |        10    +4,668    -7,652   {'profit_target_exit': 7, 'wall_collapse_exit': 3}
+12-08          6    -2,050 |         8    +1,778    +3,828   {'profit_target_exit': 6, 'wall_collapse_exit': 2}
+12-09          6   -10,591 |         6   -10,026      +564   {'profit_target_exit': 2, 'wall_collapse_exit': 4}
+12-10          2   -15,224 |         3   -13,662    +1,562   {'profit_target_exit': 1, 'wall_collapse_exit': 2}
+TOTAL         45   +46,105 |        51   +17,584   -28,520
+  V2: win rate 53%, avg win +6,013, avg loss -4,677, worst day -15,224, best day +23,546, days up/down 5/3
+  V5: win rate 65%, avg win +3,540, avg loss -5,514, worst day -13,662, best day +14,702, days up/down 6/2

@@ -1,0 +1,92 @@
+version 2: 52 trades, net +26,278
+best point of each trade (before v2 sold), % above the buy price:
+   median +4.9% | quarter of trades below +1.8% | quarter above +8.3% | top 10% above +15.2%
+   share of trades whose best point was at least: +2%: 38/52  +3%: 31/52  +5%: 26/52  +7%: 16/52  +10%: 10/52  +15%: 6/52  +20%: 4/52
+
+target +3.0%: reached in 31 of 52 trades (60%); pure exit effect on the same trades -29,066
+    8 reached it and then ended as a LOSS in v2      -> target gains   +54,683
+    4 reached it, v2 sold lower but still in profit   -> target gains    +5,391
+   19 reached it and v2 sold HIGHER (winners cut)      -> target loses   -89,141
+   21 never reached it: v2 result unchanged   -79,134 (2 small winners, 19 losers, avg -3,768)
+   time from buy to the target: median 1.6 min, fastest 8s, slowest 6.6 min; within 2 min 19, within 5 min 28
+
+target +4.9%: reached in 26 of 52 trades (50%); pure exit effect on the same trades -11,025
+    6 reached it and then ended as a LOSS in v2      -> target gains   +44,459
+    7 reached it, v2 sold lower but still in profit   -> target gains    +8,434
+   13 reached it and v2 sold HIGHER (winners cut)      -> target loses   -63,917
+   26 never reached it: v2 result unchanged   -88,385 (5 small winners, 21 losers, avg -3,399)
+   time from buy to the target: median 2.7 min, fastest 17s, slowest 6.7 min; within 2 min 8, within 5 min 20
+   trade by trade (same entries as v2):
+   12-01 10:43 25950CE buy   54.40 best  +4.8% v2 wall_collapse   -4,990 | target not reached  [30s data]
+   12-01 11:06 25900CE buy   65.00 best +12.8% v2 wall_collapse   +1,611 | target 68.20 hit after  5.6 min ->  +1,929 (    +318); later best +12.8%  [30s data]
+   12-01 11:29 25850CE buy   64.52 best +25.3% v2 wall_collapse   +3,473 | target 67.70 hit after  2.0 min ->  +1,916 (  -1,557); later best +25.3%  [30s data]
+   12-02 10:57 25600CE buy  215.72 best  +4.0% v2 wall_collapse   +3,649 | target not reached  [30s data]
+   12-02 11:42 25600PE buy  181.08 best +13.6% v2 wall_collapse  +11,624 | target 190.00 hit after  4.6 min ->  +5,461 (  -6,163); later best +13.6%  [30s data]
+   12-02 12:30 25550CE buy  236.30 best  +2.7% v2 wall_collapse   +2,599 | target not reached  [30s data]
+   12-02 13:06 25650PE buy  196.63 best  +0.3% v2 wall_collapse   -3,717 | target not reached  [30s data]
+   12-02 13:24 25650PE buy  183.11 best  +5.8% v2 wall_collapse   +4,815 | target 192.10 hit after  1.0 min ->  +5,503 (    +688); later best +5.8%  [30s data]
+   12-03 10:43 25550CE buy  217.88 best  +4.2% v2 wall_collapse     +863 | target not reached
+   12-03 11:06 25650CE buy  202.31 best  +4.8% v2 wall_collapse   +2,515 | target not reached
+   12-03 11:49 25550CE buy  219.19 best  +0.4% v2 wall_collapse   -6,834 | target not reached
+   12-03 13:07 25550CE buy  222.78 best  +5.5% v2 wall_collapse   -2,136 | target 233.70 hit after  3.2 min ->  +6,694 (  +8,830); later best +5.5%
+   12-03 13:32 25600CE buy  204.82 best +11.0% v2 wall_collapse  +12,145 | target 214.90 hit after  1.7 min ->  +6,177 (  -5,969); later best +11.0%
+   12-03 13:58 25600CE buy  212.11 best +16.3% v2 wall_collapse  +16,993 | target 222.55 hit after  2.3 min ->  +6,399 ( -10,594); later best +16.3%
+   12-04 10:30 25650CE buy  193.49 best +15.2% v2 wall_collapse  +15,367 | target 203.00 hit after  2.8 min ->  +5,824 (  -9,543); later best +15.2%
+   12-04 10:50 25750CE buy  180.78 best  +7.5% v2 wall_collapse   +3,294 | target 189.65 hit after  0.6 min ->  +5,429 (  +2,134); later best +7.5%
+   12-04 11:15 25800CE buy  163.76 best  +2.9% v2 wall_collapse   -3,725 | target not reached
+   12-04 11:45 25750CE buy  170.85 best  +3.6% v2 wall_collapse  -11,287 | target not reached
+   12-04 12:30 25700CE buy  173.87 best  +5.7% v2 wall_collapse   +5,238 | target 182.40 hit after  6.1 min ->  +5,219 (     -19); later best +5.7%
+   12-04 12:51 25650CE buy  187.71 best  -0.3% v2 wall_collapse   -2,516 | target not reached
+   12-04 13:07 25700CE buy  162.94 best +13.5% v2 wall_collapse  +12,716 | target 170.95 hit after  2.0 min ->  +4,898 (  -7,817); later best +13.5%
+   12-04 13:33 25700CE buy  173.24 best  +5.0% v2 wall_collapse      -48 | target 181.75 hit after  4.2 min ->  +5,207 (  +5,255); later best +5.0%
+   12-07 10:30 25750CE buy  110.20 best  +9.3% v2 wall_collapse   +4,701 | target 115.60 hit after  5.2 min ->  +3,286 (  -1,414); later best +9.3%
+   12-07 10:52 25750PE buy   99.34 best  +6.0% v2 wall_collapse     +630 | target 104.25 hit after  0.5 min ->  +2,985 (  +2,355); later best +6.0%
+   12-07 11:10 25800CE buy  101.88 best  +6.9% v2 wall_collapse   +3,286 | target 106.90 hit after  6.7 min ->  +3,053 (    -234); later best +6.9%
+   12-07 11:33 25750PE buy   78.46 best +22.0% v2 wall_collapse   +7,448 | target 82.35 hit after  5.8 min ->  +2,356 (  -5,093); later best +22.0%
+   12-07 12:30 25750PE buy  101.25 best  +5.9% v2 wall_collapse   +2,729 | target 106.25 hit after  0.3 min ->  +3,041 (    +311); later best +5.9%
+   12-07 12:45 25750PE buy   82.36 best  +1.0% v2 wall_collapse     -836 | target not reached
+   12-07 13:03 25750CE buy  109.14 best  +0.9% v2 wall_collapse   -7,228 | target not reached
+   12-07 13:32 25750CE buy  104.12 best  +6.2% v2 wall_collapse   +1,992 | target 109.25 hit after  2.6 min ->  +3,120 (  +1,129); later best +6.2%
+   12-07 13:50 25750PE buy   82.21 best  +1.8% v2 wall_collapse     -401 | target not reached
+   12-08 10:30 26100PE buy   53.21 best +23.9% v2 wall_collapse   +3,342 | target 55.85 hit after  3.2 min ->  +1,584 (  -1,758); later best +23.9%
+   12-08 11:01 26100PE buy   49.65 best  +7.8% v2 wall_collapse   -6,741 | target 52.10 hit after  1.1 min ->  +1,466 (  +8,207); later best +7.8%
+   12-08 11:37 26100CE buy   71.15 best  -0.2% v2 wall_collapse   -2,129 | target not reached
+   12-08 11:59 26050PE buy   36.00 best +71.4% v2 t2_full        +13,887 | target 37.80 hit after  0.7 min ->  +1,065 ( -12,822); later best +71.4%
+   12-08 12:30 26050CE buy   50.80 best  +9.3% v2 wall_collapse   -1,968 | target 53.30 hit after  0.4 min ->  +1,496 (  +3,464); later best +9.3%
+   12-08 12:52 26050CE buy   41.20 best  -0.4% v2 sl_premium      -8,441 | target not reached
+   12-09 10:30 25950PE buy  175.90 best  +8.3% v2 wall_collapse   +6,228 | target 184.55 hit after  2.5 min ->  +5,293 (    -934); later best +8.3%
+   12-09 11:17 25900PE buy  152.94 best  +0.5% v2 wall_collapse   -2,884 | target not reached
+   12-09 11:35 25950PE buy  164.27 best  +0.9% v2 wall_collapse   -3,330 | target not reached
+   12-09 11:53 25950PE buy  155.15 best  +6.4% v2 wall_collapse   +3,178 | target 162.80 hit after  5.0 min ->  +4,677 (  +1,499); later best +6.4%
+   12-09 12:30 25950CE buy  211.60 best  +2.8% v2 wall_collapse     -639 | target not reached
+   12-09 12:47 25950CE buy  212.81 best  +2.7% v2 wall_collapse  -13,143 | target not reached
+   12-09 13:29 25900CE buy  206.25 best  +1.4% v2 wall_collapse     +173 | target not reached
+   12-09 13:52 25850CE buy  229.32 best  -0.5% v2 wall_collapse   -4,306 | target not reached
+   12-10 10:34 25850CE buy  189.04 best  +5.5% v2 wall_collapse   -5,074 | target 198.35 hit after  4.0 min ->  +5,701 ( +10,776); later best +5.5%
+   12-10 10:59 25900CE buy  169.17 best  +0.1% v2 wall_collapse  -10,149 | target not reached
+   12-10 11:27 25850PE buy  143.06 best  +2.7% v2 wall_collapse   -9,214 | target not reached
+   12-10 11:48 25850CE buy  190.87 best  +2.9% v2 wall_collapse     -153 | target not reached
+   12-10 12:30 25850PE buy  137.79 best  +2.3% v2 wall_collapse     -117 | target not reached
+   12-10 12:52 25850PE buy  139.39 best  -0.5% v2 wall_collapse   -2,143 | target not reached
+   12-10 13:10 25800PE buy  128.82 best  +8.3% v2 wall_collapse   -4,067 | target 135.15 hit after  6.0 min ->  +3,861 (  +7,928); later best +8.3%
+
+target +7.0%: reached in 16 of 52 trades (31%); pure exit effect on the same trades -15,079
+    3 reached it and then ended as a LOSS in v2      -> target gains   +22,745
+    4 reached it, v2 sold lower but still in profit   -> target gains    +7,370
+    9 reached it and v2 sold HIGHER (winners cut)      -> target loses   -45,194
+   36 never reached it: v2 result unchanged   -73,775 (12 small winners, 24 losers, avg -2,049)
+   time from buy to the target: median 3.6 min, fastest 37s, slowest 13.0 min; within 2 min 4, within 5 min 10
+
+target +10.0%: reached in 10 of 52 trades (19%); pure exit effect on the same trades -19,673
+    0 reached it and then ended as a LOSS in v2      -> target gains        +0
+    3 reached it, v2 sold lower but still in profit   -> target gains    +3,854
+    7 reached it and v2 sold HIGHER (winners cut)      -> target loses   -23,526
+   42 never reached it: v2 result unchanged   -72,328 (15 small winners, 27 losers, avg -1,722)
+   time from buy to the target: median 4.2 min, fastest 46s, slowest 17.4 min; within 2 min 2, within 5 min 7
+
+target +15.0%: reached in 6 of 52 trades (12%); pure exit effect on the same trades +348
+    0 reached it and then ended as a LOSS in v2      -> target gains        +0
+    5 reached it, v2 sold lower but still in profit   -> target gains   +10,834
+    1 reached it and v2 sold HIGHER (winners cut)      -> target loses   -10,486
+   46 never reached it: v2 result unchanged   -34,233 (19 small winners, 27 losers, avg -744)
+   time from buy to the target: median 4.6 min, fastest 48s, slowest 18.4 min; within 2 min 1, within 5 min 4

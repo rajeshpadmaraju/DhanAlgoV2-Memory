@@ -1,0 +1,22 @@
+
+'with' (+91,678) compared with 'aside' (+69,953):
+  trades only in 'with': 5, net +12,613
+     12-03 S8_QUIET_PE 13:58:29 25600CE  212.11 -> 14:00:43  222.55 profit_target_exit   net   +6,399 | TREND_UP (score +3: move60+1 oi_flow+1 pcr+1; 30m move +2, range 5
+     12-04 S8_FADE_PE  10:50:58 25750CE  180.78 -> 10:56:03  186.36 wall_collapse_exit   net   +3,294 | TREND_UP (score +5: move60+1 vs_mean+1 day_pos+1 oi_flow+1 pcr+1; 
+     12-04 S8_QUIET_PE 11:15:49 25800CE  163.76 -> 11:30:02  158.48 wall_collapse_exit   net   -3,725 | TREND_UP (score +5: move60+1 vs_mean+1 day_pos+1 oi_flow+1 pcr+1; 
+     12-04 S8_FADE_CE  11:52:52 25750PE  154.12 -> 12:07:04  158.85 wall_collapse_exit   net   +2,784 | RANGE (score +2: vs_mean+1 day_pos+1; 30m move -54, range 96, OI f
+     12-10 S8_QUIET_CE 13:10:25 25800PE  128.82 -> 13:16:23  135.15 profit_target_exit   net   +3,861 | TREND_DOWN (score -5: move60-1 vs_mean-1 day_pos-1 oi_flow-1 level
+  trades only in 'aside' (displaced): 1, net -9,113
+     12-04 S8_QUIET_PE 11:35:37 25800CE  161.45 -> 11:40:10  147.86 wall_collapse_exit   net   -9,113
+
+'both' (+97,889) compared with 'with' (+91,678):
+  trades only in 'both': 3, net +4,732
+     12-02 S8_QUIET_PE 12:30:23 25550CE  236.30 -> 12:33:25  240.94 wall_collapse_exit   net   +2,599 | TREND_DOWN (score -4: move60-1 oi_flow-1 pcr-1 levels-1; 30m move 
+     12-03 S8_FADE_PE  13:07:42 25550CE  222.78 -> 13:17:21  220.09 wall_collapse_exit   net   -2,136 | TREND_DOWN (score -3: vs_mean-1 day_pos-1 pcr-1; 30m move +44, ran
+     12-04 S8_QUIET_CE 11:46:16 25750PE  141.96 -> 11:47:55  148.95 profit_target_exit   net   +4,269 | TREND_UP (score +3: vs_mean+1 day_pos+1 pcr+1; 30m move -39, range
+  trades only in 'with' (displaced): 2, net -1,478
+     12-03 S8_FADE_PE  13:08:43 25550CE  226.05 -> 13:17:21  220.09 wall_collapse_exit   net   -4,262
+     12-04 S8_FADE_CE  11:52:52 25750PE  154.12 -> 12:07:04  158.85 wall_collapse_exit   net   +2,784
+
+Trend-regime trades in 'both', by side relative to the trend:
+   with the trend: 4 trades +9,829 | against the trend: 3 trades +4,732
