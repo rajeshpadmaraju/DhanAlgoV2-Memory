@@ -32,4 +32,4 @@ Startup had been ~5 min on the VM because the instrument loader used `DataFrame.
 
 - 2026-12-10 01:26 IST: deployed backend commit cf7c231 (317 server tests passed). Brings to the server: rule 8 manual mode (686e61e), Telegram commands (5838b28, `TELEGRAM_COMMANDS_ENABLED=true` in server .env), S1_FADE_V3 paper with changes 1+2 (93a729b, cf7c231), `data/server/` git-ignored. Live settings unchanged: S1_FADE_V2, 20 lots, ₹40,000 cap; funds ₹3,38,792; token valid to Fri 11 Dec 01:03.
 - 2026-12-10 23:28 IST: server `.env` `LIVE_MAX_DAILY_LOSS` 40000 → 20000 (user rule: day stop ₹1,000 per lot; 20 lots). Backup `data/backup/env-before-day-stop-2026-12-10`. Service was stopped; read at the 11 Dec 09:05 start. Code on the server still cf7c231 (V4, V5, S8, context and the paper day stop are not deployed yet). New runtime folder once deployed: `data/context/` (days.json, context-DATE.jsonl).
-
+- 2026-12-11 03:49 IST: deployed backend 36b6ef5 (V4, V5, S8 + market context, day stop ₹1,000/lot, S7 ₹2,000). Live switched to S8_ADAPTIVE, 10 lots, LIVE_MAX_DAILY_LOSS 10000 (backup env-before-s8-live-2026-12-11). New runtime folder data/context/.
