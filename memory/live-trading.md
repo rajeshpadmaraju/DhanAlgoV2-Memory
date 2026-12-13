@@ -125,3 +125,10 @@ User: "today make s8 live with 10 lots 10k stop...make v2 paper only".
 - What the user was told: S8 has never traded, even on paper; its +91.7k is a replay of 8 days it was designed on; half of that is two expiry mornings (next expiry Tue 15 Dec); the 2-minute rule is off; the live broker sells exits with its ladder (limit 1.5% below, then 5%, then market), it does not rest a real limit at the +4.9% target.
 - **Done 11 Dec 03:49 IST:** deployed backend 36b6ef5 (456 server tests passed); server `.env` set to LIVE_STRATEGY_ID=S8_ADAPTIVE, LIVE_LOTS=10, LIVE_MAX_LOTS=10, LIVE_MAX_DAILY_LOSS=10000 (backup `data/backup/env-before-s8-live-2026-12-11`). Pre-flight on the server: all checks passed (token valid to 12 Dec 03:32, static IP whitelisted, funds ₹2,99,888, no open F&O positions). Context dry run on the server: 4 recorded days (7-10 Dec), yardstick 36.7 points for 11 Dec, confirmation rule off. Service starts at 09:05 on its schedule.
 
+
+## 2026-12-14: S8 at 20 lots, day stop ₹20,000 (user's decision)
+
+User, 14 Dec ~01:00 IST: "for today market i would like to go with 20 lots", then "yes set 20 lots, keep day stop 20000".
+- Server .env: LIVE_LOTS=20, LIVE_MAX_LOTS=20, LIVE_MAX_DAILY_LOSS=20000 (was 10 / 10 / 10000; backup data/backup/env-before-20-lots-2026-12-14). TRADE_LOTS_OVERRIDE stays 10 (paper size). Restarted 01:01; live status shows 20 lots, cap 20,000, not halted; feed connected; token valid until 15 Dec 00:52.
+- Funds ₹3,28,791: covers an option price up to about ₹245 at 1,300 qty; a dearer entry is skipped. Pre-flight's funds line says FAIL because it assumes ₹300 (₹3.9L); all other checks pass.
+- The user said "for today". Not decided: whether 15 Dec goes back to 10. At 20 lots, S8's expiry-momentum trades on Tue 15 Dec (first time live) would be 10 lots.
