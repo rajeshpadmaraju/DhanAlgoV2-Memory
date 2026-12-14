@@ -41,3 +41,10 @@ S8's 34 fades (day stop off), V2's 68 as a cross-check. In the LIST of trades ta
 - Worst pair on both: tie + PCR step under 0.005 (S8 5 trades −18.4k; V2 12 trades −29.2k).
 
 As RULES in the engine the same levels do not carry over: "rose 1%+ in 2 min" gives S8 +84.8k (from +111.8k), S15 +103.4k (from +134.9k), V2 −38.4k, V3 −16.2k; thresholds 0.5/1/1.5/2% swing V2 between −38k and +107k. Requiring a level makes the strategy wait and buy a different trade later. Only "rose 2%+ in 2 min" was even across the four (S8 +109.4k worst day −1.5k on 26 trades; S15 +122.7k / −1.4k; V2 +107.2k / −3.6k; V3 +111.0k / −4.1k), but its neighbours at 1% and 1.5% are not: treat as a paper-test idea, not a finding.
+
+## Built: S16_HYBRID_GROWTH = S15 + the 2% rule (15 Dec 2026, user: "yes build S15 with the 2% rule as paper only")
+
+- `s15_hybrid.py` now runs for every id in `cfg.HYBRID_STRATEGY_IDS` through a `Variant` (id, params, signal prefix, `min_wall_growth`); `s16_hybrid_growth.py` is the variant with `S16_MIN_WALL_GROWTH = 0.02` (wall OI over the last 4 snapshots). Registered as an experiment of S15, so the day report compares them and its P&L stays out of the combined total. Engine/replay/service use the id tuple. Frontend: S16 gets S15's exit text plus the entry rule.
+- Checks: S16 through the engine = the researched rule exactly (26 trades, +122,730, worst day −1,424, days up/down 7/1); with the rule at 0 it is trade for trade S15; all 496 trades of the 18 existing strategies identical to HEAD; 578 tests (11 new; 11 of 12 deliberate breaks caught, the 12th is the float boundary at exactly 2%).
+- Rule moved: 1% +103.4k (worst day −20.7k), 1.5% +128.4k (−1.4k), 2% +122.7k (−1.4k), 2.5% +107.0k (−0.4k), 3% +77.9k (−7.2k). S15 as built +134.9k (−10.1k).
+- Paper only. Not built at the same time: V6 (V3 + "a tie is not enough"), PCR window fix.

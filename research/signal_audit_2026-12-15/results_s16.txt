@@ -1,0 +1,44 @@
+S15 as built (was +134,872)         +134,872 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 6/4 | +22.7  -8.1 +32.6 +35.2  -2.1 +26.1  +6.4  -7.4 +39.6 -10.1
+S16 (research: +122,730, n 26)      +122,730 n  26 win  65% worst day   -1,424 worst trade   -7,646 up/dn 7/1 | +22.7  +0.0  +4.5 +27.7  +7.8 +26.1  -1.4  +0.0 +21.3 +14.1
+S16 with the rule at 0 trades exactly like S15: True
+  S16 at 1.0%                       +103,426 n  35 win  54% worst day  -20,728 worst trade  -23,742 up/dn 7/3 | +22.7  -8.1 +18.6 +25.8 +18.4 +26.1 -20.7  -2.5 +22.4  +0.6
+  S16 at 1.5%                       +128,440 n  29 win  66% worst day   -1,424 worst trade   -7,646 up/dn 7/1 | +22.7  +0.0  +1.4 +27.7  +9.0 +26.1  -1.4  +0.0 +28.9 +14.1
+  S16 at 2.5%                       +106,988 n  20 win  65% worst day     -394 worst trade   -3,867 up/dn 6/1 | +22.7  +0.0  +0.0 +20.0 +17.7 +26.1  +7.4  +0.0 +13.5  -0.4
+  S16 at 3.0%                        +77,900 n  16 win  50% worst day   -7,154 worst trade   -3,867 up/dn 5/1 | +22.7  +0.0  +0.0 +20.0  +4.3 +26.1  +0.0  +0.0 +11.9  -7.2
+
+12-01  S15  +22,718 (3)  S16  +22,718 (3)
+      11:21-11:31 S16_MOMO_DOWN  25900PE  5 lots   67.08->  65.17 hold_time_exceeded       -718  
+      11:43-11:53 S16_MOMO_DOWN  25850PE  5 lots   43.79->  38.41 hold_time_exceeded     -1,826  
+      12:05-12:17 S16_MOMO_UP    25900CE  5 lots   56.81-> 134.97 hold_time_exceeded    +25,262  
+12-02  S15   -8,067 (1)  S16       +0 (0)
+12-03  S15  +32,555 (4)  S16   +4,500 (1)
+      11:09-11:21 S16_FADE_PE    25650CE 10 lots  206.48-> 213.98 profit_limit_exit      +4,500  the floor at 25600 grew +2.1% in 2 min (needs 2%)
+12-04  S15  +35,161 (6)  S16  +27,694 (6)
+      10:31-10:35 S16_FADE_PE    25650CE 10 lots  190.57-> 225.36 profit_limit_exit     +22,229  the floor at 25600 grew +3.9% in 2 min (needs 2%)
+      10:50-10:57 S16_FADE_PE    25750CE 10 lots  180.78-> 193.07 profit_limit_exit      +7,647  the floor at 25700 grew +2.4% in 2 min (needs 2%)
+      11:15-11:30 S16_FADE_PE    25800CE 10 lots  163.76-> 165.40 bounce_limit_exit        +764  the floor at 25700 grew +2.4% in 2 min (needs 2%)
+      11:53-12:07 S16_FADE_CE    25700PE 10 lots  135.85-> 131.64 profit_stop_exit       -2,988  the wall at 25800 grew +3.6% in 2 min (needs 2%)
+      13:11-13:14 S16_FADE_CE    25700PE 10 lots  117.64-> 111.84 wall_collapse_exit     -3,991  the wall at 25800 grew +2.2% in 2 min (needs 2%)
+      13:33-13:39 S16_FADE_PE    25700CE 10 lots  173.24-> 179.94 profit_limit_exit      +4,032  the floor at 25650 grew +3.7% in 2 min (needs 2%)
+12-07  S15   -2,122 (5)  S16   +7,754 (4)
+      10:30-10:37 S16_FADE_PE    25750CE 10 lots  110.20-> 113.38 profit_stop_exit       +1,846  the floor at 25700 grew +2.4% in 2 min (needs 2%)
+      11:11-11:20 S16_FADE_PE    25800CE 10 lots   99.39-> 103.43 profit_stop_exit       +2,421  the floor at 25750 grew +2.1% in 2 min (needs 2%)
+      12:31-12:33 S16_FADE_PE    25750CE 10 lots   93.41-> 100.74 profit_stop_exit       +4,564  the floor at 25700 grew +3.5% in 2 min (needs 2%)
+      12:49-12:57 S16_FADE_PE    25750CE 10 lots  108.29-> 106.96 profit_stop_exit       -1,077  the floor at 25700 grew +2.0% in 2 min (needs 2%)
+12-08  S15  +26,146 (4)  S16  +26,146 (4)
+      09:46-09:56 S16_MOMO_UP    25950CE  5 lots   70.98->  70.42 hold_time_exceeded       -284  
+      10:09-10:19 S16_MOMO_UP    26000CE  5 lots   50.05->  97.76 hold_time_exceeded    +15,390  
+      11:20-11:30 S16_MOMO_UP    26100CE  5 lots   67.18->  77.11 hold_time_exceeded     +3,122  
+      11:51-12:01 S16_MOMO_DOWN  26100PE  5 lots   44.42->  69.08 hold_time_exceeded     +7,918  
+12-09  S15   +6,413 (4)  S16   -1,424 (3)
+      10:31-10:46 S16_FADE_CE    25950PE 10 lots  180.75-> 192.71 profit_limit_exit      +7,433  the wall at 26000 grew +2.8% in 2 min (needs 2%)
+      11:38-11:42 S16_FADE_PE    25950CE 10 lots  220.97-> 219.70 profit_stop_exit       -1,212  the floor at 25900 grew +2.0% in 2 min (needs 2%)
+      11:58-12:22 S16_FADE_PE    25950CE 10 lots  215.77-> 204.57 wall_collapse_exit     -7,646  the floor at 25900 grew +2.1% in 2 min (needs 2%)
+12-10  S15   -7,411 (2)  S16       +0 (0)
+12-11  S15  +39,614 (6)  S16  +21,272 (2)
+      11:24-11:28 S16_FADE_PE    25650CE 10 lots  156.75-> 159.55 profit_stop_exit       +1,528  the floor at 25600 grew +2.7% in 2 min (needs 2%)
+      12:46-12:58 S16_FADE_PE    25850CE 10 lots  152.76-> 183.63 profit_stop_exit      +19,744  the floor at 25800 grew +2.3% in 2 min (needs 2%)
+12-14  S15  -10,135 (1)  S16  +14,069 (3)
+      11:37-11:45 S16_FADE_PE    25900CE 10 lots   95.65-> 106.37 profit_stop_exit       +6,760  the floor at 25850 grew +2.7% in 2 min (needs 2%)
+      12:47-12:54 S16_FADE_PE    25900CE 10 lots   90.00->  85.22 bounce_stop_exit       -3,287  the floor at 25800 grew +3.9% in 2 min (needs 2%)
+      13:42-13:45 S16_FADE_PE    25850CE 10 lots   98.41-> 115.05 profit_limit_exit     +10,596  the floor at 25800 grew +2.0% in 2 min (needs 2%)
