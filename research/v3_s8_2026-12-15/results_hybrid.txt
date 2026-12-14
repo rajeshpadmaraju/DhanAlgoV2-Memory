@@ -1,0 +1,137 @@
+per day: 01 02 03 04 07 08 09 10 11 14 (01, 08 expiry)
+
+## reference
+V3 alone                                                     +94,277 n  57 win  63% worst day  -15,224 worst trade  -13,143 up/dn 6/4 lots 10   |  +0.2 +22.4 +36.8 +49.0  +8.0  -0.7  -3.0 -15.2 -12.6  +9.4
+S8 alone                                                    +111,770 n  36 win  56% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -2.4 +16.8 +18.9  +8.5 +26.1  -1.6  +2.6 +30.2 -10.1
+
+## fades only (no expiry-morning trades): which of S8's rules help V3?
+V3 + against rule                                            +62,576 n  45 win  58% worst day  -13,820 worst trade  -13,143 up/dn 4/6 lots 10   |  -4.0  -5.5 +37.7 +73.9 +10.7 -13.8  +0.5 -13.4 -13.3 -10.1
+V3 + side rule (CE only / PE only in a one-way market)      +111,569 n  59 win  66% worst day  -15,224 worst trade  -13,143 up/dn 6/4 lots 10   |  +0.2 +14.3 +26.8 +49.0  +8.0  -0.7  -0.2 -15.2 +30.4  -0.9
+V3 + against + side                                          +92,515 n  47 win  62% worst day  -13,820 worst trade  -13,143 up/dn 5/5 lots 10   |  -4.0 -13.6 +32.6 +65.9 +10.7 -13.8  +0.5 -13.4 +37.9 -10.1
+V3 + against + side + no trade in a dead market              +86,008 n  29 win  66% worst day  -10,135 worst trade  -10,135 up/dn 4/4 lots 10   |  +0.0  -8.1 +32.6 +35.2  -2.1  +0.0  +6.4  -7.4 +39.6 -10.1
+V3 + against, only in a moving market                        +78,808 n  13 win  69% worst day  -12,238 worst trade   -7,714 up/dn 4/2 lots 10   |  +0.0  +0.0 +20.4 +34.4  -7.7  +0.0 +10.6  +0.0 +33.5 -12.2
+
+## the same with S8's expiry-morning trades added (one position at a time, one day stop of 10,000)
+HYBRID A: V3 + against + expiry mornings                    +129,517 n  54 win  59% worst day  -13,382 worst trade  -13,143 up/dn 6/4 lots 10   | +20.5  -5.5 +37.7 +73.9 +10.7 +28.6  +0.5 -13.4 -13.3 -10.1
+HYBRID B: A, and no fades on expiry day                     +129,295 n  47 win  62% worst day  -13,382 worst trade  -13,143 up/dn 6/4 lots 10   | +22.7  -5.5 +37.7 +73.9 +10.7 +26.1  +0.5 -13.4 -13.3 -10.1
+HYBRID C: V3 + against + side + expiry mornings             +159,456 n  56 win  62% worst day  -13,609 worst trade  -13,143 up/dn 7/3 lots 10   | +20.5 -13.6 +32.6 +65.9 +10.7 +28.6  +0.5 -13.4 +37.9 -10.1
+HYBRID D: C, and no fades on expiry day                     +159,234 n  49 win  65% worst day  -13,609 worst trade  -13,143 up/dn 7/3 lots 10   | +22.7 -13.6 +32.6 +65.9 +10.7 +26.1  +0.5 -13.4 +37.9 -10.1
+V3 + expiry mornings, no against rule                       +127,648 n  62 win  61% worst day  -15,224 worst trade  -13,143 up/dn 7/3 lots 10   | +20.5 +22.4 +36.8 +49.0  +8.0 +12.4  -3.0 -15.2 -12.6  +9.4
+
+## hybrid A / B with the against limit moved (units of the day's yardstick; 0.5 is S8's)
+A, against 0.25 units                                        +80,729 n  52 win  54% worst day  -13,382 worst trade  -10,301 up/dn 6/4 lots 10   | +18.1  +2.6 +37.7 +49.9  +6.4  +9.6  -6.7 -13.4 -13.3 -10.1
+B, against 0.25 units                                       +101,954 n  45 win  58% worst day  -13,382 worst trade  -10,301 up/dn 6/4 lots 10   | +22.7  +2.6 +37.7 +49.9  +6.4 +26.1  -6.7 -13.4 -13.3 -10.1
+A, against 0.35 units                                        +78,045 n  52 win  52% worst day  -13,657 worst trade  -10,135 up/dn 6/4 lots 10   | +18.1  +2.6 +37.7 +49.9 +10.7  +9.6 -13.7 -13.4 -13.3 -10.1
+B, against 0.35 units                                        +99,270 n  45 win  56% worst day  -13,657 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  +2.6 +37.7 +49.9 +10.7 +26.1 -13.7 -13.4 -13.3 -10.1
+A, against 0.5 units                                        +129,517 n  54 win  59% worst day  -13,382 worst trade  -13,143 up/dn 6/4 lots 10   | +20.5  -5.5 +37.7 +73.9 +10.7 +28.6  +0.5 -13.4 -13.3 -10.1
+B, against 0.5 units                                        +129,295 n  47 win  62% worst day  -13,382 worst trade  -13,143 up/dn 6/4 lots 10   | +22.7  -5.5 +37.7 +73.9 +10.7 +26.1  +0.5 -13.4 -13.3 -10.1
+A, against 0.65 units                                       +161,785 n  63 win  60% worst day  -13,382 worst trade  -13,143 up/dn 7/3 lots 10   | +20.5  -1.7 +43.7 +74.6 +10.7 +28.6  +4.8 -13.4 -13.3  +7.4
+B, against 0.65 units                                       +161,564 n  56 win  62% worst day  -13,382 worst trade  -13,143 up/dn 7/3 lots 10   | +22.7  -1.7 +43.7 +74.6 +10.7 +26.1  +4.8 -13.4 -13.3  +7.4
+A, against 0.75 units                                       +129,989 n  60 win  60% worst day  -15,224 worst trade  -13,674 up/dn 8/2 lots 10   | +20.5 +24.3 +43.7 +46.6 +10.7  +0.6  +4.8 -15.2 -13.3  +7.4
+B, against 0.75 units                                       +157,735 n  53 win  66% worst day  -15,224 worst trade  -13,674 up/dn 8/2 lots 10   | +22.7 +24.3 +43.7 +46.6 +10.7 +26.1  +4.8 -15.2 -13.3  +7.4
+A, against 1.0 units                                        +164,939 n  66 win  62% worst day  -15,224 worst trade  -13,674 up/dn 9/1 lots 10   | +20.5 +23.2 +43.7 +46.6  +8.0  +0.6  +0.8 -15.2 +27.4  +9.4
+B, against 1.0 units                                        +192,685 n  59 win  68% worst day  -15,224 worst trade  -13,674 up/dn 9/1 lots 10   | +22.7 +23.2 +43.7 +46.6  +8.0 +26.1  +0.8 -15.2 +27.4  +9.4
+
+## hybrid B day by day against its parents
+
+12-01  V3 +217 | S8 +22,718 | hybrid B +22,718
+     11:21-11:31 momentum 25900PE  5 lots   67.08->  65.17 hold_time_exceeded         -718  (S8 took it too)
+     11:43-11:53 momentum 25850PE  5 lots   43.79->  38.41 hold_time_exceeded       -1,826  (S8 took it too)
+     12:05-12:17 momentum 25900CE  5 lots   56.81-> 134.97 hold_time_exceeded      +25,262  (S8 took it too)
+     skipped V3 trade 10:43 25950CE   -4,990
+     skipped V3 trade 11:06 25900CE   +3,155
+     skipped V3 trade 11:29 25850CE   +2,053
+
+12-02  V3 +22,428 | S8 -2,352 | hybrid B -5,515
+     10:57-11:04 fade     25600CE 10 lots  215.72-> 223.68 profit_timeout_exit      +4,784  (V3 took it too)
+     11:49-11:55 fade     25600CE 10 lots  219.99-> 208.15 bounce_timeout_exit      -8,067  (S8 took it too)
+     12:30-12:36 fade     25550CE 10 lots  236.30-> 249.41 profit_limit_exit        +8,094  (V3 took it too)
+     13:09-13:13 fade     25650CE 10 lots  216.88-> 211.39 profit_stop_exit         -3,943  (new timing)
+     13:27-13:35 fade     25650CE 10 lots  217.16-> 207.91 wall_collapse_exit       -6,383  (new timing)
+     skipped V3 trade 11:42 25600PE  +14,751
+     skipped V3 trade 13:06 25650PE   -5,657
+     skipped V3 trade 13:24 25650PE     +456
+
+12-03  V3 +36,820 | S8 +16,797 | hybrid B +37,744
+     11:06-11:21 fade     25650CE 10 lots  202.31-> 213.98 profit_limit_exit        +7,212  (V3 took it too)
+     13:07-13:19 fade     25550CE 10 lots  222.78-> 225.01 bounce_limit_exit        +1,056  (V3 took it too)
+     13:32-13:36 fade     25600CE 10 lots  204.82-> 232.01 profit_limit_exit       +17,277  (V3 took it too)
+     13:58-14:04 fade     25600CE 10 lots  212.11-> 231.49 profit_stop_exit        +12,199  (V3 took it too)
+     skipped V3 trade 10:43 25550CE   +5,910
+     skipped V3 trade 11:49 25550CE   -6,834
+
+12-04  V3 +48,985 | S8 +18,936 | hybrid B +73,856
+     10:30-10:35 fade     25650CE 10 lots  193.49-> 225.36 profit_limit_exit       +20,330  (V3 took it too)
+     10:50-10:57 fade     25750CE 10 lots  180.78-> 193.07 profit_limit_exit        +7,647  (V3 took it too)
+     11:15-11:30 fade     25800CE 10 lots  163.76-> 165.40 bounce_limit_exit          +764  (V3 took it too)
+     11:46-12:08 fade     25750PE 10 lots  141.96-> 164.39 profit_limit_exit       +14,286  (new timing)
+     12:30-12:36 fade     25700CE 10 lots  173.87-> 189.11 profit_limit_exit        +9,572  (V3 took it too)
+     12:51-12:52 fade     25650CE 10 lots  187.71-> 189.59 bounce_limit_exit          +883  (V3 took it too)
+     13:07-13:12 fade     25700CE 10 lots  164.02-> 189.67 profit_limit_exit       +16,341  (new timing)
+     13:33-13:39 fade     25700CE 10 lots  173.24-> 179.94 profit_limit_exit        +4,032  (V3 took it too)
+     skipped V3 trade 11:45 25750CE  -11,287
+     skipped V3 trade 13:07 25700CE  +17,043
+
+12-07  V3 +7,980 | S8 +8,459 | hybrid B +10,653
+     10:30-10:37 fade     25750CE 10 lots  110.20-> 113.38 profit_stop_exit         +1,846  (V3 took it too)
+     10:52-10:57 fade     25750PE 10 lots   99.34-> 104.29 profit_limit_exit        +3,011  (V3 took it too)
+     11:10-11:20 fade     25800CE 10 lots  101.88-> 103.43 profit_stop_exit           +801  (V3 took it too)
+     11:33-12:05 fade     25750PE 10 lots   78.46->  93.37 profit_limit_exit        +9,505  (V3 took it too)
+     12:30-12:30 fade     25750PE 10 lots  101.25-> 100.54 profit_stop_exit           -664  (V3 took it too)
+     12:47-12:56 fade     25750CE 10 lots  111.38-> 112.49 bounce_limit_exit          +501  (S8 took it too)
+     13:10-13:16 fade     25750CE 10 lots  105.25->  98.33 wall_collapse_exit       -4,699  (new timing)
+     13:32-13:36 fade     25750CE 10 lots  104.12-> 104.43 profit_stop_exit             -7  (V3 took it too)
+     13:50-13:56 fade     25750PE 10 lots   82.21->  83.03 bounce_limit_exit          +358  (V3 took it too)
+     skipped V3 trade 12:45 25750PE     +358
+     skipped V3 trade 13:03 25750CE   -7,228
+
+12-08  V3 -714 | S8 +26,146 | hybrid B +26,146
+     09:46-09:56 momentum 25950CE  5 lots   70.98->  70.42 hold_time_exceeded         -284  (S8 took it too)
+     10:09-10:19 momentum 26000CE  5 lots   50.05->  97.76 hold_time_exceeded      +15,390  (S8 took it too)
+     11:20-11:30 momentum 26100CE  5 lots   67.18->  77.11 hold_time_exceeded       +3,122  (S8 took it too)
+     11:51-12:01 momentum 26100PE  5 lots   44.42->  69.08 hold_time_exceeded       +7,918  (S8 took it too)
+     skipped V3 trade 10:30 26100PE   +4,678
+     skipped V3 trade 11:01 26100PE   -6,741
+     skipped V3 trade 11:37 26100CE   -2,129
+     skipped V3 trade 11:59 26050PE  +13,887
+     skipped V3 trade 12:30 26050CE   -1,968
+     skipped V3 trade 12:52 26050CE   -8,441
+
+12-09  V3 -2,961 | S8 -1,580 | hybrid B +475
+     10:30-10:46 fade     25950PE 10 lots  175.90-> 192.71 profit_limit_exit       +10,587  (V3 took it too)
+     11:24-11:37 fade     25950CE 10 lots  214.82-> 217.36 profit_timeout_exit      +1,270  (S8 took it too)
+     11:49-12:04 fade     25950PE 10 lots  163.36-> 164.99 bounce_limit_exit          +759  (S8 took it too)
+     12:30-12:32 fade     25950CE 10 lots  211.60-> 213.72 bounce_limit_exit        +1,002  (V3 took it too)
+     12:47-13:14 fade     25950CE 10 lots  212.81-> 193.13 wall_collapse_exit      -13,143  (V3 took it too)
+     skipped V3 trade 11:17 25900PE     +710
+     skipped V3 trade 11:35 25950PE   -6,204
+     skipped V3 trade 11:53 25950PE   +6,843
+     skipped V3 trade 13:29 25900CE   -3,842
+     skipped V3 trade 13:52 25850CE   +1,085
+
+12-10  V3 -15,224 | S8 +2,554 | hybrid B -13,382
+     10:48-11:02 fade     25850PE 10 lots  148.36-> 139.10 wall_collapse_exit       -6,283  (new timing)
+     11:18-11:53 fade     25850CE 10 lots  188.21-> 189.95 profit_timeout_exit        +792  (new timing)
+     12:30-12:39 fade     25850PE 10 lots  137.79-> 133.98 profit_stop_exit         -2,731  (new timing)
+     12:52-12:58 fade     25850PE 10 lots  139.39-> 138.11 bounce_timeout_exit      -1,092  (new timing)
+     13:10-13:24 fade     25800PE 10 lots  128.82-> 122.93 wall_collapse_exit       -4,067  (S8 took it too)
+     skipped V3 trade 10:34 25850CE   -5,074
+     skipped V3 trade 10:59 25900CE  -10,149
+
+12-11  V3 -12,645 | S8 +30,227 | hybrid B -13,264
+     10:57-10:59 fade     25700CE 10 lots  146.93-> 143.83 profit_stop_exit         -2,285  (new timing)
+     11:14-11:16 fade     25650CE 10 lots  157.16-> 151.66 wall_collapse_exit       -3,858  (new timing)
+     11:31-11:36 fade     25650CE 10 lots  170.50-> 160.00 wall_collapse_exit       -7,122  (new timing)
+     skipped V3 trade 10:30 25700CE   -7,496
+     skipped V3 trade 10:46 25650CE   -5,149
+
+12-14  V3 +9,390 | S8 -10,135 | hybrid B -10,135
+     10:37-10:44 fade     25950CE 10 lots   96.56->  81.24 wall_collapse_exit      -10,135  (S8 took it too)
+     skipped V3 trade 10:30 25950PE     +482
+     skipped V3 trade 10:55 25900CE   +1,908
+     skipped V3 trade 11:31 25900CE     +413
+     skipped V3 trade 11:50 25850PE   +6,188
+     skipped V3 trade 12:30 25850CE   +9,048
+     skipped V3 trade 12:47 25900CE   -3,287
+     skipped V3 trade 13:08 25850PE     -722
+     skipped V3 trade 13:42 25850PE   -4,640

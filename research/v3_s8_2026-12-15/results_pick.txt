@@ -1,0 +1,90 @@
+per day: 01 02 03 04 07 08 09 10 11 14
+V3 alone                                                     +94,277 n  57 win  63% worst day  -15,224 worst trade  -13,143 up/dn 6/4 lots 10   |  +0.2 +22.4 +36.8 +49.0  +8.0  -0.7  -3.0 -15.2 -12.6  +9.4
+S8 alone                                                    +111,770 n  36 win  56% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -2.4 +16.8 +18.9  +8.5 +26.1  -1.6  +2.6 +30.2 -10.1
+
+## candidate 1: S8 picks, V3 exits, S8's expiry mornings. One setting of S8's reading moved at a time, S8 alone on the same setting underneath
+candidate 1 as it would be built                            +134,872 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  -8.1 +32.6 +35.2  -2.1 +26.1  +6.4  -7.4 +39.6 -10.1
+  cand 1, against 0.35 units                                +141,658 n  35 win  66% worst day  -10,135 worst trade  -10,135 up/dn 6/3 lots 10   | +22.7  +0.0 +32.6 +35.2  +8.9 +26.1  -3.6  -7.4 +37.4 -10.1
+    S8 alone, against 0.35 units                            +108,273 n  35 win  57% worst day  -10,135 worst trade  -10,135 up/dn 7/2 lots 10   | +22.7  +0.0 +16.8 +18.9 +12.0 +26.1  -8.7  +2.6 +28.0 -10.1
+  cand 1, against 0.65 units                                +137,280 n  41 win  63% worst day   -8,121 worst trade   -8,067 up/dn 6/4 lots 10   | +22.7  -8.1 +33.6 +35.2  -2.8 +26.1  +6.4  -7.4 +39.6  -8.1
+    S8 alone, against 0.65 units                            +104,320 n  40 win  52% worst day  -14,845 worst trade  -10,287 up/dn 7/3 lots 10   | +22.7  -2.4 +14.7 +18.9  +7.8 +26.1  -1.6  +2.6 +30.2 -14.8
+  cand 1, against rule off                                   +97,932 n  48 win  58% worst day  -13,724 worst trade  -13,824 up/dn 7/3 lots 10   | +22.7 -13.7 +26.8 +17.5  +0.4 +26.1  -5.8 -12.5 +32.1  +4.3
+    S8 alone, against rule off                               +70,498 n  47 win  45% worst day  -10,534 worst trade  -11,287 up/dn 6/4 lots 10   | +22.7  -6.1 -10.5  +4.9  +9.4 +26.1  +1.1  -2.5 +27.9  -2.4
+  cand 1, dead below 0.8 units                              +166,057 n  44 win  68% worst day  -13,962 worst trade  -13,143 up/dn 7/3 lots 10   | +22.7 -14.0 +32.6 +65.9 +15.0 +26.1  +0.5 -10.6 +37.9 -10.1
+    S8 alone, dead below 0.8 units                          +102,216 n  46 win  54% worst day  -10,135 worst trade  -13,143 up/dn 6/4 lots 10   | +22.7  -6.3 +16.8 +30.6  +6.1 +26.1  -9.2  -3.1 +28.5 -10.1
+  cand 1, dead below 1.2 units                              +128,774 n  30 win  60% worst day  -15,013 worst trade  -13,641 up/dn 6/3 lots 10   | +22.7  +0.0 +32.6 +34.4  +2.9 +26.1  -4.6  -3.8 +33.5 -15.0
+    S8 alone, dead below 1.2 units                          +104,867 n  30 win  57% worst day  -11,270 worst trade  -13,641 up/dn 6/3 lots 10   | +22.7  +0.0 +16.8 +21.4  +9.5 +26.1  -4.7  -3.8 +28.0 -11.3
+  cand 1, trend needs score 2                               +121,280 n  36 win  61% worst day  -10,135 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  -8.1 +28.3 +25.8  -2.1 +26.1  +6.4  -7.4 +39.6 -10.1
+    S8 alone, trend needs score 2                           +104,834 n  36 win  53% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -2.4 +12.7 +16.1  +8.5 +26.1  -1.6  +2.6 +30.2 -10.1
+  cand 1, trend needs score 4                               +157,353 n  38 win  68% worst day  -10,135 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  -2.0 +37.7 +43.1  -2.1 +26.1  +6.4  -7.4 +43.0 -10.1
+    S8 alone, trend needs score 4                           +118,778 n  38 win  58% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -1.8 +18.9 +20.4  +8.5 +26.1  -1.6  +2.6 +33.1 -10.1
+  cand 1, one-way market ignored (both sides)               +103,184 n  34 win  59% worst day  -13,264 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  +0.0 +37.7 +43.1  -2.1 +26.1  +6.4  -7.4 -13.3 -10.1
+    S8 alone, one-way market ignored (both sides)            +96,687 n  38 win  58% worst day  -10,135 worst trade  -16,037 up/dn 8/2 lots 10   | +22.7  +0.2 +18.9 +20.4  +8.5 +26.1  -1.6  +2.6  +8.9 -10.1
+  cand 1, fixed yardstick 40                                +178,744 n  37 win  70% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -8.1 +32.6 +71.1 +12.4 +26.1  +6.4  -7.9 +33.5 -10.1
+    S8 alone, fixed yardstick 40                            +127,841 n  38 win  58% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -2.4 +16.8 +35.0 +11.1 +26.1  -1.6  +2.1 +28.0 -10.1
+
+## V3's exit settings moved, candidate 1
+  cand 1, {'S1V3_BOUNCE_WAIT_SEC': 0}                       +132,349 n  36 win  50% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -2.4 +32.4 +30.7  +0.6 +26.1  +3.5  -5.4 +34.2 -10.1
+  cand 1, {'S1V3_PROFIT_WAIT_SEC': 0}                       +112,854 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -8.1 +27.5 +18.2  +6.9 +26.1  +1.3  -7.4 +35.7 -10.1
+  cand 1, {'S1V3_PROFIT_LIMIT_PCT': 0.02}                   +128,891 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 7/3 lots 10   | +22.7  -8.1 +29.7 +30.4  +3.0 +26.1  +5.2  -7.4 +37.3 -10.1
+  cand 1, {'S1V3_PROFIT_LIMIT_PCT': 0.05}                   +139,070 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  -8.1 +35.2 +29.8  -2.1 +26.1  +8.8  -7.4 +44.2 -10.1
+  cand 1, {'S1V3_PROFIT_WAIT_SEC': 120}                     +136,520 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  -8.1 +32.6 +35.2  -0.5 +26.1  +6.5  -7.4 +39.6 -10.1
+  cand 1, {'S1V3_PROFIT_WAIT_SEC': 300}                     +136,805 n  36 win  64% worst day  -10,135 worst trade  -10,135 up/dn 6/4 lots 10   | +22.7  -8.1 +32.6 +35.2  -2.1 +26.1  +8.3  -7.4 +39.6 -10.1
+
+## candidate 1 trade by trade
+
+12-01  S8 +22,718 | V3 +217 | candidate 1 +22,718
+     11:21-11:31 momentum 25900PE  5 lots   67.08->  65.17 hold_time_exceeded         -718   S8 on the same trade: 65.17 hold_time_exceeded -718
+     11:43-11:53 momentum 25850PE  5 lots   43.79->  38.41 hold_time_exceeded       -1,826   S8 on the same trade: 38.41 hold_time_exceeded -1,826
+     12:05-12:17 momentum 25900CE  5 lots   56.81-> 134.97 hold_time_exceeded      +25,262   S8 on the same trade: 134.97 hold_time_exceeded +25,262
+
+12-02  S8 -2,352 | V3 +22,428 | candidate 1 -8,067
+     11:49-11:55 fade     25600CE 10 lots  219.99-> 208.15 bounce_timeout_exit      -8,067   S8 on the same trade: 216.96 wall_collapse_exit -2,352
+
+12-03  S8 +16,797 | V3 +36,820 | candidate 1 +32,555
+     11:06-11:21 fade     25650CE 10 lots  202.31-> 213.98 profit_limit_exit        +7,212   S8 on the same trade: 206.74 wall_collapse_exit +2,515
+     13:08-13:20 fade     25550CE 10 lots  226.05-> 220.29 bounce_timeout_exit      -4,132   S8 on the same trade: 220.09 wall_collapse_exit -4,262
+     13:32-13:36 fade     25600CE 10 lots  204.82-> 232.01 profit_limit_exit       +17,277   S8 on the same trade: 224.10 wall_collapse_exit +12,145
+     13:58-14:04 fade     25600CE 10 lots  212.11-> 231.49 profit_stop_exit        +12,199   S8 on the same trade: 222.55 profit_target_exit +6,399
+
+12-04  S8 +18,936 | V3 +48,985 | candidate 1 +35,161
+     10:30-10:35 fade     25650CE 10 lots  193.49-> 225.36 profit_limit_exit       +20,330   S8 on the same trade: 217.71 wall_collapse_exit +15,367
+     10:50-10:57 fade     25750CE 10 lots  180.78-> 193.07 profit_limit_exit        +7,647   S8 on the same trade: 186.36 wall_collapse_exit +3,294
+     11:15-11:30 fade     25800CE 10 lots  163.76-> 165.40 bounce_limit_exit          +764   S8 on the same trade: 158.48 wall_collapse_exit -3,725
+     11:52-12:08 fade     25750PE 10 lots  154.12-> 164.39 profit_limit_exit        +6,378   S8 on the same trade: 158.85 wall_collapse_exit +2,784
+     13:11-13:14 fade     25700PE 10 lots  117.64-> 111.84 wall_collapse_exit       -3,991   S8 on the same trade: 111.84 wall_collapse_exit -3,991
+     13:33-13:39 fade     25700CE 10 lots  173.24-> 179.94 profit_limit_exit        +4,032   S8 on the same trade: 181.75 profit_target_exit +5,207
+
+12-07  S8 +8,459 | V3 +7,980 | candidate 1 -2,122
+     10:30-10:37 fade     25750CE 10 lots  110.20-> 113.38 profit_stop_exit         +1,846   S8 on the same trade: 115.60 profit_target_exit +3,286
+     11:04-11:20 fade     25750CE 10 lots  129.65-> 131.84 profit_stop_exit         +1,174   S8 on the same trade: 136.05 profit_target_exit +3,905
+     11:42-11:46 fade     25750CE 10 lots  114.64-> 107.31 bounce_stop_exit         -4,979   S8 on the same trade: 113.43 wall_collapse_exit -1,009
+     12:30-12:30 fade     25750PE 10 lots  101.25-> 100.54 profit_stop_exit           -664   S8 on the same trade: 106.25 profit_target_exit +3,041
+     12:47-12:56 fade     25750CE 10 lots  111.38-> 112.49 bounce_limit_exit          +501   S8 on the same trade: 110.54 wall_collapse_exit -764
+
+12-08  S8 +26,146 | V3 -714 | candidate 1 +26,146
+     09:46-09:56 momentum 25950CE  5 lots   70.98->  70.42 hold_time_exceeded         -284   S8 on the same trade: 70.42 hold_time_exceeded -284
+     10:09-10:19 momentum 26000CE  5 lots   50.05->  97.76 hold_time_exceeded      +15,390   S8 on the same trade: 97.76 hold_time_exceeded +15,390
+     11:20-11:30 momentum 26100CE  5 lots   67.18->  77.11 hold_time_exceeded       +3,122   S8 on the same trade: 77.11 hold_time_exceeded +3,122
+     11:51-12:01 momentum 26100PE  5 lots   44.42->  69.08 hold_time_exceeded       +7,918   S8 on the same trade: 69.08 hold_time_exceeded +7,918
+
+12-09  S8 -1,580 | V3 -2,961 | candidate 1 +6,413
+     10:30-10:46 fade     25950PE 10 lots  175.90-> 192.71 profit_limit_exit       +10,587   S8 on the same trade: 185.99 wall_collapse_exit +6,228
+     11:24-11:37 fade     25950CE 10 lots  214.82-> 217.36 profit_timeout_exit      +1,270   S8 on the same trade: 216.26 wall_collapse_exit +556
+     11:49-12:04 fade     25950PE 10 lots  163.36-> 164.99 bounce_limit_exit          +759   S8 on the same trade: 160.49 wall_collapse_exit -2,161
+     12:40-12:41 fade     25950CE 10 lots  230.65-> 221.71 wall_collapse_exit       -6,202   S8 on the same trade: 221.71 wall_collapse_exit -6,202
+
+12-10  S8 +2,554 | V3 -15,224 | candidate 1 -7,411
+     12:33-12:40 fade     25850PE 10 lots  139.62-> 134.87 bounce_timeout_exit      -3,344   S8 on the same trade: 138.01 wall_collapse_exit -1,307
+     13:10-13:24 fade     25800PE 10 lots  128.82-> 122.93 wall_collapse_exit       -4,067   S8 on the same trade: 135.15 profit_target_exit +3,861
+
+12-11  S8 +30,227 | V3 -12,645 | candidate 1 +39,614
+     11:01-11:03 fade     25650CE 10 lots  175.40-> 177.15 bounce_limit_exit          +818   S8 on the same trade: 172.23 wall_collapse_exit -2,374
+     11:21-11:29 fade     25650CE 10 lots  166.65-> 165.97 bounce_timeout_exit        -745   S8 on the same trade: 164.40 wall_collapse_exit -1,764
+     11:47-11:53 fade     25700CE 10 lots  159.29-> 160.88 bounce_limit_exit          +739   S8 on the same trade: 158.98 wall_collapse_exit -494
+     12:33-12:48 fade     25800CE 10 lots  143.14-> 187.05 profit_limit_exit       +28,219   S8 on the same trade: 180.49 wall_collapse_exit +23,963
+     13:02-13:16 fade     25850CE 10 lots  171.48-> 178.90 profit_stop_exit         +4,502   S8 on the same trade: 185.39 wall_collapse_exit +8,713
+     13:52-13:58 fade     25850CE 10 lots  165.57-> 175.41 profit_limit_exit        +6,081   S8 on the same trade: 169.40 wall_collapse_exit +2,182
+
+12-14  S8 -10,135 | V3 +9,390 | candidate 1 -10,135
+     10:37-10:44 fade     25950CE 10 lots   96.56->  81.24 wall_collapse_exit      -10,135   S8 on the same trade: 81.24 wall_collapse_exit -10,135
