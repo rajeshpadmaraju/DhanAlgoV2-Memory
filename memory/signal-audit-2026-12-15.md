@@ -48,3 +48,11 @@ As RULES in the engine the same levels do not carry over: "rose 1%+ in 2 min" gi
 - Checks: S16 through the engine = the researched rule exactly (26 trades, +122,730, worst day −1,424, days up/down 7/1); with the rule at 0 it is trade for trade S15; all 496 trades of the 18 existing strategies identical to HEAD; 578 tests (11 new; 11 of 12 deliberate breaks caught, the 12th is the float boundary at exactly 2%).
 - Rule moved: 1% +103.4k (worst day −20.7k), 1.5% +128.4k (−1.4k), 2% +122.7k (−1.4k), 2.5% +107.0k (−0.4k), 3% +77.9k (−7.2k). S15 as built +134.9k (−10.1k).
 - Paper only. Not built at the same time: V6 (V3 + "a tie is not enough"), PCR window fix.
+
+## Built: S17_STEADY_WALL = V3 + the 10-minute rule (15 Dec 2026, user: "this also build as a new strategy for paper")
+
+The user pasted the row "Not after a 2%+ fall in 10 min: S8 +87,014, S15 +1,16,630, V2 +1,17,672, V3 +1,67,995". Built on V3, the base where it did best (the rule made S8 and S15 worse); told the user so.
+- `s17_steady_wall.py`: V3's entry loop, then `entry_block`: no fade when the faded wall's OI fell more than `S17_MAX_WALL_FALL` (0.02) over `S17_WALL_FALL_STEPS` (20) snapshots; under 10 min of history it does not block. V3's exits via `s1v3.start_bounce_wait`. Registered as an experiment of S1_FADE compared with V3. Frontend: page text, wall side, signal labels (also the missing S15/S16 labels).
+- Checks: S17 through the engine = the researched rule exactly (63 trades, +167,995, worst day −15,224, days up/down 9/1); rule off = V3 trade for trade; all 523 trades of the 19 existing strategies identical to HEAD; 589 tests (9 new; 9 deliberate breaks all caught).
+- Where the gain is: +73.7k over V3, of which 8 Dec +28.8k and 11 Dec +40.4k; 5 days unchanged; 3 Dec −2.7k.
+- Settings moved: fall limit 1% +103.0k, 1.5% +169.9k, 2.5% +163.4k, 3% +167.1k, 4% +124.1k (a plateau from 1.5% to 3%). Window 5 min +122.5k, 8 min +122.6k, 10 min +168.0k, 12 min +81.3k (below V3), 15 min +107.0k: the result leans on the 10-minute window.
