@@ -14,3 +14,11 @@ All fades, 10 days, day stop off: wall score 0 vs +1 or more: V2 −10.7k (34 tr
 But replayed as rules (a skipped trade frees the slot for the next one), skipping on warnings did not help: S8 +111.8k → +107.3k (3+) / +110.3k (4+); S15 +134.9k → +128.3k / +138.4k; V2 and V3 worse. Only "wall must be growing, a tie is not enough" helped most versions: V2 +38.4k → +94.7k, V3 +94.3k → +107.3k, S15 +134.9k → +140.2k, S8 +111.8k → +109.1k. So the warnings are a way to SEE weak signals, not yet a proven filter.
 
 Proposed, undecided: show the audit (each check's margin + warnings) on every trade and in the day report; compute PCR on a fixed strike set in the paper strategies.
+
+## Built 15 Dec 2026 (user: "yes add the signal audit")
+
+- Backend: `app/modules/strategies/signal_audit.py` (`is_fade`, `measure`, `warnings`, `describe`, `attach`); called at the end of `engine._enter_trade`, after the live order is submitted, inside a catch-all so it can never block an entry. Every wall fade of every strategy (S1 and its versions, S8's fades, S15's fades) gets `PaperTrade.signal_audit` = {count, of, warnings, checks} and a "Signal audit: ..." line in its notes. Settings `SIGNAL_AUDIT_ENABLED`, `AUDIT_*` in config.py. Day report and replay report: new "## Signal audit" section (`report.audit_lines`): one row per fade (strategies that bought the same option in the same minute share it), then fades with 0-2 against 3+ warnings.
+- Frontend: badge "n/5 warnings" next to the signal name on closed trades and open positions of the strategy page (hover = the full line).
+- Checks: built audit on the replay gives the research split for S8 exactly (26 trades +80,003 / 8 trades −36,059; 14 Dec losers 4 warnings each). All 496 trades of the 18 strategies on the 10 days are identical with and without the audit. 565 tests pass (14 new; 10 deliberate breaks all caught).
+- Seen on the first full table (14 Dec, all strategies): the warnings pointed the WRONG way that day outside S8: fades with 3+ warnings 13 trades, 9 won, +9.8k; with 0-2 warnings 23 trades, 10 won, −9.9k. Keep it as observation.
+- Not done: the PCR strike-window fix (suggested, the user has not asked for it).
