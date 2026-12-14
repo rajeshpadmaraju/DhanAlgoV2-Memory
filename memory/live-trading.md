@@ -139,3 +139,7 @@ User, 14 Dec ~01:00 IST: "for today market i would like to go with 20 lots", the
 - User: "INCREASE THE stop loss from 20000 to 30000". The cap is min(LIVE_MAX_DAILY_LOSS, per-lot stop × LIVE_LOTS), so both changed in the server .env: LIVE_MAX_DAILY_LOSS=30000, DAY_STOP_LOSS_PER_LOT=1500 (backup data/backup/env-before-30k-stop-2026-12-14). Restarted with no open position.
 - Side effect: every paper strategy except S7 (stays ₹2,000/lot) now has ₹1,500/lot = ₹15,000 at 10 lots. V4 and S8, both stopped, can trade again.
 - Open: whether this is for 14 Dec only or the new rule.
+
+### 14 Dec ~23:00: back to 10 lots and ₹10,000 (user's decision)
+
+User: "yes, set 10 lots and 10000 day stop". Server .env: LIVE_LOTS=10, LIVE_MAX_LOTS=10, LIVE_MAX_DAILY_LOSS=10000, DAY_STOP_LOSS_PER_LOT=1000 (all strategies back to ₹1,000/lot; S7 ₹2,000). Backup data/backup/env-before-10-lots-2026-12-14. 14 Dec live result: 3 trades, net −32,277. Expiry-momentum trades on 15 Dec are live at 5 lots. Dropping QUIET: proposed, undecided.
