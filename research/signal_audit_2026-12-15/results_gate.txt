@@ -1,0 +1,48 @@
+
+S8_ADAPTIVE as built                                          +111,770 n  36 win  56% worst day  -10,135 up/dn 7/3 | +22.7  -2.4 +16.8 +18.9  +8.5 +26.1  -1.6  +2.6 +30.2 -10.1
+  skip with 4+ of the 5 warnings                              +110,324 n  38 win  55% worst day  -13,525 up/dn 8/2 | +22.7  -2.4 +16.8 +18.9  +8.5 +26.1  +0.4  +2.6 +30.2 -13.5
+  skip with 3+ of the 5 warnings                              +107,262 n  37 win  59% worst day  -15,912 up/dn 8/2 | +22.7  -2.4 +12.7 +18.9  +8.5 +26.1  +0.4  +2.6 +33.6 -15.9
+  skip with 2+ of the 5 warnings                              +116,807 n  37 win  62% worst day  -10,031 up/dn 8/2 | +22.7  -2.4 +15.2 +18.7 +10.8 +26.1 -10.0  +2.6 +30.9  +2.1
+  skip on one warning: tie                                    +109,094 n  41 win  66% worst day  -13,976 up/dn 8/2 | +22.7  -2.4 +15.2 +18.7  +4.8 +26.1 -14.0  +2.6 +35.2  +0.1
+  skip on one warning: pcr_tiny                                +96,466 n  39 win  51% worst day  -11,990 up/dn 7/3 | +22.7  -2.4 +14.8 +18.9  +0.8 +26.1  -4.9  +2.1 +30.2 -12.0
+  skip on one warning: flow                                    +97,319 n  37 win  57% worst day  -24,216 up/dn 8/2 | +22.7  -2.4 +16.8 +18.9  +3.4 +26.1 -24.2  +2.6 +32.6  +0.7
+  skip on one warning: mean                                   +116,193 n  33 win  58% worst day  -10,135 up/dn 7/3 | +22.7  -2.4 +20.0 +20.1  +8.5 +26.1  -1.6  +2.6 +30.2 -10.1
+  skip on one warning: other_side                              +86,670 n  34 win  59% worst day  -15,313 up/dn 7/3 | +22.7  -2.4 +16.8  +1.5  +8.5 +26.1 -15.3  +2.6 +36.3 -10.1
+  skip on tie AND wall fell                                    +85,853 n  38 win  58% worst day  -17,175 up/dn 7/3 | +22.7  -2.4 +12.7 +18.9  +7.3 +26.1 -17.2  +2.6 +28.6 -13.5
+  skip on tie AND tiny PCR step                               +105,071 n  39 win  56% worst day  -13,525 up/dn 8/2 | +22.7  -2.4 +16.8 +18.9  +3.2 +26.1  +0.4  +2.6 +30.2 -13.5
+
+S15_HYBRID as built                                           +134,872 n  36 win  64% worst day  -10,135 up/dn 6/4 | +22.7  -8.1 +32.6 +35.2  -2.1 +26.1  +6.4  -7.4 +39.6 -10.1
+  skip with 4+ of the 5 warnings                              +138,438 n  39 win  62% worst day   -8,513 up/dn 6/4 | +22.7  -8.1 +32.6 +35.2  -2.1 +26.1  +8.4  -7.4 +39.6  -8.5
+  skip with 3+ of the 5 warnings                              +128,340 n  38 win  58% worst day  -10,040 up/dn 6/4 | +22.7  -8.1 +28.3 +35.2  -2.1 +26.1  +8.4  -7.4 +35.3 -10.0
+  skip with 2+ of the 5 warnings                              +114,969 n  37 win  54% worst day  -10,517 up/dn 6/4 | +22.7  -8.1 +30.8 +28.4 +12.5 +26.1 -10.5  -7.4 +24.2  -3.8
+  skip on one warning: tie                                    +140,219 n  38 win  61% worst day   -8,067 up/dn 7/3 | +22.7  -8.1 +30.8 +28.4 +15.9 +26.1  -6.0  -7.4 +24.3 +13.3
+  skip on one warning: pcr_tiny                               +128,550 n  38 win  58% worst day  -10,777 up/dn 6/4 | +22.7  -8.1 +31.5 +35.2  +0.5 +26.1  -4.8  -3.4 +39.6 -10.8
+  skip on one warning: flow                                   +115,984 n  37 win  57% worst day  -20,446 up/dn 6/4 | +22.7  -8.1 +32.6 +35.2  +1.8 +26.1 -20.4  -7.4 +38.8  -5.3
+  skip on one warning: mean                                   +135,571 n  33 win  67% worst day  -10,135 up/dn 6/4 | +22.7  -8.1 +35.6 +32.8  -2.1 +26.1  +6.4  -7.4 +39.6 -10.1
+  skip on one warning: other_side                              +89,154 n  34 win  53% worst day  -15,209 up/dn 5/5 | +22.7  -8.1 +32.6 +12.8  -2.1 +26.1 -15.2  -7.4 +37.9 -10.1
+  skip on tie AND wall fell                                   +106,693 n  39 win  59% worst day   -9,183 up/dn 6/4 | +22.7  -8.1 +28.3 +35.2  +2.5 +26.1  -9.2  -7.4 +25.1  -8.5
+  skip on tie AND tiny PCR step                               +147,744 n  39 win  64% worst day   -8,067 up/dn 7/3 | +22.7  -8.1 +32.6 +35.2  +0.5 +26.1  +8.4  -7.4 +39.6  -1.8
+
+S1_FADE_V2 as built                                            +38,399 n  56 win  50% worst day  -15,494 up/dn 6/4 |  +0.1 +19.0 +23.5 +19.0 +12.3  -2.1 -10.6 -15.2 -15.5  +7.8
+  skip with 4+ of the 5 warnings                               +34,582 n  54 win  48% worst day  -18,494 up/dn 5/5 |  -3.5 +19.0 +27.6 +19.0 +12.3  -3.6 -10.6 -15.2 -18.5  +8.2
+  skip with 3+ of the 5 warnings                               +25,797 n  47 win  49% worst day  -17,057 up/dn 5/5 |  -4.1 +19.0 +29.5 +19.0 +12.1 -10.7 -11.0 -15.2 -17.1  +4.2
+  skip with 2+ of the 5 warnings                               +16,684 n  45 win  53% worst day  -16,878 up/dn 3/7 |  -4.8  -0.9 +25.8 +32.7 +23.8 -10.1 -15.3  -7.6 -16.9 -10.1
+  skip on one warning: tie                                     +94,737 n  61 win  56% worst day  -19,153 up/dn 7/3 |  -4.1 +13.1 +23.9 +25.5 +24.8  +6.5 -19.2  -8.5 +24.7  +8.1
+  skip on one warning: pcr_tiny                                -16,916 n  52 win  46% worst day  -19,723 up/dn 5/5 |  +0.0  +2.4 -10.4 +19.0 +19.4  -3.6 -19.3 -13.7 -19.7  +9.0
+  skip on one warning: flow                                    +43,398 n  49 win  51% worst day  -16,167 up/dn 4/6 |  -2.2  -1.3 +52.9  +3.6  -2.0 +26.5 -12.9 -16.2 -10.5  +5.6
+  skip on one warning: mean                                    +55,663 n  52 win  52% worst day  -16,167 up/dn 6/4 |  +0.1 +19.0 +30.6  +7.4 +12.3 -10.4 -10.6 -16.2 +29.6  -6.1
+  skip on one warning: other_side                              +33,703 n  46 win  48% worst day  -16,878 up/dn 4/6 |  -4.3  +5.0 +52.9 +23.6 +14.9 -10.1 -15.5 -14.3 -16.9  -1.7
+  skip on tie AND wall fell                                    +42,514 n  54 win  56% worst day  -18,494 up/dn 6/4 |  -4.1 +19.4 +27.6  +8.2 +24.8  +5.3 -12.5 -15.2 -18.5  +7.7
+  skip on tie AND tiny PCR step                                +49,802 n  55 win  55% worst day  -19,723 up/dn 6/4 |  -0.5 +19.4 +21.4 +19.0 +16.3 +15.3 -15.9 -13.7 -19.7  +8.2
+
+S1_FADE_V3 as built                                            +94,277 n  57 win  63% worst day  -15,224 up/dn 6/4 |  +0.2 +22.4 +36.8 +49.0  +8.0  -0.7  -3.0 -15.2 -12.6  +9.4
+  skip with 4+ of the 5 warnings                               +81,182 n  56 win  64% worst day  -20,466 up/dn 5/5 |  -4.0 +22.4 +38.8 +49.0  +8.0  -2.3  -3.0 -15.2 -20.5  +8.0
+  skip with 3+ of the 5 warnings                               +72,092 n  47 win  64% worst day  -19,029 up/dn 5/5 |  -4.6 +22.4 +37.7 +49.0  +6.6 -10.7  -0.2 -15.2 -19.0  +6.1
+  skip with 2+ of the 5 warnings                               +40,577 n  48 win  54% worst day  -16,878 up/dn 3/7 |  -5.3  -5.1 +30.8 +62.4 +14.9 -10.1 -15.3  -9.8 -16.9  -5.1
+  skip on one warning: tie                                    +107,329 n  61 win  57% worst day  -18,492 up/dn 7/3 |  -4.6 +17.7 +31.9 +51.3 +15.9  +6.2 -18.5  -9.7 +11.5  +5.7
+  skip on one warning: pcr_tiny                                +55,351 n  53 win  58% worst day  -13,689 up/dn 5/5 |  +0.2  -8.5 +30.5 +49.0 +12.6  -2.3 -10.1 -13.7 -12.6 +10.3
+  skip on one warning: flow                                    +60,045 n  50 win  58% worst day  -19,581 up/dn 5/5 |  +0.4  -5.5 +54.7 +29.2  -4.8 +28.4 -19.6 -16.2 -15.7  +9.0
+  skip on one warning: mean                                    +53,889 n  48 win  62% worst day  -16,167 up/dn 5/5 |  +0.2 +22.4 +35.6 +31.8  +8.0 -10.4  -0.2 -16.2 -10.5  -6.9
+  skip on one warning: other_side                              +67,216 n  47 win  62% worst day  -16,878 up/dn 4/6 |  -4.7  -0.4 +54.7 +52.2 +10.7 -10.1  -4.9 -15.3 -16.9  +2.0
+  skip on tie AND wall fell                                    +73,252 n  54 win  61% worst day  -20,466 up/dn 6/4 |  -4.6 +22.8 +38.8 +34.2 +15.9  +6.6 -11.9 -15.2 -20.5  +7.1
+  skip on tie AND tiny PCR step                               +101,668 n  55 win  62% worst day  -13,689 up/dn 6/4 |  -0.4 +22.8 +31.6 +49.0  +9.5 +18.0 -10.6 -13.7 -12.6  +8.0

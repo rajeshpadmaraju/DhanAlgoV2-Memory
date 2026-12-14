@@ -1,0 +1,16 @@
+# Why S8's two losers on 14 Dec were taken: signal audit (15 Dec 2026)
+
+User: "why did S8 take two trades which went opposite; is there a mistake or a wrong signal; how can we find it?" Scripts: research/signal_audit_2026-12-15 (audit.py, gate.py, results*.txt).
+
+No bug: entries follow the rules and the replay reproduces them. But two of the three required checks passed on almost nothing:
+- "Wall is holding" passes on a tie (1 update up, 1 down). 10:37: floor −5,095 in 2 min, −3.2% in 10 min. 11:54: −249, −1.9%. The 11:37 winner: 2 up, +4,613.
+- "PCR moving our way" passes on any rise: +0.004, +0.001, +0.001 on the three trades. The ordinary one-minute change of PCR is 0.0034 (median), so this check was noise.
+- Not looked at by the fade: writers' 15-min flow was against all three (−1.3% to −1.5%); NIFTY was 99-153 below the open; trade 3's floor was 79 points away (limit 80).
+
+Design flaw found: PCR = all put OI / all call OI over the snapshot's strike window, and the window moves with NIFTY (51 times on 14 Dec, PCR jumping 0.07-0.10 each time). The PCR check can pass or fail because the window moved. Not the cause on 14 Dec (window unchanged at the three entries); 3 of S8's 34 and 7 of V2's 68 entries had a moved window.
+
+All fades, 10 days, day stop off: wall score 0 vs +1 or more: V2 −10.7k (34 trades) vs +62.0k (34); S8 −3.2k (19) vs +47.1k (15). PCR step under 0.005 vs more: V2 −14.1k vs +34.6k. Five warnings (tie, wall fell in 2 min, other side +5% in 10 min, flow against, 40+ below/above the open): S8 with 0-2 warnings 26 trades +80.0k, with 3-4 warnings 8 trades −36.1k (1 won); both 14 Dec losers had 4, the winner 2.
+
+But replayed as rules (a skipped trade frees the slot for the next one), skipping on warnings did not help: S8 +111.8k → +107.3k (3+) / +110.3k (4+); S15 +134.9k → +128.3k / +138.4k; V2 and V3 worse. Only "wall must be growing, a tie is not enough" helped most versions: V2 +38.4k → +94.7k, V3 +94.3k → +107.3k, S15 +134.9k → +140.2k, S8 +111.8k → +109.1k. So the warnings are a way to SEE weak signals, not yet a proven filter.
+
+Proposed, undecided: show the audit (each check's margin + warnings) on every trade and in the day report; compute PCR on a fixed strike set in the paper strategies.

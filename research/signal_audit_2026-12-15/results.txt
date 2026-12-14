@@ -1,0 +1,77 @@
+============================== 14 Dec, S8's three trades (as replayed; the same entries as live)
+
+12-14 10:37 bought 25950 CE leaning on the put floor at 25900  →  wall_collapse_exit -10,135
+   REQUIRED and passed:
+     wall is big enough      strength 0.88 (needs 0.55), 32 points from NIFTY (needs 30-80)
+     wall is holding         last 4 steps: 1 up, 1 down, score +0 (needs 0 or more). Net change in 2 min: -5,095 (-1.8%), in 10 min: -3.2%
+     PCR moving our way      +0.004 in one minute (needs anything above 0)
+   NOT LOOKED AT by the fade (+ is for the trade, − is against):
+     other side being written at 25950: +1.5% in 10 min
+     writers' net flow, 15 min: -1.3%   NIFTY vs today's open: -99   vs the day's average: +10   last 30 min: +23   last 5 min: +4
+
+12-14 11:37 bought 25900 CE leaning on the put floor at 25850  →  profit_target_exit +2,855
+   REQUIRED and passed:
+     wall is big enough      strength 0.56 (needs 0.55), 33 points from NIFTY (needs 30-80)
+     wall is holding         last 4 steps: 2 up, 0 down, score +2 (needs 0 or more). Net change in 2 min: +4,613 (+2.7%), in 10 min: -0.5%
+     PCR moving our way      +0.001 in one minute (needs anything above 0)
+   NOT LOOKED AT by the fade (+ is for the trade, − is against):
+     other side being written at 25900: +3.7% in 10 min
+     writers' net flow, 15 min: -1.5%   NIFTY vs today's open: -148   vs the day's average: -26   last 30 min: -15   last 5 min: +17
+
+12-14 11:54 bought 25900 CE leaning on the put floor at 25800  →  wall_collapse_exit -10,287
+   REQUIRED and passed:
+     wall is big enough      strength 0.73 (needs 0.55), 79 points from NIFTY (needs 30-80)
+     wall is holding         last 4 steps: 1 up, 1 down, score +0 (needs 0 or more). Net change in 2 min: -249 (-0.1%), in 10 min: -1.9%
+     PCR moving our way      +0.001 in one minute (needs anything above 0)
+   NOT LOOKED AT by the fade (+ is for the trade, − is against):
+     other side being written at 25900: +2.8% in 10 min
+     writers' net flow, 15 min: -1.4%   NIFTY vs today's open: -153   vs the day's average: -28   last 30 min: -10   last 5 min: +5
+
+============================== PCR and the strike window, 14 Dec
+   strikes 25200-26400:  37 snapshots, PCR 0.736 to 0.871, median 0.763
+   strikes 25250-26450: 354 snapshots, PCR 0.674 to 0.934, median 0.768
+   strikes 25300-26500: 282 snapshots, PCR 0.625 to 0.947, median 0.814
+   strikes 25350-26550:  61 snapshots, PCR 0.774 to 1.041, median 0.793
+   strikes 25400-26600:   1 snapshots, PCR 0.947 to 0.947, median 0.947
+   strikes 25450-26650:   1 snapshots, PCR 0.831 to 0.831, median 0.831
+   the window moved 51 times that day; PCR before → after: [('09:15:12', 0.831, 0.947), ('09:15:42', 0.947, 1.041), ('09:19:47', 0.889, 0.947), ('09:20:18', 0.947, 0.865), ('09:25:23', 0.816, 0.888), ('09:27:56', 0.895, 0.801), ('09:28:27', 0.801, 0.871), ('09:28:58', 0.871, 0.801)]
+   normal one-minute PCR change with the same window: median 0.0034, 90% under 0.0115
+
+============================== all fades on the 10 days: does the measure at entry separate winners from losers?
+
+## S8 (day stop off): 34 fades, net +43,944
+   wall holding score                     0 (ups = downs): 19 trades,  6 won,    -3,196 | +1 or more: 15 trades, 11 won,   +47,140
+   wall net change, 2 min                 fell:  9 trades,  4 won,       +84 | rose: 25 trades, 13 won,   +43,859
+   wall change, 10 min                    fell: 14 trades,  7 won,   +13,611 | rose: 20 trades, 10 won,   +30,333
+   PCR step size                          tiny, under 0.005:  9 trades,  5 won,    -2,220 | 0.005 or more: 11 trades,  5 won,    +1,950
+   PCR step with a moved window           moved:  3 trades,  3 won,   +21,446 | same window: 31 trades, 14 won,   +22,498
+   other side written, 10 min             grew 5%+ (against):  6 trades,  3 won,   +13,255 | under 5%: 28 trades, 14 won,   +30,688
+   writers' flow, 15 min                  against (-1% or worse): 11 trades,  4 won,   -22,104 | neutral/for: 23 trades, 13 won,   +66,048
+   NIFTY vs today's open (full days)      40+ against: 11 trades,  5 won,    -7,480 | otherwise: 22 trades, 12 won,   +53,775
+   NIFTY vs the day's average             20+ against:  6 trades,  2 won,   -15,368 | otherwise: 27 trades, 15 won,   +61,664
+   last 5 minutes                         10+ against: 10 trades,  6 won,   +13,998 | otherwise: 24 trades, 11 won,   +29,946
+   warnings at entry = 0:  8 trades,  5 won,   +15,873, avg  +1,984
+   warnings at entry = 1:  7 trades,  4 won,   +19,657, avg  +2,808
+   warnings at entry = 2: 11 trades,  7 won,   +44,473, avg  +4,043
+   warnings at entry = 3:  5 trades,  0 won,   -16,193, avg  -3,239
+   warnings at entry = 4:  3 trades,  1 won,   -19,866, avg  -6,622
+
+## V2 (day stop off): 68 fades, net +51,303
+   wall holding score                     0 (ups = downs): 34 trades, 13 won,   -10,691 | +1 or more: 34 trades, 20 won,   +61,994
+   wall net change, 2 min                 fell: 18 trades,  7 won,    -4,287 | rose: 50 trades, 26 won,   +55,590
+   wall change, 10 min                    fell: 19 trades, 10 won,   +38,275 | rose: 47 trades, 22 won,   +14,369
+   PCR step size                          tiny, under 0.005: 20 trades,  7 won,   -14,083 | 0.005 or more: 17 trades, 11 won,   +34,590
+   PCR step with a moved window           moved:  7 trades,  3 won,    +8,324 | same window: 61 trades, 30 won,   +42,979
+   other side written, 10 min             grew 5%+ (against): 23 trades,  9 won,   -25,360 | under 5%: 43 trades, 23 won,   +78,004
+   writers' flow, 15 min                  against (-1% or worse): 30 trades, 16 won,   +10,610 | neutral/for: 36 trades, 16 won,   +42,034
+   NIFTY vs today's open (full days)      40+ against: 15 trades,  9 won,   +39,334 | otherwise: 45 trades, 18 won,    -7,095
+   NIFTY vs the day's average             20+ against: 16 trades,  6 won,   -15,026 | otherwise: 44 trades, 21 won,   +47,265
+   last 5 minutes                         10+ against: 23 trades, 12 won,    +4,777 | otherwise: 44 trades, 21 won,   +51,516
+   warnings at entry = 0: 13 trades,  6 won,    -6,054, avg    -466
+   warnings at entry = 1: 16 trades, 11 won,   +51,497, avg  +3,219
+   warnings at entry = 2: 23 trades,  9 won,   +30,963, avg  +1,346
+   warnings at entry = 3:  9 trades,  4 won,    -9,305, avg  -1,034
+   warnings at entry = 4:  4 trades,  2 won,    -3,086, avg    -771
+   warnings at entry = 5:  3 trades,  1 won,   -12,712, avg  -4,237
+
+14 Dec S8 trades, warnings: [('10:37', 4, -10135), ('11:37', 2, 2855), ('11:54', 4, -10287), ('12:34', 3, -6028), ('12:56', 2, -2467), ('13:36', 3, -3035)]
