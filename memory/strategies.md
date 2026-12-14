@@ -141,3 +141,8 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - Everything in adaptive-picker-2026-12-10.md. `context.py` names the regime every 30 s (scorecard of six votes, thresholds scaled by a yardstick taken from the last 5 days); `s8_adaptive.py` picks: stand aside (dead / warm-up / expiry afternoon), QUIET fade with a 4.9% target, FADE on V2's exits, MOMENTUM on expiry mornings at half size; CE only / PE only in a one-way market.
 - Backtest as built on 11 Dec (2-minute confirmation of a new regime, `CTX_CONFIRM_SNAPSHOTS = 4`): +86.2k on 28 trades, 71% wins, 7 up days / 1 down, but the down day is −19.1k from ONE fade (−23.7k), +48.9k of the total is 7 expiry-morning trades, part of that rests on a data gap (total between +67.6k and +86.2k), and everything is in-sample. Judge by playbook on paper.
 - Context files on the server: `data/context/days.json`, `data/context/context-DATE.jsonl` (`CONTEXT_DIR`).
+
+
+## S9-S14: the lab (15 Dec 2026, paper only)
+
+Six new entries that do not use the wall fade, with one shared exit ladder. Rules, evidence and caveats: `new-strategies-2026-12-15.md`.

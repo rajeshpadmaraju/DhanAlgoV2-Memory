@@ -1,0 +1,404 @@
+
+## OI flow (writers' net flow near the money): 216 settings, 95 positive (44%), median -6,425, best +113,655, worst -167,823
+   flow 10m thr 0.02 confirm 0            positive 6/12 median      +627
+   flow 10m thr 0.02 confirm 10           positive 4/12 median   -41,449
+   flow 10m thr 0.03 confirm 0            positive 4/12 median    -4,845
+   flow 10m thr 0.03 confirm 10           positive 9/12 median   +15,411
+   flow 10m thr 0.05 confirm 0            positive 2/12 median   -41,340
+   flow 10m thr 0.05 confirm 10           positive 4/12 median   -13,973
+   flow 15m thr 0.02 confirm 0            positive 5/12 median    -6,848
+   flow 15m thr 0.02 confirm 10           positive 9/12 median   +22,600
+   flow 15m thr 0.03 confirm 0            positive 10/12 median   +15,698
+   flow 15m thr 0.03 confirm 10           positive 9/12 median   +15,091
+   flow 15m thr 0.05 confirm 0            positive 8/12 median   +10,927
+   flow 15m thr 0.05 confirm 10           positive 7/12 median   +14,735
+   flow 30m thr 0.02 confirm 0            positive 5/12 median   -12,863
+   flow 30m thr 0.02 confirm 10           positive 6/12 median      -265
+   flow 30m thr 0.03 confirm 0            positive 3/12 median   -16,522
+   flow 30m thr 0.03 confirm 10           positive 3/12 median   -24,264
+   flow 30m thr 0.05 confirm 0            positive 0/12 median   -36,881
+   flow 30m thr 0.05 confirm 10           positive 1/12 median   -37,500
+   top: flow 15m thr 0.02 confirm 10 from 11:00 exit(0.12, 0.08, 0.08, None, 30) total +113,655 non-exp +92,548 n 32 worst -13,752 up/dn 6/4 | -5.8 -11.7 +21.3 -13.8 +11.5 +26.9 +5.1 -0.2 +56.8 +23.5
+   top: flow 30m thr 0.02 confirm 10 from 10:30 exit(0.12, 0.08, 0.08, None, 30) total +103,080 non-exp +116,470 n 41 worst -16,618 up/dn 6/4 | -14.9 -16.6 +49.3 +19.8 +39.7 +1.5 -10.8 +31.6 -16.1 +19.6
+   top: flow 15m thr 0.03 confirm 0 from 10:30 exit(0.2, 0.1, 0.1, None, 10) total +83,393 non-exp +72,680 n 46 worst -11,405 up/dn 7/3 | +2.3 -11.1 -11.4 +16.8 +28.6 +8.4 -1.2 +5.7 +20.7 +24.5
+
+## Opening range break: 108 settings, 39 positive (36%), median -9,059, best +55,990, worst -87,210
+   ORB 30m buf 0                          positive 3/12 median   -30,105
+   ORB 30m buf 5                          positive 3/12 median   -13,822
+   ORB 30m buf 10                         positive 2/12 median   -21,639
+   ORB 60m buf 0                          positive 10/12 median   +22,011
+   ORB 60m buf 5                          positive 11/12 median   +12,310
+   ORB 60m buf 10                         positive 6/12 median      +594
+   ORB 90m buf 0                          positive 0/12 median   -24,772
+   ORB 90m buf 5                          positive 0/12 median   -23,554
+   ORB 90m buf 10                         positive 4/12 median   -10,732
+   top: ORB 60m buf 0 from 9:45 exit(0.12, 0.08, 0.08, None, 30) total +55,990 non-exp +9,423 n 8 worst -13,720 up/dn 3/5 | +0.0 +0.0 -13.7 +6.8 -8.3 +46.6 -1.3 -1.5 +38.4 -11.1
+   top: ORB 60m buf 0 from 9:45 exit(0.15, 0.1, 0.1, None, 30) total +51,635 non-exp +5,068 n 8 worst -18,952 up/dn 4/4 | +0.0 +0.0 -19.0 +6.8 -10.4 +46.6 +2.8 -1.5 +38.4 -12.2
+   top: ORB 60m buf 5 from 9:45 exit(0.12, 0.08, 0.08, None, 30) total +46,240 non-exp -328 n 8 worst -13,850 up/dn 3/5 | +0.0 +0.0 -13.8 +0.6 -9.2 +46.6 -1.3 -6.0 +36.9 -7.5
+
+## Stretch from session average, then stall (reversion): 72 settings, 35 positive (49%), median -3,086, best +88,538, worst -64,025
+   revert 1.0u stall 2m                   positive 3/12 median   -36,395
+   revert 1.0u stall 5m                   positive 5/12 median    -5,982
+   revert 1.5u stall 2m                   positive 5/12 median   -19,520
+   revert 1.5u stall 5m                   positive 7/12 median   +13,423
+   revert 2.0u stall 2m                   positive 6/12 median   +12,546
+   revert 2.0u stall 5m                   positive 9/12 median   +23,000
+   top: revert 1.0u stall 5m from 11:00 exit(0.12, 0.08, 0.08, None, 30) total +88,538 non-exp +77,378 n 18 worst -14,115 up/dn 6/3 | +0.0 +15.2 +38.2 +20.1 +15.4 +11.2 -13.7 -14.1 -10.9 +27.2
+   top: revert 2.0u stall 5m from 10:30 exit(0.12, 0.08, 0.08, None, 30) total +80,518 non-exp +87,065 n 10 worst -11,835 up/dn 3/2 | +0.0 +0.0 +51.5 +20.2 +0.0 -6.5 +0.0 +0.0 -11.8 +27.2
+   top: revert 2.0u stall 5m from 10:30 exit(0.15, 0.1, 0.1, None, 30) total +77,528 non-exp +74,098 n 10 worst -13,362 up/dn 4/1 | +0.0 +0.0 +51.5 +12.8 +0.0 +3.4 +0.0 +0.0 -13.4 +23.2
+
+## Two-hour read: 144 settings, 64 positive (44%), median -3,339, best +111,355, worst -42,257
+   2h read 105m trend 1.0u pull 8 both    positive 3/6 median   +12,661
+   2h read 105m trend 1.0u pull 8 trend   positive 5/6 median   +33,129
+   2h read 105m trend 1.0u pull 8 range   positive 0/6 median   -17,206
+   2h read 105m trend 1.0u pull 15 both   positive 4/6 median    +9,139
+   2h read 105m trend 1.0u pull 15 trend  positive 4/6 median   +23,379
+   2h read 105m trend 1.0u pull 15 range  positive 0/6 median   -10,376
+   2h read 105m trend 1.5u pull 8 both    positive 3/6 median   +12,661
+   2h read 105m trend 1.5u pull 8 trend   positive 5/6 median   +33,129
+   2h read 105m trend 1.5u pull 8 range   positive 0/6 median   -17,206
+   2h read 105m trend 1.5u pull 15 both   positive 4/6 median    +9,139
+   2h read 105m trend 1.5u pull 15 trend  positive 4/6 median   +23,379
+   2h read 105m trend 1.5u pull 15 range  positive 0/6 median   -10,376
+   2h read 120m trend 1.0u pull 8 both    positive 3/6 median   +12,661
+   2h read 120m trend 1.0u pull 8 trend   positive 5/6 median   +33,129
+   2h read 120m trend 1.0u pull 8 range   positive 0/6 median   -17,206
+   2h read 120m trend 1.0u pull 15 both   positive 4/6 median    +9,139
+   2h read 120m trend 1.0u pull 15 trend  positive 4/6 median   +23,379
+   2h read 120m trend 1.0u pull 15 range  positive 0/6 median   -10,376
+   2h read 120m trend 1.5u pull 8 both    positive 3/6 median   +12,661
+   2h read 120m trend 1.5u pull 8 trend   positive 5/6 median   +33,129
+   2h read 120m trend 1.5u pull 8 range   positive 0/6 median   -17,206
+   2h read 120m trend 1.5u pull 15 both   positive 4/6 median    +9,139
+   2h read 120m trend 1.5u pull 15 trend  positive 4/6 median   +23,379
+   2h read 120m trend 1.5u pull 15 range  positive 0/6 median   -10,376
+   top: 2h read 105m trend 1.0u pull 8 trend from 11:15 exit(0.2, 0.1, 0.1, None, None) total +111,355 non-exp +125,605 n 11 worst -14,250 up/dn 4/1 | +0.0 +0.0 +70.6 +0.4 +0.0 -14.2 +20.7 +0.0 +0.0 +33.9
+   top: 2h read 105m trend 1.5u pull 8 trend from 11:15 exit(0.2, 0.1, 0.1, None, None) total +111,355 non-exp +125,605 n 11 worst -14,250 up/dn 4/1 | +0.0 +0.0 +70.6 +0.4 +0.0 -14.2 +20.7 +0.0 +0.0 +33.9
+   top: 2h read 120m trend 1.0u pull 8 trend from 11:15 exit(0.2, 0.1, 0.1, None, None) total +111,355 non-exp +125,605 n 11 worst -14,250 up/dn 4/1 | +0.0 +0.0 +70.6 +0.4 +0.0 -14.2 +20.7 +0.0 +0.0 +33.9
+
+## Previous day's high/low: 72 settings, 33 positive (46%), median -1,845, best +132,770, worst -72,407
+   prev break buf 0                       positive 4/12 median   -17,431
+   prev reject buf 0                      positive 8/12 median   +25,218
+   prev break buf 5                       positive 4/12 median   -21,545
+   prev reject buf 5                      positive 7/12 median   +22,650
+   prev break buf 10                      positive 3/12 median   -31,910
+   prev reject buf 10                     positive 7/12 median   +22,845
+   top: prev reject buf 10 from 11:00 exit(0.2, 0.1, 0.1, None, None) total +132,770 non-exp +139,438 n 5 worst -22,950 up/dn 3/2 | +0.0 +0.0 +28.3 +0.0 +0.0 -6.7 +19.8 -22.9 +114.3 +0.0
+   top: prev reject buf 5 from 11:00 exit(0.2, 0.1, 0.1, None, None) total +129,422 non-exp +136,090 n 5 worst -23,503 up/dn 3/2 | +0.0 +0.0 +29.3 +0.0 +0.0 -6.7 +16.0 -23.5 +114.3 +0.0
+   top: prev reject buf 0 from 11:00 exit(0.2, 0.1, 0.1, None, None) total +123,312 non-exp +129,980 n 5 worst -22,820 up/dn 3/2 | +0.0 +0.0 +28.3 +0.0 +0.0 -6.7 +10.1 -22.8 +114.3 +0.0
+
+## Rapid OI build, with it: 216 settings, 159 positive (74%), median +19,850, best +148,928, worst -136,935
+   OI +5% in 5m min 5000                  positive 1/12 median   -44,266
+   OI +5% in 5m min 20000                 positive 10/12 median   +26,952
+   OI +10% in 5m min 5000                 positive 10/12 median    +9,878
+   OI +10% in 5m min 20000                positive 7/12 median    +2,260
+   OI +20% in 5m min 5000                 positive 12/12 median   +40,441
+   OI +20% in 5m min 20000                positive 12/12 median   +18,663
+   OI +5% in 10m min 5000                 positive 3/12 median   -26,409
+   OI +5% in 10m min 20000                positive 10/12 median   +30,207
+   OI +10% in 10m min 5000                positive 8/12 median   +34,647
+   OI +10% in 10m min 20000               positive 9/12 median   +10,539
+   OI +20% in 10m min 5000                positive 11/12 median   +22,385
+   OI +20% in 10m min 20000               positive 12/12 median   +33,836
+   OI +5% in 15m min 5000                 positive 5/12 median   -18,426
+   OI +5% in 15m min 20000                positive 10/12 median   +56,822
+   OI +10% in 15m min 5000                positive 7/12 median    +3,440
+   OI +10% in 15m min 20000               positive 11/12 median   +45,290
+   OI +20% in 15m min 5000                positive 9/12 median   +32,420
+   OI +20% in 15m min 20000               positive 12/12 median   +45,315
+   top: OI +20% in 15m min 20000 from 10:30 exit(0.12, 0.08, 0.08, None, 30) total +148,928 non-exp +133,632 n 17 worst -11,417 up/dn 5/2 | -11.4 +0.0 +0.0 +27.8 -10.3 +26.7 +0.0 +25.0 +61.5 +29.6
+   top: OI +5% in 10m min 20000 from 11:00 exit(0.2, 0.1, 0.1, None, None) total +128,940 non-exp +125,837 n 17 worst -20,192 up/dn 4/1 | -20.2 +0.0 +0.0 +0.0 +62.2 +23.3 +0.0 +0.0 +42.2 +21.5
+   top: OI +5% in 15m min 20000 from 11:00 exit(0.12, 0.08, 0.08, None, 30) total +119,870 non-exp +88,628 n 24 worst -16,125 up/dn 4/3 | -7.5 +0.0 +0.0 -16.1 -14.6 +38.8 +0.0 +25.0 +64.9 +29.4
+
+## 15-min candle break: 144 settings, 70 positive (49%), median -2,541, best +209,898, worst -177,102
+   buf 0 body 0 trend False               positive 8/12 median   +15,780
+   buf 0 body 0 trend True                positive 4/12 median   -43,451
+   buf 0 body 25 trend False              positive 0/12 median   -79,754
+   buf 0 body 25 trend True               positive 0/12 median   -68,553
+   buf 5 body 0 trend False               positive 2/12 median   -28,124
+   buf 5 body 0 trend True                positive 6/12 median    -2,636
+   buf 5 body 25 trend False              positive 3/12 median   -17,418
+   buf 5 body 25 trend True               positive 7/12 median    +7,160
+   buf 10 body 0 trend False              positive 6/12 median    +4,310
+   buf 10 body 0 trend True               positive 12/12 median   +72,870
+   buf 10 body 25 trend False             positive 10/12 median   +24,441
+   buf 10 body 25 trend True              positive 12/12 median   +55,442
+   top: buf 10 body 0 trend True from 11:00 exit(0.2, 0.1, 0.1, None, None) total +209,898 non-exp +221,668 n 17 worst -11,770 up/dn 7/2 | +0.0 +7.2 +35.0 +13.2 +67.3 -11.8 -3.2 +12.1 +71.2 +18.9
+   top: buf 10 body 25 trend True from 11:00 exit(0.2, 0.1, 0.1, None, None) total +173,335 non-exp +171,888 n 17 worst -31,238 up/dn 8/1 | +0.0 +7.2 +35.0 +5.5 +61.9 +1.4 -31.2 +3.4 +71.2 +18.9
+   top: buf 10 body 25 trend False from 11:00 exit(0.2, 0.1, 0.1, None, None) total +137,212 non-exp +153,297 n 20 worst -31,238 up/dn 6/4 | -10.8 +7.2 +35.0 -13.1 +61.9 -5.3 -31.2 +3.4 +71.2 +18.9
+
+OI surge 20%/15m: positive 30/30, median +83,156
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +42,985 n22 w14 worst day -11,417 worst trade -10,340  11:00  +10,467 n19 w11 worst day -16,125 worst trade -16,125  11:15  +30,080 n16 w10 worst day -10,340 worst trade -10,340
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30 +148,928 n17 w12 worst day -11,417 worst trade -10,340  11:00 +112,018 n15 w11 worst day -16,125 worst trade -16,125  11:15 +103,870 n13 w 9 worst day -10,340 worst trade -10,340
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +97,055 n11 w 6 worst day -13,562 worst trade -10,795  11:00 +109,942 n14 w10 worst day -11,840 worst trade -10,795  11:15  +77,500 n 9 w 5 worst day -12,035 worst trade -10,795
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +55,720 n10 w 5 worst day -20,192 worst trade -14,630  11:00  +47,645 n13 w 9 worst day -24,412 worst trade -24,412  11:15  +57,567 n11 w 8 worst day -14,630 worst trade -14,630
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +39,827 n23 w15 worst day  -8,818 worst trade  -7,903  11:00  +11,307 n20 w12 worst day -12,875 worst trade -12,875  11:15  +19,317 n17 w10 worst day  -8,818 worst trade  -7,903
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +22,095 n14 w 6 worst day -13,465 worst trade -12,907  11:00  +21,430 n17 w 9 worst day -11,547 worst trade -12,907  11:15  +27,783 n14 w 9 worst day  -9,040 worst trade -12,907
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30 +125,338 n16 w11 worst day -11,417 worst trade -10,340  11:00  +88,428 n14 w10 worst day -16,125 worst trade -16,125  11:15  +80,280 n12 w 8 worst day -10,340 worst trade -10,340
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30 +122,315 n16 w11 worst day -11,840 worst trade -10,795  11:00  +89,013 n14 w10 worst day -14,662 worst trade -14,662  11:15  +76,835 n12 w 8 worst day -10,795 worst trade -10,795
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +99,525 n11 w 6 worst day -11,970 worst trade -10,340  11:00  +95,318 n14 w10 worst day -16,125 worst trade -16,125  11:15  +86,032 n12 w 8 worst day -10,340 worst trade -10,340
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30 +146,648 n18 w12 worst day -12,620 worst trade  -7,903  11:00 +112,988 n16 w11 worst day -12,875 worst trade -12,875  11:15 +102,792 n14 w 9 worst day -12,620 worst trade  -7,903
+
+OI surge 20%/10m: positive 30/30, median +43,370
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +26,412 n15 w 9 worst day  -8,220 worst trade  -8,195  11:00  +16,060 n12 w 7 worst day  -7,323 worst trade  -8,195  11:15  +15,637 n12 w 7 worst day  -7,745 worst trade  -8,617
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +53,835 n10 w 3 worst day -12,912 worst trade  -8,195  11:00  +62,968 n10 w 4 worst day -12,912 worst trade  -8,195  11:15  +62,545 n10 w 4 worst day -13,335 worst trade  -8,617
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +58,818 n 8 w 4 worst day -13,562 worst trade -10,568  11:00  +55,010 n 9 w 4 worst day -10,568 worst trade -10,568  11:15  +55,335 n 9 w 4 worst day -10,355 worst trade -10,242
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30   +1,060 n 9 w 4 worst day -25,973 worst trade -25,973  11:00  +26,805 n 8 w 4 worst day -13,753 worst trade -13,753  11:15  +26,382 n 8 w 4 worst day -14,175 worst trade -14,175
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +22,772 n15 w 9 worst day  -9,975 worst trade  -5,627  11:00  +16,872 n12 w 7 worst day  -8,990 worst trade  -5,627  11:15  +16,450 n12 w 7 worst day  -8,990 worst trade  -5,627
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +40,868 n10 w 6 worst day -12,327 worst trade  -9,722  11:00  +43,078 n10 w 7 worst day -10,805 worst trade  -6,733  11:15  +43,403 n10 w 7 worst day -10,805 worst trade  -6,733
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +34,205 n10 w 3 worst day -17,820 worst trade  -9,625  11:00  +43,338 n10 w 4 worst day -17,820 worst trade  -9,625  11:15  +42,915 n10 w 4 worst day -18,242 worst trade  -9,625
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +37,460 n 9 w 3 worst day -13,925 worst trade -10,568  11:00  +50,492 n 9 w 5 worst day -10,568 worst trade -10,568  11:15  +50,818 n 9 w 5 worst day -10,242 worst trade -10,242
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +53,970 n 9 w 4 worst day -12,912 worst trade  -8,195  11:00  +48,862 n10 w 4 worst day -12,912 worst trade  -8,195  11:15  +48,440 n10 w 4 worst day -13,335 worst trade  -8,617
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +53,835 n10 w 3 worst day -12,912 worst trade  -8,195  11:00  +62,968 n10 w 4 worst day -12,912 worst trade  -8,195  11:15  +64,008 n10 w 4 worst day -11,872 worst trade  -7,155
+
+OI surge 10%/15m: positive 29/30, median +73,948
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +11,222 n24 w13 worst day -14,240 worst trade -14,240  11:00  +26,520 n26 w17 worst day -16,125 worst trade -16,125  11:15  +37,102 n22 w14 worst day -12,668 worst trade  -9,333
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +58,682 n22 w10 worst day -14,240 worst trade -14,240  11:00 +104,205 n24 w15 worst day -16,125 worst trade -16,125  11:15 +129,835 n20 w13 worst day  -7,040 worst trade  -9,333
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +96,017 n17 w 9 worst day -15,968 worst trade -11,250  11:00  +91,507 n22 w12 worst day -11,250 worst trade -11,250  11:15 +108,270 n17 w11 worst day -11,250 worst trade -11,250
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30 +119,215 n12 w 6 worst day -14,598 worst trade -20,805  11:00  +38,032 n18 w11 worst day -24,412 worst trade -24,412  11:15  +67,720 n15 w10 worst day -20,805 worst trade -20,805
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30   -7,848 n29 w17 worst day -11,575 worst trade -11,575  11:00  +13,510 n28 w18 worst day -12,875 worst trade -12,875  11:15  +11,895 n26 w16 worst day  -9,853 worst trade  -9,853
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +29,502 n21 w 9 worst day -11,575 worst trade -12,907  11:00  +52,547 n27 w13 worst day  -7,592 worst trade -12,907  11:15  +31,512 n22 w11 worst day -13,230 worst trade -12,907
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +47,182 n21 w10 worst day -14,240 worst trade -14,240  11:00  +79,543 n23 w13 worst day -16,125 worst trade -16,125  11:15  +94,675 n19 w11 worst day -11,933 worst trade -12,973
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30 +110,158 n23 w12 worst day -10,698 worst trade -10,698  11:00  +88,653 n21 w13 worst day -14,662 worst trade -14,662  11:15 +104,923 n17 w11 worst day -11,250 worst trade -11,250
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +25,015 n15 w 6 worst day -14,240 worst trade -14,240  11:00  +86,622 n24 w14 worst day -16,125 worst trade -16,125  11:15 +115,892 n20 w13 worst day  -7,040 worst trade  -9,333
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +68,353 n25 w12 worst day -11,575 worst trade -11,575  11:00  +97,510 n24 w13 worst day -12,875 worst trade -12,875  11:15 +120,150 n20 w12 worst day -12,175 worst trade  -9,853
+
+candle break buf10 trend: positive 30/30, median +75,995
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +57,372 n37 w22 worst day -16,665 worst trade -20,123  11:00  +60,252 n33 w20 worst day -16,665 worst trade -20,123  11:15  +48,707 n28 w17 worst day -20,123 worst trade -20,123
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +67,233 n28 w15 worst day -11,060 worst trade -17,522  11:00 +104,385 n27 w16 worst day  -5,865 worst trade -17,522  11:15  +68,785 n23 w13 worst day -20,123 worst trade -20,123
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +29,637 n20 w13 worst day -13,623 worst trade -16,905  11:00 +133,965 n26 w19 worst day  -6,878 worst trade -16,905  11:15  +86,112 n22 w15 worst day -22,788 worst trade -22,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +14,902 n16 w11 worst day -22,170 worst trade -22,170  11:00 +209,898 n17 w15 worst day -11,770 worst trade -11,770  11:15 +140,330 n14 w11 worst day -29,190 worst trade -29,190
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +78,507 n35 w26 worst day -11,168 worst trade -15,833  11:00  +66,112 n31 w23 worst day -11,168 worst trade -15,833  11:15  +56,902 n27 w20 worst day -15,833 worst trade -15,833
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30 +133,842 n31 w21 worst day -15,383 worst trade -23,470  11:00 +116,220 n26 w17 worst day -15,383 worst trade -23,470  11:15 +108,560 n24 w15 worst day -15,833 worst trade -15,833
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +73,483 n26 w13 worst day -14,403 worst trade -17,522  11:00  +90,848 n24 w13 worst day -20,648 worst trade -18,758  11:15  +69,743 n20 w10 worst day -20,648 worst trade -20,123
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +41,253 n24 w13 worst day -16,130 worst trade -17,522  11:00 +124,253 n25 w18 worst day -13,725 worst trade -23,665  11:15 +103,668 n21 w15 worst day -22,788 worst trade -23,665
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +70,177 n24 w17 worst day -11,770 worst trade -13,720  11:00 +130,812 n26 w19 worst day  -3,628 worst trade -13,720  11:15  +82,440 n22 w15 worst day -20,123 worst trade -20,123
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +64,832 n27 w14 worst day -14,310 worst trade -17,522  11:00 +105,332 n26 w15 worst day -10,372 worst trade -17,522  11:15  +46,788 n22 w11 worst day -15,833 worst trade -17,522
+
+candle break buf8 trend: positive 29/30, median +59,436
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +11,478 n38 w21 worst day -17,983 worst trade -20,123  11:00  +16,015 n34 w20 worst day -16,665 worst trade -20,123  11:15  +17,703 n28 w16 worst day -18,692 worst trade -19,343
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +53,475 n30 w17 worst day -17,983 worst trade -17,522  11:00  +80,493 n28 w19 worst day -12,582 worst trade -17,522  11:15  +53,213 n24 w14 worst day -18,692 worst trade -18,692
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +58,890 n26 w15 worst day -11,250 worst trade -16,743  11:00  +76,337 n27 w19 worst day -14,988 worst trade -16,743  11:15  +73,205 n23 w15 worst day -22,430 worst trade -22,430
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30 +104,350 n21 w15 worst day -22,170 worst trade -22,170  11:00 +215,403 n21 w18 worst day  -8,200 worst trade -11,607  11:15  +68,653 n17 w12 worst day -28,377 worst trade -28,377
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +24,672 n38 w23 worst day -16,990 worst trade -16,027  11:00   -9,173 n34 w20 worst day -16,990 worst trade -16,027  11:15  +26,392 n32 w20 worst day -16,027 worst trade -16,027
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30 +132,653 n35 w26 worst day -15,383 worst trade -23,470  11:00 +112,690 n30 w21 worst day -15,383 worst trade -23,470  11:15 +130,420 n33 w22 worst day -10,940 worst trade  -9,138
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +68,120 n26 w15 worst day -17,983 worst trade -17,522  11:00  +33,810 n24 w15 worst day -19,477 worst trade -17,588  11:15  +61,195 n20 w11 worst day -19,477 worst trade -18,692
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +41,703 n25 w15 worst day -16,130 worst trade -17,522  11:00  +15,080 n26 w17 worst day -18,735 worst trade -17,522  11:15  +59,983 n22 w14 worst day -22,430 worst trade -22,430
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +66,837 n29 w17 worst day -17,983 worst trade -13,590  11:00  +89,792 n27 w19 worst day -12,582 worst trade -13,558  11:15  +70,703 n23 w15 worst day -18,692 worst trade -18,692
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +29,528 n29 w15 worst day -14,148 worst trade -17,522  11:00  +51,930 n27 w17 worst day -11,673 worst trade -17,522  11:15  +31,883 n26 w14 worst day -16,027 worst trade -17,522
+
+candle break buf12 trend: positive 30/30, median +76,894
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +52,437 n36 w22 worst day -18,453 worst trade -20,123  11:00  +57,267 n32 w20 worst day -18,453 worst trade -20,123  11:15  +46,697 n27 w17 worst day -20,123 worst trade -20,123
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +70,878 n27 w15 worst day -11,060 worst trade -14,110  11:00  +96,557 n26 w16 worst day  -3,855 worst trade -14,110  11:15  +64,045 n22 w13 worst day -20,123 worst trade -20,123
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +67,972 n23 w15 worst day -12,778 worst trade -17,295  11:00 +120,607 n26 w20 worst day  -7,853 worst trade -17,295  11:15  +75,842 n22 w16 worst day -22,788 worst trade -22,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +85,985 n15 w10 worst day -22,170 worst trade -22,170  11:00 +184,065 n16 w14 worst day -28,215 worst trade -28,215  11:15 +119,437 n13 w10 worst day -29,190 worst trade -29,190
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +73,822 n36 w26 worst day -10,290 worst trade -15,833  11:00  +77,515 n32 w24 worst day -10,290 worst trade -15,833  11:15  +63,072 n28 w21 worst day -15,833 worst trade -15,833
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +91,617 n26 w17 worst day -15,383 worst trade -23,470  11:00  +75,885 n20 w14 worst day -15,383 worst trade -23,470  11:15  +74,855 n18 w12 worst day -15,833 worst trade -15,833
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +96,957 n24 w12 worst day -14,403 worst trade -14,533  11:00 +112,800 n21 w12 worst day -17,035 worst trade -17,035  11:15  +97,025 n17 w 9 worst day -20,123 worst trade -20,123
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +57,317 n22 w12 worst day -18,795 worst trade -17,523  11:00 +124,847 n23 w16 worst day -24,125 worst trade -23,665  11:15 +109,592 n19 w13 worst day -24,125 worst trade -23,665
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +76,272 n27 w18 worst day -11,060 worst trade -14,110  11:00 +103,252 n26 w19 worst day  -3,855 worst trade -14,110  11:15  +57,967 n22 w15 worst day -20,123 worst trade -20,123
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30 +101,265 n27 w16 worst day -14,310 worst trade -15,442  11:00 +130,390 n26 w17 worst day  -2,263 worst trade -12,973  11:15  +69,927 n22 w13 worst day -15,833 worst trade -15,833
+
+candle break buf15 trend: positive 30/30, median +65,846
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +91,940 n33 w21 worst day -11,055 worst trade -14,500  11:00  +90,200 n30 w19 worst day -11,488 worst trade -14,500  11:15  +37,873 n24 w14 worst day -20,123 worst trade -20,123
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +49,735 n24 w14 worst day -13,985 worst trade -15,117  11:00 +106,513 n24 w16 worst day      +0 worst trade -14,500  11:15  +52,843 n20 w12 worst day -20,123 worst trade -20,123
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30   +2,560 n21 w14 worst day -15,085 worst trade -18,302  11:00 +102,970 n24 w18 worst day  -9,510 worst trade -18,302  11:15  +68,183 n20 w14 worst day -22,788 worst trade -22,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +48,182 n16 w12 worst day -22,170 worst trade -22,170  11:00 +154,945 n16 w14 worst day -28,215 worst trade -28,215  11:15  +92,982 n13 w10 worst day -29,190 worst trade -29,190
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +66,510 n36 w25 worst day -22,515 worst trade -15,833  11:00  +47,202 n30 w20 worst day -22,515 worst trade -15,833  11:15  +44,985 n25 w17 worst day -15,833 worst trade -15,833
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +64,262 n24 w15 worst day -23,702 worst trade -27,370  11:00  +51,937 n19 w12 worst day -23,702 worst trade -27,370  11:15  +59,227 n17 w10 worst day -15,833 worst trade -15,833
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +65,182 n22 w12 worst day -14,403 worst trade -15,345  11:00  +97,915 n21 w13 worst day -17,035 worst trade -17,035  11:15  +66,898 n17 w 9 worst day -20,123 worst trade -20,123
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +63,645 n24 w15 worst day -18,795 worst trade -18,302  11:00  +95,825 n23 w16 worst day -23,085 worst trade -22,625  11:15  +84,275 n19 w13 worst day -23,085 worst trade -22,788
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +30,185 n21 w14 worst day -13,985 worst trade -15,117  11:00  +99,850 n24 w17 worst day  -6,260 worst trade -14,500  11:15  +46,310 n20 w13 worst day -20,123 worst trade -20,123
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +71,468 n26 w16 worst day -14,343 worst trade -15,475  11:00 +104,335 n24 w16 worst day      +0 worst trade -12,973  11:15  +56,840 n20 w12 worst day -15,833 worst trade -15,833
+
+2h trend pullback 8: positive 27/30, median +45,584
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +16,250 n13 w 8 worst day -13,075 worst trade  -7,025  11:00  +16,250 n13 w 8 worst day -13,075 worst trade  -7,025  11:15  +16,250 n13 w 8 worst day -13,075 worst trade  -7,025
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +48,295 n13 w 5 worst day -23,150 worst trade -14,272  11:00  +48,295 n13 w 5 worst day -23,150 worst trade -14,272  11:15  +48,295 n13 w 5 worst day -23,150 worst trade -14,272
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +43,485 n13 w 5 worst day -26,822 worst trade -17,945  11:00  +43,485 n13 w 5 worst day -26,822 worst trade -17,945  11:15  +43,485 n13 w 5 worst day -26,822 worst trade -17,945
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30 +111,355 n11 w 6 worst day -14,250 worst trade  -7,838  11:00 +111,355 n11 w 6 worst day -14,250 worst trade  -7,838  11:15 +111,355 n11 w 6 worst day -14,250 worst trade  -7,838
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +22,772 n15 w 9 worst day  -3,205 worst trade  -5,562  11:00  +22,772 n15 w 9 worst day  -3,205 worst trade  -5,562  11:15  +22,772 n15 w 9 worst day  -3,205 worst trade  -5,562
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30   -6,072 n12 w 4 worst day -15,350 worst trade -10,567  11:00   -6,072 n12 w 4 worst day -15,350 worst trade -10,567  11:15   -6,072 n12 w 4 worst day -15,350 worst trade -10,567
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +46,773 n12 w 4 worst day -16,157 worst trade -16,157  11:00  +46,773 n12 w 4 worst day -16,157 worst trade -16,157  11:15  +46,773 n12 w 4 worst day -16,157 worst trade -16,157
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30 +101,427 n14 w 9 worst day  -7,462 worst trade  -7,610  11:00 +101,427 n14 w 9 worst day  -7,462 worst trade  -7,610  11:15 +101,427 n14 w 9 worst day  -7,462 worst trade  -7,610
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +44,395 n13 w 5 worst day -23,150 worst trade -14,272  11:00  +44,395 n13 w 5 worst day -23,150 worst trade -14,272  11:15  +44,395 n13 w 5 worst day -23,150 worst trade -14,272
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +49,108 n13 w 5 worst day -22,337 worst trade -13,460  11:00  +49,108 n13 w 5 worst day -22,337 worst trade -13,460  11:15  +49,108 n13 w 5 worst day -22,337 worst trade -13,460
+
+2h trend pullback 12: positive 24/30, median +36,419
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +11,245 n13 w 7 worst day -13,075 worst trade  -7,025  11:00  +11,245 n13 w 7 worst day -13,075 worst trade  -7,025  11:15  +11,245 n13 w 7 worst day -13,075 worst trade  -7,025
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +38,708 n13 w 6 worst day -23,150 worst trade -14,272  11:00  +38,708 n13 w 6 worst day -23,150 worst trade -14,272  11:15  +38,708 n13 w 6 worst day -23,150 worst trade -14,272
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +37,895 n13 w 6 worst day -26,822 worst trade -17,945  11:00  +37,895 n13 w 6 worst day -26,822 worst trade -17,945  11:15  +37,895 n13 w 6 worst day -26,822 worst trade -17,945
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +96,502 n11 w 7 worst day -14,092 worst trade  -7,838  11:00  +96,502 n11 w 7 worst day -14,092 worst trade  -7,838  11:15  +96,502 n11 w 7 worst day -14,092 worst trade  -7,838
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30   -3,352 n14 w 8 worst day -10,373 worst trade -10,373  11:00   -3,352 n14 w 8 worst day -10,373 worst trade -10,373  11:15   -3,352 n14 w 8 worst day -10,373 worst trade -10,373
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  -24,640 n14 w 5 worst day -15,350 worst trade -10,567  11:00  -24,640 n14 w 5 worst day -15,350 worst trade -10,567  11:15  -24,640 n14 w 5 worst day -15,350 worst trade -10,567
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +35,658 n12 w 5 worst day -16,157 worst trade -16,157  11:00  +35,658 n12 w 5 worst day -16,157 worst trade -16,157  11:15  +35,658 n12 w 5 worst day -16,157 worst trade -16,157
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30 +109,682 n14 w10 worst day  -5,740 worst trade  -7,610  11:00 +109,682 n14 w10 worst day  -5,740 worst trade  -7,610  11:15 +109,682 n14 w10 worst day  -5,740 worst trade  -7,610
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +37,180 n13 w 6 worst day -23,150 worst trade -14,272  11:00  +37,180 n13 w 6 worst day -23,150 worst trade -14,272  11:15  +37,180 n13 w 6 worst day -23,150 worst trade -14,272
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +12,485 n12 w 5 worst day -22,337 worst trade -13,460  11:00  +12,485 n12 w 5 worst day -22,337 worst trade -13,460  11:15  +12,485 n12 w 5 worst day -22,337 worst trade -13,460
+
+2h trend 0.75u pull 10: positive 21/30, median +28,054
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30   -1,245 n15 w 7 worst day -14,278 worst trade  -8,715  11:00   -1,245 n15 w 7 worst day -14,278 worst trade  -8,715  11:15   -1,245 n15 w 7 worst day -14,278 worst trade  -8,715
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +28,678 n17 w 7 worst day -23,150 worst trade -14,272  11:00  +28,678 n17 w 7 worst day -23,150 worst trade -14,272  11:15  +28,678 n17 w 7 worst day -23,150 worst trade -14,272
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +39,245 n16 w 7 worst day -26,822 worst trade -17,945  11:00  +39,245 n16 w 7 worst day -26,822 worst trade -17,945  11:15  +39,245 n16 w 7 worst day -26,822 worst trade -17,945
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +83,172 n12 w 7 worst day -15,118 worst trade -15,118  11:00  +83,172 n12 w 7 worst day -15,118 worst trade -15,118  11:15  +83,172 n12 w 7 worst day -15,118 worst trade -15,118
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30   -2,905 n22 w12 worst day  -7,420 worst trade -11,250  11:00   -2,905 n22 w12 worst day  -7,420 worst trade -11,250  11:15   -2,905 n22 w12 worst day  -7,420 worst trade -11,250
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  -37,488 n16 w 5 worst day -15,350 worst trade -14,175  11:00  -37,488 n16 w 5 worst day -15,350 worst trade -14,175  11:15  -37,488 n16 w 5 worst day -15,350 worst trade -14,175
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +27,430 n13 w 5 worst day -16,157 worst trade -16,157  11:00  +27,430 n13 w 5 worst day -16,157 worst trade -16,157  11:15  +27,430 n13 w 5 worst day -16,157 worst trade -16,157
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30 +101,780 n15 w10 worst day -11,445 worst trade -11,445  11:00 +101,780 n15 w10 worst day -11,445 worst trade -11,445  11:15 +101,780 n15 w10 worst day -11,445 worst trade -11,445
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +38,530 n16 w 7 worst day -23,150 worst trade -14,272  11:00  +38,530 n16 w 7 worst day -23,150 worst trade -14,272  11:15  +38,530 n16 w 7 worst day -23,150 worst trade -14,272
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +26,542 n15 w 6 worst day -22,337 worst trade -13,460  11:00  +26,542 n15 w 6 worst day -22,337 worst trade -13,460  11:15  +26,542 n15 w 6 worst day -22,337 worst trade -13,460
+
+stretch 2u stall 5: positive 25/30, median +29,681
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +25,885 n10 w 7 worst day -11,835 worst trade -11,835  11:00  +11,400 n 8 w 5 worst day -11,835 worst trade -11,835  11:15     +165 n 6 w 3 worst day -11,835 worst trade -11,835
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +80,518 n10 w 6 worst day -11,835 worst trade -11,835  11:00  +45,980 n 8 w 4 worst day -11,835 worst trade -11,835  11:15  +39,003 n 6 w 3 worst day -11,835 worst trade -11,835
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +77,528 n10 w 5 worst day -13,362 worst trade -13,362  11:00  +20,115 n 7 w 3 worst day -13,362 worst trade -13,362  11:15  +33,478 n 6 w 3 worst day -13,362 worst trade -13,362
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +70,328 n 7 w 5 worst day -16,970 worst trade -16,970  11:00  +35,985 n 5 w 3 worst day -16,970 worst trade -16,970  11:15  +41,738 n 5 w 3 worst day -16,970 worst trade -16,970
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  -16,663 n11 w 4 worst day -18,145 worst trade  -9,788  11:00  -28,418 n 9 w 2 worst day -18,145 worst trade  -9,788  11:15  -29,838 n 7 w 1 worst day -18,145 worst trade  -9,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30   +2,063 n10 w 4 worst day -11,185 worst trade -11,185  11:00  -25,422 n 8 w 3 worst day -11,185 worst trade -11,185  11:15  -20,212 n 6 w 2 worst day -11,185 worst trade -11,185
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +34,275 n 9 w 5 worst day -11,835 worst trade -16,352  11:00   +9,910 n 7 w 3 worst day -16,352 worst trade -16,352  11:15  +13,040 n 5 w 2 worst day -16,352 worst trade -16,352
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +45,520 n 9 w 5 worst day -13,362 worst trade -13,362  11:00  +22,423 n 7 w 4 worst day -13,362 worst trade -13,362  11:15  +16,225 n 5 w 2 worst day -13,362 worst trade -13,362
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +79,608 n10 w 5 worst day -11,835 worst trade -11,835  11:00  +14,980 n 7 w 2 worst day -11,835 worst trade -11,835  11:15  +35,005 n 6 w 3 worst day -11,835 worst trade -11,835
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +77,198 n11 w 6 worst day -18,145 worst trade  -9,788  11:00  +41,750 n 9 w 4 worst day -18,145 worst trade  -9,788  11:15  +34,220 n 7 w 3 worst day -18,145 worst trade  -9,788
+
+stretch 1.75u stall 5: positive 23/30, median +26,199
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +11,440 n13 w 8 worst day -12,875 worst trade -12,875  11:00   +5,020 n10 w 6 worst day -12,875 worst trade -12,875  11:15   -2,028 n 9 w 5 worst day -12,875 worst trade -12,875
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +68,933 n13 w 8 worst day -14,338 worst trade -14,338  11:00  +38,008 n10 w 5 worst day -14,338 worst trade -14,338  11:15  +32,552 n 9 w 5 worst day -14,338 worst trade -14,338
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +62,400 n13 w 7 worst day -17,880 worst trade -17,880  11:00   +8,600 n 9 w 4 worst day -17,880 worst trade -17,880  11:15  +21,502 n 9 w 4 worst day -17,880 worst trade -17,880
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +69,398 n11 w 7 worst day -20,188 worst trade -20,188  11:00  +38,765 n 8 w 4 worst day -20,188 worst trade -20,188  11:15  +41,988 n 7 w 4 worst day -20,188 worst trade -20,188
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  -34,390 n14 w 4 worst day -18,145 worst trade  -9,788  11:00  -38,600 n11 w 2 worst day -18,145 worst trade  -9,788  11:15  -37,880 n10 w 2 worst day -18,145 worst trade  -9,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  -13,943 n13 w 4 worst day -17,630 worst trade -11,185  11:00  -29,527 n10 w 3 worst day -11,185 worst trade -11,185  11:15  -23,180 n 8 w 2 worst day -11,185 worst trade -11,185
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +40,272 n12 w 7 worst day -14,338 worst trade -16,352  11:00  +22,998 n 9 w 4 worst day -16,352 worst trade -16,352  11:15  +27,650 n 8 w 4 worst day -16,352 worst trade -16,352
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +42,320 n12 w 7 worst day -17,880 worst trade -17,880  11:00  +25,825 n 9 w 5 worst day -17,880 worst trade -17,880  11:15  +21,150 n 8 w 4 worst day -17,880 worst trade -17,880
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +68,023 n13 w 7 worst day -14,338 worst trade -14,338  11:00   +7,008 n 9 w 3 worst day -14,338 worst trade -14,338  11:15  +26,573 n 9 w 4 worst day -14,338 worst trade -14,338
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +67,238 n14 w 8 worst day -18,145 worst trade -12,712  11:00  +35,403 n11 w 5 worst day -18,145 worst trade -12,712  11:15  +33,002 n10 w 5 worst day -18,145 worst trade -12,712
+
+stretch 2.25u stall 5: positive 23/30, median +11,705
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +20,830 n 7 w 6 worst day -11,835 worst trade -11,835  11:00  +18,235 n 6 w 5 worst day -11,835 worst trade -11,835  11:15   +2,445 n 5 w 3 worst day -11,835 worst trade -11,835
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +38,640 n 7 w 5 worst day -11,835 worst trade -11,835  11:00  +35,460 n 6 w 4 worst day -11,835 worst trade -11,835  11:15  +23,928 n 5 w 3 worst day -11,835 worst trade -11,835
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +21,030 n 6 w 3 worst day -13,362 worst trade -13,362  11:00   +4,265 n 5 w 2 worst day -13,362 worst trade -13,362  11:15  +19,735 n 5 w 3 worst day -13,362 worst trade -13,362
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +37,642 n 5 w 4 worst day -16,970 worst trade -16,970  11:00  +24,323 n 4 w 3 worst day -16,970 worst trade -16,970  11:15  +29,068 n 4 w 3 worst day -16,970 worst trade -16,970
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  -21,165 n 8 w 3 worst day -18,145 worst trade  -9,788  11:00  -23,760 n 7 w 2 worst day -18,145 worst trade  -9,788  11:15  -29,183 n 6 w 1 worst day -18,145 worst trade  -9,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30   +2,695 n 7 w 3 worst day -11,185 worst trade -11,185  11:00  -15,727 n 6 w 3 worst day -11,185 worst trade -11,185  11:15  -15,332 n 5 w 2 worst day -11,185 worst trade -11,185
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30   +2,570 n 6 w 4 worst day -16,352 worst trade -16,352  11:00     -610 n 5 w 3 worst day -16,352 worst trade -16,352  11:15   -2,035 n 4 w 2 worst day -16,352 worst trade -16,352
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30   +5,755 n 6 w 4 worst day -13,362 worst trade -13,362  11:00   +2,575 n 5 w 3 worst day -13,362 worst trade -13,362  11:15   +1,150 n 4 w 2 worst day -13,362 worst trade -13,362
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +22,558 n 6 w 3 worst day -11,835 worst trade -11,835  11:00   +5,793 n 5 w 2 worst day -11,835 worst trade -11,835  11:15  +21,263 n 5 w 3 worst day -11,835 worst trade -11,835
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +32,330 n 8 w 5 worst day -18,145 worst trade  -9,788  11:00  +29,150 n 7 w 4 worst day -18,145 worst trade  -9,788  11:15  +17,618 n 6 w 3 worst day -18,145 worst trade  -9,788
+
+stretch 2u stall 4: positive 23/30, median +45,370
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +25,198 n11 w 6 worst day -14,765 worst trade  -9,918  11:00   +8,210 n 9 w 4 worst day -14,765 worst trade  -9,918  11:15   -2,928 n 7 w 3 worst day -14,765 worst trade  -9,918
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +78,140 n11 w 6 worst day -14,505 worst trade  -9,918  11:00  +53,320 n 9 w 4 worst day -14,505 worst trade  -9,918  11:15  +49,625 n 7 w 3 worst day -14,505 worst trade  -9,918
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +76,292 n10 w 5 worst day -13,493 worst trade -13,493  11:00  +30,060 n 7 w 3 worst day -13,493 worst trade -13,493  11:15  +45,112 n 6 w 3 worst day -13,493 worst trade -13,493
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +66,688 n 7 w 5 worst day -17,100 worst trade -17,100  11:00  +38,358 n 5 w 3 worst day -17,100 worst trade -17,100  11:15  +45,865 n 5 w 3 worst day -17,100 worst trade -17,100
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30   -6,100 n11 w 6 worst day -18,275 worst trade  -9,918  11:00  -24,322 n 9 w 3 worst day -18,275 worst trade  -9,918  11:15  -23,532 n 7 w 2 worst day -18,275 worst trade  -9,918
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  -11,685 n10 w 4 worst day -11,738 worst trade -11,738  11:00  -25,715 n 8 w 3 worst day -11,738 worst trade -11,738  11:15  -14,818 n 6 w 3 worst day -11,738 worst trade -11,738
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +67,582 n10 w 6 worst day -21,330 worst trade -11,412  11:00  +48,515 n 8 w 4 worst day -21,330 worst trade -11,412  11:15  +54,960 n 6 w 3 worst day -21,330 worst trade -11,412
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +55,075 n 9 w 6 worst day -13,493 worst trade -13,493  11:00  +24,697 n 7 w 4 worst day -13,493 worst trade -13,493  11:15  +21,067 n 5 w 2 worst day -13,493 worst trade -13,493
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +77,360 n11 w 5 worst day -14,505 worst trade  -9,918  11:00  +23,165 n 8 w 2 worst day -14,505 worst trade  -9,918  11:15  +45,628 n 7 w 3 worst day -14,505 worst trade  -9,918
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +74,922 n11 w 6 worst day -18,275 worst trade  -9,918  11:00  +50,102 n 9 w 4 worst day -18,275 worst trade  -9,918  11:15  +45,855 n 7 w 3 worst day -18,275 worst trade  -9,918
+
+flow 15m 3%: positive 24/30, median +26,879
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +33,150 n39 w24 worst day -22,478 worst trade -16,158  11:00  +12,650 n31 w20 worst day -16,125 worst trade -16,125  11:15   -4,070 n34 w20 worst day -20,258 worst trade -16,158
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +18,745 n34 w16 worst day -20,717 worst trade -18,823  11:00  +38,523 n24 w13 worst day -18,823 worst trade -18,823  11:15  +23,150 n24 w12 worst day -22,923 worst trade -18,823
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  -15,310 n33 w15 worst day -20,708 worst trade -20,708  11:00     -655 n27 w12 worst day -20,708 worst trade -20,708  11:15   +1,748 n21 w10 worst day -20,708 worst trade -20,708
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30   +3,288 n25 w13 worst day -29,748 worst trade -28,898  11:00  +11,892 n20 w11 worst day -27,825 worst trade -27,825  11:15  -18,123 n17 w10 worst day -28,898 worst trade -28,898
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +65,085 n48 w34 worst day -13,458 worst trade -16,483  11:00   +9,678 n34 w23 worst day -13,070 worst trade -16,483  11:15  +52,640 n41 w29 worst day -13,578 worst trade -12,908
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +83,393 n46 w26 worst day -11,405 worst trade -11,673  11:00  +53,245 n37 w19 worst day -19,775 worst trade -11,673  11:15  +48,148 n36 w18 worst day -15,940 worst trade -11,673
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +27,545 n29 w14 worst day -18,823 worst trade -19,083  11:00  +85,983 n22 w13 worst day -18,823 worst trade -18,823  11:15  +76,178 n20 w12 worst day -19,083 worst trade -19,083
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +26,213 n29 w13 worst day -27,088 worst trade -22,073  11:00  +81,205 n22 w13 worst day -23,800 worst trade -22,073  11:15  +45,048 n19 w11 worst day -29,293 worst trade -21,455
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  -19,312 n34 w14 worst day -18,823 worst trade -18,823  11:00   +3,748 n24 w11 worst day -18,823 worst trade -18,823  11:15   -9,772 n24 w11 worst day -22,923 worst trade -18,823
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +55,015 n34 w16 worst day -16,167 worst trade -15,085  11:00  +61,597 n24 w14 worst day -15,085 worst trade -15,085  11:15  +48,598 n24 w13 worst day -18,373 worst trade -15,085
+
+flow 15m 4%: positive 22/30, median +25,168
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +41,415 n37 w24 worst day -18,952 worst trade -18,952  11:00  -10,075 n26 w16 worst day -18,952 worst trade -18,952  11:15     -980 n27 w17 worst day -18,952 worst trade -18,952
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +62,668 n31 w15 worst day -18,952 worst trade -18,952  11:00  +18,345 n23 w10 worst day -18,952 worst trade -18,952  11:15  +37,753 n22 w12 worst day -18,952 worst trade -18,952
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +25,930 n27 w10 worst day -20,838 worst trade -20,838  11:00   +6,733 n25 w10 worst day -20,838 worst trade -20,838  11:15   +9,228 n20 w10 worst day -20,838 worst trade -20,838
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  -18,880 n19 w 7 worst day -27,955 worst trade -27,955  11:00  -47,877 n14 w 4 worst day -27,955 worst trade -27,955  11:15   -1,872 n17 w10 worst day -27,955 worst trade -27,955
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +32,063 n42 w30 worst day -14,278 worst trade -15,377  11:00   -5,838 n30 w21 worst day -14,278 worst trade -15,377  11:15  +25,738 n33 w24 worst day -10,982 worst trade -15,377
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +28,230 n35 w18 worst day -18,847 worst trade -14,662  11:00  -14,645 n30 w14 worst day -18,847 worst trade -14,662  11:15  +18,110 n31 w17 worst day -18,847 worst trade -14,662
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +24,598 n27 w12 worst day -19,245 worst trade -19,245  11:00  +33,240 n21 w10 worst day -19,245 worst trade -19,245  11:15  +51,705 n20 w12 worst day -18,952 worst trade -18,952
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +41,418 n30 w15 worst day -28,382 worst trade -20,838  11:00  +17,668 n22 w10 worst day -28,382 worst trade -20,838  11:15  +31,370 n18 w11 worst day -20,838 worst trade -20,838
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +26,678 n27 w10 worst day -18,952 worst trade -18,952  11:00   -4,795 n23 w 9 worst day -18,952 worst trade -18,952  11:15  +28,945 n22 w11 worst day -18,952 worst trade -18,952
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +50,415 n31 w14 worst day -21,952 worst trade -15,215  11:00  +18,020 n23 w10 worst day -21,952 worst trade -15,215  11:15  +50,855 n21 w12 worst day -15,215 worst trade -15,215
+
+flow 20m 3%: positive 21/30, median +17,564
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +44,328 n46 w26 worst day -18,252 worst trade -18,075  11:00   +3,563 n35 w18 worst day -16,125 worst trade -18,075  11:15   -7,840 n34 w17 worst day -19,677 worst trade -18,075
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +37,483 n37 w13 worst day -18,823 worst trade -18,823  11:00   +5,970 n28 w12 worst day -18,823 worst trade -18,823  11:15  +20,730 n27 w12 worst day -18,823 worst trade -18,823
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  -12,792 n30 w10 worst day -22,830 worst trade -20,902  11:00  -38,633 n24 w 8 worst day -21,948 worst trade -20,902  11:15  -26,490 n20 w 8 worst day -20,708 worst trade -20,902
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30   -7,427 n23 w 7 worst day -32,412 worst trade -29,060  11:00  -10,522 n18 w 6 worst day -27,825 worst trade -27,825  11:15  -10,940 n17 w 7 worst day -27,825 worst trade -27,825
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +53,198 n53 w34 worst day -15,350 worst trade -15,475  11:00  +25,990 n41 w27 worst day -16,525 worst trade -15,475  11:15  +18,835 n42 w26 worst day -14,120 worst trade -15,475
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +90,913 n50 w32 worst day -12,770 worst trade -12,550  11:00  +46,878 n43 w25 worst day -12,770 worst trade -12,550  11:15  +50,078 n40 w23 worst day -16,725 worst trade -12,582
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +11,150 n32 w10 worst day -19,245 worst trade -19,245  11:00  +53,858 n25 w11 worst day -19,245 worst trade -19,245  11:15  +70,958 n24 w11 worst day -18,920 worst trade -18,920
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +30,093 n33 w12 worst day -28,382 worst trade -20,708  11:00  +16,293 n24 w11 worst day -28,382 worst trade -20,708  11:15  +41,977 n22 w11 worst day -20,708 worst trade -20,708
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30   -4,635 n30 w10 worst day -19,872 worst trade -18,823  11:00  -12,880 n28 w12 worst day -18,823 worst trade -18,823  11:15   +1,880 n27 w12 worst day -18,823 worst trade -18,823
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +34,938 n39 w14 worst day -15,085 worst trade -15,475  11:00  +13,375 n29 w12 worst day -15,085 worst trade -15,475  11:15  +30,025 n27 w12 worst day -15,085 worst trade -15,475
+
+COMBO candle break buf10 + flow agrees: positive 12/30, median -12,425
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  -44,290 n31 w15 worst day -22,667 worst trade -18,172  11:00   +8,068 n31 w17 worst day -22,667 worst trade -18,172  11:15  -34,017 n24 w12 worst day -22,667 worst trade -20,123
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  -50,262 n23 w 7 worst day -25,522 worst trade -18,172  11:00  +18,225 n21 w 8 worst day -25,522 worst trade -18,172  11:15  -11,855 n18 w 6 worst day -25,522 worst trade -20,123
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  -37,035 n23 w 8 worst day -29,910 worst trade -22,560  11:00  +17,728 n23 w 8 worst day -29,910 worst trade -22,560  11:15  -33,077 n18 w 6 worst day -29,910 worst trade -22,788
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  -81,320 n14 w 4 worst day -26,167 worst trade -26,167  11:00  -93,920 n12 w 3 worst day -31,238 worst trade -31,238  11:15  -12,995 n12 w 5 worst day -31,238 worst trade -31,238
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +15,277 n32 w18 worst day -15,935 worst trade -15,442  11:00  +16,240 n28 w17 worst day -21,492 worst trade -15,442  11:15  -27,795 n21 w11 worst day -21,492 worst trade -15,833
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30   +9,325 n33 w16 worst day -16,882 worst trade -14,077  11:00  +28,065 n29 w14 worst day -19,932 worst trade -14,077  11:15   +1,840 n22 w10 worst day -19,932 worst trade -15,833
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  -35,168 n20 w 6 worst day -19,673 worst trade -15,605  11:00  -22,147 n16 w 5 worst day -18,042 worst trade -18,042  11:15   +6,063 n16 w 6 worst day -20,123 worst trade -20,123
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  -22,265 n20 w 7 worst day -22,040 worst trade -22,040  11:00   -2,387 n16 w 6 worst day -22,040 worst trade -22,040  11:15  +39,863 n16 w 8 worst day -22,788 worst trade -22,788
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  -69,990 n23 w 7 worst day -25,522 worst trade -18,172  11:00     -137 n21 w 7 worst day -25,522 worst trade -18,172  11:15  -31,582 n18 w 6 worst day -25,522 worst trade -20,123
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  -55,285 n20 w 5 worst day -15,935 worst trade -15,442  11:00  +34,837 n20 w 8 worst day -15,442 worst trade -15,442  11:15   +6,318 n17 w 6 worst day -15,833 worst trade -15,833
+
+COMBO candle break buf5 + flow agrees: positive 9/30, median -21,009
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30     -735 n43 w24 worst day -17,473 worst trade -13,785  11:00  -24,263 n36 w19 worst day -17,473 worst trade -13,785  11:15  -87,820 n27 w11 worst day -18,498 worst trade -18,498
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30   +3,193 n31 w13 worst day -23,285 worst trade -18,075  11:00   +7,355 n24 w11 worst day -22,857 worst trade -18,075  11:15  -37,702 n20 w 8 worst day -22,857 worst trade -18,498
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  -32,380 n28 w12 worst day -17,435 worst trade -18,238  11:00  +37,002 n29 w15 worst day -18,990 worst trade -18,238  11:15  -32,550 n23 w11 worst day -22,235 worst trade -22,235
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  -72,050 n19 w 7 worst day -32,575 worst trade -29,352  11:00  -42,915 n16 w 6 worst day -30,100 worst trade -30,100  11:15  -27,960 n15 w 6 worst day -29,352 worst trade -29,352
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  +14,155 n42 w26 worst day -18,680 worst trade -15,442  11:00   -1,845 n31 w19 worst day -17,040 worst trade -15,442  11:15  -60,153 n25 w12 worst day -17,040 worst trade -15,833
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30   -2,795 n39 w21 worst day -18,832 worst trade -21,130  11:00  -19,562 n32 w16 worst day -22,857 worst trade -21,130  11:15  +11,558 n35 w18 worst day -13,800 worst trade -14,240
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30   +5,255 n28 w12 worst day -19,742 worst trade -19,408  11:00  -22,455 n19 w 7 worst day -19,408 worst trade -19,408  11:15  -16,340 n18 w 7 worst day -19,408 worst trade -19,408
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +67,938 n30 w16 worst day -23,112 worst trade -23,112  11:00  -51,910 n21 w 9 worst day -34,038 worst trade -24,185  11:15  -42,805 n20 w 9 worst day -34,038 worst trade -24,185
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  -61,170 n27 w11 worst day -21,302 worst trade -18,075  11:00   -6,587 n24 w11 worst day -22,857 worst trade -18,075  11:15  -53,010 n20 w 8 worst day -22,857 worst trade -18,498
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30   +2,798 n32 w13 worst day -20,652 worst trade -15,442  11:00  +17,333 n24 w11 worst day -20,225 worst trade -15,442  11:15  -24,782 n23 w10 worst day -20,225 worst trade -15,833
+
+COMBO candle break buf5 + flow 1%: positive 3/30, median -50,571
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  -42,738 n39 w19 worst day -20,170 worst trade -18,498  11:00  -18,533 n34 w19 worst day -20,170 worst trade -18,498  11:15  -58,890 n26 w13 worst day -20,170 worst trade -18,498
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  -27,965 n29 w11 worst day -23,707 worst trade -18,498  11:00  -63,995 n20 w 7 worst day -23,280 worst trade -18,498  11:15  -57,782 n19 w 7 worst day -23,280 worst trade -18,498
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  -88,575 n22 w 8 worst day -23,252 worst trade -20,025  11:00   -9,800 n23 w 9 worst day -24,807 worst trade -20,025  11:15  -25,320 n20 w 8 worst day -24,807 worst trade -22,235
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30 -142,505 n18 w 5 worst day -32,575 worst trade -29,352  11:00  -63,878 n16 w 5 worst day -29,352 worst trade -29,352  11:15  -52,108 n15 w 5 worst day -29,352 worst trade -29,352
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30   +7,720 n42 w24 worst day -21,480 worst trade -16,840  11:00   -6,813 n30 w15 worst day -15,448 worst trade -16,840  11:15  -39,543 n24 w11 worst day -15,833 worst trade -16,840
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +10,465 n39 w21 worst day -17,235 worst trade -18,335  11:00   +7,283 n32 w17 worst day -15,773 worst trade -18,335  11:15   -2,853 n31 w15 worst day -15,773 worst trade -18,335
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  -76,668 n26 w 9 worst day -19,742 worst trade -19,408  11:00  -65,192 n19 w 7 worst day -19,408 worst trade -19,408  11:15  -58,980 n18 w 7 worst day -19,408 worst trade -19,408
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30   -6,305 n26 w12 worst day -23,112 worst trade -23,112  11:00  -79,692 n20 w 8 worst day -33,680 worst trade -23,827  11:15  -70,490 n19 w 8 worst day -33,680 worst trade -23,827
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  -99,657 n22 w 7 worst day -21,725 worst trade -18,498  11:00  -55,247 n19 w 6 worst day -23,280 worst trade -18,498  11:15  -49,035 n18 w 6 worst day -23,280 worst trade -18,498
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  -28,230 n30 w11 worst day -22,050 worst trade -16,840  11:00  -52,262 n20 w 7 worst day -21,622 worst trade -16,840  11:15  -45,837 n22 w 9 worst day -21,622 worst trade -16,840
+
+COMBO OI surge 10% + flow agrees: positive 29/30, median +84,454
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30  +10,930 n24 w13 worst day -14,240 worst trade -14,240  11:00  +26,520 n26 w17 worst day -16,125 worst trade -16,125  11:15  +37,102 n22 w14 worst day -12,668 worst trade  -9,333
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +64,467 n22 w11 worst day -14,240 worst trade -14,240  11:00 +110,283 n24 w16 worst day -16,125 worst trade -16,125  11:15 +135,912 n20 w14 worst day  -7,040 worst trade  -9,333
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +95,725 n17 w 9 worst day -15,968 worst trade -11,250  11:00 +100,445 n22 w13 worst day -11,250 worst trade -11,250  11:15 +117,207 n17 w12 worst day -11,250 worst trade -11,250
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30 +118,922 n12 w 6 worst day -14,598 worst trade -20,805  11:00  +53,600 n18 w12 worst day -24,412 worst trade -24,412  11:15  +83,287 n15 w11 worst day -20,805 worst trade -20,805
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30     -405 n29 w18 worst day -11,575 worst trade -11,575  11:00  +14,452 n28 w18 worst day -12,875 worst trade -12,875  11:15  +19,630 n26 w17 worst day  -9,853 worst trade  -9,853
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  +30,282 n21 w 9 worst day -11,575 worst trade -12,907  11:00  +68,895 n27 w14 worst day  -7,592 worst trade -12,907  11:15  +41,160 n23 w12 worst day  -3,582 worst trade -12,907
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +52,968 n21 w11 worst day -14,240 worst trade -14,240  11:00  +85,620 n23 w14 worst day -16,125 worst trade -16,125  11:15 +100,752 n19 w12 worst day -11,933 worst trade -12,973
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30 +119,355 n23 w13 worst day -10,698 worst trade -10,698  11:00  +98,143 n21 w14 worst day -14,662 worst trade -14,662  11:15 +114,413 n17 w12 worst day -11,250 worst trade -11,250
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +24,722 n15 w 6 worst day -14,240 worst trade -14,240  11:00  +92,147 n24 w15 worst day -16,125 worst trade -16,125  11:15 +121,417 n20 w14 worst day  -7,040 worst trade  -9,333
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +74,138 n25 w13 worst day -11,575 worst trade -11,575  11:00 +103,588 n24 w14 worst day -12,875 worst trade -12,875  11:15 +126,228 n20 w13 worst day -12,175 worst trade  -9,853
+
+COMBO stretch 1.5u + flow agrees: positive 27/30, median +14,653
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30   -6,450 n 3 w 1 worst day  -6,148 worst trade  -6,148  11:00   +3,960 n 1 w 1 worst day      +0 worst trade  +3,960  11:15   +3,960 n 1 w 1 worst day      +0 worst trade  +3,960
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  +24,783 n 3 w 2 worst day      +0 worst trade  -4,262  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  +22,605 n 3 w 2 worst day      +0 worst trade  -6,440  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  +18,673 n 3 w 2 worst day      +0 worst trade  -6,440  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30  -10,252 n 3 w 1 worst day  -7,090 worst trade  -7,090  11:00   +1,100 n 1 w 1 worst day      +0 worst trade  +1,100  11:15   +1,100 n 1 w 1 worst day      +0 worst trade  +1,100
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30     -827 n 3 w 1 worst day  -9,040 worst trade  -9,040  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  +20,850 n 3 w 2 worst day      +0 worst trade  -4,262  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +27,773 n 3 w 2 worst day      +0 worst trade  -6,440  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  +24,783 n 3 w 2 worst day      +0 worst trade  -4,262  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  +24,783 n 3 w 2 worst day      +0 worst trade  -4,262  11:00  +14,653 n 1 w 1 worst day      +0 worst trade +14,653  11:15  +14,653 n 1 w 1 worst day      +0 worst trade +14,653
+
+COMBO candle break buf5 trend + flow: positive 8/30, median -19,475
+   exit stop 0.12 arm None trail None target 0.08 hold 20: 10:30   +7,218 n32 w17 worst day -18,242 worst trade -12,973  11:00  +25,970 n32 w19 worst day -12,078 worst trade -12,973  11:15  -22,160 n25 w13 worst day -18,498 worst trade -18,498
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold 30: 10:30  -32,360 n24 w 9 worst day -23,285 worst trade -18,075  11:00   +7,175 n21 w10 worst day -22,857 worst trade -18,075  11:15   -8,377 n18 w 8 worst day -22,857 worst trade -18,498
+   exit stop 0.15 arm 0.1 trail 0.1 target None hold 30: 10:30  -12,085 n25 w10 worst day -17,435 worst trade -16,743  11:00  +15,127 n23 w10 worst day -18,990 worst trade -16,743  11:15   -8,475 n18 w 8 worst day -22,235 worst trade -22,235
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold None: 10:30  -69,310 n17 w 7 worst day -32,575 worst trade -30,100  11:00  -52,103 n14 w 6 worst day -30,100 worst trade -30,100  11:15  -47,520 n14 w 6 worst day -29,352 worst trade -29,352
+   exit stop 0.1 arm None trail None target 0.049 hold 15: 10:30      -67 n33 w20 worst day -18,340 worst trade -15,442  11:00  -22,100 n26 w15 worst day -14,468 worst trade -15,442  11:15  -52,500 n22 w11 worst day -15,833 worst trade -15,833
+   exit stop 0.2 arm 0.1 trail 0.1 target None hold 10: 10:30  -16,850 n29 w15 worst day -22,857 worst trade -21,130  11:00  -34,922 n23 w11 worst day -22,857 worst trade -21,130  11:15  -37,560 n24 w10 worst day -13,232 worst trade -14,077
+   exit stop 0.12 arm 0.08 trail 0.08 target None hold None: 10:30  -36,132 n18 w 6 worst day -18,242 worst trade -17,262  11:00   +3,105 n16 w 7 worst day -17,262 worst trade -17,262  11:15   +2,325 n16 w 7 worst day -18,498 worst trade -18,498
+   exit stop 0.15 arm 0.08 trail 0.08 target None hold 45: 10:30  +17,028 n20 w10 worst day -21,683 worst trade -21,683  11:00  -45,418 n16 w 7 worst day -34,038 worst trade -24,185  11:15  -43,208 n16 w 7 worst day -34,038 worst trade -24,185
+   exit stop 0.12 arm 0.1 trail 0.1 target None hold 30: 10:30  -40,550 n24 w 9 worst day -21,302 worst trade -18,075  11:00  -12,260 n21 w 9 worst day -22,857 worst trade -18,075  11:15  -23,685 n18 w 8 worst day -22,857 worst trade -18,498
+   exit stop 0.1 arm 0.08 trail 0.08 target None hold 30: 10:30  -38,567 n24 w 9 worst day -20,652 worst trade -15,442  11:00     +903 n21 w10 worst day -20,225 worst trade -15,442  11:15   -9,627 n21 w10 worst day -20,225 worst trade -15,833
