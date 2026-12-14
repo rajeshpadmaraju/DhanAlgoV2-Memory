@@ -132,3 +132,10 @@ User, 14 Dec ~01:00 IST: "for today market i would like to go with 20 lots", the
 - Server .env: LIVE_LOTS=20, LIVE_MAX_LOTS=20, LIVE_MAX_DAILY_LOSS=20000 (was 10 / 10 / 10000; backup data/backup/env-before-20-lots-2026-12-14). TRADE_LOTS_OVERRIDE stays 10 (paper size). Restarted 01:01; live status shows 20 lots, cap 20,000, not halted; feed connected; token valid until 15 Dec 00:52.
 - Funds ₹3,28,791: covers an option price up to about ₹245 at 1,300 qty; a dearer entry is skipped. Pre-flight's funds line says FAIL because it assumes ₹300 (₹3.9L); all other checks pass.
 - The user said "for today". Not decided: whether 15 Dec goes back to 10. At 20 lots, S8's expiry-momentum trades on Tue 15 Dec (first time live) would be 10 lots.
+
+### 14 Dec 10:54: day stop raised to ₹30,000 mid-session (user's decision)
+
+- First S8 live trade: 25950 CE, 1300 qty, 96.30 (10:37) → 81.65 (10:44), gross −19,045 (wall collapse). Paper S8 was −10,135 net, so its paper day stop (₹10,000) had already stopped S8, and live only mirrors paper entries: live was stopped too, although live status said day_stop_hit=false.
+- User: "INCREASE THE stop loss from 20000 to 30000". The cap is min(LIVE_MAX_DAILY_LOSS, per-lot stop × LIVE_LOTS), so both changed in the server .env: LIVE_MAX_DAILY_LOSS=30000, DAY_STOP_LOSS_PER_LOT=1500 (backup data/backup/env-before-30k-stop-2026-12-14). Restarted with no open position.
+- Side effect: every paper strategy except S7 (stays ₹2,000/lot) now has ₹1,500/lot = ₹15,000 at 10 lots. V4 and S8, both stopped, can trade again.
+- Open: whether this is for 14 Dec only or the new rule.
