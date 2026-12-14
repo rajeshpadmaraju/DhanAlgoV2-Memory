@@ -59,6 +59,7 @@
 - `session-2026-12-11-market.md` — 11 Dec, first live day of S8 (10 lots): live net +29,485, 3 of 5 sold by hand; V2 paper −15,494; S8 skipped V2's morning losers.
 - `session-2026-12-14.md` — 14 Dec live S8 −31,330 (20 lots): why the two losing QUIET trades were taken; QUIET loses over 1-14 Dec, normal fade wins.
 - `new-strategies-2026-12-15.md` — six new paper strategies S9-S14 (OI surge, candle break, two-hour trend, snap back, writer flow, surge+flow): rules, shared exit, in-sample replay, caveats.
+- `strategy-comparison-2026-12-15.md` — S1-S8 day by day: V4/S8 vs V2/V3/V5 are two weakly related families, not opposites; role of the day stop on 11 Dec; pairs at half size.
 - `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.

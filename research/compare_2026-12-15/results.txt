@@ -1,0 +1,191 @@
+## net per day
+day         S1       V2       V3       V4       V5       S2       S3       S4       S6       S7       S8   NIFTY: open, high-low range, range 10:30-14:00, close-open
+12-01      +94      +94     +217   +4,189     +173       +0       +0       +0       +0  +33,969  +22,718   25953  135  135   +48  10:41-12:17
+12-02     +991  +18,970  +22,428     +247  +13,494       +0       +0       +0   +8,722       +0   -2,352   25557  132  116  +113  10:51-15:29
+12-03  +33,291  +23,546  +36,820  +29,517   +6,458       +0       +0       +0   +6,689       +0  +16,797   25807  334  174  -193  09:15-15:29
+12-04  -11,118  +19,039  +48,985  +41,004  +14,702       +0       +0   +3,282  +15,757       +0  +18,936   25636  330  136   +63  09:15-15:29
+12-07   -1,668  +12,320   +7,980  +18,064   +4,668       +0       +0       +0       +0       +0   +8,459   25747  165  111   +99  09:15-15:29
+12-08  -11,834   -2,050     -714  -13,820   +1,778       +0   -5,034       +0       +0  +52,482  +26,146   25911  253  162   +14  09:15-15:29
+12-09   -7,912  -10,591   -2,961   -1,580  -10,026       +0       +0       +0   +9,070       +0   -1,580   25965  198  121   -59  09:15-15:29
+12-10  -10,025  -15,224  -15,224   -5,829  -13,662       +0       +0       +0   -3,601       +0   +2,554   25886  291  132  -160  09:15-15:29
+12-11  -15,494  -15,494  -12,645  +24,971  -15,494       +0   +2,687       +0   -4,503       +0  +30,227   25576  383  267  +370  09:15-15:29
+12-14   +5,319   +7,788   +9,390  -10,135   +7,827       +0       +0       +0       +0       +0  -10,135   26031  229  133  -151  09:15-15:29
+total  -18,356  +38,399  +94,277  +86,629   +9,918       +0   -2,347   +3,282  +32,135  +86,451 +111,770
+trades      60       56       57       36       63        0        3        1        6        7       36
+
+## correlation of daily net, all 10 days
+          S1     V2     V3     V5     V4     S8
+   S1  +1.00  +0.64  +0.49  +0.41  +0.19  -0.18
+   V2  +0.64  +1.00  +0.91  +0.93  +0.42  -0.13
+   V3  +0.49  +0.91  +1.00  +0.85  +0.61  -0.01
+   V5  +0.41  +0.93  +0.85  +1.00  +0.22  -0.17
+   V4  +0.19  +0.42  +0.61  +0.22  +1.00  +0.45
+   S8  -0.18  -0.13  -0.01  -0.17  +0.45  +1.00
+
+## correlation of daily net, 8 non-expiry days
+          S1     V2     V3     V5     V4     S8
+   S1  +1.00  +0.64  +0.48  +0.43  +0.10  -0.10
+   V2  +0.64  +1.00  +0.91  +0.95  +0.40  -0.05
+   V3  +0.48  +0.91  +1.00  +0.87  +0.59  +0.14
+   V5  +0.43  +0.95  +0.87  +1.00  +0.26  -0.21
+   V4  +0.10  +0.40  +0.59  +0.26  +1.00  +0.86
+   S8  -0.10  -0.05  +0.14  -0.21  +0.86  +1.00
+
+## group A = V4 + S8 (filtered), group B = V2 + V3 + V5 (unfiltered): average per strategy
+12-01 A  +13,453  B     +161  A-B  +13,292   both up (expiry)
+12-02 A   -1,053  B  +18,297  A-B  -19,350   OPPOSITE 
+12-03 A  +23,157  B  +22,275  A-B     +882   both up 
+12-04 A  +29,970  B  +27,575  A-B   +2,395   both up 
+12-07 A  +13,262  B   +8,323  A-B   +4,939   both up 
+12-08 A   +6,163  B     -329  A-B   +6,492   OPPOSITE (expiry)
+12-09 A   -1,580  B   -7,859  A-B   +6,280   both down 
+12-10 A   -1,637  B  -14,703  A-B  +13,066   both down 
+12-11 A  +27,599  B  -14,544  A-B  +42,143   OPPOSITE 
+12-14 A  -10,135  B   +8,335  A-B  -18,470   OPPOSITE 
+
+## V2 against V4: shared trades (same option within 3 min), V2 only, V4 only
+12-01 shared 0: V2       +0 / V4       +0 | V2 only 3:      +94 | V4 only 2:   +4,189
+        V2 only  10:43 25950CE   -4,990 wall_collapse_exit
+        V2 only  11:06 25900CE   +1,611 wall_collapse_exit
+        V2 only  11:29 25850CE   +3,473 wall_collapse_exit
+        V4 only  11:13 25900PE   +9,996 wall_collapse_exit S1V4_FADE_CE
+        V4 only  11:39 25900CE   -5,807 wall_collapse_exit S1V4_FADE_PE
+12-02 shared 1: V2   +2,599 / V4   +2,599 | V2 only 4:  +16,371 | V4 only 1:   -2,352
+        V2 only  10:57 25600CE   +3,649 wall_collapse_exit
+        V2 only  11:42 25600PE  +11,624 wall_collapse_exit
+        V2 only  13:06 25650PE   -3,717 wall_collapse_exit
+        V2 only  13:24 25650PE   +4,815 wall_collapse_exit
+        V4 only  11:49 25600CE   -2,352 wall_collapse_exit S1V4_FADE_PE
+12-03 shared 4: V2  +29,517 / V4  +29,517 | V2 only 2:   -5,971 | V4 only 0:       +0
+        V2 only  10:43 25550CE     +863 wall_collapse_exit
+        V2 only  11:49 25550CE   -6,834 wall_collapse_exit
+12-04 shared 7: V2  +30,326 / V4  +30,313 | V2 only 1:  -11,287 | V4 only 1:  +10,691
+        V2 only  11:45 25750CE  -11,287 wall_collapse_exit
+        V4 only  11:46 25750PE  +10,691 wall_collapse_exit S1V4_FADE_CE
+12-07 shared 3: V2  +14,878 / V4  +14,878 | V2 only 6:   -2,557 | V4 only 2:   +3,187
+        V2 only  10:52 25750PE     +630 wall_collapse_exit
+        V2 only  11:10 25800CE   +3,286 wall_collapse_exit
+        V2 only  12:45 25750PE     -836 wall_collapse_exit
+        V2 only  13:03 25750CE   -7,228 wall_collapse_exit
+        V2 only  13:32 25750CE   +1,992 wall_collapse_exit
+        V2 only  13:50 25750PE     -401 wall_collapse_exit
+        V4 only  11:04 25750CE   +3,950 wall_collapse_exit S1V4_FADE_PE
+        V4 only  12:47 25750CE     -764 wall_collapse_exit S1V4_FADE_PE
+12-08 shared 1: V2   -6,741 / V4   -6,741 | V2 only 5:   +4,691 | V4 only 1:   -7,079
+        V2 only  10:30 26100PE   +3,342 wall_collapse_exit
+        V2 only  11:37 26100CE   -2,129 wall_collapse_exit
+        V2 only  11:59 26050PE  +13,887 t2_full
+        V2 only  12:30 26050CE   -1,968 wall_collapse_exit
+        V2 only  12:52 26050CE   -8,441 sl_premium
+        V4 only  10:38 26100CE   -7,079 wall_collapse_exit S1V4_FADE_PE
+12-09 shared 1: V2   +6,228 / V4   +6,228 | V2 only 5:  -16,818 | V4 only 3:   -7,807
+        V2 only  11:17 25900PE   -2,884 wall_collapse_exit
+        V2 only  11:35 25950PE   -3,330 wall_collapse_exit
+        V2 only  11:53 25950PE   +3,178 wall_collapse_exit
+        V2 only  12:30 25950CE     -639 wall_collapse_exit
+        V2 only  12:47 25950CE  -13,143 wall_collapse_exit
+        V4 only  11:24 25950CE     +556 wall_collapse_exit S1V4_FADE_PE
+        V4 only  11:49 25950PE   -2,161 wall_collapse_exit S1V4_FADE_CE
+        V4 only  12:40 25950CE   -6,202 wall_collapse_exit S1V4_FADE_PE
+12-10 shared 0: V2       +0 / V4       +0 | V2 only 2:  -15,224 | V4 only 2:   -5,829
+        V2 only  10:34 25850CE   -5,074 wall_collapse_exit
+        V2 only  10:59 25900CE  -10,149 wall_collapse_exit
+        V4 only  12:31 25850PE   -1,762 wall_collapse_exit S1V4_FADE_CE
+        V4 only  13:10 25800PE   -4,067 wall_collapse_exit S1V4_FADE_CE
+12-11 shared 0: V2       +0 / V4       +0 | V2 only 3:  -15,494 | V4 only 6:  +24,971
+        V2 only  10:30 25700CE   -2,332 wall_collapse_exit
+        V2 only  10:46 25650CE   -5,149 wall_collapse_exit
+        V2 only  11:05 25700CE   -8,013 wall_collapse_exit
+        V4 only  10:57 25700CE   +1,056 wall_collapse_exit S1V4_FADE_PE
+        V4 only  11:14 25650CE   -3,858 wall_collapse_exit S1V4_FADE_PE
+        V4 only  11:31 25650CE   -7,122 wall_collapse_exit S1V4_FADE_PE
+        V4 only  11:52 25700CE   +2,218 wall_collapse_exit S1V4_FADE_PE
+        V4 only  12:33 25800CE  +23,963 wall_collapse_exit S1V4_FADE_PE
+        V4 only  13:02 25850CE   +8,713 wall_collapse_exit S1V4_FADE_PE
+12-14 shared 0: V2       +0 / V4       +0 | V2 only 8:   +7,788 | V4 only 1:  -10,135
+        V2 only  10:30 25950PE   -2,353 wall_collapse_exit
+        V2 only  10:55 25900CE   +4,004 wall_collapse_exit
+        V2 only  11:31 25900CE     -839 wall_collapse_exit
+        V2 only  11:50 25850PE   +4,118 wall_collapse_exit
+        V2 only  12:30 25850CE   +6,603 wall_collapse_exit
+        V2 only  12:47 25900CE     -335 wall_collapse_exit
+        V2 only  13:08 25850PE   +1,231 wall_collapse_exit
+        V2 only  13:42 25850PE   -4,640 wall_collapse_exit
+        V4 only  10:37 25950CE  -10,135 wall_collapse_exit S1V4_FADE_PE
+TOTAL {'sh2': 76807, 'sho': 76794, 'only2': -38408, 'onlyo': 9835, 'n_sh': 17, 'n2': 39, 'no': 19, 'w2': 16, 'wo': 8}
+
+## V2 against S8: shared trades (same option within 3 min), V2 only, S8 only
+12-01 shared 0: V2       +0 / S8       +0 | V2 only 3:      +94 | S8 only 0:       +0
+        V2 only  10:43 25950CE   -4,990 wall_collapse_exit
+        V2 only  11:06 25900CE   +1,611 wall_collapse_exit
+        V2 only  11:29 25850CE   +3,473 wall_collapse_exit
+12-02 shared 0: V2       +0 / S8       +0 | V2 only 5:  +18,970 | S8 only 1:   -2,352
+        V2 only  10:57 25600CE   +3,649 wall_collapse_exit
+        V2 only  11:42 25600PE  +11,624 wall_collapse_exit
+        V2 only  12:30 25550CE   +2,599 wall_collapse_exit
+        V2 only  13:06 25650PE   -3,717 wall_collapse_exit
+        V2 only  13:24 25650PE   +4,815 wall_collapse_exit
+        S8 only  11:49 25600CE   -2,352 wall_collapse_exit S8_QUIET_PE
+12-03 shared 4: V2  +29,517 / S8  +16,797 | V2 only 2:   -5,971 | S8 only 0:       +0
+        V2 only  10:43 25550CE     +863 wall_collapse_exit
+        V2 only  11:49 25550CE   -6,834 wall_collapse_exit
+12-04 shared 4: V2  +14,888 / S8  +20,143 | V2 only 4:   +4,150 | S8 only 2:   -1,207
+        V2 only  11:45 25750CE  -11,287 wall_collapse_exit
+        V2 only  12:30 25700CE   +5,238 wall_collapse_exit
+        V2 only  12:51 25650CE   -2,516 wall_collapse_exit
+        V2 only  13:07 25700CE  +12,716 wall_collapse_exit
+        S8 only  11:52 25750PE   +2,784 wall_collapse_exit S8_FADE_CE
+        S8 only  13:11 25700PE   -3,991 wall_collapse_exit S8_QUIET_CE
+12-07 shared 2: V2   +7,430 / S8   +6,327 | V2 only 7:   +4,891 | S8 only 3:   +2,132
+        V2 only  10:52 25750PE     +630 wall_collapse_exit
+        V2 only  11:10 25800CE   +3,286 wall_collapse_exit
+        V2 only  11:33 25750PE   +7,448 wall_collapse_exit
+        V2 only  12:45 25750PE     -836 wall_collapse_exit
+        V2 only  13:03 25750CE   -7,228 wall_collapse_exit
+        V2 only  13:32 25750CE   +1,992 wall_collapse_exit
+        V2 only  13:50 25750PE     -401 wall_collapse_exit
+        S8 only  11:04 25750CE   +3,905 profit_target_exit S8_QUIET_PE
+        S8 only  11:42 25750CE   -1,009 wall_collapse_exit S8_QUIET_PE
+        S8 only  12:47 25750CE     -764 wall_collapse_exit S8_FADE_PE
+12-08 shared 0: V2       +0 / S8       +0 | V2 only 6:   -2,050 | S8 only 0:       +0
+        V2 only  10:30 26100PE   +3,342 wall_collapse_exit
+        V2 only  11:01 26100PE   -6,741 wall_collapse_exit
+        V2 only  11:37 26100CE   -2,129 wall_collapse_exit
+        V2 only  11:59 26050PE  +13,887 t2_full
+        V2 only  12:30 26050CE   -1,968 wall_collapse_exit
+        V2 only  12:52 26050CE   -8,441 sl_premium
+12-09 shared 1: V2   +6,228 / S8   +6,228 | V2 only 5:  -16,818 | S8 only 3:   -7,807
+        V2 only  11:17 25900PE   -2,884 wall_collapse_exit
+        V2 only  11:35 25950PE   -3,330 wall_collapse_exit
+        V2 only  11:53 25950PE   +3,178 wall_collapse_exit
+        V2 only  12:30 25950CE     -639 wall_collapse_exit
+        V2 only  12:47 25950CE  -13,143 wall_collapse_exit
+        S8 only  11:24 25950CE     +556 wall_collapse_exit S8_QUIET_PE
+        S8 only  11:49 25950PE   -2,161 wall_collapse_exit S8_QUIET_CE
+        S8 only  12:40 25950CE   -6,202 wall_collapse_exit S8_QUIET_PE
+12-10 shared 0: V2       +0 / S8       +0 | V2 only 2:  -15,224 | S8 only 2:   +2,554
+        V2 only  10:34 25850CE   -5,074 wall_collapse_exit
+        V2 only  10:59 25900CE  -10,149 wall_collapse_exit
+        S8 only  12:33 25850PE   -1,307 wall_collapse_exit S8_QUIET_CE
+        S8 only  13:10 25800PE   +3,861 profit_target_exit S8_QUIET_CE
+12-11 shared 0: V2       +0 / S8       +0 | V2 only 3:  -15,494 | S8 only 6:  +30,227
+        V2 only  10:30 25700CE   -2,332 wall_collapse_exit
+        V2 only  10:46 25650CE   -5,149 wall_collapse_exit
+        V2 only  11:05 25700CE   -8,013 wall_collapse_exit
+        S8 only  11:01 25650CE   -2,374 wall_collapse_exit S8_QUIET_PE
+        S8 only  11:21 25650CE   -1,764 wall_collapse_exit S8_QUIET_PE
+        S8 only  11:47 25700CE     -494 wall_collapse_exit S8_FADE_PE
+        S8 only  12:33 25800CE  +23,963 wall_collapse_exit S8_FADE_PE
+        S8 only  13:02 25850CE   +8,713 wall_collapse_exit S8_FADE_PE
+        S8 only  13:52 25850CE   +2,182 wall_collapse_exit S8_QUIET_PE
+12-14 shared 0: V2       +0 / S8       +0 | V2 only 8:   +7,788 | S8 only 1:  -10,135
+        V2 only  10:30 25950PE   -2,353 wall_collapse_exit
+        V2 only  10:55 25900CE   +4,004 wall_collapse_exit
+        V2 only  11:31 25900CE     -839 wall_collapse_exit
+        V2 only  11:50 25850PE   +4,118 wall_collapse_exit
+        V2 only  12:30 25850CE   +6,603 wall_collapse_exit
+        V2 only  12:47 25900CE     -335 wall_collapse_exit
+        V2 only  13:08 25850PE   +1,231 wall_collapse_exit
+        V2 only  13:42 25850PE   -4,640 wall_collapse_exit
+        S8 only  10:37 25950CE  -10,135 wall_collapse_exit S8_QUIET_PE
+TOTAL {'sh2': 58063, 'sho': 49495, 'only2': -19664, 'onlyo': 13411, 'n_sh': 11, 'n2': 45, 'no': 18, 'w2': 20, 'wo': 7}
