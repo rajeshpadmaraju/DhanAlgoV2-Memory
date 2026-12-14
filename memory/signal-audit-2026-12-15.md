@@ -22,3 +22,11 @@ Proposed, undecided: show the audit (each check's margin + warnings) on every tr
 - Checks: built audit on the replay gives the research split for S8 exactly (26 trades +80,003 / 8 trades −36,059; 14 Dec losers 4 warnings each). All 496 trades of the 18 strategies on the 10 days are identical with and without the audit. 565 tests pass (14 new; 10 deliberate breaks all caught).
 - Seen on the first full table (14 Dec, all strategies): the warnings pointed the WRONG way that day outside S8: fades with 3+ warnings 13 trades, 9 won, +9.8k; with 0-2 warnings 23 trades, 10 won, −9.9k. Keep it as observation.
 - Not done: the PCR strike-window fix (suggested, the user has not asked for it).
+
+## "The wall must be growing" day by day (growing.py, results_growing.txt)
+
+Rule = OIM build threshold 1 instead of 0 (`S1V2_/S1V3_/S15_/S8_OIM_BUILD_THRESHOLD`). 10 days, 10 lots, day stop on.
+- V2 +38.4k → +94.7k (+40.2k of the +56.3k gain is 11 Dec alone, where it avoids the early day stop); V3 +94.3k → +107.3k (better on 5 days, worse on 5); S15 +134.9k → +140.2k (better 2 days, worse 4); S8 +111.8k → +109.1k (better 2, worse 4).
+- It mostly DELAYS entries by a minute or two rather than removing them (4 Dec 10:30 → 10:31, 11 Dec 12:33 → 12:46), and later entries shift. Worst trade grows for S8/S15: −20.5k (9 Dec 12:45) against −10.1k.
+- 14 Dec: S8 skips the 10:37 loser but still takes 11:55 (−10.4k), ends +0.1k; S15 ends +13.3k.
+- Verdict given to the user: not a reliable improvement; rests on one or two days per strategy.
