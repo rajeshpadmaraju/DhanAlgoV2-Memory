@@ -146,3 +146,7 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 ## S9-S14: the lab (15 Dec 2026, paper only)
 
 Six new entries that do not use the wall fade, with one shared exit ladder. Rules, evidence and caveats: `new-strategies-2026-12-15.md`.
+
+## S15_HYBRID: S8 Picks + V3 Exits (15 Dec 2026, paper only)
+
+S8's reading picks the trade, V3's exits manage it, S8's expiry-morning momentum kept. Analysis of every V3 + S8 combination and the build notes: `v3-plus-s8-2026-12-15.md`.
