@@ -1,0 +1,52 @@
+
+S8_ADAPTIVE as built                                          +111,770 n  36 win  56% worst day  -10,135 up/dn 7/3 | +22.7  -2.4 +16.8 +18.9  +8.5 +26.1  -1.6  +2.6 +30.2 -10.1
+  only when: support rose 1%+ in 2 min                         +84,817 n  37 win  65% worst day  -25,801 up/dn 7/3 | +22.7  -2.4  +8.8 +16.1  +9.8 +26.1 -25.8  +1.3 +33.3  -5.3
+  only when: support rose 0.5%+ in 2 min                      +100,932 n  42 win  62% worst day  -17,175 up/dn 8/2 | +22.7  -2.4 +15.2 +16.1  +8.0 +26.1 -17.2  +2.6 +29.6  +0.1
+  only when: support rose 1.5%+ in 2 min                      +101,203 n  31 win  65% worst day   -3,825 up/dn 5/3 | +22.7  +0.0  -3.3 +18.0  +7.4 +26.1  -1.5  +0.0 +35.6  -3.8
+  only when: support rose 2%+ in 2 min                        +109,411 n  26 win  65% worst day   -1,528 up/dn 6/2 | +22.7  +0.0  -0.2 +18.0 +10.3 +26.1  -1.5  +0.0 +28.5  +5.5
+  only when: 2 or more ups ahead                              +110,889 n  41 win  68% worst day  -13,976 up/dn 8/2 | +22.7  -2.4 +15.2 +18.7  +4.8 +26.1 -14.0  +4.3 +35.2  +0.1
+  only when: not after a 2%+ fall in 10 min                    +87,014 n  40 win  57% worst day  -23,829 up/dn 7/3 | +22.7  -2.4 +14.1 +18.9  +3.2 +26.1 -23.8  +2.6 +35.3  -9.8
+  only when: support 45+ points away                           +90,239 n  37 win  49% worst day  -18,867 up/dn 7/3 | +22.7  -2.4 +13.9 +18.9  +8.5 +26.1 -18.9  +2.6 +30.2 -11.5
+  only when: support 60+ points away                           +76,118 n  35 win  49% worst day  -17,969 up/dn 6/4 | +22.7  -2.4 +14.3  +9.1  -4.5 +26.1 -18.0  +3.9 +28.8  -4.0
+  only when: rose 1%+ AND 45+ away                             +37,324 n  33 win  58% worst day  -27,286 up/dn 6/4 | +22.7  -2.4 -21.7 +16.1  -1.8 +26.1 -27.3  +1.3 +22.2  +2.0
+  only when: rose 1%+ AND no 2% fall in 10 min                 +78,439 n  36 win  61% worst day  -27,644 up/dn 7/3 | +22.7  -2.4  +6.1 +16.1  +9.9 +26.1 -27.6  +1.3 +31.4  -5.3
+  only when: rose 1%+ AND 2 ups ahead                         +113,589 n  37 win  65% worst day   -5,287 up/dn 7/3 | +22.7  -2.4  +8.8 +18.7 +12.2 +26.1  -5.2  +1.3 +36.6  -5.3
+
+S15_HYBRID as built                                           +134,872 n  36 win  64% worst day  -10,135 up/dn 6/4 | +22.7  -8.1 +32.6 +35.2  -2.1 +26.1  +6.4  -7.4 +39.6 -10.1
+  only when: support rose 1%+ in 2 min                        +103,426 n  35 win  54% worst day  -20,728 up/dn 7/3 | +22.7  -8.1 +18.6 +25.8 +18.4 +26.1 -20.7  -2.5 +22.4  +0.6
+  only when: support rose 0.5%+ in 2 min                      +120,830 n  39 win  56% worst day   -9,183 up/dn 7/3 | +22.7  -8.1 +30.8 +25.8  +4.9 +26.1  -9.2  -7.6 +21.9 +13.3
+  only when: support rose 1.5%+ in 2 min                      +128,440 n  29 win  66% worst day   -1,424 up/dn 7/1 | +22.7  +0.0  +1.4 +27.7  +9.0 +26.1  -1.4  +0.0 +28.9 +14.1
+  only when: support rose 2%+ in 2 min                        +122,730 n  26 win  65% worst day   -1,424 up/dn 7/1 | +22.7  +0.0  +4.5 +27.7  +7.8 +26.1  -1.4  +0.0 +21.3 +14.1
+  only when: 2 or more ups ahead                              +141,436 n  38 win  61% worst day   -8,067 up/dn 7/3 | +22.7  -8.1 +30.8 +28.4 +15.9 +26.1  -6.0  -6.2 +24.3 +13.3
+  only when: not after a 2%+ fall in 10 min                   +116,630 n  38 win  55% worst day  -17,303 up/dn 6/4 | +22.7  -8.1 +29.8 +35.2  +0.5 +26.1 -17.3  -7.4 +36.9  -1.9
+  only when: support 45+ points away                          +107,445 n  36 win  58% worst day  -14,507 up/dn 5/5 | +22.7  -8.1 +28.0 +35.2  -2.1 +26.1 -14.5  -7.4 +39.6 -12.1
+  only when: support 60+ points away                          +103,952 n  34 win  56% worst day  -13,610 up/dn 6/4 | +22.7  -8.1 +25.3 +26.8  +1.7 +26.1 -13.6  -4.1 +37.0 -10.0
+  only when: rose 1%+ AND 45+ away                             +35,723 n  32 win  47% worst day  -27,182 up/dn 6/4 | +22.7  -8.1 -21.7 +25.8  +5.5 +26.1 -27.2  -2.5 +11.3  +3.7
+  only when: rose 1%+ AND no 2% fall in 10 min                 +94,316 n  34 win  53% worst day  -27,540 up/dn 7/3 | +22.7  -8.1 +15.9 +25.8 +17.3 +26.1 -27.5  -2.5 +23.9  +0.6
+  only when: rose 1%+ AND 2 ups ahead                         +128,200 n  35 win  57% worst day   -8,067 up/dn 7/3 | +22.7  -8.1 +18.6 +28.4 +18.4 +26.1  -1.7  -2.5 +25.7  +0.6
+
+S1_FADE_V2 as built                                            +38,399 n  56 win  50% worst day  -15,494 up/dn 6/4 |  +0.1 +19.0 +23.5 +19.0 +12.3  -2.1 -10.6 -15.2 -15.5  +7.8
+  only when: support rose 1%+ in 2 min                         -38,439 n  46 win  43% worst day  -25,801 up/dn 4/6 |  -4.1  -6.7  +8.8 +15.6  +1.9  +6.1 -25.8 -15.3 -14.7  -4.2
+  only when: support rose 0.5%+ in 2 min                       +78,946 n  63 win  57% worst day  -16,355 up/dn 6/4 |  -4.1  -0.9 +23.9  +3.8 +24.8 +23.6 -16.4  -9.6 +24.7  +9.1
+  only when: support rose 1.5%+ in 2 min                       +31,835 n  39 win  51% worst day  -14,725 up/dn 4/6 |  -4.1  -5.9  -3.3 +17.5 +23.4  +6.5 -11.8  -2.0 -14.7 +26.4
+  only when: support rose 2%+ in 2 min                        +107,244 n  35 win  63% worst day   -3,613 up/dn 6/3 |  -3.6  +3.6  -0.2  +9.5 +28.6  +3.9  -0.2  +0.0 +41.5 +24.1
+  only when: 2 or more ups ahead                               +94,737 n  61 win  56% worst day  -19,153 up/dn 7/3 |  -4.1 +13.1 +23.9 +25.5 +24.8  +6.5 -19.2  -8.5 +24.7  +8.1
+  only when: not after a 2%+ fall in 10 min                   +117,672 n  61 win  56% worst day  -15,224 up/dn 8/2 |  +0.1 +19.0 +20.8 +19.0 +14.9 +26.0 -10.7 -15.2 +35.9  +7.8
+  only when: support 45+ points away                           +77,828 n  58 win  55% worst day  -20,145 up/dn 7/3 |  +6.2 +19.0 +20.7 +31.6 +14.2 -20.1 -15.0 -15.2 +35.9  +0.6
+  only when: support 60+ points away                            -1,230 n  45 win  44% worst day  -15,267 up/dn 4/6 | +13.1 +12.2 -10.2 +16.3  -7.2 -11.8 -15.3 -15.2 +28.2 -11.3
+  only when: rose 1%+ AND 45+ away                             +27,471 n  46 win  54% worst day  -27,286 up/dn 6/4 |  -3.1  +6.1 -21.7 +18.3  +2.6 +17.1 -27.3  -3.1 +31.4  +7.1
+  only when: rose 1%+ AND no 2% fall in 10 min                  -2,324 n  50 win  44% worst day  -27,644 up/dn 5/5 |  -4.1  -6.7  +6.1 +15.6  +0.9  +6.1 -27.6 -15.3 +28.7  -6.0
+  only when: rose 1%+ AND 2 ups ahead                          -12,999 n  46 win  46% worst day  -15,264 up/dn 4/6 |  -4.1  -6.7  +8.8 +18.1  +1.9  +6.5  -3.7 -15.3 -14.7  -3.8
+
+S1_FADE_V3 as built                                            +94,277 n  57 win  63% worst day  -15,224 up/dn 6/4 |  +0.2 +22.4 +36.8 +49.0  +8.0  -0.7  -3.0 -15.2 -12.6  +9.4
+  only when: support rose 1%+ in 2 min                         -16,179 n  41 win  51% worst day  -20,728 up/dn 3/7 |  -4.6 -11.3 +18.6 +37.1 -14.6  +7.4 -20.7 -15.3 -11.5  -1.3
+  only when: support rose 0.5%+ in 2 min                       +63,076 n  59 win  53% worst day  -15,694 up/dn 5/5 |  -4.6  -5.1 +31.9 +26.0 +15.9 +26.4 -15.7 -11.4 -10.3 +10.0
+  only when: support rose 1.5%+ in 2 min                       +43,013 n  39 win  54% worst day  -11,725 up/dn 5/5 |  -4.6 -10.5  +1.4 +38.9 +13.8  +6.2 -11.7  -3.8 -11.5 +24.9
+  only when: support rose 2%+ in 2 min                        +110,978 n  35 win  71% worst day   -4,100 up/dn 8/1 |  -4.1  +4.8  +4.5 +24.5 +19.7  +4.2  +5.0  +0.0 +32.5 +20.0
+  only when: 2 or more ups ahead                              +107,329 n  61 win  57% worst day  -18,492 up/dn 7/3 |  -4.6 +17.7 +31.9 +51.3 +15.9  +6.2 -18.5  -9.7 +11.5  +5.7
+  only when: not after a 2%+ fall in 10 min                   +167,995 n  63 win  65% worst day  -15,224 up/dn 9/1 |  +0.2 +22.4 +34.1 +49.0 +10.7 +28.0  +1.7 -15.2 +27.7  +9.4
+  only when: support 45+ points away                          +113,791 n  59 win  64% worst day  -19,649 up/dn 7/3 |  +7.6 +22.4 +32.3 +65.2  +9.7 -18.8 -19.6 -15.2 +27.7  +2.6
+  only when: support 60+ points away                            -4,628 n  46 win  52% worst day  -31,257 up/dn 4/6 |  +9.8 +16.8 +24.4 +31.6  -9.7 -10.3 -31.3 -15.2 -10.5 -10.3
+  only when: rose 1%+ AND 45+ away                             +28,567 n  46 win  59% worst day  -27,182 up/dn 4/6 |  -0.3  -2.8 -21.7 +39.8  -2.9 +19.5 -27.2  -8.3 +21.7 +10.8
+  only when: rose 1%+ AND no 2% fall in 10 min                  +4,467 n  45 win  49% worst day  -27,540 up/dn 4/6 |  -4.6 -11.3 +15.9 +37.1 -14.6  +7.4 -27.5 -15.3 +18.6  -1.3
+  only when: rose 1%+ AND 2 ups ahead                           +5,279 n  41 win  51% worst day  -15,264 up/dn 4/6 |  -4.6 -11.3 +18.6 +39.6 -14.6  +6.2  +0.8 -15.3 -11.5  -2.7

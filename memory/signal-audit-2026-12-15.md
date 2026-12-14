@@ -30,3 +30,14 @@ Rule = OIM build threshold 1 instead of 0 (`S1V2_/S1V3_/S15_/S8_OIM_BUILD_THRESH
 - It mostly DELAYS entries by a minute or two rather than removing them (4 Dec 10:30 → 10:31, 11 Dec 12:33 → 12:46), and later entries shift. Worst trade grows for S8/S15: −20.5k (9 Dec 12:45) against −10.1k.
 - 14 Dec: S8 skips the 10:37 loser but still takes 11:55 (−10.4k), ends +0.1k; S15 ends +13.3k.
 - Verdict given to the user: not a reliable improvement; rests on one or two days per strategy.
+
+## Levels of the five checks against profit, reverse-engineered (levels.py, levels_replay.py, s8_trades_checks.md)
+
+S8's 34 fades (day stop off), V2's 68 as a cross-check. In the LIST of trades taken:
+- Support's OI over 2 min: rose 1%+ → S8 13 trades, 10 won, +51.7k; V2 24, 17 won, +81.6k. Rose under 1% → S8 12, 3 won, −7.9k; V2 26, 9 won, −26.0k. Fell → about zero.
+- Holding: 2+ ups ahead → S8 14, 11 won, +48.4k; V2 34, 20 won, +62.0k. Tie → S8 19, 6 won, −3.2k; V2 34, 13 won, −10.7k.
+- 10 min: fell over 2% → S8 9 trades −21.3k; V2 8 trades (1 won) −21.7k. Not monotonic otherwise.
+- Strength: no relation. PCR step: tiny steps slightly negative, "passed by level" fine. Distance: 60-80 points best (+44.9k / +43.6k), 30-45 worst (−10.2k / −9.3k). Quiet −17.1k (21), moving +61.0k (13).
+- Worst pair on both: tie + PCR step under 0.005 (S8 5 trades −18.4k; V2 12 trades −29.2k).
+
+As RULES in the engine the same levels do not carry over: "rose 1%+ in 2 min" gives S8 +84.8k (from +111.8k), S15 +103.4k (from +134.9k), V2 −38.4k, V3 −16.2k; thresholds 0.5/1/1.5/2% swing V2 between −38k and +107k. Requiring a level makes the strategy wait and buy a different trade later. Only "rose 2%+ in 2 min" was even across the four (S8 +109.4k worst day −1.5k on 26 trades; S15 +122.7k / −1.4k; V2 +107.2k / −3.6k; V3 +111.0k / −4.1k), but its neighbours at 1% and 1.5% are not: treat as a paper-test idea, not a finding.
