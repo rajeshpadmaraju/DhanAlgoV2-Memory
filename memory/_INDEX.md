@@ -65,6 +65,7 @@
 - `session-2026-12-15-market.md` — 15 Dec expiry: S8 live −6,728 against paper +13,137 (unfilled buys, a manual sell order that held off the stop); momentum study.
 - `data-speed-2026-12-16.md` — data path timed: prices live, OI changes only once a minute at the source, 1.5 s to order; reacting faster is not worth much.
 - `paper-vs-live-2026-12-16.md` — 43 live signals against their paper copies: live fills are better than paper; gaps are missed expiry buys, manual mode without a stop, no exchange-side stop.
+- `historical-data-sources-2026-12-16.md` — Dhan gives 5 years of 1-minute option history with OI on the existing account; checked against our recording; how to call it.
 - `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
