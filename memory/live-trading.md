@@ -150,3 +150,7 @@ First live expiry morning of S8 (5 lots): 3 paper trades (+12,420 net); live fil
 - Server .env: LIVE_ENTRY_BUFFER_PCT=0.03 (new line; default 0.01; backup data/backup/env-before-3pct-buffer-2026-12-15). Restarted 11:48 with no live position open. It applies to every live buy, so also S8's normal trades from 16 Dec (all 8 of those filled at 1% on 11 and 14 Dec).
 - Untested when set; the 15 Dec post-close study compares 1/2/3/5%. Decide then whether to keep it.
 - **Reverted the same morning** (user: "no revert it..will decide at night"): LIVE_ENTRY_BUFFER_PCT line removed, back to the 1% default, server restarted with no live position open. The limit is to be decided on the evening of 15 Dec after the study.
+
+## 2026-12-16: separate 5% buy limit for expiry-morning trades (user: "yes build the 5% limit for expiry-morning trades")
+
+`LiveBroker._entry_buffer`: signal types with `_MOMO_` use `LIVE_MOMENTUM_ENTRY_BUFFER_PCT` (default 0.05, never below `LIVE_ENTRY_BUFFER_PCT`); every other live buy keeps 1%. The cash check uses the same limit. Paper fills unchanged. 596 tests pass. Evidence: session-2026-12-15-market.md. In the working tree, to be committed by the user and deployed; first use is the next expiry, 22 Dec.
