@@ -154,3 +154,7 @@ First live expiry morning of S8 (5 lots): 3 paper trades (+12,420 net); live fil
 ## 2026-12-16: separate 5% buy limit for expiry-morning trades (user: "yes build the 5% limit for expiry-morning trades")
 
 `LiveBroker._entry_buffer`: signal types with `_MOMO_` use `LIVE_MOMENTUM_ENTRY_BUFFER_PCT` (default 0.05, never below `LIVE_ENTRY_BUFFER_PCT`); every other live buy keeps 1%. The cash check uses the same limit. Paper fills unchanged. 596 tests pass. Evidence: session-2026-12-15-market.md. In the working tree, to be committed by the user and deployed; first use is the next expiry, 22 Dec.
+
+## 2026-12-16 00:4x: S8 at 5 lots, day stop ₹5,000 (user's decision)
+
+User asked which strategy is best for Wednesday; I recommended keeping S8 at half size (three live days: net −9,520; S17/S16 have no normal paper day yet and cannot send real orders). User: "yes, set 5 lots and 5000 day stop". Server .env: LIVE_LOTS=5, LIVE_MAX_LOTS=5, LIVE_MAX_DAILY_LOSS=5000 (was 10 / 10 / 10000; backup data/backup/env-before-5-lots-2026-12-16). Paper stays 10 lots. At 5 lots an expiry-morning trade is round(2.5) = 2 lots. Comparison on the 8 normal days: research/expiry_momentum_2026-12-15/results_live_choice.txt.

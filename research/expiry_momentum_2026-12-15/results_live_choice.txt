@@ -1,0 +1,11 @@
+normal days: ['02', '03', '04', '07', '09', '10', '11', '14'] | expiry: ['01', '08', '15']
+S8_ADAPTIVE        normal   +62,906 n 29 won  55% worst day  -10,135 worst trade  -10,135 up/dn 5/3 without best day   +32,679 |  -2.4 +16.8 +18.9  +8.5  -1.6  +2.6 +30.2 -10.1 | 15 Dec  +13,137 | all  +124,907
+S15_HYBRID         normal   +86,008 n 29 won  66% worst day  -10,135 worst trade  -10,135 up/dn 4/4 without best day   +46,394 |  -8.1 +32.6 +35.2  -2.1  +6.4  -7.4 +39.6 -10.1 | 15 Dec  +13,137 | all  +148,009
+S16_HYBRID_GROWTH  normal   +73,866 n 19 won  68% worst day   -1,424 worst trade   -7,646 up/dn 5/1 without best day   +46,172 |  +0.0  +4.5 +27.7  +7.8  -1.4  +0.0 +21.3 +14.1 | 15 Dec  +13,137 | all  +135,867
+S17_STEADY_WALL    normal  +139,730 n 54 won  65% worst day  -15,224 worst trade  -11,287 up/dn 7/1 without best day   +90,745 | +22.4 +34.1 +49.0 +10.7  +1.7 -15.2 +27.7  +9.4 | 15 Dec   +3,072 | all  +171,067
+S1_FADE_V3         normal   +94,773 n 48 won  67% worst day  -15,224 worst trade  -13,143 up/dn 5/3 without best day   +45,788 | +22.4 +36.8 +49.0  +8.0  -3.0 -15.2 -12.6  +9.4 | 15 Dec  -15,528 | all   +78,749
+S1_FADE_V4         normal   +96,260 n 32 won  59% worst day  -10,135 worst trade  -10,135 up/dn 5/3 without best day   +55,256 |  +0.2 +29.5 +41.0 +18.1  -1.6  -5.8 +25.0 -10.1 | 15 Dec   -3,524 | all   +83,105
+S1_FADE_V2         normal   +40,355 n 47 won  51% worst day  -15,494 worst trade  -13,143 up/dn 5/3 without best day   +16,809 | +19.0 +23.5 +19.0 +12.3 -10.6 -15.2 -15.5  +7.8 | 15 Dec  -12,836 | all   +25,563
+S10_CANDLE_BREAK   normal  +103,180 n 23 won  65% worst day   -1,142 worst trade  -13,455 up/dn 7/1 without best day   +75,189 |  +9.4 +17.5  +1.8  +9.7  -1.1 +19.2 +18.7 +28.0 | 15 Dec   -3,104 | all  +102,124
+S9_OI_SURGE        normal   +96,402 n  7 won  71% worst day  -14,761 worst trade   -9,368 up/dn 3/1 without best day   +39,154 |  +0.0  +0.0 +28.6 -14.8  +0.0  +0.0 +57.2 +25.3 | 15 Dec  -10,845 | all   +87,879
+S12_SNAP_BACK      normal   +62,766 n  6 won  50% worst day  -10,280 worst trade  -10,280 up/dn 2/2 without best day   +16,118 |  +0.0 +46.6  -0.7  +0.0  +0.0  +0.0 -10.3 +27.1 | 15 Dec       +0 | all   +56,920
