@@ -20,18 +20,20 @@ def call(day, flag, ot, k):
         n = d.datetime.now(IST)
         if n.weekday() < 5 and (8, 45) <= (n.hour, n.minute) <= (15, 40): log("market hours: stopping"); sys.exit(3)
         try: r = cl.post("https://api.dhan.co/v2/charts/rollingoption", json=b)
-        except httpx.HTTPError as e: log("net", type(e).__name__); time.sleep(3 * (i + 1)); continue
+        except httpx.HTTPError as e: log("net", type(e).__name__); time.sleep(15 * (i + 1)); continue
         time.sleep(.2)
         if r.status_code == 200: return (r.json().get("data") or {}).get("ce" if ot == "CALL" else "pe") or {}
         if r.status_code in (401, 403): log("token refused", r.status_code); sys.exit(2)
-        if r.status_code == 429 or r.status_code >= 500: time.sleep(4 * (i + 1)); continue
+        if r.status_code == 429 or r.status_code >= 500: log("http", r.status_code, day, ot, k, "try", i + 1); time.sleep(15 * (i + 1)); continue
         return {}
     raise RuntimeError(f"gave up on {day} {ot} {k}")
 a, b_ = (d.date.fromisoformat(x) for x in sys.argv[1:3]); day = b_; done = empty = 0
 while day >= a:
     ds = day.isoformat(); f = OUT / f"{ds}.csv.gz"
     if day.weekday() < 5 or day == d.date(2025, 2, 1) or day == d.date(2026, 2, 1):      # Budget weekends traded
-        if not f.exists() and not (OUT / f"{ds}.empty").exists():
+        if f.exists() or (OUT / f"{ds}.empty").exists(): day -= d.timedelta(days=1); continue
+        try:
+         if True and not (OUT / f"{ds}.empty").exists():
             flag = "WEEK"; first = call(ds, "WEEK", "CALL", 0)
             if not first.get("timestamp"): flag = "MONTH"; first = call(ds, "MONTH", "CALL", 0)
             if not first.get("timestamp"): (OUT / f"{ds}.empty").touch(); empty += 1
@@ -46,5 +48,6 @@ while day >= a:
                 with gzip.open(tmp, "wt", newline="") as fh: w = csv.writer(fh); w.writerow(["ts", "type", "offset"] + F); w.writerows(sorted(rows))
                 tmp.rename(f); done += 1
                 if done % 10 == 1 or miss: log(ds, flag, len(rows), "rows, missing series", miss, "| days", done, "empty", empty)
+        except RuntimeError as e: log("SKIPPED for now:", e); time.sleep(60)
     day -= d.timedelta(days=1)
 log("FINISHED days", done, "empty", empty)

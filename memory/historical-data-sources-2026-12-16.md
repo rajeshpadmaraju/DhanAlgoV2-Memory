@@ -10,3 +10,4 @@ Proposed: download 2025-2026 first; find ideas on one part, judge them on a part
 
 Download of 1 Jan 2025 - 15 Dec 2026 started 16 Dec 01:55 (user: "yes, start downloading 2025 and 2026 now") on the server: script research/history/download.py, copy in `data/history/` there, output `data/history/nifty_1m/DATE.csv.gz`, log `data/history/download.log`. Resumable; stops itself from 08:45. 15 Dec 2026 was not published yet at that time (delete its `.empty` mark to retry).
 Plan: retest the existing strategies; look for ideas on 2025 only; judge them on 2026 once.
+- 16 Dec 02:37: the first run stopped at 5 Jan 2026 after 231 days (Dhan kept refusing one series; the script then gave up). 2026 is complete apart from that day. Script now waits longer on 429 and skips a failing day; resumed 03:28.
