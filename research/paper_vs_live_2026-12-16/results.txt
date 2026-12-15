@@ -1,0 +1,20 @@
+handled by the algo  n 33 live   -47,684 paper   -73,869 diff   +26,185
+sold by hand         n  7 live   +31,109 paper   -12,928 diff   +44,038
+not bought           n  3 live        +0 paper   +18,626 diff   -18,626
+buy: live cheaper in 33/40, mean +0.53% median +0.48% worst -0.64%
+sell: live higher in 24/32, mean +0.29% median +0.30% worst -1.11%
+  qty 65 n 9 buy edge +0.35%
+  qty 325 n 2 buy edge +0.51%
+  qty 650 n 11 buy edge +0.81%
+  qty 1300 n 18 buy edge +0.44%
+sells needing more than one order (algo): 1 of 33
+  sold by hand 12-09 12:47 25950 CE 1300 live +2,632 paper -25,584 diff +28,216
+  sold by hand 12-09 13:52 25850 CE 1300 live +1,280 paper -7,826 diff +9,106
+  sold by hand 12-10 10:34 25850 CE 1300 live +3,650 paper -9,490 diff +13,140
+  sold by hand 12-11 11:47 25700 CE 650 live +2,590 paper -202 diff +2,792
+  sold by hand 12-11 12:33 25800 CE 650 live +19,240 paper +24,278 diff -5,038
+  sold by hand 12-11 13:02 25850 CE 650 live +6,168 paper +9,042 diff -2,873
+  sold by hand 12-15 11:58 25850 PE 325 live -4,452 paper -3,146 diff -1,306
+  not bought 12-15 09:46 25900 PE 0 live +0 paper +13,140 diff -13,140
+  not bought 12-15 11:26 25900 CE 0 live +0 paper +1,466 diff -1,466
+  not bought 12-15 12:16 25900 CE 0 live +0 paper +4,020 diff -4,020
