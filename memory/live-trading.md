@@ -143,3 +143,9 @@ User, 14 Dec ~01:00 IST: "for today market i would like to go with 20 lots", the
 ### 14 Dec ~23:00: back to 10 lots and ₹10,000 (user's decision)
 
 User: "yes, set 10 lots and 10000 day stop". Server .env: LIVE_LOTS=10, LIVE_MAX_LOTS=10, LIVE_MAX_DAILY_LOSS=10000, DAY_STOP_LOSS_PER_LOT=1000 (all strategies back to ₹1,000/lot; S7 ₹2,000). Backup data/backup/env-before-10-lots-2026-12-14. 14 Dec live result: 3 trades, net −32,277. Expiry-momentum trades on 15 Dec are live at 5 lots. Dropping QUIET: proposed, undecided.
+
+## 2026-12-15 11:48: live buy limit raised from 1% to 3% (user's decision)
+
+First live expiry morning of S8 (5 lots): 3 paper trades (+12,420 net); live filled only the loser (25900 CE, 49.50 → 42.95, −2,129 gross). The 09:46 PE (limit 66.95, paper +13,016) and the 11:26 CE (limit 54.35, paper +1,374) were cancelled after 5 s: the price jumped past ask × 1.01 on the breakout. User: "raise the limit to 3% now".
+- Server .env: LIVE_ENTRY_BUFFER_PCT=0.03 (new line; default 0.01; backup data/backup/env-before-3pct-buffer-2026-12-15). Restarted 11:48 with no live position open. It applies to every live buy, so also S8's normal trades from 16 Dec (all 8 of those filled at 1% on 11 and 14 Dec).
+- Untested when set; the 15 Dec post-close study compares 1/2/3/5%. Decide then whether to keep it.
