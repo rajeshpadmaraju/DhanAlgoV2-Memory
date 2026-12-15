@@ -1,0 +1,35 @@
+share of minutes in which a strike's OI changed: 25-01 33% 25-02 33% 25-03 33% 25-04 33% 25-05 33% 25-06 33% 25-07 33% 25-08 33% 25-09 33% 25-10 33% 25-11 33% 25-12 33% 26-01 33% 26-02 33% 26-03 33% 26-04 33% 26-05 82% 26-06 99% 26-07 99% 26-08 99% 26-09 99% 26-10 99% 26-11 99% 26-12 99%
+FADES, months with slow OI vs fast OI
+  S1_FADE_V2 fades slow OI           n  548 won  39% avg   -2129 total  -1,166,430 t -2.5
+  S1_FADE_V2 fades fast OI           n  635 won  39% avg    -711 total    -451,544 t -2.9
+  S1_FADE_V4 fades slow OI           n  447 won  43% avg   -1071 total    -478,958 t -1.0
+  S1_FADE_V4 fades fast OI           n  328 won  41% avg    -962 total    -315,473 t -2.1
+  S8_ADAPTIVE fades slow OI          n  478 won  60% avg   -2001 total    -956,339 t -2.2
+  S8_ADAPTIVE fades fast OI          n  339 won  42% avg   -1560 total    -528,786 t -4.5
+  S15_HYBRID fades slow OI           n  325 won  41% avg   -1606 total    -521,904 t -1.1
+  S15_HYBRID fades fast OI           n  303 won  39% avg   -1276 total    -386,508 t -2.8
+  S16_HYBRID_GROWTH fades slow OI    n  258 won  41% avg    -252 total     -65,015 t -0.2
+  S16_HYBRID_GROWTH fades fast OI    n  146 won  39% avg    -917 total    -133,878 t -1.1
+  S17_STEADY_WALL fades slow OI      n  543 won  39% avg   -2507 total  -1,361,557 t -3.0
+  S17_STEADY_WALL fades fast OI      n  626 won  44% avg    -537 total    -336,357 t -2.0
+BREAKOUTS, buying later and worse than the signal price (650 units; S8 part at 325)
+S7_EXPIRY_SCALP avg price 49 top 5% of trades make +538,260
+  as built                           n  557 won  35% avg   -1034 total    -575,894 t -3.4
+  next minute average                n  557 won  33% avg   -1209 total    -673,464 t -4.1
+  next minute worst                  n  557 won  27% avg   -3033 total  -1,689,136 t -9.6
+  as built +1%                       n  557 won  33% avg   -1351 total    -752,556 t -4.4
+  as built +2%                       n  557 won  32% avg   -1668 total    -929,218 t -5.4
+  as built +3%                       n  557 won  31% avg   -1985 total  -1,105,879 t -6.4
+   quarters at the realistic 'next minute average': 2025Q1 -129,377 2025Q2 -118,280 2025Q3 -77,714 2025Q4 +58,353 2026Q1 -140,042 2026Q2 -188,044 2026Q3 -21,184 2026Q4 -57,176
+  CE                                 n  271 won  36% avg    -870 total    -235,777 t -2.1
+  PE                                 n  286 won  35% avg   -1189 total    -340,117 t -2.7
+S10_CANDLE_BREAK avg price 112 top 5% of trades make +1,926,891
+  as built                           n 1124 won  39% avg    -548 total    -616,047 t -1.5
+  next minute average                n 1124 won  36% avg    -529 total    -594,419 t -1.5
+  next minute worst                  n 1124 won  30% avg   -2130 total  -2,394,050 t -6.1
+  as built +1%                       n 1124 won  35% avg   -1275 total  -1,433,313 t -3.6
+  as built +2%                       n 1124 won  32% avg   -2002 total  -2,250,580 t -5.6
+  as built +3%                       n 1124 won  30% avg   -2729 total  -3,067,847 t -7.6
+   quarters at the realistic 'next minute average': 2025Q1 -282,761 2025Q2 +23 2025Q3 -156,622 2025Q4 -161,541 2026Q1 -109,891 2026Q2 -226,680 2026Q3 +180,615 2026Q4 +162,438
+  CE                                 n  560 won  39% avg    -858 total    -480,392 t -1.9
+  PE                                 n  564 won  38% avg    -241 total    -135,655 t -0.4

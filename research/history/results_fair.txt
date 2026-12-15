@@ -1,0 +1,5 @@
+same trades: recorded n 201 avg +2401 median +630 | history n 201 avg +2010 median +740 | buy price history/recorded +0.20% | sale -0.19%
+trades only in the recording: n 105 avg +2914 median +2515 | only in the history: n 102 avg -149 median -160
+RANDOM buys, S10's hours and exits n 1343 avg -1184 median -1889 gross -978
+RANDOM buys, S10's hours and exits n 1316 avg -1731 median -2160 gross -1527
+RANDOM buys, S10's hours and exits n 1317 avg -1322 median -2231 gross -1114

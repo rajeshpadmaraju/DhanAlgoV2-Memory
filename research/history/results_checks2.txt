@@ -1,0 +1,61 @@
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S7_EXPIRY_SCALP split by the snapshot it bought on
+  30s later (old price)                n  613 won  52% avg   +1842 total  +1,129,250 t +5.9
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+S10_CANDLE_BREAK split by the snapshot it bought on
+  minute end (fresh price)             n   81 won  43% avg    -616 total     -49,883 t -0.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+  30s later (old price)                n 1116 won  51% avg   +1112 total  +1,240,995 t +3.5
+S7_EXPIRY_SCALP decided once a minute on fresh prices
+  paper fill (ask + 0.5%)              n  561 won  35% avg   -1030 total    -577,707 t -3.3
+  filled at the next minute's open     n  561 won  35% avg   -1024 total    -574,538 t -3.3
+   next open against the signal price: mean -0.00%
+   {'2025Q1': '-102,217 (75)', '2025Q2': '-95,951 (70)', '2025Q3': '-66,379 (83)', '2025Q4': '+31,726 (81)', '2026Q1': '-144,709 (66)', '2026Q2': '-179,495 (65)', '2026Q3': '+7,107 (75)', '2026Q4': '-24,620 (46)'}
+  next open +1% worse                  n  561 won  34% avg   -1342 total    -752,633 t -4.3
+  next open +2% worse                  n  561 won  32% avg   -1659 total    -930,728 t -5.3
+  next open +3% worse                  n  561 won  31% avg   -1977 total  -1,108,823 t -6.3
+S10_CANDLE_BREAK decided once a minute on fresh prices
+  paper fill (ask + 0.5%)              n 1069 won  36% avg   -1314 total  -1,404,679 t -3.5
+  filled at the next minute's open     n 1069 won  37% avg   -1082 total  -1,156,873 t -2.9
+   next open against the signal price: mean -0.30%
+   {'2025Q1': '-337,979 (137)', '2025Q2': '-137,370 (135)', '2025Q3': '-216,089 (142)', '2025Q4': '-251,027 (134)', '2026Q1': '-170,092 (145)', '2026Q2': '-310,081 (137)', '2026Q3': '+112,917 (135)', '2026Q4': '+152,848 (104)'}
+  next open +1% worse                  n 1069 won  34% avg   -1810 total  -1,935,028 t -4.9
+  next open +2% worse                  n 1069 won  31% avg   -2538 total  -2,713,183 t -6.8
+  next open +3% worse                  n 1069 won  28% avg   -3266 total  -3,491,339 t -8.8
