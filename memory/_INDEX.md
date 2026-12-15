@@ -62,6 +62,7 @@
 - `strategy-comparison-2026-12-15.md` — S1-S8 day by day: V4/S8 vs V2/V3/V5 are two weakly related families, not opposites; role of the day stop on 11 Dec; pairs at half size.
 - `v3-plus-s8-2026-12-15.md` — every way of combining V3 and S8; best single strategy = S8 picks, V3 exits, expiry mornings kept (+134.9k, worst day −10.1k); 5+5 side by side is the smoothest.
 - `signal-audit-2026-12-15.md` — why the 14 Dec S8 losers were taken: checks that pass on a tie or on noise, PCR jumps when the strike window moves; warnings separate winners from losers in the list but not as replayed rules.
+- `session-2026-12-15-market.md` — 15 Dec expiry: S8 live −6,728 against paper +13,137 (unfilled buys, a manual sell order that held off the stop); momentum study.
 - `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
