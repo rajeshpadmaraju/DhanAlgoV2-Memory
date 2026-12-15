@@ -7,3 +7,6 @@
 - Limits: 1-minute rows (we decide every 30 s), no bid/ask, OI in samples of 2021-2024 changed on only about half the minutes, lot size and expiry weekday changed over the years.
 Paid vendors seen (claims not verified): optionsdata.shop, NIFTY options 1-minute with OI ₹2,999 per year or ₹7,249 for 3 years; 1-second ₹5,999 per year, ₹21,999 archive; legal entity not stated, no refund after download. TrueData / GlobalDataFeeds not checked. Not needed while Dhan's works.
 Proposed: download 2025-2026 first; find ideas on one part, judge them on a part never looked at.
+
+Download of 1 Jan 2025 - 15 Dec 2026 started 16 Dec 01:55 (user: "yes, start downloading 2025 and 2026 now") on the server: script research/history/download.py, copy in `data/history/` there, output `data/history/nifty_1m/DATE.csv.gz`, log `data/history/download.log`. Resumable; stops itself from 08:45. 15 Dec 2026 was not published yet at that time (delete its `.empty` mark to retry).
+Plan: retest the existing strategies; look for ideas on 2025 only; judge them on 2026 once.
