@@ -1,0 +1,15 @@
+
+S8_ADAPTIVE: 37 trades on days with ticks (per trade at 10 lots = 650 units)
+  fade entry          -25s   +142 (better 12/28) | -15s   +186 (better 12/28) | -10s   +237 (better 15/28) | -5s   -127 (better 13/28) | +5s   -139 (better 12/28) | +15s   -438 (better 12/28)
+  momentum entry      -25s  +1101 (better 8/9) | -15s   +802 (better 6/9) | -10s   +632 (better 8/9) | -5s   +108 (better 5/9) | +5s   -101 (better 5/9) | +15s   -238 (better 5/9)
+  wall-collapse exit  -25s   -412 (better 9/22) | -15s   -526 (better 10/22) | -10s   -499 (better 9/22) | -5s   -352 (better 10/22) | +5s    -21 (better 11/22) | +15s   -108 (better 11/22)
+
+S17_STEADY_WALL: 61 trades on days with ticks (per trade at 10 lots = 650 units)
+  fade entry          -25s    -99 (better 27/60) | -15s    -50 (better 27/60) | -10s    +48 (better 30/61) | -5s   -101 (better 31/61) | +5s   -208 (better 22/61) | +15s   -310 (better 25/61)
+  momentum entry      
+  wall-collapse exit  -25s    -82 (better 30/59) | -15s    -35 (better 32/59) | -10s    +34 (better 32/59) | -5s   -116 (better 29/59) | +5s   +122 (better 32/59) | +15s   +310 (better 35/58)
+
+S1_FADE_V2: 53 trades on days with ticks (per trade at 10 lots = 650 units)
+  fade entry          -25s   +147 (better 25/52) | -15s   +171 (better 27/52) | -10s   +205 (better 27/53) | -5s   +128 (better 29/53) | +5s   -193 (better 20/53) | +15s   -148 (better 23/53)
+  momentum entry      
+  wall-collapse exit  -25s    +17 (better 27/50) | -15s    -31 (better 25/50) | -10s    +46 (better 26/50) | -5s    -67 (better 24/50) | +5s   +209 (better 30/50) | +15s   +415 (better 28/49)
