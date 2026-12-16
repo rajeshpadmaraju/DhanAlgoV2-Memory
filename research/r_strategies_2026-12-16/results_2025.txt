@@ -1,0 +1,18 @@
+R1 2025                                      n   53 won 83% avg  +6372 tot   +338k pf 7.75 t +5.0 dd 14k worst -14k | +118k +148k +47k +24k
+     double slippage                              n   53 won 83% avg  +6176 tot   +327k pf 7.24 t +4.9 dd 15k worst -15k
+     neighbours: 36, positive 100%, median avg/trade +5785
+R2 2025                                      n  144 won 69% avg  +5034 tot   +725k pf 1.67 t +2.3 dd 174k worst -169k | +57k +186k +237k +244k
+     double slippage                              n  144 won 69% avg  +4380 tot   +631k pf 1.56 t +2.0 dd 181k worst -172k
+     neighbours: 81, positive 100%, median avg/trade +4388
+R3 2025                                      n  231 won 74% avg  +3655 tot   +844k pf 1.96 t +3.7 dd 105k worst -44k | +340k +298k +183k +23k
+     double slippage                              n  231 won 71% avg  +2899 tot   +670k pf 1.71 t +2.9 dd 110k worst -46k
+     neighbours: 48, positive 100%, median avg/trade +2504
+R4 2025                                      n  185 won 60% avg  +2203 tot   +408k pf 1.27 t +1.4 dd 217k worst -42k | -102k +71k +182k +257k
+     double slippage                              n  185 won 59% avg  +1442 tot   +267k pf 1.17 t +0.9 dd 242k worst -43k
+     neighbours: 36, positive 75%, median avg/trade +412
+R5 2025                                      n   64 won 59% avg  +2453 tot   +157k pf 1.57 t +1.4 dd 59k worst -41k | -12k +3k +83k +83k
+     double slippage                              n   64 won 53% avg  +1152 tot    +74k pf 1.23 t +0.6 dd 100k worst -43k
+     neighbours: 108, positive 100%, median avg/trade +2092
+R6 2025                                      n   37 won 62% avg +21224 tot   +785k pf 2.00 t +1.9 dd 181k worst -84k | +148k +279k +213k +146k
+     double slippage                              n   37 won 62% avg +19126 tot   +708k pf 1.86 t +1.7 dd 194k worst -87k
+     neighbours: 36, positive 100%, median avg/trade +20020
