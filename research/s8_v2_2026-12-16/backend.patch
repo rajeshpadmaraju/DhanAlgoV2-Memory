@@ -1,0 +1,756 @@
+diff --git a/app/modules/strategies/config.py b/app/modules/strategies/config.py
+index 9e023f8..48a57af 100644
+--- a/app/modules/strategies/config.py
++++ b/app/modules/strategies/config.py
+@@ -85,6 +85,8 @@ def reentry_cooldown_min(strategy_id: str) -> float:
+         return S15_REENTRY_COOLDOWN_MIN
+     if strategy_id == S17_STRATEGY_ID:
+         return S17_REENTRY_COOLDOWN_MIN
++    if strategy_id == S8V2_STRATEGY_ID:
++        return S8_REENTRY_COOLDOWN_MIN
+     return S1_REENTRY_COOLDOWN_MIN if strategy_id == "S1_FADE" else 0
+ 
+ 
+@@ -420,6 +422,17 @@ S17_MIN_WALL_DISTANCE = S1V2_MIN_WALL_DISTANCE
+ S17_WALL_FALL_STEPS = 20           # snapshots looked back: 20 x 30s = 10 minutes
+ S17_MAX_WALL_FALL = 0.02           # block when the wall's OI fell more than this over them; 0 = rule off (then it is version 3)
+ 
++# ── Strategy 8 version 2: the weak-signal pause (paper only, a trial of strategy 8) ──
++# Strategy 8's entries, exits and settings (S8_*) with one addition at a wall fade (strategies/s8_adaptive_v2.py):
++# a weak signal is not bought and its wall is left alone for S8V2_PAUSE_MIN minutes.
++S8V2_STRATEGY_ID = "S8_ADAPTIVE_V2"
++S8V2_PARAMS = S8_PARAMS
++S8V2_WALL_FALL_STEPS = 20          # snapshots looked back for the wall: 20 x 30s = 10 minutes
++S8V2_MAX_WALL_FALL = 0.02          # weak when the wall's OI fell more than this over them; 0 = check off
++S8V2_LATE_STEPS = 10               # snapshots looked back for NIFTY: 10 x 30s = 5 minutes
++S8V2_LATE_POINTS = 15.0            # weak when NIFTY already went more points than this the trade's way; 0 = check off
++S8V2_PAUSE_MIN = 10.0              # minutes a wall is left alone after its last weak signal; 0 = skip only, no pause
++
+ LAB_STRATEGY_IDS = (
+     S9_STRATEGY_ID, S10_STRATEGY_ID, S11_STRATEGY_ID, S12_STRATEGY_ID, S13_STRATEGY_ID, S14_STRATEGY_ID,
+ )
+@@ -1070,6 +1083,25 @@ STRATEGY_REGISTRY: dict[str, StrategyInfo] = {
+         experiment_of="S1_FADE",
+         compare_with=S1V3_STRATEGY_ID,
+     ),
++    S8V2_STRATEGY_ID: StrategyInfo(
++        id=S8V2_STRATEGY_ID,
++        name="Adaptive Picker v2",
++        short_name="Adaptive v2",
++        kind="Context-aware",
++        description=(
++            "Paper only. A trial of the Adaptive Picker (strategy 8) with one addition: it does not buy "
++            "a weak wall signal, and then leaves that wall alone for 10 minutes. A signal is weak when "
++            "the wall's open interest fell more than 2% in 10 minutes, or when NIFTY has already moved "
++            "more than 15 points the trade's way in 5 minutes. Everything else is strategy 8, including "
++            "its exits and the expiry-morning trades. Its P&L is not part of the combined totals."
++        ),
++        direction_logic=(
++            "Strategy 8 + the weak-signal pause: skip a shrinking wall or a late entry, then wait "
++            "10 minutes before trusting that wall again. Exits as strategy 8. Paper only since 17 Dec."
++        ),
++        params=S8V2_PARAMS,
++        experiment_of=S8_STRATEGY_ID,
++    ),
+ }
+ 
+ 
+diff --git a/app/modules/strategies/engine.py b/app/modules/strategies/engine.py
+index 4881b97..995194d 100644
+--- a/app/modules/strategies/engine.py
++++ b/app/modules/strategies/engine.py
+@@ -37,6 +37,7 @@ from app.modules.strategies import s1_fade_v3 as s1v3
+ from app.modules.strategies import s1_fade_v4 as s1v4
+ from app.modules.strategies import s1_fade_v5 as s1v5
+ from app.modules.strategies import s8_adaptive as s8
++from app.modules.strategies import s8_adaptive_v2 as s8v2
+ from app.modules.strategies.context import MarketContext
+ from app.modules.strategies import s7_expiry_scalp as s7
+ from app.modules.strategies import lab
+@@ -165,6 +166,9 @@ class StrategyEngine:
+         self.context = MarketContext()
+         self.s8_decision: s8.Decision | None = None       # strategy 8's current playbook choice
+         self.s8_logged: dict[str, int] = {}               # its log rows: key -> epoch last written
++        # Strategy 8 version 2: (date, wall, option) -> time of its last weak signal; its log rows
++        self.s8v2_paused: dict[tuple[str, float, str], datetime] = {}
++        self.s8v2_logged: dict[str, int] = {}
+         # Lab strategies 9-14: what a strategy decided once for a day, e.g. strategy 11's two-hour
+         # read, keyed (strategy id, date). Rebuilt from the day's recorded path after a restart.
+         self.lab_state: dict[tuple[str, str], object] = {}
+@@ -528,6 +532,7 @@ class StrategyEngine:
+         await self._detect_s15(snap, candles, now, ce_walls, pe_floors)
+         await self._detect_s16(snap, candles, now, ce_walls, pe_floors)
+         await self._detect_s17(snap, candles, now, ce_walls, pe_floors)
++        await self._detect_s8v2(snap, candles, now, ce_walls, pe_floors)
+ 
+     async def _vix_point(self, now: datetime, epoch: int) -> VIXPoint | None:
+         """Current India VIX (live Dhan quote; the replay engine overrides this)."""
+@@ -1037,6 +1042,11 @@ class StrategyEngine:
+     async def _detect_s17(self, snap, candles, now, ce_walls, pe_floors) -> None:
+         await s17.detect(self, snap, candles, now, ce_walls, pe_floors)
+ 
++    # ── Strategy 8 version 2 (strategy 8 + the weak-signal pause, paper only): strategies/s8_adaptive_v2.py ──
++
++    async def _detect_s8v2(self, snap, candles, now, ce_walls, pe_floors) -> None:
++        await s8v2.detect(self, snap, candles, now, ce_walls, pe_floors)
++
+     # ----- Strategy 4: OI buildup alert scalp ---------------------------------
+ 
+     def _expire_s4_pending(self, now: datetime) -> None:
+@@ -1252,6 +1262,8 @@ class StrategyEngine:
+             sl_spot = s1v5.spot_stop(signal_type, wall)
+         elif strategy_id == s8.STRATEGY_ID:
+             sl_spot = s8.spot_stop(signal_type, wall, option_type, snap.spot)
++        elif strategy_id == s8v2.STRATEGY_ID:
++            sl_spot = s8v2.spot_stop(signal_type, wall, option_type, snap.spot)
+         elif strategy_id in cfg.HYBRID_STRATEGY_IDS:
+             sl_spot = s15.spot_stop(signal_type, wall, option_type, snap.spot)
+         elif strategy_id == s7.STRATEGY_ID:  # no spot stop (premium stop / trail / time only)
+@@ -1437,6 +1449,16 @@ class StrategyEngine:
+             if structural:
+                 return await self._close(trade, cur, structural, snap, full=True)
+ 
++        # Strategy 8 version 2: strategy 8's exits
++        if trade.strategy == s8v2.STRATEGY_ID:
++            if s8v2.is_momentum(trade):
++                return await s7.evaluate_exit(self, trade, snap, now, cur, m)
++            if s8v2.target_filled(trade, cur):
++                return await self._close(trade, cur, s8v2.PROFIT_TARGET_EXIT, snap, full=True)
++            structural = s8v2.structural_exit_reason(self, trade)
++            if structural:
++                return await self._close(trade, cur, structural, snap, full=True)
++
+         # (a) Strategy-specific structural exit
+         if trade.strategy == "S2_BREAKOUT":
+             series = self._oi_series(trade.wall_strike, "CE" if trade.option_type == OptionType.CE else "PE")
+@@ -1590,6 +1612,8 @@ class StrategyEngine:
+             return None                          # the hybrid's expiry-momentum trades: 30s snapshot only
+         if trade.strategy == s8.STRATEGY_ID and not s8.uses_ladder(trade):
+             return s8.price_exit(trade, cur)     # quiet fade: target or stop; momentum: 30s snapshot only
++        if trade.strategy == s8v2.STRATEGY_ID and not s8v2.uses_ladder(trade):
++            return s8v2.price_exit(trade, cur)
+ 
+         # S1/S2 — (b) T1 partial: exit half, start trailing
+         if trade.status == TradeStatus.OPEN and cur >= trade.target1:
+diff --git a/app/modules/strategies/replay.py b/app/modules/strategies/replay.py
+index 0b4ed33..a165a5b 100644
+--- a/app/modules/strategies/replay.py
++++ b/app/modules/strategies/replay.py
+@@ -66,6 +66,7 @@ DETECTORS = {
+     "S15_HYBRID": "_detect_s15",
+     "S16_HYBRID_GROWTH": "_detect_s16",
+     "S17_STEADY_WALL": "_detect_s17",
++    "S8_ADAPTIVE_V2": "_detect_s8v2",
+ }
+ 
+ 
+diff --git a/app/modules/strategies/s8_adaptive_v2.py b/app/modules/strategies/s8_adaptive_v2.py
+new file mode 100644
+index 0000000..387a1f0
+--- /dev/null
++++ b/app/modules/strategies/s8_adaptive_v2.py
+@@ -0,0 +1,314 @@
++"""
++Strategy 8 version 2: the Adaptive Picker + the weak-signal pause. PAPER ONLY.
++
++It is strategy 8 (strategies/s8_adaptive.py) with ONE addition at the entry of a
++wall fade. Strategy 8 picks the playbook, the side, the setup and the exits with
++its own code and settings; this strategy then asks whether the signal is WEAK:
++
++  shrinking wall   the wall it leans on lost more than `S8V2_MAX_WALL_FALL` (2%)
++                   of its open interest over `S8V2_WALL_FALL_STEPS` snapshots
++                   (20, about 10 minutes);
++  late             NIFTY already went more than `S8V2_LATE_POINTS` (15) points
++                   the trade's way over `S8V2_LATE_STEPS` snapshots (10, about
++                   5 minutes).
++
++A weak signal is not bought, and that wall (on that side) is then left alone for
++`S8V2_PAUSE_MIN` (10) minutes, counted from the LAST weak signal there. The pause
++is the point: without it the same trade is bought a minute later. Another wall is
++not paused. The expiry-morning momentum trades are strategy 8's, unchanged.
++
++Why (user, 16 Dec 2026: "in a new strategy, may be S8 V2 ... avoid such trades"):
++at 11:39 that day strategy 8 bought the 25750 PE at the 25,800 call wall, which had
++lost 2.6% in 10 minutes, after NIFTY had already fallen; paper lost 10,990. The same
++rule without a pause (strategy 17) bought it one minute later.
++
++Evidence (DhanAlgoV2-Memory/memory/s8-v2-test-2026-12-16.md; our own recordings, 9
++full days 3-15 Dec, 10 lots, day stop on): +109.8k against strategy 8's +104.5k, worst
++day -5.1k against -10.1k; averaged over six positions of the 30-second clock +65.0k
++against +48.9k. Better on 3 days, worse on 3, equal on 3: the gain is far inside what
++luck gives on 9 days. It does not repair strategy 8's larger problem: strategy 8 lost
++money on the two-year history. Judge it against strategy 8 on the paper days after
++16 Dec; it is registered as its experiment, so the day report compares the two.
++
++With too little history to measure (start-up, after a data gap) a check does not
++block. The pauses live in memory: after a restart a wall may be bought again early.
++
++It is not in the live broker's SUPPORTED_STRATEGIES: it cannot send real orders.
++"""
++from __future__ import annotations
++
++from datetime import datetime
++from typing import TYPE_CHECKING
++
++from app.modules.strategies import config as cfg
++from app.modules.strategies import indicators as ind
++from app.modules.strategies import s7_expiry_scalp as s7
++from app.modules.strategies import s8_adaptive as s8
++from app.modules.strategies.models import OptionType, PaperTrade
++
++if TYPE_CHECKING:
++    from app.modules.strategies.context import Reading
++    from app.modules.strategies.engine import StrategyEngine
++    from app.modules.strategies.indicators import Snapshot
++
++STRATEGY_ID = cfg.S8V2_STRATEGY_ID
++# Strategy 8's signal types with this strategy's prefix. "_CE" = fade a CE wall (buy PE).
++FADE_CE, FADE_PE = "S8V2_FADE_CE", "S8V2_FADE_PE"
++QUIET_CE, QUIET_PE = "S8V2_QUIET_CE", "S8V2_QUIET_PE"
++MOMO_UP, MOMO_DOWN = "S8V2_MOMO_UP", "S8V2_MOMO_DOWN"
++PROFIT_TARGET_EXIT = s8.PROFIT_TARGET_EXIT
++
++_CE_WALL_FADES = (FADE_CE, QUIET_CE)
++_QUIET = (QUIET_CE, QUIET_PE)
++_MOMENTUM = (MOMO_UP, MOMO_DOWN)
++_LADDER = (FADE_CE, FADE_PE)
++
++
++# ── The addition: weak signals and the pause ─────────────────────────────────
++
++
++def wall_change(series: list[int]) -> float | None:
++    """Share by which the wall's OI changed over `S8V2_WALL_FALL_STEPS` snapshots; None with less history."""
++    steps = cfg.S8V2_WALL_FALL_STEPS
++    if len(series) <= steps or series[-1 - steps] <= 0:
++        return None
++    return series[-1] / series[-1 - steps] - 1
++
++
++def points_gone(engine: "StrategyEngine", snap: "Snapshot", option_type: OptionType) -> float | None:
++    """Points NIFTY already moved the trade's way over `S8V2_LATE_STEPS` snapshots; None with less history."""
++    steps = cfg.S8V2_LATE_STEPS
++    if len(engine.history) <= steps:
++        return None
++    move = snap.spot - engine.history[-1 - steps].spot
++    return move if option_type == OptionType.CE else 0.0 - move
++
++
++def weak_reason(wall_chg: float | None, gone: float | None) -> str | None:
++    """Why the signal is weak, or None. A measurement that could not be taken is not held against it."""
++    if cfg.S8V2_MAX_WALL_FALL > 0 and wall_chg is not None and wall_chg < -cfg.S8V2_MAX_WALL_FALL:
++        return f"shrinking wall: lost {abs(wall_chg):.1%} of its OI in 10 min (limit {cfg.S8V2_MAX_WALL_FALL:.0%})"
++    if cfg.S8V2_LATE_POINTS > 0 and gone is not None and gone > cfg.S8V2_LATE_POINTS:
++        return f"late: NIFTY already moved {gone:.0f} points the trade's way in 5 min (limit {cfg.S8V2_LATE_POINTS:.0f})"
++    return None
++
++
++def entry_block(engine: "StrategyEngine", now: datetime, wall: float, option_type: OptionType, weak: str | None) -> str | None:
++    """
++    Why this fade must not be bought now, or None. A weak signal starts (or
++    restarts) the pause of its wall; a good signal is still refused during it.
++    """
++    key = (now.strftime("%Y-%m-%d"), wall, option_type.value)
++    if weak is not None:
++        engine.s8v2_paused[key] = now
++        return weak
++    since = engine.s8v2_paused.get(key)
++    if since is None:
++        return None
++    minutes = (now - since).total_seconds() / 60
++    if minutes < cfg.S8V2_PAUSE_MIN:
++        return f"paused: weak signal at this wall {minutes:.0f} min ago (pause {cfg.S8V2_PAUSE_MIN:.0f} min)"
++    return None
++
++
++# ── Entries: strategy 8's ────────────────────────────────────────────────────
++
++
++async def detect(engine: "StrategyEngine", snap: "Snapshot", candles, now: datetime, ce_walls, pe_floors) -> None:
++    """Once per snapshot: strategy 8's decision on this snapshot's context, then that playbook's entry."""
++    reading = engine.context.last
++    if reading is None or reading.ts != snap.ts:
++        return                                           # the context has not seen this snapshot
++    minute = now.hour * 60 + now.minute + now.second / 60
++    decision = s8.decide(reading, snap.expiry == now.strftime("%Y-%m-%d"), minute)
++    if decision.playbook is None:
++        return
++    if not await engine._can_enter(STRATEGY_ID, cfg.S8V2_PARAMS, now):
++        return
++    if decision.playbook == s8.MOMENTUM:
++        await _momentum_entry(engine, snap, now)
++    else:
++        await _fade_entry(engine, snap, now, reading, decision, ce_walls, pe_floors)
++
++
++async def _fade_entry(engine, snap, now, reading: "Reading", decision: "s8.Decision", ce_walls, pe_floors) -> None:
++    """Strategy 8's wall-fade setup (version 2's)."""
++    v2 = cfg.S1V2_PARAMS
++    if not engine._time_ok(v2, now, snap.expiry):
++        return
++    if _minutes_since_last_exit(engine, now) < cfg.S8_FADE_PAUSE_MIN:
++        return
++    quiet = decision.playbook == s8.QUIET
++    pcr_series = engine._pcr_series()
++
++    # Fade a strong CE wall above spot → buy ATM PE
++    for strike, _oi, wis in ce_walls:
++        series = engine._oi_series(strike, "CE")
++        if len(series) < 5:
++            continue
++        oim = ind.oim_score(series, v2.oim_lookback)
++        setup = (
++            wis >= cfg.S8_WIS_STRONG_THRESHOLD
++            and oim >= cfg.S8_OIM_BUILD_THRESHOLD
++            and snap.points[strike].ce_chg > 0
++            and ind.proximity_ce(snap.spot, strike, v2.approach_points, v2.far_points)
++            and strike - snap.spot >= cfg.S8_MIN_WALL_DISTANCE
++            and ind.pcr_momentum_bear(pcr_series)
++        )
++        if not setup:
++            continue
++        await _take_fade(engine, snap, now, reading, decision, QUIET_CE if quiet else FADE_CE, strike, OptionType.PE, oim, wis, series)
++        break
++
++    if engine._open_for(STRATEGY_ID):
++        return
++
++    # Fade a strong PE floor below spot → buy ATM CE
++    for strike, _oi, wis in pe_floors:
++        series = engine._oi_series(strike, "PE")
++        if len(series) < 5:
++            continue
++        oim = ind.oim_score(series, v2.oim_lookback)
++        setup = (
++            wis >= cfg.S8_WIS_STRONG_THRESHOLD
++            and oim >= cfg.S8_OIM_BUILD_THRESHOLD
++            and snap.points[strike].pe_chg > 0
++            and ind.proximity_pe(snap.spot, strike, v2.approach_points, v2.far_points)
++            and snap.spot - strike >= cfg.S8_MIN_WALL_DISTANCE
++            and ind.pcr_momentum_bull(pcr_series)
++        )
++        if not setup:
++            continue
++        await _take_fade(engine, snap, now, reading, decision, QUIET_PE if quiet else FADE_PE, strike, OptionType.CE, oim, wis, series)
++        break
++
++
++async def _take_fade(engine, snap, now, reading, decision, signal_type, wall, option_type, oim, wis, series) -> None:
++    wall_chg, gone = wall_change(series), points_gone(engine, snap, option_type)
++    block = entry_block(engine, now, wall, option_type, weak_reason(wall_chg, gone)) or s8.fade_block(reading, decision, option_type)
++    if block:
++        await _log_skip(engine, snap, signal_type, wall, block, oim, wis)
++        return
++    atm = engine._nearest_strike(snap, snap.spot)
++    if atm is None:
++        return
++    before = len(engine.open_trades)
++    await engine._enter_trade(
++        snap, STRATEGY_ID, signal_type, wall, option_type,
++        None, None, None, oim, None, now, trade_strike=atm, wis=wis,
++    )
++    if len(engine.open_trades) == before:
++        return
++    trade = engine.open_trades[-1]
++    word = "wall" if option_type == OptionType.PE else "floor"
++    trade.notes.append(
++        f"Weak-signal check passed: {word} in 10 min {'not judged' if wall_chg is None else format(wall_chg, '+.1%')}, "
++        f"NIFTY in 5 min {'not judged' if gone is None else format(gone, '+.0f') + ' points'} (+ = already the trade's way)"
++    )
++    trade.notes.append(f"Context: {reading.line()}. Playbook: {decision.label}")
++    if signal_type in _QUIET:
++        trade.target1 = trade.target2 = s8.target_price(trade.entry_price)
++        trade.notes.append(
++            f"Quiet range: limit sell for the whole position resting @ {trade.target1:.2f} "
++            f"(+{(trade.target1 / trade.entry_price - 1) * 100:.1f}% on the buy price)"
++        )
++
++
++async def _momentum_entry(engine, snap, now) -> None:
++    """Expiry morning: strategy 8's momentum trade (strategy 7's breakout at a share of the normal size)."""
++    found = s7.breakout(engine, snap)
++    if found is None:
++        return
++    option_type, level = found
++    strike = snap.atm if snap.atm in snap.points else engine._nearest_strike(snap, snap.spot)
++    point = snap.points.get(strike) if strike is not None else None
++    if point is None:
++        return
++    price = (point.ce_ask or point.ce_ltp) if option_type == OptionType.CE else (point.pe_ask or point.pe_ltp)
++    if price < cfg.S7_MIN_PREMIUM:
++        return
++    lots = max(1, round(cfg.lots_for(cfg.S8V2_PARAMS) * cfg.S8_MOMENTUM_SIZE))
++    before = len(engine.open_trades)
++    await engine._enter_trade(
++        snap, STRATEGY_ID, MOMO_UP if option_type == OptionType.CE else MOMO_DOWN, strike, option_type,
++        None, None, None, None, None, now, trade_strike=strike, lots=lots,
++    )
++    if len(engine.open_trades) == before:
++        return
++    trade = engine.open_trades[-1]
++    stop = cfg.S7_PARAMS.sl_premium_pct
++    trade.sl_premium = trade.trailing_stop_price = round(trade.entry_price * (1 - stop), 2)
++    trade.target1 = trade.target2 = round(trade.entry_price * (1 + cfg.S7_TRAIL_ARM_PCT), 2)   # where the trail starts
++    trade.hold_minutes = 0.0
++    word = "high" if option_type == OptionType.CE else "low"
++    trade.notes.append(
++        f"Expiry morning: spot {snap.spot:.1f} broke the {cfg.S7_LOOKBACK_MIN}-min {word} {level:.1f}. "
++        f"{lots} lot(s) ({cfg.S8_MOMENTUM_SIZE:.0%} size), stop {stop:.0%}, {cfg.S7_MAX_HOLD_MINUTES}-min cap"
++    )
++
++
++def _minutes_since_last_exit(engine: "StrategyEngine", now: datetime) -> float:
++    exits = [t.exit_time for t in engine._closed_cache if t.strategy == STRATEGY_ID and t.exit_time]
++    if not exits:
++        return 1e9
++    try:
++        return (now - max(datetime.fromisoformat(e) for e in exits)).total_seconds() / 60
++    except (ValueError, TypeError):
++        return 1e9
++
++
++async def _log_skip(engine, snap, signal_type, wall, reason, oim, wis, every_sec: int = 300) -> None:
++    """A 'rejected' row in the signal log, at most once per `every_sec` for the same wall and kind of reason."""
++    key = f"{signal_type}|{wall}|{reason[:8]}"
++    if snap.epoch - engine.s8v2_logged.get(key, -10**9) < every_sec:
++        return
++    engine.s8v2_logged[key] = snap.epoch
++    await engine._log_signal(snap, STRATEGY_ID, signal_type, wall, "rejected", oim=oim, wis=wis, reason=f"Setup skipped: {reason}")
++
++
++# ── Exits: strategy 8's rules and settings, on this strategy's signal types ──
++
++
++def is_momentum(trade: PaperTrade) -> bool:
++    return trade.signal_type in _MOMENTUM
++
++
++def is_quiet(trade: PaperTrade) -> bool:
++    return trade.signal_type in _QUIET
++
++
++def uses_ladder(trade: PaperTrade) -> bool:
++    """True for the moving-range fade: it exits on the shared ladder, like version 2's and strategy 8's."""
++    return trade.signal_type in _LADDER
++
++
++def target_filled(trade: PaperTrade, ltp: float) -> bool:
++    """True when a quiet fade's resting limit has been traded through (a touch is not a fill)."""
++    return is_quiet(trade) and ltp >= round(trade.target1 + cfg.S8_TARGET_THROUGH, 2)
++
++
++def price_exit(trade: PaperTrade, ltp: float) -> str | None:
++    """Price-only exits of the trades that do not use the shared ladder (live ticks and 30s snapshots)."""
++    if is_momentum(trade):
++        return None                  # judged on the 30s snapshot against the bid
++    if target_filled(trade, ltp):
++        return PROFIT_TARGET_EXIT
++    if ltp <= trade.sl_premium:
++        return "sl_premium"
++    return None
++
++
++def spot_stop(signal_type: str, wall: float, option_type: OptionType, spot: float) -> float:
++    if signal_type in _MOMENTUM:     # no spot stop: premium stop, trail and time only
++        return spot - 200 if option_type == OptionType.CE else spot + 200
++    if signal_type in _CE_WALL_FADES:
++        return wall + cfg.S8_SL_SPOT_BUFFER
++    return wall - cfg.S8_SL_SPOT_BUFFER
++
++
++def structural_exit_reason(engine: "StrategyEngine", trade: PaperTrade) -> str | None:
++    """30s check for the fades: the faded wall is collapsing (strategy 8's exit)."""
++    series = engine._oi_series(trade.wall_strike, "CE" if trade.signal_type in _CE_WALL_FADES else "PE")
++    if len(series) >= 5 and ind.oim_score(series, cfg.S1V2_PARAMS.oim_lookback) < cfg.S8_OIM_UNWIND_THRESHOLD:
++        return "wall_collapse_exit"
++    return None
+diff --git a/app/modules/strategies/service.py b/app/modules/strategies/service.py
+index 0e7d621..fdc87c9 100644
+--- a/app/modules/strategies/service.py
++++ b/app/modules/strategies/service.py
+@@ -288,7 +288,7 @@ class StrategyService:
+             )
+ 
+         rules = None if strategy_id == cfg.S6_STRATEGY_ID else self._rules(strategy_id)
+-        context = s8.status(strategy_engine) if strategy_id == cfg.S8_STRATEGY_ID else None
++        context = s8.status(strategy_engine) if strategy_id in (cfg.S8_STRATEGY_ID, cfg.S8V2_STRATEGY_ID) else None
+ 
+         return StrategyDetail(
+             info=summary,
+@@ -366,7 +366,7 @@ class StrategyService:
+                 trail_pct=round(cfg.S7_TRAIL_PCT * 100, 1),
+                 max_hold_minutes=cfg.S7_MAX_HOLD_MINUTES,
+             )
+-        if strategy_id == cfg.S8_STRATEGY_ID:
++        if strategy_id in (cfg.S8_STRATEGY_ID, cfg.S8V2_STRATEGY_ID):
+             return StrategyRules(
+                 t1_exit_pct=50,                     # the moving-range fade: version 2's ladder
+                 sl_premium_pct=round(p.sl_premium_pct * 100, 1),
+diff --git a/tests/test_s17_steady_wall.py b/tests/test_s17_steady_wall.py
+index d8eab9a..8c1eb9b 100644
+--- a/tests/test_s17_steady_wall.py
++++ b/tests/test_s17_steady_wall.py
+@@ -55,7 +55,7 @@ def ce_wall(eng: engine_mod.StrategyEngine, ten_minutes_ago: int | None, side: s
+ 
+ def test_registered_as_a_paper_trial_of_version_3() -> None:
+     info = cfg.STRATEGY_REGISTRY[S17]
+-    assert S17 == "S17_STEADY_WALL" and list(cfg.STRATEGY_REGISTRY)[-1] == S17
++    assert S17 == "S17_STEADY_WALL" and list(cfg.STRATEGY_REGISTRY)[-2] == S17
+     assert (info.name, info.short_name, info.experiment_of, info.compare_with) == ("V3 + 10-Minute Rule", "V3 + 10-min", "S1_FADE", V3)
+     assert "Paper only" in info.description and "Paper only" in info.direction_logic and "10 minutes" in info.description
+     assert cfg.params_for(S17) == cfg.S1V3_PARAMS and replay.DETECTORS[S17] == "_detect_s17"
+diff --git a/tests/test_s8_adaptive_v2.py b/tests/test_s8_adaptive_v2.py
+new file mode 100644
+index 0000000..eaed8ae
+--- /dev/null
++++ b/tests/test_s8_adaptive_v2.py
+@@ -0,0 +1,249 @@
++"""
++S8 version 2 (S8_ADAPTIVE_V2): the Adaptive Picker + the weak-signal pause. Paper only.
++
++Pins: it is a paper trial of strategy 8 and can never send a real order; at a healthy wall it takes
++strategy 8's trade exactly; a shrinking wall or a late entry is not bought and that wall (that side
++only) is then left alone for 10 minutes from its last weak signal; with short history or the checks
++at 0 it is strategy 8; strategy 8's exits manage its trades; its own position, pause and day stop.
++"""
++from __future__ import annotations
++
++from datetime import timedelta
++from pathlib import Path
++
++import pytest
++
++from app.modules.live import broker as live
++from app.modules.strategies import config as cfg
++from app.modules.strategies import context as ctx
++from app.modules.strategies import engine as engine_mod
++from app.modules.strategies import replay
++from app.modules.strategies import s8_adaptive as s8
++from app.modules.strategies import s8_adaptive_v2 as v2
++from app.modules.strategies.context import Reading
++from app.modules.strategies.models import OptionType
++from app.modules.strategies.service import StrategyService
++from tests.test_live_broker import Rig
++from tests.test_s7_expiry_scalp import T0, fill_history, snap_at
++from tests.test_strategies_s1_s4 import (  # noqa: F401  (store / eng are fixtures)
++    NOW, FakeStore, _detect, _points, _snap, _trade, eng, store,
++)
++
++S8, V2 = cfg.S8_STRATEGY_ID, cfg.S8V2_STRATEGY_ID
++SAME_AS_S8 = ("option_type", "strike", "wall_strike", "entry_price", "quantity", "lots", "target1", "target2", "sl_premium", "sl_spot")
++RISING_END = [54_000, 54_100, 54_200, 54_300, 54_400]            # the last 2 minutes: holding and growing
++CE, PE = OptionType.CE, OptionType.PE
++
++
++@pytest.fixture(autouse=True)
++def real_fills(monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(cfg, "EXIT_FILL_MODEL", "limit")
++
++
++@pytest.fixture(autouse=True)
++def no_persist(eng: engine_mod.StrategyEngine) -> None:
++    async def skip() -> None:
++        return None
++    eng._persist = skip            # type: ignore[method-assign]
++
++
++def market(eng: engine_mod.StrategyEngine, before: int = 55_000, spot_before: float = 24_050.0, side: str = "ce", short: bool = False, range30: float = 80.0):
++    """A strong wall: OI `before` ten minutes ago, RISING_END now; NIFTY at `spot_before` until 2 minutes ago, 24,050 now."""
++    strike, pcr = ("s24100", 0.80) if side == "ce" else ("s24000", 1.20)
++    eng.history.clear()
++    values = RISING_END if short else [before] * 16 + RISING_END
++    for i, oi in enumerate(values):
++        spot = 24_050.0 if short or i >= 16 else spot_before
++        eng.history.append(_snap(spot, pcr, _points(**{strike: {f"{side}_oi": oi, f"{side}_chg": 2_000}}), i))
++    snap = eng.history[-1]
++    eng.context.last = Reading(ts=snap.ts, spot=snap.spot, regime=ctx.RANGE, range30=range30, move30=0.0, unit=40.0)
++    return snap
++
++
++def test_registered_as_a_paper_trial_of_strategy_8() -> None:
++    info = cfg.STRATEGY_REGISTRY[V2]
++    assert V2 == "S8_ADAPTIVE_V2" and list(cfg.STRATEGY_REGISTRY)[-1] == V2
++    assert (info.name, info.experiment_of) == ("Adaptive Picker v2", S8)
++    assert "Paper only" in info.description and "Paper only" in info.direction_logic
++    assert cfg.params_for(V2) == cfg.S8_PARAMS and replay.DETECTORS[V2] == "_detect_s8v2"
++    assert (cfg.S8V2_WALL_FALL_STEPS, cfg.S8V2_MAX_WALL_FALL, cfg.S8V2_LATE_STEPS, cfg.S8V2_LATE_POINTS, cfg.S8V2_PAUSE_MIN) == (20, 0.02, 10, 15.0, 10.0)
++    assert cfg.reentry_cooldown_min(V2) == cfg.reentry_cooldown_min(S8) == 10
++    assert cfg.day_stop_per_lot(V2) == cfg.DAY_STOP_LOSS_PER_LOT
++    assert StrategyService._rules(V2) == StrategyService._rules(S8)
++
++
++async def test_never_sends_a_real_order(tmp_path: Path) -> None:
++    assert V2 not in live.SUPPORTED_STRATEGIES and S8 in live.SUPPORTED_STRATEGIES
++    rig = Rig(tmp_path, strategy_id=S8)
++    assert await rig.enter(strategy=V2) is None and rig.fake.posts() == []
++    forced = Rig(tmp_path / "forced", strategy_id=V2)
++    pos = await forced.enter(strategy=V2)
++    assert forced.fake.posts() == [] and (pos is None or pos.bought_qty == 0)
++
++
++def test_what_is_weak(monkeypatch: pytest.MonkeyPatch) -> None:
++    assert v2.weak_reason(-0.02, 15.0) is None and v2.weak_reason(None, None) is None         # at the limits, or not measured
++    assert v2.weak_reason(-0.026, 0.0) == "shrinking wall: lost 2.6% of its OI in 10 min (limit 2%)"
++    assert v2.weak_reason(0.01, 19.0) == "late: NIFTY already moved 19 points the trade's way in 5 min (limit 15)"
++    assert v2.weak_reason(0.01, -40.0) is None                                                # it moved against the trade: not late
++    assert v2.wall_change([99_000, 55_000] + [1] * 19 + [54_450]) == pytest.approx(-0.01)      # exactly 20 steps back
++    assert v2.wall_change([1] * 20) is None and v2.wall_change([0] + [1] * 20) is None
++    monkeypatch.setattr(cfg, "S8V2_MAX_WALL_FALL", 0.0); monkeypatch.setattr(cfg, "S8V2_LATE_POINTS", 0.0)
++    assert v2.weak_reason(-0.5, 500.0) is None
++
++
++@pytest.mark.parametrize("side, range30, signal", [("ce", 80.0, "FADE_CE"), ("ce", 50.0, "QUIET_CE"), ("pe", 80.0, "FADE_PE"), ("pe", 50.0, "QUIET_PE")])
++async def test_takes_strategy_8s_trade_at_a_healthy_wall(eng: engine_mod.StrategyEngine, side: str, range30: float, signal: str) -> None:
++    snap = market(eng, side=side, range30=range30)                              # the wall is 1.1% lower than 10 minutes ago
++    await _detect(eng, "s8", snap)
++    await _detect(eng, "s8v2", snap)
++    eight, two = eng.open_trades
++    assert (eight.signal_type, two.strategy, two.signal_type) == (f"S8_{signal}", V2, f"S8V2_{signal}")
++    for name in SAME_AS_S8:
++        assert getattr(eight, name) == getattr(two, name), name
++    assert (v2.is_quiet(two), v2.uses_ladder(two)) == (s8.is_quiet(eight), s8.uses_ladder(eight))
++    assert any(n.startswith("Weak-signal check passed") and "-1.1%" in n and "+0 points" in n for n in two.notes)
++    assert two.signal_audit is not None
++
++
++@pytest.mark.parametrize("side, kw, why", [
++    ("ce", dict(before=56_000), "shrinking wall: lost 2.9%"), ("pe", dict(before=56_000), "shrinking wall: lost 2.9%"),
++    ("ce", dict(spot_before=24_066.0), "late: NIFTY already moved 16"), ("pe", dict(spot_before=24_034.0), "late: NIFTY already moved 16"),
++])
++async def test_a_weak_signal_is_not_bought_and_is_logged_once(eng: engine_mod.StrategyEngine, store: FakeStore, side: str, kw: dict, why: str) -> None:
++    snap = market(eng, side=side, **kw)
++    await _detect(eng, "s8", snap)
++    await _detect(eng, "s8v2", snap)
++    await _detect(eng, "s8v2", snap)
++    assert [t.strategy for t in eng.open_trades] == [S8]                        # strategy 8 buys it
++    rows = [s.reason for s in store.signals if s.strategy == V2]
++    assert len(rows) == 1 and rows[0].startswith(f"Setup skipped: {why}")
++
++
++@pytest.mark.parametrize("side, spot", [("ce", 24_034.0), ("pe", 24_066.0)])
++async def test_a_move_against_the_trade_is_not_late(eng: engine_mod.StrategyEngine, side: str, spot: float) -> None:
++    await _detect(eng, "s8v2", market(eng, side=side, spot_before=spot))
++    assert [t.strategy for t in eng.open_trades] == [V2]
++
++
++async def test_the_wall_is_left_alone_for_10_minutes_after_its_last_weak_signal(eng: engine_mod.StrategyEngine, store: FakeStore) -> None:
++    await _detect(eng, "s8v2", market(eng, before=56_000), now=NOW)
++    await _detect(eng, "s8v2", market(eng, before=56_000), now=NOW + timedelta(minutes=4))          # weak again: the clock restarts
++    good = market(eng)
++    await _detect(eng, "s8v2", good, now=NOW + timedelta(minutes=5))
++    await _detect(eng, "s8v2", good, now=NOW + timedelta(minutes=13, seconds=59))                   # a refused good signal does not restart it
++    assert eng.open_trades == []
++    assert any(s.reason.startswith("Setup skipped: paused: weak signal at this wall 1 min ago") for s in store.signals)
++    await _detect(eng, "s8v2", good, now=NOW + timedelta(minutes=14))
++    assert [t.strategy for t in eng.open_trades] == [V2]
++
++
++async def test_the_pause_is_for_that_wall_side_and_day_only(eng: engine_mod.StrategyEngine) -> None:
++    good = market(eng)
++    day = NOW.strftime("%Y-%m-%d")
++    eng.s8v2_paused = {(day, 24_150.0, "PE"): NOW, (day, 24_100.0, "CE"): NOW, ("2020-01-01", 24_100.0, "PE"): NOW}
++    await _detect(eng, "s8v2", good)
++    assert len(eng.open_trades) == 1
++    eng.open_trades = []
++    eng.s8v2_paused[(day, 24_100.0, "PE")] = NOW
++    await _detect(eng, "s8v2", good)
++    assert eng.open_trades == []
++
++
++async def test_short_history_or_everything_off_is_strategy_8(eng: engine_mod.StrategyEngine, monkeypatch: pytest.MonkeyPatch) -> None:
++    await _detect(eng, "s8v2", market(eng, short=True))
++    (t,) = eng.open_trades
++    assert any(n.count("not judged") == 2 for n in t.notes)
++    eng.open_trades = []
++    monkeypatch.setattr(cfg, "S8V2_MAX_WALL_FALL", 0.0); monkeypatch.setattr(cfg, "S8V2_LATE_POINTS", 0.0)
++    await _detect(eng, "s8v2", market(eng, before=60_000, spot_before=24_090.0))
++    assert len(eng.open_trades) == 1
++
++
++async def test_strategy_8s_own_refusals_still_hold(eng: engine_mod.StrategyEngine) -> None:
++    snap = market(eng)
++    eng.context.last = Reading(ts=snap.ts, spot=snap.spot, regime=ctx.RANGE, range30=80.0, move30=25.0, unit=40.0)
++    await _detect(eng, "s8v2", snap)                                             # NIFTY rose 25 in 30 min against the PE
++    eng.context.last = Reading(ts=snap.ts, spot=snap.spot, regime=ctx.DEAD, range30=20.0, move30=0.0, unit=40.0)
++    await _detect(eng, "s8v2", snap)
++    eng.context.last = None
++    await _detect(eng, "s8v2", snap)
++    assert eng.open_trades == [] and eng.s8v2_paused == {}
++
++
++async def test_expiry_morning_is_strategy_8s_trade(eng: engine_mod.StrategyEngine, monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(cfg, "TRADE_LOTS_OVERRIDE", 10)
++    fill_history(eng, T0)                                                        # 30 minutes between 24040 and 24060
++    snap = snap_at(T0, 24_070.0)
++    eng.history.append(snap)
++    eng.context.last = Reading(ts=snap.ts, spot=snap.spot, regime=ctx.RANGE, range30=80.0, move30=0.0, unit=40.0)
++    await _detect(eng, "s8", snap, now=T0)
++    await _detect(eng, "s8v2", snap, now=T0)
++    eight, two = eng.open_trades
++    assert (eight.signal_type, two.signal_type, two.lots) == ("S8_MOMO_UP", "S8V2_MOMO_UP", 5)
++    for name in (*SAME_AS_S8, "trailing_stop_price"):
++        assert getattr(eight, name) == getattr(two, name), name
++    assert v2.is_momentum(two) and eng._price_exit(two, 1.0) is None            # judged on the 30s check only
++
++
++def held(signal: str, strategy: str = V2, **kw):
++    """Bought the 24050 PE at 100.00 (130 qty) at the CE wall at 24100."""
++    if "QUIET" in signal:
++        kw = {"target1": 104.90, "target2": 104.90, **kw}
++    return _trade(strategy, signal, PE, security_id="900", entry_time=NOW.isoformat(), **kw)
++
++
++def now_at(eng: engine_mod.StrategyEngine, pe_ltp: float, oi: list[int]):
++    eng.history.clear()
++    for i, wall_oi in enumerate(oi):
++        eng.history.append(_snap(24_050.0, 0.8, _points(s24100={"ce_oi": wall_oi}, s24050={"pe_ltp": pe_ltp, "pe_bid": pe_ltp - 0.2}), 20 + i))
++    return eng.history[-1]
++
++
++@pytest.mark.parametrize("kind", ["QUIET_CE", "FADE_CE"])
++@pytest.mark.parametrize("ltp, oi, reason", [
++    (95.0, [54_000, 52_000, 50_000, 45_000, 40_000], "wall_collapse_exit"), (105.0, [50_000] * 5, None), (69.0, [50_000] * 5, "sl_premium"),
++])
++async def test_exits_are_strategy_8s(eng: engine_mod.StrategyEngine, kind: str, ltp: float, oi: list[int], reason: str | None) -> None:
++    out = []
++    for strategy, prefix in ((S8, "S8"), (V2, "S8V2")):
++        t = held(f"{prefix}_{kind}", strategy); eng.open_trades = [t]
++        closed = await eng._evaluate_exits(t, now_at(eng, ltp, oi), NOW + timedelta(minutes=1))
++        out.append((closed, t.exit_reason, t.exit_price, t.realized_pnl, t.status))
++    assert out[0] == out[1]
++    assert out[1][1] == (reason or ("profit_target_exit" if kind == "QUIET_CE" else None))
++
++
++async def test_live_ticks_fill_the_quiet_target(eng: engine_mod.StrategyEngine) -> None:
++    t = held(v2.QUIET_CE); eng.open_trades = [t]
++    assert await eng.apply_tick_price("900", 104.90, NOW) == []                 # a touch is not a fill
++    assert await eng.apply_tick_price("900", 104.95, NOW) == [t]
++    assert (t.exit_reason, t.exit_price) == (v2.PROFIT_TARGET_EXIT, 104.90)
++    assert eng._price_exit(held(v2.FADE_CE), 70.0) == "sl_premium"              # the shared ladder
++
++
++@pytest.mark.parametrize("signal, stop", [(v2.FADE_CE, 24_125.0), (v2.QUIET_CE, 24_125.0), (v2.FADE_PE, 24_075.0), (v2.QUIET_PE, 24_075.0)])
++def test_spot_stops(signal: str, stop: float) -> None:
++    option = PE if signal.endswith("_CE") else CE
++    assert v2.spot_stop(signal, 24_100.0, option, 24_050.0) == s8.spot_stop(signal.replace("S8V2", "S8"), 24_100.0, option, 24_050.0) == stop
++
++
++async def test_its_own_position_pause_and_day_stop(eng: engine_mod.StrategyEngine, monkeypatch: pytest.MonkeyPatch) -> None:
++    snap = market(eng)
++    ago = lambda m: (NOW - timedelta(minutes=m)).isoformat()                     # noqa: E731
++    done = lambda sid, m, **kw: _trade(sid, v2.FADE_CE, PE, status="CLOSED", remaining_qty=0, exit_time=ago(m), **kw)   # noqa: E731
++    eng._closed_cache = [done(S8, 5)]                                            # strategy 8's exit does not pause it
++    await _detect(eng, "s8v2", snap)
++    await _detect(eng, "s8v2", snap)
++    assert [t.strategy for t in eng.open_trades] == [V2]                         # one position
++    eng.open_trades, eng._closed_cache = [], [done(V2, 14)]
++    await _detect(eng, "s8v2", snap)
++    assert eng.open_trades == []                                                 # 15 minutes after its own exit, as strategy 8
++    monkeypatch.setattr(cfg, "DAY_STOP_LOSS_PER_LOT", 1_000.0)
++    monkeypatch.setattr(cfg, "TRADE_LOTS_OVERRIDE", 10)
++    eng._closed_cache = [done(V2, 50, realized_pnl=-10_000.0, entry_time=ago(60))]
++    await _detect(eng, "s8v2", snap)
++    assert eng.open_trades == []                                                 # its day stop
++    eng._closed_cache = []
++    await _detect(eng, "s8v2", snap)
++    assert len(eng.open_trades) == 1

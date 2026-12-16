@@ -1,0 +1,51 @@
+diff --git a/src/app/strategies/[id]/page.tsx b/src/app/strategies/[id]/page.tsx
+index df214d9..2ed32c5 100644
+--- a/src/app/strategies/[id]/page.tsx
++++ b/src/app/strategies/[id]/page.tsx
+@@ -84,6 +84,10 @@ const WALL_SIDE_BY_SIGNAL: Record<string, "CE" | "PE"> = {
+   S8_FADE_PE: "PE",
+   S8_QUIET_CE: "CE",
+   S8_QUIET_PE: "PE",
++  S8V2_FADE_CE: "CE",
++  S8V2_FADE_PE: "PE",
++  S8V2_QUIET_CE: "CE",
++  S8V2_QUIET_PE: "PE",
+   S15_FADE_CE: "CE",
+   S15_FADE_PE: "PE",
+   S16_FADE_CE: "CE",
+@@ -162,7 +166,7 @@ export default function StrategyDetailPage({
+   const isS3 = id === "S3_PCR_SCALP";
+   const isS4 = id === "S4_OI_BUILDUP";
+   const isS6 = id === "S6_IC_STRANGLE";
+-  const isS8 = id === "S8_ADAPTIVE";
++  const isS8 = id === "S8_ADAPTIVE" || id === "S8_ADAPTIVE_V2";
+   const isHybrid = id === "S15_HYBRID" || id === "S16_HYBRID_GROWTH";
+   const hasGrowthRule = id === "S16_HYBRID_GROWTH";
+   const { data, isLoading, error } = useStrategyDetail(id);
+@@ -475,6 +479,9 @@ export default function StrategyDetailPage({
+                     {hasGrowthRule
+                       ? " Entry rule on top of S15: a fade is bought only when the wall it leans on grew 2% or more in open interest in the last 2 minutes."
+                       : null}
++                    {id === "S8_ADAPTIVE_V2"
++                      ? " Entry rule on top of S8: a fade is skipped when its wall lost more than 2% of its open interest in 10 minutes, or when NIFTY already moved more than 15 points the trade's way in 5 minutes. That wall is then left alone for 10 minutes."
++                      : null}
+                     {id === "S17_STEADY_WALL"
+                       ? " Exits are Wall Fade v3's: at the wall-collapse signal a limit sell rests for up to 3 minutes before any market sale. Entry rule on top of v3: no fade at a wall whose open interest fell more than 2% in the last 10 minutes."
+                       : null}
+diff --git a/src/components/strategies/StrategyUI.tsx b/src/components/strategies/StrategyUI.tsx
+index dcbd117..ab891ba 100644
+--- a/src/components/strategies/StrategyUI.tsx
++++ b/src/components/strategies/StrategyUI.tsx
+@@ -41,6 +41,12 @@ export const SIGNAL_LABELS: Record<string, string> = {
+   S8_MOMO_UP: "Expiry momentum · new high (buy CE)",
+   S8_MOMO_DOWN: "Expiry momentum · new low (buy PE)",
+   S8_CONTEXT: "Picker changed playbook",
++  S8V2_FADE_CE: "S8 v2 · Moving range · fade CE wall (buy PE)",
++  S8V2_FADE_PE: "S8 v2 · Moving range · fade PE floor (buy CE)",
++  S8V2_QUIET_CE: "S8 v2 · Quiet range · fade CE wall (buy PE)",
++  S8V2_QUIET_PE: "S8 v2 · Quiet range · fade PE floor (buy CE)",
++  S8V2_MOMO_UP: "S8 v2 · Expiry momentum · new high (buy CE)",
++  S8V2_MOMO_DOWN: "S8 v2 · Expiry momentum · new low (buy PE)",
+   S6_IRON_CONDOR: "Short iron condor (4 legs)",
+   S6_STRANGLE: "Short strangle (2 legs)",
+   S6_NO_TRADE: "No trade (regime filter)",
