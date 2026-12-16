@@ -13,3 +13,9 @@ How far to trust it:
 Consistent with live: the 33 trades the algo handled alone, 7-15 Dec, lost 47.7k.
 
 Recommendation to the user: stop live trading (paper only) until something passes: found on 2025, confirmed once on 2026.
+
+## Correction, 16 Dec 10:35: check against the server's logged paper trades
+- **Replay of our own recordings = paper, exactly.** 11, 14, 15 Dec (only strategies that ran today's rules that day): all 130 logged trades reproduced, same prices, exit reasons and P&L. One extra S8 replay trade (11 Dec 11:01, −2,374), cause not checked. (research/history/paper_match.py)
+- **The 1-minute history test only roughly matches.** Same three days: 95 of 130 trades found (same strike and side within 3 minutes); −687 per trade against paper's −196.
+- **The "₹400 per trade harsh" figure above was too low**: it covered only matched trades. Over ALL trades on the 9 recorded days the history is lower by: S8 874, S15 1,324, S16 1,991, S17 1,895, V2 307, V3 1,039, V4 1,876, S10 1,033 per trade (gap_all_trades.py). Few days, wide error, and they are the days the rules were tuned on, which flatters the recording, so it is not a pure test bias.
+- So: S8, S1, V2, V5 still lose after taking the full gap off; S15, S16, S17, V3 (close), V4, S7, S9, S10 are NOT settled by the two-year test. The comparison with random buying used the same test, so it is not affected by a uniform gap.

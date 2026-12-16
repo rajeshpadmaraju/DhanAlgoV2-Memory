@@ -1,0 +1,74 @@
+2026-12-11 recording
+   BOTH  11:21:43 25650CE 10L 166.65->164.40 wall_collapse_exit -1764 || 11:21:43 25650CE 10L 166.65->164.40 wall_collapse_exit -1764
+   BOTH  11:47:06 25700CE 10L 159.29->158.98 wall_collapse_exit -494 || 11:47:06 25700CE 10L 159.29->158.98 wall_collapse_exit -494
+   BOTH  12:33:19 25800CE 10L 143.14->180.49 wall_collapse_exit +23963 || 12:33:19 25800CE 10L 143.14->180.49 wall_collapse_exit +23963
+   BOTH  13:02:39 25850CE 10L 171.48->185.39 wall_collapse_exit +8713 || 13:02:39 25850CE 10L 171.48->185.39 wall_collapse_exit +8713
+   BOTH  13:52:55 25850CE 10L 165.57->169.40 wall_collapse_exit +2182 || 13:52:55 25850CE 10L 165.57->169.40 wall_collapse_exit +2182
+   REPLAY only 11:01:54 25650CE 10L 175.40->172.23 wall_collapse_exit -2374
+2026-12-11 history
+   BOTH  11:21:43 25650CE 10L 166.65->164.40 wall_collapse_exit -1764 || 11:22:00 25650CE 10L 169.09->163.08 wall_collapse_exit -4207
+   BOTH  11:47:06 25700CE 10L 159.29->158.98 wall_collapse_exit -494 || 11:47:00 25700CE 10L 158.58->156.92 wall_collapse_exit -1369
+   BOTH  13:52:55 25850CE 10L 165.57->169.40 wall_collapse_exit +2182 || 13:53:00 25850CE 10L 167.18->166.46 wall_collapse_exit -772
+   PAPER only 12:33:19 25800CE 10L 143.14->180.49 wall_collapse_exit +23963
+   PAPER only 13:02:39 25850CE 10L 171.48->185.39 wall_collapse_exit +8713
+   REPLAY only 11:02:00 25700CE 10L 147.62->146.67 wall_collapse_exit -891
+   REPLAY only 12:47:00 25850CE 10L 155.97->190.58 wall_collapse_exit +22166
+   REPLAY only 13:13:00 25850CE 10L 176.33->180.68 wall_collapse_exit +2503
+2026-12-14 recording
+   BOTH  10:37:04 25950CE 10L 96.56->81.24 wall_collapse_exit -10135 || 10:37:04 25950CE 10L 96.56->81.24 wall_collapse_exit -10135
+   BOTH  11:37:59 25900CE 10L 95.65->100.35 profit_target_exit (live tick) +2855 || 11:37:59 25900CE 10L 95.65->100.35 profit_target_exit +2855
+   BOTH  11:54:46 25900CE 10L 89.95->74.38 wall_collapse_exit -10287 || 11:54:46 25900CE 10L 89.95->74.38 wall_collapse_exit -10287
+2026-12-14 history
+   BOTH  10:37:04 25950CE 10L 96.56->81.24 wall_collapse_exit -10135 || 10:37:00 25950CE 10L 95.63->80.25 wall_collapse_exit -10172
+   PAPER only 11:37:59 25900CE 10L 95.65->100.35 profit_target_exit (live tick) +2855
+   PAPER only 11:54:46 25900CE 10L 89.95->74.38 wall_collapse_exit -10287
+   REPLAY only 11:34:00 25850PE 10L 90.81->72.39 wall_collapse_exit -12137
+2026-12-15 recording
+   BOTH  09:46:17 25900PE 5L 66.51->106.94 hold_time_exceeded +13016 || 09:46:17 25900PE 5L 66.51->106.94 hold_time_exceeded +13016
+   BOTH  10:48:17 25900CE 5L 49.24->43.43 trailing_stop_exit -1970 || 10:48:17 25900CE 5L 49.24->43.43 trailing_stop_exit -1970
+   BOTH  11:25:59 25900CE 5L 54.07->58.58 hold_time_exceeded +1374 || 11:25:59 25900CE 5L 54.07->58.58 hold_time_exceeded +1374
+   BOTH  11:58:57 25850PE 5L 35.60->25.92 sl_premium -3215 || 11:58:57 25850PE 5L 35.60->25.92 sl_premium -3215
+   BOTH  12:16:47 25900CE 5L 44.52->56.89 hold_time_exceeded +3931 || 12:16:47 25900CE 5L 44.52->56.89 hold_time_exceeded +3931
+2026-12-15 history
+   BOTH  09:46:17 25900PE 5L 66.51->106.94 hold_time_exceeded +13016 || 09:47:00 25900PE 5L 74.87->104.11 hold_time_exceeded +9380
+   BOTH  10:48:17 25900CE 5L 49.24->43.43 trailing_stop_exit -1970 || 10:51:00 25900CE 5L 46.11->43.01 trailing_stop_exit -1088
+   BOTH  11:25:59 25900CE 5L 54.07->58.58 hold_time_exceeded +1374 || 11:25:00 25900CE 5L 51.49->54.59 hold_time_exceeded +919
+   BOTH  12:16:47 25900CE 5L 44.52->56.89 hold_time_exceeded +3931 || 12:18:00 25900CE 5L 51.59->73.19 hold_time_exceeded +6920
+   PAPER only 11:58:57 25850PE 5L 35.60->25.92 sl_premium -3215
+   REPLAY only 11:59:00 25900PE 5L 60.13->44.95 sl_premium -5018
+== recording
+S1_FADE              paper  18    -8,098 | replay  18    -8,098 | same 18/18 | days -15.5/-15.5 +5.3/+5.3 +2.1/+2.1
+S1_FADE_V2           paper  16   -20,541 | replay  16   -20,541 | same 16/16 | days -15.5/-15.5 +7.8/+7.8 -12.8/-12.8
+S1_FADE_V3           paper  15   -18,782 | replay  15   -18,782 | same 15/15 | days -12.6/-12.6 +9.4/+9.4 -15.5/-15.5
+S1_FADE_V4           paper  15    +4,226 | replay  15    +4,226 | same 15/15 | days +25.0/+25.0 -17.2/-17.2 -3.5/-3.5
+S1_FADE_V5           paper  18   -20,151 | replay  18   -20,151 | same 18/18 | days -15.5/-15.5 +7.8/+7.8 -12.5/-12.5
+S8_ADAPTIVE          paper  13   +28,170 | replay  14   +25,796 | same 13/13 | days +32.6/+30.2 -17.6/-17.6 +13.1/+13.1
+S7_EXPIRY_SCALP      paper   5   +26,510 | replay   5   +26,510 | same 5/5 | days +26.5/+26.5
+S9_OI_SURGE          paper   2   -10,845 | replay   2   -10,845 | same 2/2 | days -10.8/-10.8
+S10_CANDLE_BREAK     paper   3    -3,104 | replay   3    -3,104 | same 3/3 | days -3.1/-3.1
+S11_TWO_HOUR_TREND   paper   3   -11,024 | replay   3   -11,024 | same 3/3 | days -11.0/-11.0
+S13_WRITER_FLOW      paper   2   -10,114 | replay   2   -10,114 | same 2/2 | days -10.1/-10.1
+S14_SURGE_FLOW       paper   4   -11,099 | replay   4   -11,099 | same 4/4 | days -11.1/-11.1
+S15_HYBRID           paper   5   +13,137 | replay   5   +13,137 | same 5/5 | days +13.1/+13.1
+S16_HYBRID_GROWTH    paper   5   +13,137 | replay   5   +13,137 | same 5/5 | days +13.1/+13.1
+S17_STEADY_WALL      paper   6    +3,072 | replay   6    +3,072 | same 6/6 | days +3.1/+3.1
+ALL paper 130 -25,509 (-196/trade) replay 131 -27,883 (-213/trade) same 130
+matched: paper avg -196 replay avg -196 | entry price diff +0.00% exit +0.00% | same exit reason 130 / 130
+== history
+S1_FADE              paper  18    -8,098 | replay  17   -25,093 | same 14/18 | days -15.5/-14.8 +5.3/+1.3 +2.1/-11.5
+S1_FADE_V2           paper  16   -20,541 | replay  17   -25,369 | same 13/16 | days -15.5/-14.8 +7.8/+1.0 -12.8/-11.5
+S1_FADE_V3           paper  15   -18,782 | replay  17   -31,305 | same 12/15 | days -12.6/-18.4 +9.4/-0.9 -15.5/-12.0
+S1_FADE_V4           paper  15    +4,226 | replay  16   +14,826 | same 9/15 | days +25.0/+20.2 -17.2/-5.5 -3.5/+0.1
+S1_FADE_V5           paper  18   -20,151 | replay  20   -17,884 | same 13/18 | days -15.5/-14.8 +7.8/+6.2 -12.5/-9.2
+S8_ADAPTIVE          paper  13   +28,170 | replay  13    +6,233 | same 8/13 | days +32.6/+17.4 -17.6/-22.3 +13.1/+11.1
+S7_EXPIRY_SCALP      paper   5   +26,510 | replay   5   +22,461 | same 4/5 | days +26.5/+22.5
+S9_OI_SURGE          paper   2   -10,845 | replay   2   -10,326 | same 1/2 | days -10.8/-10.3
+S10_CANDLE_BREAK     paper   3    -3,104 | replay   2    -8,813 | same 2/3 | days -3.1/-8.8
+S11_TWO_HOUR_TREND   paper   3   -11,024 | replay   3   -14,355 | same 2/3 | days -11.0/-14.4
+S13_WRITER_FLOW      paper   2   -10,114 | replay   2   -10,899 | same 2/2 | days -10.1/-10.9
+S14_SURGE_FLOW       paper   4   -11,099 | replay   5   -14,056 | same 3/4 | days -11.1/-14.1
+S15_HYBRID           paper   5   +13,137 | replay   5   +11,112 | same 4/5 | days +13.1/+11.1
+S16_HYBRID_GROWTH    paper   5   +13,137 | replay   5   +11,112 | same 4/5 | days +13.1/+11.1
+S17_STEADY_WALL      paper   6    +3,072 | replay   6      -378 | same 4/6 | days +3.1/-0.4
+ALL paper 130 -25,509 (-196/trade) replay 135 -92,734 (-687/trade) same 95
+matched: paper avg -869 replay avg -1200 | entry price diff +0.79% exit +0.23% | same exit reason 85 / 95
