@@ -1,0 +1,12 @@
+R1 both                                      n  103 won 81% avg  +4485 tot   +462k pf 2.13 t +2.4 dd 182k worst -125k | +118k +148k +47k +24k -78k +151k +75k -24k
+    months positive 20 / 24 worst month 2026-02 -182 k | worst 3 trades [('2026-02-02', -125), ('2026-02-27', -60), ('2026-11-02', -52)]
+R2 both                                      n  319 won 62% avg  +1406 tot   +449k pf 1.14 t +0.9 dd 541k worst -169k | +57k +186k +237k +244k -107k +20k -49k -140k
+    months positive 15 / 24 worst month 2026-05 -188 k | worst 3 trades [('2025-05-15', -169), ('2026-03-30', -139), ('2026-05-12', -126)]
+R3 both                                      n  466 won 70% avg  +2261 tot  +1054k pf 1.52 t +3.3 dd 231k worst -44k | +340k +298k +183k +23k +151k +146k +25k -112k
+    months positive 21 / 24 worst month 2026-10 -149 k | worst 3 trades [('2025-05-12', -44), ('2026-10-26', -41), ('2026-07-08', -41)]
+R4 both                                      n  386 won 53% avg   +998 tot   +385k pf 1.10 t +0.8 dd 508k worst -61k | -102k +71k +182k +257k +33k -70k -117k +132k
+    months positive 15 / 24 worst month 2026-12 -199 k | worst 3 trades [('2026-10-27', -61), ('2026-03-24', -54), ('2026-12-07', -53)]
+R5 both                                      n  146 won 54% avg  +1080 tot   +158k pf 1.24 t +1.0 dd 70k worst -41k | -12k +3k +83k +83k -44k +46k -3k +2k
+    months positive 12 / 23 worst month 2026-01 -48 k | worst 3 trades [('2025-02-11', -41), ('2026-01-23', -39), ('2026-11-09', -36)]
+R6 both                                      n   72 won 51% avg  +6040 tot   +435k pf 1.23 t +0.8 dd 644k worst -95k | +148k +279k +213k +146k -313k -254k +64k +154k
+    months positive 12 / 23 worst month 2026-01 -148 k | worst 3 trades [('2026-09-23', -95), ('2026-01-07', -93), ('2026-03-18', -92)]

@@ -45,6 +45,7 @@ class Day:
         z = np.load(f"{NPZ}/{x}.npz"); self.x = x; self.K = z["K"]; self.O, self.H, self.L, self.C, self.V, self.OI, self.IV = z["A"].astype("f8"); self.s = z["s"]
         s = self.s; i = np.where(~np.isnan(s))[0]; self.n = len(i)
         self.s = s[np.maximum.accumulate(np.where(np.isnan(s), 0, np.arange(375)))] if self.n else s
+        if self.n: self.s[:i[0]] = s[i[0]]                                # 3 days start 2-4 minutes late
         self.exp = EXP[x]; self.dte = sum(x < y <= self.exp for y in ALL)      # trading days to expiry
         self.vol = np.nansum(self.V, axis=(1, 2)); c = np.cumsum(self.vol); self.vwap = np.cumsum(self.s * self.vol) / np.maximum(c, 1)
     def ki(self, k):

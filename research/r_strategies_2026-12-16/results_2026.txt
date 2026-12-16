@@ -1,0 +1,18 @@
+R1 2026                                      n   50 won 78% avg  +2486 tot   +124k pf 1.35 t +0.7 dd 182k worst -125k | -78k +151k +75k -24k
+     double slippage                              n   50 won 74% avg  +2009 tot   +100k pf 1.27 t +0.5 dd 187k worst -128k
+     neighbours: 36, positive 100%, median avg/trade +3277
+R2 2026                                      n  175 won 56% avg  -1579 tot   -276k pf 0.87 t -0.7 dd 541k worst -139k | -107k +20k -49k -140k
+     double slippage                              n  175 won 55% avg  -2514 tot   -440k pf 0.80 t -1.0 dd 666k worst -140k
+     neighbours: 81, positive 0%, median avg/trade -2049
+R3 2026                                      n  235 won 67% avg   +891 tot   +209k pf 1.18 t +1.0 dd 231k worst -41k | +151k +146k +25k -112k
+     double slippage                              n  235 won 64% avg   -180 tot    -42k pf 0.97 t -0.2 dd 255k worst -43k
+     neighbours: 48, positive 65%, median avg/trade +308
+R4 2026                                      n  201 won 47% avg   -110 tot    -22k pf 0.99 t -0.1 dd 508k worst -61k | +33k -70k -117k +132k
+     double slippage                              n  201 won 47% avg  -1120 tot   -225k pf 0.91 t -0.6 dd 583k worst -61k
+     neighbours: 36, positive 25%, median avg/trade -329
+R5 2026                                      n   82 won 50% avg     +9 tot     +1k pf 1.00 t +0.0 dd 70k worst -39k | -44k +46k -3k +2k
+     double slippage                              n   82 won 40% avg  -2373 tot   -195k pf 0.62 t -1.6 dd 204k worst -41k
+     neighbours: 108, positive 26%, median avg/trade -514
+R6 2026                                      n   35 won 40% avg -10011 tot   -350k pf 0.68 t -1.0 dd 632k worst -95k | -313k -254k +64k +154k
+     double slippage                              n   35 won 37% avg -12945 tot   -453k pf 0.62 t -1.2 dd 691k worst -100k
+     neighbours: 36, positive 11%, median avg/trade -5331
