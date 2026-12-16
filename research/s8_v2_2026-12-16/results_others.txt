@@ -1,0 +1,9 @@
+S15_HYBRID         as built   9 days +133,358 n37 worst  -10,135 | six clocks avg   +76,423 [133, 134, 30, 52, 45, 64] | to 12:00 today  -1,771 | days [33, 35, -2, 26, 6, -7, 40, -10, 13]
+S15_HYBRID         with pause 9 days +134,814 n36 worst  -12,343 | six clocks avg   +78,523 [135, 109, 39, 51, 76, 61] | to 12:00 today  +9,219 | days [27, 35, 0, 26, 8, -7, 44, -12, 13]
+    gain per day 233 se 5890
+S16_HYBRID_GROWTH  as built   9 days +113,145 n28 worst   -1,425 | six clocks avg   +79,040 [113, 115, 71, 71, 75, 29] | to 12:00 today    +555 | days [4, 28, 8, 26, -1, 0, 21, 14, 13]
+S16_HYBRID_GROWTH  with pause 9 days  +39,759 n16 worst  -11,524 | six clocks avg    +1,630 [40, 9, -15, -28, 1, 4] | to 12:00 today +10,251 | days [0, -12, 3, 26, -8, 0, 20, -3, 13]
+    gain per day -8601 se 4511
+S17_STEADY_WALL    as built   9 days +148,419 n61 worst  -15,223 | six clocks avg  +106,573 [148, 126, 119, 95, 88, 62] | to 12:00 today    -863 | days [34, 49, 11, 28, 2, -15, 28, 9, 3]
+S17_STEADY_WALL    with pause 9 days +105,661 n51 worst  -15,223 | six clocks avg   +56,916 [106, 113, 46, 37, 29, 11] | to 12:00 today  +8,833 | days [26, 49, 11, 28, -7, -15, 36, -11, -11]
+    gain per day -5517 se 3856
