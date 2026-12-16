@@ -12,9 +12,11 @@ B = "/Users/rajesh/Developer/DhanAlgoBackendV2"; sys.path.insert(0, B)
 from app.modules.strategies import config as cfg
 HIST = B + "/data/server/history/nifty_1m"; NPZ = B + "/data/server/history/npz"; os.makedirs(NPZ, exist_ok=True)
 ALL = [x for x in (os.path.basename(f)[:10] for f in sorted(glob.glob(HIST + "/*.gz"))) if x not in ("2022-10-24", "2024-11-01", "2025-10-21")]   # evening-only festival sessions
+MISSING = ["2022-02-08", "2023-01-23", "2024-01-11"]      # trading days whose download failed: in the calendar, not in the data
+CAL = sorted(ALL + MISSING)
 QTY = 650; SLIP = .005
 def _expiries():
-    out = {}; T = set(ALL)
+    out = {}; T = set(CAL)
     for x in ALL:
         e = d.date.fromisoformat(x)
         while True:
@@ -46,7 +48,7 @@ class Day:
         s = self.s; i = np.where(~np.isnan(s))[0]; self.n = len(i)
         self.s = s[np.maximum.accumulate(np.where(np.isnan(s), 0, np.arange(375)))] if self.n else s
         if self.n: self.s[:i[0]] = s[i[0]]                                # 3 days start 2-4 minutes late
-        self.exp = EXP[x]; self.dte = sum(x < y <= self.exp for y in ALL)      # trading days to expiry
+        self.exp = EXP[x]; self.dte = sum(x < y <= self.exp for y in CAL)      # trading days to expiry
         self.vol = np.nansum(self.V, axis=(1, 2)); c = np.cumsum(self.vol); self.vwap = np.cumsum(self.s * self.vol) / np.maximum(c, 1)
     def ki(self, k):
         i = np.searchsorted(self.K, k); return int(i) if i < len(self.K) and self.K[i] == k else None

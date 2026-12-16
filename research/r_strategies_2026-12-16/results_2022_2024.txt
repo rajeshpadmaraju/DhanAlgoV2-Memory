@@ -1,0 +1,33 @@
+734 days 2022-01-03 2024-12-31
+R1 TEST                                      n  155 won 77% avg   +706 tot   +109k pf 1.15 t +0.5 dd 280k worst -99k | -202k -12k +81k +90k +40k +14k -21k +9k +31k +57k +94k -71k
+    quarters positive 8/12 | double slippage +83k | neighbours positive 69% | t +0.52
+    2022                                         n   52 won 77% avg   -835 tot    -43k pf 0.90 t -0.3 dd 280k worst -99k
+    2023                                         n   52 won 85% avg   +794 tot    +41k pf 1.49 t +0.9 dd 42k worst -26k
+    2024                                         n   51 won 71% avg  +2188 tot   +112k pf 1.46 t +1.0 dd 85k worst -50k
+    NOT PASSED
+R2 info only                                 n  508 won 59% avg  -1297 tot   -659k pf 0.87 t -1.1 dd 970k worst -177k | +81k -329k -118k -65k -55k -140k -23k -154k +13k +181k -53k +3k
+    quarters positive 4/12 | double slippage -972k | neighbours positive 1% | t -1.09
+    2022                                         n  184 won 53% avg  -2343 tot   -431k pf 0.80 t -1.1 dd 616k worst -177k
+    2023                                         n  177 won 61% avg  -2103 tot   -372k pf 0.77 t -1.3 dd 451k worst -96k
+    2024                                         n  147 won 63% avg   +981 tot   +144k pf 1.09 t +0.4 dd 280k worst -104k
+R3 TEST                                      n  718 won 68% avg   +573 tot   +411k pf 1.14 t +1.2 dd 278k worst -56k | +55k +92k +49k -4k -52k +88k +83k -10k -146k -14k +68k +203k
+    quarters positive 7/12 | double slippage -19k | neighbours positive 94% | t +1.21
+    2022                                         n  230 won 67% avg   +830 tot   +191k pf 1.23 t +1.1 dd 96k worst -42k
+    2023                                         n  244 won 73% avg   +446 tot   +109k pf 1.20 t +1.0 dd 78k worst -30k
+    2024                                         n  244 won 64% avg   +457 tot   +111k pf 1.07 t +0.4 dd 250k worst -56k
+    NOT PASSED
+R4 info only                                 n  586 won 52% avg  +1191 tot   +698k pf 1.13 t +1.3 dd 315k worst -86k | +98k -113k +65k +90k +170k -24k +177k -17k +53k +331k -232k +101k
+    quarters positive 8/12 | double slippage +286k | neighbours positive 100% | t +1.25
+    2022                                         n  196 won 49% avg   +712 tot   +140k pf 1.07 t +0.4 dd 191k worst -39k
+    2023                                         n  203 won 57% avg  +1507 tot   +306k pf 1.23 t +1.3 dd 208k worst -29k
+    2024                                         n  187 won 50% avg  +1351 tot   +253k pf 1.13 t +0.6 dd 315k worst -86k
+R5 info only                                 n  266 won 53% avg   -752 tot   -200k pf 0.85 t -0.9 dd 413k worst -46k | +60k +14k +1k -126k -81k -97k +42k -100k +32k +97k -49k +8k
+    quarters positive 7/12 | double slippage -607k | neighbours positive 6% | t -0.87
+    2022                                         n   87 won 43% avg   -586 tot    -51k pf 0.88 t -0.4 dd 146k worst -25k
+    2023                                         n   86 won 52% avg  -2745 tot   -236k pf 0.51 t -2.2 dd 268k worst -46k
+    2024                                         n   93 won 63% avg   +935 tot    +87k pf 1.18 t +0.5 dd 119k worst -38k
+R6 info only                                 n  111 won 46% avg  -1224 tot   -136k pf 0.96 t -0.2 dd 425k worst -104k | -324k +299k -237k -77k +241k -76k -55k +89k +161k -337k +16k +164k
+    quarters positive 6/12 | double slippage -377k | neighbours positive 47% | t -0.19
+    2022                                         n   39 won 36% avg  -8709 tot   -340k pf 0.74 t -0.8 dd 425k worst -95k
+    2023                                         n   37 won 59% avg  +5378 tot   +199k pf 1.20 t +0.5 dd 255k worst -104k
+    2024                                         n   35 won 43% avg   +136 tot     +5k pf 1.00 t +0.0 dd 337k worst -82k
