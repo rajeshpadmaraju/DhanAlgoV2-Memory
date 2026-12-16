@@ -1,0 +1,38 @@
+all strategies added up (thousand rupees): server clock, +10 s, +20 s | strategies better than as they are
+stop    - target    - |   +1100     +482     +520 | 0  0  0
+stop   5% target  10% |    -288     -580     -611 | 1  1  0
+stop   5% target    - |     +75     -160     -167 | 2  4  5
+stop  10% target    - |    +922     +440     +325 | 6  9  5
+stop  15% target    - |   +1037     +398     +515 | 4  5  7
+stop  20% target    - |   +1096     +508     +486 | 9  9  3
+stop  20% target  20% |    +962     +286     +343 | 7  8  7
+stop  15% target  30% |    +883     +170     +413 | 4  4  8
+stop   7% target  20% |    +334       -6      +56 | 3  6  3
+stop    - target  10% |    +471      -26      +37 | 2  4  2
+stop  10% target  20% |    +687     +172     +196 | 5  8  2
+
+average of the three clocks per strategy, thousand rupees: -/- | 5%/10% | 5%/- | 10%/- | 15%/- | 20%/- | 20%/20% | 15%/30% | 7%/20% | -/10% | 10%/20%
+S10_CANDLE_BREAK         +38      -4     +29     +44     +38     +38     +39     +41     +70     +53     +46
+S11_TWO_HOUR_TREND        +4      -8      +4      -1      +4      +4     -16     -16     -22     -24     -24
+S12_SNAP_BACK            +51      -5     +28     +46     +51     +51     +54     +57     +57     +15     +49
+S13_WRITER_FLOW          +28     -31     -11     +29     +28     +28     +22     +48     -19     +37     +20
+S14_SURGE_FLOW           +13     -37      -5     +28     +13     +13     -31     -21     +10     -37     -20
+S15_HYBRID               +84     -41      -9     +68     +70     +84     +68     +58     +24     +28     +52
+S16_HYBRID_GROWTH        +85     +18     +46     +74     +78     +85     +70     +65     +42     +47     +59
+S17_STEADY_WALL         +124     -31     -10     +92    +119    +120    +121    +104     +17     +77     +82
+S1_FADE                  -54     -68     -37     -58     -67     -71     -46     -63     -57     -82     -50
+S1_FADE_V2                +9     -76     -82     -21      +2     +15     +23      +2     -27      -2     -16
+S1_FADE_V3               +36     -41     -52     +18     +31     +45     +49     +28      +7     +20     +23
+S1_FADE_V4               +54     -52     -48     +49     +58     +55     +81     +66     +26     +49     +65
+S1_FADE_V5               -28     -68     -68     -34     -25     -25     -25     -25     -48     -28     -34
+S3_PCR_SCALP              -9      -0      -4      -7      -8      -9      -7      -8      -3      -8      -5
+S4_OI_BUILDUP             +3      -3      -0      +4      +3      +3      +3      +3      +5      -3      +4
+S7_EXPIRY_SCALP          +56      -5     +39     +47     +60     +55     +25     +35      +7      -3     +17
+S8_ADAPTIVE              +52     -49     -22     +45     +40     +52     +40     +27      -3      +9     +32
+S8_ADAPTIVE_V2           +74     +26     +57     +71     +74     +74     +51     +61     +28     +29     +47
+S9_OI_SURGE              +80     -21     +63     +69     +80     +80     +11     +26     +15     -15      +7
+
+different trades: winners 219 losers 164
+  winners that were 2% or more down before they won: 137 of 219 (63%) | losers that had been 2% or more up: 89 of 164 (54%)
+  winners that were 5% or more down before they won: 70 of 219 (32%) | losers that had been 5% or more up: 49 of 164 (30%)
+  winners that were 10% or more down before they won: 13 of 219 (6%) | losers that had been 10% or more up: 15 of 164 (9%)

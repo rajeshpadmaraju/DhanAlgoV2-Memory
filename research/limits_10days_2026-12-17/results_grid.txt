@@ -1,0 +1,67 @@
+no limits against the server's own trades: same 48 different 9 [('03', 'S1_FADE', 33980, 33291), ('04', 'S1_FADE', -16544, -11118), ('08', 'S1_FADE', -20274, -11834), ('08', 'S3_PCR_SCALP', 5560, -5034), ('09', 'S1_FADE_V2', -14723, -10591), ('10', 'S1_FADE_V2', -30918, -15224), ('10', 'S1_FADE_V3', -33267, -15224), ('14', 'S1_FADE_V4', -17221, -10135), ('14', 'S8_ADAPTIVE', -17567, -10135)]
+
+THE USER'S SETTING: stop 5%, target 10%, own exits kept (10 lots, after charges, 3-16 Dec)
+S1_FADE              as it is   -27,844 (58) | 5/10   -60,278 (72) diff   -32,433 | closed by stop 34 target 10 own exit 28
+S1_FADE_V2           as it is    +8,656 (60) | 5/10   -69,112 (63) diff   -77,767 | closed by stop 28 target 9 own exit 26
+S1_FADE_V3           as it is   +57,618 (61) | 5/10    -5,402 (65) diff   -63,020 | closed by stop 29 target 11 own exit 25
+S1_FADE_V4           as it is   +71,005 (42) | 5/10   -51,864 (49) diff  -122,868 | closed by stop 26 target 10 own exit 13
+S1_FADE_V5           as it is    -9,471 (67) | 5/10   -66,285 (76) diff   -56,814 | closed by stop 30 target 0 own exit 46
+S3_PCR_SCALP         as it is    -9,852 ( 4) | 5/10    +4,555 ( 8) diff   +14,407 | closed by stop 4 target 3 own exit 1
+S4_OI_BUILDUP        as it is    +3,282 ( 1) | 5/10   -10,792 ( 2) diff   -14,074 | closed by stop 2 target 0 own exit 0
+S7_EXPIRY_SCALP      as it is   +78,991 ( 9) | 5/10    +2,819 (15) diff   -76,172 | closed by stop 9 target 6 own exit 0
+S8_ADAPTIVE          as it is   +99,251 (40) | 5/10   -15,426 (50) diff  -114,677 | closed by stop 23 target 9 own exit 18
+S8_ADAPTIVE_V2       as it is  +110,002 (40) | 5/10   +35,180 (48) diff   -74,821 | closed by stop 18 target 9 own exit 21
+S9_OI_SURGE          as it is   +94,514 (15) | 5/10   -17,836 (22) diff  -112,350 | closed by stop 15 target 7 own exit 0
+S10_CANDLE_BREAK     as it is   +77,663 (28) | 5/10    +8,095 (34) diff   -69,568 | closed by stop 17 target 14 own exit 3
+S11_TWO_HOUR_TREND   as it is   +14,080 (16) | 5/10    +2,873 (19) diff   -11,206 | closed by stop 11 target 8 own exit 0
+S12_SNAP_BACK        as it is   +67,050 (10) | 5/10    -2,933 (14) diff   -69,983 | closed by stop 10 target 4 own exit 0
+S13_WRITER_FLOW      as it is   +31,407 (32) | 5/10   -35,520 (50) diff   -66,927 | closed by stop 31 target 17 own exit 2
+S14_SURGE_FLOW       as it is   +37,333 (24) | 5/10   -21,926 (31) diff   -59,259 | closed by stop 19 target 12 own exit 0
+S15_HYBRID           as it is  +131,481 (40) | 5/10   +15,028 (53) diff  -116,453 | closed by stop 24 target 12 own exit 17
+S16_HYBRID_GROWTH    as it is  +113,704 (30) | 5/10   +23,822 (40) diff   -89,883 | closed by stop 17 target 12 own exit 11
+S17_STEADY_WALL      as it is  +151,230 (68) | 5/10   -23,104 (64) diff  -174,335 | closed by stop 28 target 12 own exit 24
+sum of all 1100099 -288103 better in 1 of 19
+
+ALL STRATEGIES ADDED UP (thousand rupees): rows = stop, columns = target
+stop\tgt        -      2%      3%      5%      7%     10%     15%     20%     30%
+       -    +1100    -221     -54    +189    +253    +471    +785    +943    +926
+      2%     -331    -928    -851    -865    -876    -858    -749    -656    -542
+      3%      +75    -799    -691    -644    -530    -451    -278    -207    -135
+      5%      +75    -661    -618    -447    -488    -288    -106     -88     -37
+      7%     +476    -710    -661    -136      +9    +100    +262    +334    +338
+     10%     +922    -339    -133    +191    +305    +470    +539    +687    +725
+     15%    +1037    -316    -111    +177    +198    +477    +743    +834    +883
+     20%    +1096    -214     -42    +210    +259    +491    +807    +962    +929
+
+how many of the 19 strategies are better than as they are
+stop\tgt        -      2%      3%      5%      7%     10%     15%     20%     30%
+       -        0       1       2       3       2       2       5       6       3
+      2%        1       1       1       1       1       1       0       0       1
+      3%        2       1       1       1       1       1       1       3       2
+      5%        2       1       1       1       1       1       1       2       3
+      7%        6       1       1       1       1       2       3       3       5
+     10%        6       1       1       2       1       2       5       5       5
+     15%        4       1       1       3       1       2       6       6       4
+     20%        9       1       2       4       2       3       7       7       6
+
+BEST pair per strategy over the 10 days, and what picking the best of the first 5 days gives in the last 5
+S1_FADE              best 3%/-    +8,187 (as it is   -27,844) | best of first 5 days 10%/20%: last 5 days   -43,558 against   -28,603 as it is
+S1_FADE_V2           best 20%/20%   +37,183 (as it is    +8,656) | best of first 5 days 20%/20%: last 5 days    -9,820 against   -33,609 as it is
+S1_FADE_V3           best 20%/20%   +82,752 (as it is   +57,618) | best of first 5 days 20%/20%: last 5 days    -8,703 against   -32,492 as it is
+S1_FADE_V4           best -/20%  +110,276 (as it is   +71,005) | best of first 5 days 15%/20%: last 5 days   +20,687 against    -2,182 as it is
+S1_FADE_V5           best 20%/7%    -5,490 (as it is    -9,471) | best of first 5 days -/7%: last 5 days   -26,369 against   -27,051 as it is
+S3_PCR_SCALP         best 3%/10%    +5,593 (as it is    -9,852) | best of first 5 days 2%/10%: last 5 days    -7,970 against    -4,819 as it is
+S4_OI_BUILDUP        best 7%/15%    +6,046 (as it is    +3,282) | best of first 5 days 7%/15%: last 5 days        +0 against        +0 as it is
+S7_EXPIRY_SCALP      best 15%/-   +81,638 (as it is   +78,991) | best of first 5 days -/-: last 5 days   +26,510 against   +26,510 as it is
+S8_ADAPTIVE          best 20%/-   +99,945 (as it is   +99,251) | best of first 5 days -/-: last 5 days   +30,492 against   +30,492 as it is
+S8_ADAPTIVE_V2       best 20%/-  +110,696 (as it is  +110,002) | best of first 5 days -/-: last 5 days   +49,655 against   +49,655 as it is
+S9_OI_SURGE          best -/-   +94,514 (as it is   +94,514) | best of first 5 days -/-: last 5 days   +66,484 against   +66,484 as it is
+S10_CANDLE_BREAK     best 7%/20%  +121,609 (as it is   +77,663) | best of first 5 days 7%/20%: last 5 days   +42,185 against   +47,714 as it is
+S11_TWO_HOUR_TREND   best -/5%   +25,713 (as it is   +14,080) | best of first 5 days -/5%: last 5 days    +8,494 against   +33,642 as it is
+S12_SNAP_BACK        best 7%/-   +77,123 (as it is   +67,050) | best of first 5 days 7%/30%: last 5 days   +18,358 against   +26,915 as it is
+S13_WRITER_FLOW      best -/30%   +80,334 (as it is   +31,407) | best of first 5 days -/5%: last 5 days   +15,252 against   +47,634 as it is
+S14_SURGE_FLOW       best 7%/-   +82,444 (as it is   +37,333) | best of first 5 days -/-: last 5 days    +4,067 against    +4,067 as it is
+S15_HYBRID           best 20%/-  +132,175 (as it is  +131,481) | best of first 5 days -/-: last 5 days   +33,327 against   +33,327 as it is
+S16_HYBRID_GROWTH    best 15%/-  +115,028 (as it is  +113,704) | best of first 5 days -/-: last 5 days   +49,033 against   +49,033 as it is
+S17_STEADY_WALL      best -/-  +151,230 (as it is  +151,230) | best of first 5 days -/-: last 5 days   +27,771 against   +27,771 as it is
+last 5 days, all: chosen on the first 5 295896 | as they are 314489
