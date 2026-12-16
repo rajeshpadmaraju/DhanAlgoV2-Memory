@@ -10,7 +10,7 @@ def load1(x):
 hist.load=load1; PAIRS=[(None,None),(.05,.10),(.05,None),(.10,None),(.15,None),(.20,None),(.20,.20),(.15,.30),(.07,.20),(None,.10),(.10,.20)]
 def day2(x):
     o={}
-    for sl,tg in PAIRS: L["sl"],L["tg"]=sl,tg; o[(sl,tg)]=[(x,t.strategy,round(t.net_pnl)) for t in hist.run(x,IDS)]
+    for sl,tg in PAIRS: L["sl"],L["tg"]=sl,tg; o[(sl,tg)]=[(x,t.strategy,round(t.net_pnl),t.quantity,t.entry_price,t.exit_price,t.exit_fill_type) for t in hist.run(x,IDS)]
     return o
 if __name__=="__main__":
     import time; T=DAYS if "test" not in sys.argv else DAYS[100:1200:92]; t0=time.time(); hist.context_days()
@@ -22,4 +22,9 @@ if __name__=="__main__":
         v={q:[t[2] for o in R for t in o[q] if t[1]==i] for q in PAIRS}
         if v[(None,None)]: print(f"{i:20s} "+" ".join(f"{sum(v[q])/1000:+9,.0f}" for q in PAIRS)+f" | per trade "+" ".join(f"{st.mean(v[q]):+,.0f}" for q in PAIRS)+f" | trades {len(v[(None,None)])}",file=out)
     for y in ("2022","2023","2024","2025","2026"): print(f"all, {y:14s} "+" ".join(f"{sum(t[2] for o in R for t in o[q] if t[0][:4]==y)/1000:+9,.0f}" for q in PAIRS),file=out)
+    live=lambda t:t[2]+t[3]*t[4]*.004+(t[3]*t[5]*.004 if t[6]!="limit" else 0)      # about what real fills cost: buys 0.4% and market sales 0.4% better than paper (paper-vs-live study)
+    print("\nsame trades with live-like fills (approximation), per trade",file=out)
+    for i in IDS:
+        v={q:[live(t) for o in R for t in o[q] if t[1]==i] for q in PAIRS}
+        if v[(None,None)]: print(f"{i:20s} "+" ".join(f"{st.mean(v[q]):+9,.0f}" for q in PAIRS),file=out)
     out.close()

@@ -16,4 +16,12 @@ Two questions of the user, both answered on our own live ticks and checked by in
 - Choosing each strategy's best pair on the first 5 days gives 2.96 lakh in the last 5 against 3.14 untouched; the other way round 3.47 against 7.86. Best pair per strategy (V4 no stop/20%, S10 7%/20%, S13 no stop/30%, S14 7%/none) is within what luck gives from 71 tries.
 - **Do not quote the +11 lakh**: almost all of it is replay of days before the strategies ran, the days their rules were made on. On the days they really ran on the server: no limits −95,192, 5/10 −135,490, 9 strategies better and 9 worse, mostly because of 16 Dec.
 
+### Corrections from the third check (method review, 17 Dec 03:00)
+- The overlay is mechanically sound (0 of 775 missed limits; 15 and 16 Dec equal the server log to the paisa, 70 and 51 trades). The direction holds, the SIZE does not: 97% of the gap between 5/10 and "as it is" lies on days before the strategies existed. After they were built: as it is −389 per trade, 5/10 −423: no real difference, both lose.
+- **S3 is not an exception:** the replay's 5-minute candles missed the server's S3 trade of 8 Dec 10:16 (+10,594). Right: +743 as it is, +3,066 with 5/10. Build replay candles from the recorded NIFTY ticks for S3.
+- **Solid: small targets (2–5%) lose in all 24 combinations. Not proven: that a tight stop alone hurts** (after the strategies were built, with live-like costs, stops alone look random).
+- Paper costs are harsher than real fills; with live-like costs 5/10 over the 10 days is +98k instead of −288k, and as it is +1,442k: the gap stays.
+- With 5/10 the target came before the stop in 30.6% of the limit exits; a coin flip gives about 29%, break-even needs 39.2%. The entries show no edge at that distance.
+- The choice on the first 5 days is not a clean test: 10 of the 19 strategies did not exist then.
+
 Night run 17 Dec 04:00 (night_run.sh → night_run.py, then night_overlay.py): five years, S8/S15/S17 with fixed exits and all strategies with 11 limit pairs; results in results_night.txt and results_night_overlay.txt.
