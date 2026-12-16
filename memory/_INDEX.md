@@ -90,3 +90,4 @@
 | 2026-12-02 | Added `daily-market-routine.md` (backend.sh daily checklist); AGENTS.md: no agent start for live backend. |
 | 2026-12-02 | Overnight charger note: display off + prevent sleep on AC for 09:05 schedule. |
 | 2026-12-16 | Added `r-strategies-2026-12-16.md`: six new rules from 2025, tested once on 2026; none passed, R1 (expiry eve) is the near miss |
+| 2026-12-16 | Added `s8-v2-test-2026-12-16.md`: weak-signal lockout for S8, tested on our recordings; small unproven gain, not built |

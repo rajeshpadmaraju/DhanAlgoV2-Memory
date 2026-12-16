@@ -1,0 +1,44 @@
+10 days column = 3-15 Dec (9 full days with ticks); then per day; then the same with the clock +10s / +20s; today = 16 Dec until 12:00
+S8 as built                  +104,540 n 37 worst day -10k | +10s  +11,165 +20s  +13,035 | avg of 3  +42,913 | today  -6,817 | +17 +19 +8 +26 -2 +3 +30 -10 +13
+wall not -1% in 10m           +75,125 n 41 worst day -28k | +10s   -5,996 +20s  +22,892 | avg of 3  +30,674 | today  +4,173 | +14 +19 +3 +26 -28 +3 +35 -10 +13
+wall not -2% in 10m           +79,785 n 41 worst day -24k | +10s  -10,912 +20s  +29,740 | avg of 3  +32,871 | today  -5,523 | +14 +19 +3 +26 -24 +3 +35 -10 +13
+tie not enough               +101,865 n 42 worst day -14k | +10s     +661 +20s  +26,228 | avg of 3  +42,918 | today  -4,303 | +15 +19 +5 +26 -14 +3 +35 +0 +13
+not late 10 pts/5m            +96,426 n 36 worst day -18k | +10s  +56,395 +20s  +73,884 | avg of 3  +75,568 | today  -5,523 | +16 +19 +7 +26 -18 +3 +39 -10 +13
+not late 15 pts/5m            +90,996 n 36 worst day -20k | +10s  +45,996 +20s  +19,499 | avg of 3  +52,164 | today  -5,523 | +16 +19 +7 +26 -20 +3 +36 -10 +13
+not late 25 pts/5m           +108,640 n 36 worst day -10k | +10s  +56,439 +20s  +15,128 | avg of 3  +60,069 | today  -6,817 | +19 +19 +8 +26 -2 +3 +33 -10 +13
+wall2 + late15                +91,362 n 40 worst day -24k | +10s  +61,454 +20s  +33,304 | avg of 3  +62,040 | today  -5,523 | +16 +19 +3 +26 -24 +3 +39 -3 +13
+wall2 + late15 + lock 10m    +109,814 n 37 worst day -5k | +10s  +46,156 +20s  +56,573 | avg of 3  +70,848 | today  +4,173 | +11 +19 +3 +26 +1 -5 +44 -3 +13
+wall2 + lock 10m              +97,696 n 39 worst day -10k | +10s  +51,773 +20s  +56,133 | avg of 3  +68,534 | today  +4,173 | +15 +19 +3 +26 -5 +3 +33 -10 +13
+late15 + lock 10m            +103,178 n 35 worst day -10k | +10s  +26,344 +20s  +46,018 | avg of 3  +58,513 | today  +4,173 | +11 +19 +3 +26 +2 -5 +44 -10 +13
+tie + lock 10m                +95,668 n 30 worst day +2k | +10s  +49,024 +20s  +71,846 | avg of 3  +72,179 | today      +0 | +9 +2 +4 +26 +3 +3 +26 +10 +13
+tie + wall2 + late15          +82,364 n 39 worst day -24k | +10s  +73,602 +20s  +21,176 | avg of 3  +59,047 | today  -4,303 | +15 +13 -1 +26 -24 +3 +39 -2 +13
+tie + wall2 + late15 + lock   +71,910 n 24 worst day -5k | +10s  +37,049 +20s  +59,351 | avg of 3  +56,103 | today      +0 | +7 +2 +1 +26 +0 -5 +26 +2 +13
+exit: wall really -1%        +105,140 n 34 worst day -15k | +10s  +70,870 +20s  +16,135 | avg of 3  +64,048 | today    +981 | +19 +31 +1 +26 -15 +8 +33 -10 +13
+exit: wall really -2%         +47,217 n 30 worst day -34k | +10s  +26,104 +20s  -12,717 | avg of 3  +20,201 | today  -1,134 | -17 +35 -16 +26 -34 +8 +43 -11 +13
+exit: never on wall           +84,409 n 23 worst day -25k | +10s  +40,038 +20s +123,150 | avg of 3  +82,532 | today      +0 | -25 +39 -16 +26 -10 +8 +65 -15 +13
+exit: not while loss <10%     +49,248 n 31 worst day -16k | +10s  +74,848 +20s  +57,417 | avg of 3  +60,504 | today  +4,595 | +11 +28 +2 +26 -13 +8 -16 -10 +13
+wall2 + exit -2%              +54,557 n 34 worst day -33k | +10s  +16,825 +20s   -1,505 | avg of 3  +23,292 | today  -1,134 | -19 +35 -19 +26 -33 +8 +45 -2 +13
+late15 + exit -2%             +41,659 n 28 worst day -33k | +10s  +33,469 +20s   -6,730 | avg of 3  +22,799 | today  -1,134 | -19 +35 -17 +26 -33 +8 +40 -11 +13
+late15 + exit -1%             +87,450 n 33 worst day -33k | +10s  +60,640 +20s  +22,598 | avg of 3  +56,896 | today  +2,275 | +18 +31 -0 +26 -33 +8 +35 -10 +13
+today, S8 as built
+    10:30:41 25800 CE S8_FADE_PE 188.26 194.72 wall_collapse_exit 3854
+    11:00:11 25750 CE S8_QUIET_PE 212.98 214.05 wall_collapse_exit 319
+    11:39:51 25750 PE S8_QUIET_CE 162.99 146.51 wall_collapse_exit -10990
+today, wall not -2% in 10m
+    10:30:41 25800 CE S8_FADE_PE 188.26 194.72 wall_collapse_exit 3854
+    11:00:11 25750 CE S8_QUIET_PE 212.98 214.05 wall_collapse_exit 319
+    11:40:52 25750 PE S8_QUIET_CE 161.0 146.51 wall_collapse_exit -9696
+today, not late 15 pts/5m
+    10:30:41 25800 CE S8_FADE_PE 188.26 194.72 wall_collapse_exit 3854
+    11:00:11 25750 CE S8_QUIET_PE 212.98 214.05 wall_collapse_exit 319
+    11:40:52 25750 PE S8_QUIET_CE 161.0 146.51 wall_collapse_exit -9696
+today, wall2 + late15 + lock 10m
+    10:30:41 25800 CE S8_FADE_PE 188.26 194.72 wall_collapse_exit 3854
+    11:00:11 25750 CE S8_QUIET_PE 212.98 214.05 wall_collapse_exit 319
+today, exit: wall really -1%
+    10:30:41 25800 CE S8_FADE_PE 188.26 194.72 wall_collapse_exit 3854
+    11:00:11 25750 CE S8_QUIET_PE 212.98 214.05 wall_collapse_exit 319
+    11:39:51 25750 PE S8_QUIET_CE 162.99 158.53 wall_collapse_exit -3192
+today, exit: wall really -2%
+    10:30:41 25800 CE S8_FADE_PE 188.26 202.81 wall_collapse_exit 9102
+    11:00:11 25750 CE S8_QUIET_PE 212.98 197.78 wall_collapse_exit -10236
