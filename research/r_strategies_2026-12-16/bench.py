@@ -11,7 +11,7 @@ from concurrent.futures import ProcessPoolExecutor
 B = "/Users/rajesh/Developer/DhanAlgoBackendV2"; sys.path.insert(0, B)
 from app.modules.strategies import config as cfg
 HIST = B + "/data/server/history/nifty_1m"; NPZ = B + "/data/server/history/npz"; os.makedirs(NPZ, exist_ok=True)
-ALL = [x for x in (os.path.basename(f)[:10] for f in sorted(glob.glob(HIST + "/*.gz"))) if x != "2025-10-21"]
+ALL = [x for x in (os.path.basename(f)[:10] for f in sorted(glob.glob(HIST + "/*.gz"))) if x not in ("2022-10-24", "2024-11-01", "2025-10-21")]   # evening-only festival sessions
 QTY = 650; SLIP = .005
 def _expiries():
     out = {}; T = set(ALL)
