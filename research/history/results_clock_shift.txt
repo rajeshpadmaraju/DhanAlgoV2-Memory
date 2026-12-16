@@ -1,0 +1,62 @@
+tick coverage within 200 points 0.99
+paper clock (as recorded)    trades 551 avg +1874 total +1,032,708 | same 551/551 | 15 Dec 69 -19,491
+ticks, +0s (control)         trades 551 avg +1545 total +851,020 | same 515/551 | 15 Dec 70 -2,541
++5s                          trades 537 avg +1316 total +706,434 | same 454/551 | 15 Dec 73 -12,138
++10s                         trades 535 avg +745 total +398,378 | same 436/551 | 15 Dec 70 -20,044
++15s                         trades 547 avg +907 total +496,058 | same 449/551 | 15 Dec 70 -6,914
++20s                         trades 534 avg +855 total +456,478 | same 439/551 | 15 Dec 72 -47,701
++25s                         trades 520 avg +783 total +407,110 | same 430/551 | 15 Dec 73 -36,262
+1-minute history             trades 544 avg +733 total +398,921 | same 357/551 | 15 Dec 72 -47,144
+per strategy, net/trades, columns as above
+S1_FADE                -17/56 |   -12/56 |   -28/56 |   -37/57 |   -14/57 |   -75/50 |   -87/48 |   -49/54
+S1_FADE_V2              +6/53 |    +5/55 |    +5/53 |    +8/53 |    +3/53 |    +4/54 |   -27/52 |   -10/54
+S1_FADE_V3             +56/54 |   +48/54 |   +28/54 |   +22/55 |   +11/55 |   +18/54 |    -4/50 |    -0/52
+S1_FADE_V4             +79/38 |   +61/39 |   +14/35 |   +25/38 |   +58/38 |   +75/42 |   +42/42 |    +7/37
+S1_FADE_V5             -16/60 |   -31/59 |   -55/55 |   -43/55 |   -58/56 |   -37/55 |   -51/55 |   -13/58
+S8_ADAPTIVE           +105/37 |   +87/39 |  +100/38 |   +11/36 |   +34/37 |   +13/37 |   +30/37 |   +76/39
+S7_EXPIRY_SCALP        +79/ 9 |   +66/11 |   +69/10 |   +43/11 |   +49/11 |   +44/11 |   +62/10 |   +46/11
+S9_OI_SURGE           +100/14 |   +76/11 |   +25/12 |   +74/11 |   +62/14 |   +70/11 |   +65/11 |   +59/11
+S10_CANDLE_BREAK       +93/27 |   +90/29 |   +62/25 |   +39/27 |   +38/26 |   +26/28 |  +115/26 |   +65/27
+S11_TWO_HOUR_TREND     +15/15 |   +10/15 |   +11/15 |    -6/16 |    +8/14 |   +13/13 |   +15/13 |    -2/18
+S13_WRITER_FLOW        +46/30 |   +34/26 |   +37/30 |   +14/27 |   +55/29 |   +33/27 |   +23/27 |   +23/25
+S14_SURGE_FLOW         +37/23 |    +4/18 |    +1/19 |   -14/16 |    -8/22 |   +14/18 |   +15/18 |    -5/19
+S15_HYBRID            +133/37 |  +119/39 |  +134/38 |   +30/35 |   +52/36 |   +45/37 |   +65/37 |   +91/40
+S16_HYBRID_GROWTH     +113/28 |  +100/30 |  +115/28 |   +71/28 |   +71/29 |   +75/29 |   +29/27 |   +64/31
+S17_STEADY_WALL       +148/61 |  +135/61 |  +126/60 |  +119/61 |   +95/61 |   +88/59 |   +62/58 |   +32/59
+S12_SNAP_BACK          +57/ 9 |   +58/ 9 |   +62/ 9 |   +40/ 9 |   +40/ 9 |   +49/ 9 |   +54/ 9 |   +16/ 9
+2026-12-11 minute end history vs our tick -30s: n 4498 median abs 1.15% mean -0.04%
+2026-12-11 minute end history vs our tick -15s: n 4498 median abs 0.89% mean -0.01%
+2026-12-11 minute end history vs our tick -5s: n 4498 median abs 0.51% mean -0.01%
+2026-12-11 minute end history vs our tick +0s: n 4498 median abs 0.00% mean +0.00%
+2026-12-11 minute end history vs our tick +5s: n 4498 median abs 0.61% mean +0.02%
+2026-12-11 minute end history vs our tick +15s: n 4498 median abs 0.91% mean +0.02%
+2026-12-11 half minute history vs our tick -30s: n 4486 median abs 0.29% mean +0.00%
+2026-12-11 half minute history vs our tick -15s: n 4486 median abs 0.86% mean +0.03%
+2026-12-11 half minute history vs our tick -5s: n 4486 median abs 1.06% mean +0.02%
+2026-12-11 half minute history vs our tick +0s: n 4486 median abs 1.21% mean +0.04%
+2026-12-11 half minute history vs our tick +5s: n 4486 median abs 1.37% mean +0.06%
+2026-12-11 half minute history vs our tick +15s: n 4486 median abs 1.53% mean +0.08%
+2026-12-14 minute end history vs our tick -30s: n 4496 median abs 1.56% mean +0.05%
+2026-12-14 minute end history vs our tick -15s: n 4496 median abs 1.12% mean +0.03%
+2026-12-14 minute end history vs our tick -5s: n 4484 median abs 0.65% mean -0.01%
+2026-12-14 minute end history vs our tick +0s: n 4484 median abs 0.00% mean -0.00%
+2026-12-14 minute end history vs our tick +5s: n 4496 median abs 0.80% mean +0.01%
+2026-12-14 minute end history vs our tick +15s: n 4496 median abs 1.22% mean +0.04%
+2026-12-14 half minute history vs our tick -30s: n 4472 median abs 0.41% mean +0.03%
+2026-12-14 half minute history vs our tick -15s: n 4484 median abs 1.15% mean +0.06%
+2026-12-14 half minute history vs our tick -5s: n 4484 median abs 1.56% mean +0.08%
+2026-12-14 half minute history vs our tick +0s: n 4484 median abs 1.77% mean +0.10%
+2026-12-14 half minute history vs our tick +5s: n 4484 median abs 1.87% mean +0.14%
+2026-12-14 half minute history vs our tick +15s: n 4484 median abs 2.21% mean +0.16%
+2026-12-15 minute end history vs our tick -30s: n 4477 median abs 3.76% mean +0.01%
+2026-12-15 minute end history vs our tick -15s: n 4500 median abs 2.85% mean +0.16%
+2026-12-15 minute end history vs our tick -5s: n 4500 median abs 1.49% mean +0.16%
+2026-12-15 minute end history vs our tick +0s: n 4500 median abs 0.00% mean -0.04%
+2026-12-15 minute end history vs our tick +5s: n 4500 median abs 1.83% mean +0.07%
+2026-12-15 minute end history vs our tick +15s: n 4500 median abs 2.63% mean +0.44%
+2026-12-15 half minute history vs our tick -30s: n 4488 median abs 0.89% mean +0.25%
+2026-12-15 half minute history vs our tick -15s: n 4488 median abs 2.50% mean +0.64%
+2026-12-15 half minute history vs our tick -5s: n 4477 median abs 3.33% mean +0.89%
+2026-12-15 half minute history vs our tick +0s: n 4465 median abs 3.59% mean +1.18%
+2026-12-15 half minute history vs our tick +5s: n 4465 median abs 4.08% mean +1.30%
+2026-12-15 half minute history vs our tick +15s: n 4488 median abs 4.41% mean +1.74%

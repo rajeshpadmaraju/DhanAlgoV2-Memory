@@ -19,3 +19,10 @@ Recommendation to the user: stop live trading (paper only) until something passe
 - **The 1-minute history test only roughly matches.** Same three days: 95 of 130 trades found (same strike and side within 3 minutes); −687 per trade against paper's −196.
 - **The "₹400 per trade harsh" figure above was too low**: it covered only matched trades. Over ALL trades on the 9 recorded days the history is lower by: S8 874, S15 1,324, S16 1,991, S17 1,895, V2 307, V3 1,039, V4 1,876, S10 1,033 per trade (gap_all_trades.py). Few days, wide error, and they are the days the rules were tuned on, which flatters the recording, so it is not a pure test bias.
 - So: S8, S1, V2, V5 still lose after taking the full gap off; S15, S16, S17, V3 (close), V4, S7, S9, S10 are NOT settled by the two-year test. The comparison with random buying used the same test, so it is not affected by a uniform gap.
+
+## Why paper and the 1-minute backtest differ (16 Dec, after the user asked) - replaces the "take the gap off" reading above
+- 15 Dec trade by trade (one_day.py, results_one_day.txt): 69 paper, 72 backtest, 50 the same; paper −19,491, backtest −47,144.
+- Prices at the minute's end equal our own ticks exactly (median difference 0.00%), OI the same. The weak point is the half-minute check: it uses a price about 30 s old (median difference 1.2% on 11 Dec, 3.6% on expiry 15 Dec).
+- **Clock test (clock_shift.py): our own recording and ticks, same engine, the 30 s check moved 10-25 s later: average per trade drops from +1,874 to +745...+907; the 1-minute history gives +733.** Only ~80% of the trades stay the same. So most of the gap is the December results depending on the exact seconds (rules tuned on those days at that clock), not a harsh backtest. Caveat: in the shifted runs OI is older by the shift.
+- Per strategy, 9 days, recorded → range at +10..+25 s → history (thousand ₹): S8 105 → 11..34 → 76; S15 133 → 30..65 → 91; S16 113 → 29..75 → 64; S17 148 → 62..119 → 32.
+- The one-check-a-minute thinning of our recording in results_one_day.txt is NOT usable (several strategies need 30 s snapshots and took no trades).

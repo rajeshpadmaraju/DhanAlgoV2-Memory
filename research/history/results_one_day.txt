@@ -1,0 +1,146 @@
+
+S1_FADE: paper 7 +2076 | backtest 6 -11507
+  10:30:59 25850CE 10L 56.23->52.21 wall_collapse_exit -2742         | 10:31:00 25850CE 10L 55.86->51.66 wall_collapse_exit -2858
+  10:49:18 25900CE 10L 49.72->57.21 wall_collapse_exit +4735         | -
+  -                                                                  | 10:50:00 25850CE 10L 70.04->85.22 wall_collapse_exit +9693
+  11:07:37 25850CE 10L 56.91->58.18 wall_collapse_exit +689          | 11:07:00 25850CE 10L 55.81->57.58 wall_collapse_exit +1015
+  11:28:33 25900CE 10L 58.49->51.94 wall_collapse_exit -4387         | 11:30:00 25900CE 10L 51.64->43.80 wall_collapse_exit -5213
+  11:56:24 25900CE 10L 43.27->49.90 wall_collapse_exit +4187         | -
+  -                                                                  | 12:30:00 25950PE 10L 48.07->32.98 sl_premium -9911
+  12:34:02 25950PE 10L 25.65->27.04 wall_collapse_exit +815          | -
+  12:49:55 25950PE 10L 29.70->27.96 wall_collapse_exit -1222         | 12:48:30 25950PE 10L 34.70->28.33 wall_collapse_exit -4233
+
+S1_FADE_V2: paper 5 -12836 | backtest 6 -11507
+  10:30:59 25850CE 10L 56.23->52.21 wall_collapse_exit -2742         | 10:31:00 25850CE 10L 55.86->51.66 wall_collapse_exit -2858
+  10:49:18 25900CE 10L 49.72->57.21 wall_collapse_exit +4735         | -
+  -                                                                  | 10:50:00 25850CE 10L 70.04->85.22 wall_collapse_exit +9693
+  11:07:37 25850CE 10L 56.91->58.18 wall_collapse_exit +689          | 11:07:00 25850CE 10L 55.81->57.58 wall_collapse_exit +1015
+  11:29:34 25900CE 10L 52.13->44.50 wall_collapse_exit -5078         | 11:30:00 25900CE 10L 51.64->43.80 wall_collapse_exit -5213
+  12:30:29 25950PE 10L 46.61->30.70 sl_premium (live tick) -10441    | 12:30:00 25950PE 10L 48.07->32.98 sl_premium -9911
+  -                                                                  | 12:48:30 25950PE 10L 34.70->28.33 wall_collapse_exit -4233
+
+S1_FADE_V3: paper 5 -15528 | backtest 6 -12000
+  10:30:59 25850CE 10L 56.23->52.21 wall_collapse_exit -2742         | 10:31:00 25850CE 10L 55.86->51.66 wall_collapse_exit -2858
+  10:49:18 25900CE 10L 49.72->55.32 profit_stop_exit +3509           | -
+  -                                                                  | 10:50:00 25850CE 10L 70.04->82.40 profit_stop_exit +7863
+  11:07:37 25850CE 10L 56.91->55.92 profit_stop_exit -777            | 11:07:00 25850CE 10L 55.81->59.64 profit_limit_exit +2352
+  11:29:34 25900CE 10L 52.13->44.50 wall_collapse_exit -5078         | 11:30:00 25900CE 10L 51.64->43.80 wall_collapse_exit -5213
+  12:30:29 25950PE 10L 46.61->30.70 sl_premium (live tick) -10441    | 12:30:00 25950PE 10L 48.07->32.98 sl_premium -9911
+  -                                                                  | 12:48:30 25950PE 10L 34.70->28.33 wall_collapse_exit -4233
+
+S1_FADE_V4: paper 6 -3524 | backtest 6 +115
+  10:30:59 25850CE 10L 56.23->52.21 wall_collapse_exit -2742         | 10:31:00 25850CE 10L 55.86->51.66 wall_collapse_exit -2858
+  10:49:18 25900CE 10L 49.72->57.21 wall_collapse_exit +4735         | -
+  -                                                                  | 10:50:00 25850CE 10L 70.04->85.22 wall_collapse_exit +9693
+  11:07:37 25850CE 10L 56.91->58.18 wall_collapse_exit +689          | 11:07:00 25850CE 10L 55.81->57.58 wall_collapse_exit +1015
+  11:29:34 25900CE 10L 52.13->44.50 wall_collapse_exit -5078         | 11:30:00 25900CE 10L 51.64->43.80 wall_collapse_exit -5213
+  12:31:29 25950CE 10L 36.78->48.53 wall_collapse_exit +8456         | 12:30:00 25950CE 10L 35.10->42.98 trailing_stop_exit +6985
+  12:50:58 25950CE 10L 46.83->32.24 sl_premium (live tick) -9585     | 12:52:00 25950CE 10L 47.11->32.64 sl_premium -9507
+
+S1_FADE_V5: paper 6 -12485 | backtest 8 -9216
+  10:30:59 25850CE 10L 56.23->52.21 wall_collapse_exit -2742         | 10:31:00 25850CE 10L 55.86->51.66 wall_collapse_exit -2858
+  10:49:18 25900CE 10L 49.72->52.20 profit_target_exit (li +1485     | -
+  -                                                                  | 10:50:00 25850CE 10L 70.04->73.50 profit_target_exit +2090
+  11:07:06 25850CE 10L 58.84->58.18 wall_collapse_exit -566          | 11:07:00 25850CE 10L 55.81->58.55 profit_target_exit +1644
+  -                                                                  | 11:23:00 25900CE 10L 49.12->51.55 profit_target_exit +1454
+  11:29:34 25900CE 10L 52.13->54.70 profit_target_exit (li +1540     | -
+  -                                                                  | 11:39:00 25900CE 10L 47.11->49.45 profit_target_exit +1398
+  11:46:29 25900CE 10L 47.03->44.50 wall_collapse_exit -1761         | -
+  -                                                                  | 11:57:00 25900CE 10L 40.53->42.55 profit_target_exit +1201
+  12:30:29 25950PE 10L 46.61->30.70 sl_premium (live tick) -10441    | 12:30:00 25950PE 10L 48.07->32.98 sl_premium -9911
+  -                                                                  | 12:48:30 25950PE 10L 34.70->28.33 wall_collapse_exit -4233
+
+S8_ADAPTIVE: paper 5 +13137 | backtest 5 +11112
+  09:46:17 25900PE 5L 66.51->106.94 hold_time_exceeded +13016        | 09:47:00 25900PE 5L 74.87->104.11 hold_time_exceeded +9380
+  10:48:17 25900CE 5L 49.24->43.43 trailing_stop_exit -1970          | 10:51:00 25900CE 5L 46.11->43.01 trailing_stop_exit -1088
+  11:25:59 25900CE 5L 54.07->58.58 hold_time_exceeded +1374          | 11:25:00 25900CE 5L 51.49->54.59 hold_time_exceeded +919
+  11:58:57 25850PE 5L 35.60->25.92 sl_premium -3215                  | -
+  -                                                                  | 11:59:00 25900PE 5L 60.13->44.95 sl_premium -5018
+  12:16:47 25900CE 5L 44.52->56.89 hold_time_exceeded +3931          | 12:18:00 25900CE 5L 51.59->73.19 hold_time_exceeded +6920
+
+S7_EXPIRY_SCALP: paper 5 +26510 | backtest 5 +22461
+  09:46:17 25900PE 10L 66.51->106.94 hold_time_exceeded +26079       | 09:47:00 25900PE 10L 74.87->104.11 hold_time_exceeded +18807
+  10:48:17 25900CE 10L 49.24->43.43 trailing_stop_exit -3892         | 10:51:00 25900CE 10L 46.11->43.01 trailing_stop_exit -2129
+  11:25:59 25900CE 10L 54.07->58.58 hold_time_exceeded +2795         | 11:25:00 25900CE 10L 51.49->54.59 hold_time_exceeded +1885
+  11:58:57 25850PE 10L 35.60->25.92 sl_premium -6382                 | -
+  -                                                                  | 11:59:00 25900PE 10L 60.13->44.95 sl_premium -9988
+  12:16:47 25900CE 10L 44.52->56.89 hold_time_exceeded +7909         | 12:18:00 25900CE 10L 51.59->73.19 hold_time_exceeded +13886
+
+S9_OI_SURGE: paper 2 -10845 | backtest 2 -10326
+  -                                                                  | 10:30:00 25850CE 10L 59.38->51.76 sl_premium -5082
+  10:36:03 25850PE 10L 66.28->57.91 sl_premium (live tick) -5579     | -
+  11:10:09 25850PE 10L 60.73->52.83 sl_premium (live tick) -5266     | 11:10:00 25850PE 10L 58.88->51.01 sl_premium -5244
+
+S10_CANDLE_BREAK: paper 3 -3104 | backtest 2 -8813
+  11:16:45 25900CE 10L 44.70->47.36 trailing_stop_exit (li +1610     | -
+  12:18:18 25900CE 10L 51.15->44.77 sl_premium (live tick) -4265     | 12:20:00 25900CE 10L 50.53->44.25 sl_premium -4199
+  12:37:05 25950CE 10L 45.58->45.07 trailing_stop_exit (li -448      | 12:38:00 25950CE 10L 49.93->43.01 sl_premium -4614
+
+S11_TWO_HOUR_TREND: paper 3 -11024 | backtest 3 -14355
+  11:20:21 25900PE 10L 62.01->62.49 trailing_stop_exit (li +169      | 11:22:00 25900PE 10L 58.22->50.63 sl_premium -5061
+  11:41:21 25900PE 10L 59.70->50.10 sl_premium (live tick) -6367     | 11:42:00 25900PE 10L 57.47->50.31 sl_premium -4781
+  11:58:26 25900PE 10L 57.08->49.85 sl_premium (live tick) -4826     | -
+  -                                                                  | 12:05:00 25900PE 10L 51.94->45.18 sl_premium -4513
+
+S13_WRITER_FLOW: paper 2 -10114 | backtest 2 -10899
+  10:30:59 25850CE 10L 56.23->48.61 sl_premium (live tick) -5077     | 10:31:00 25850CE 10L 55.86->48.36 sl_premium -4999
+  10:52:51 25900CE 10L 59.29->51.74 sl_premium (live tick) -5037     | 10:53:00 25900CE 10L 64.11->55.24 sl_premium -5900
+
+S14_SURGE_FLOW: paper 4 -11099 | backtest 5 -14056
+  10:30:28 25850CE 10L 57.06->48.61 sl_premium (live tick) -5617     | 10:30:00 25850CE 10L 59.38->51.76 sl_premium -5082
+  10:48:47 25850CE 10L 70.78->78.75 trailing_stop_exit (li +5014     | -
+  -                                                                  | 10:49:00 25900CE 10L 48.32->57.59 trailing_stop_exit +5892
+  11:10:09 25850PE 10L 60.73->52.83 sl_premium (live tick) -5266     | 11:10:00 25850PE 10L 58.88->51.01 sl_premium -5244
+  11:27:32 25900CE 10L 58.84->50.99 sl_premium (live tick) -5231     | 11:28:00 25900CE 10L 61.34->53.65 sl_premium -5131
+  -                                                                  | 12:21:00 25900CE 10L 50.98->44.25 sl_premium -4492
+
+S15_HYBRID: paper 5 +13137 | backtest 5 +11112
+  09:46:17 25900PE 5L 66.51->106.94 hold_time_exceeded +13016        | 09:47:00 25900PE 5L 74.87->104.11 hold_time_exceeded +9380
+  10:48:17 25900CE 5L 49.24->43.43 trailing_stop_exit -1970          | 10:51:00 25900CE 5L 46.11->43.01 trailing_stop_exit -1088
+  11:25:59 25900CE 5L 54.07->58.58 hold_time_exceeded +1374          | 11:25:00 25900CE 5L 51.49->54.59 hold_time_exceeded +919
+  11:58:57 25850PE 5L 35.60->25.92 sl_premium -3215                  | -
+  -                                                                  | 11:59:00 25900PE 5L 60.13->44.95 sl_premium -5018
+  12:16:47 25900CE 5L 44.52->56.89 hold_time_exceeded +3931          | 12:18:00 25900CE 5L 51.59->73.19 hold_time_exceeded +6920
+
+S16_HYBRID_GROWTH: paper 5 +13137 | backtest 5 +11112
+  09:46:17 25900PE 5L 66.51->106.94 hold_time_exceeded +13016        | 09:47:00 25900PE 5L 74.87->104.11 hold_time_exceeded +9380
+  10:48:17 25900CE 5L 49.24->43.43 trailing_stop_exit -1970          | 10:51:00 25900CE 5L 46.11->43.01 trailing_stop_exit -1088
+  11:25:59 25900CE 5L 54.07->58.58 hold_time_exceeded +1374          | 11:25:00 25900CE 5L 51.49->54.59 hold_time_exceeded +919
+  11:58:57 25850PE 5L 35.60->25.92 sl_premium -3215                  | -
+  -                                                                  | 11:59:00 25900PE 5L 60.13->44.95 sl_premium -5018
+  12:16:47 25900CE 5L 44.52->56.89 hold_time_exceeded +3931          | 12:18:00 25900CE 5L 51.59->73.19 hold_time_exceeded +6920
+
+S17_STEADY_WALL: paper 6 +3072 | backtest 6 -378
+  10:30:59 25850CE 10L 56.23->52.21 wall_collapse_exit -2742         | 10:31:00 25850CE 10L 55.86->51.66 wall_collapse_exit -2858
+  10:49:18 25900CE 10L 49.72->55.32 profit_stop_exit +3509           | -
+  -                                                                  | 10:50:00 25850CE 10L 70.04->82.40 profit_stop_exit +7863
+  11:07:37 25850CE 10L 56.91->55.92 profit_stop_exit -777            | 11:07:00 25850CE 10L 55.81->59.64 profit_limit_exit +2352
+  11:29:34 25900CE 10L 52.13->44.50 wall_collapse_exit -5078         | 11:30:00 25900CE 10L 51.64->43.80 wall_collapse_exit -5213
+  12:31:29 25950CE 10L 36.78->50.32 profit_limit_exit +9036          | 12:30:00 25950CE 10L 35.10->42.98 trailing_stop_exit +6985
+  12:50:58 25950PE 10L 29.17->27.96 wall_collapse_exit -877          | -
+  -                                                                  | 12:52:00 25950CE 10L 47.11->32.64 sl_premium -9507
+
+TOTAL paper 69 -19491 backtest 72 -47144
+data at the same moment (<10s apart): 534 moments | NIFTY diff median 1.9 | option price 2.41% | OI 0.00% | PCR 0.014
+
+9 recorded days, net total / per trade
+as recorded (30s)                                n 551 avg +1874 total +1,032,708 | same trades as recorded 551/551
+own recording, one check a minute, phase 0       n 339 avg +1944 total +659,141 | same trades as recorded 224/551
+own recording, one check a minute, phase 1       n 374 avg +1830 total +684,555 | same trades as recorded 199/551
+1-minute history                                 n 544 avg +733 total +398,921 | same trades as recorded 357/551
+S1_FADE                 -17364/56 |    +51399/40 |   +161512/56 |    -48669/54
+S1_FADE_V2               +6499/53 |    +74429/39 |    +58778/46 |     -9981/54
+S1_FADE_V3              +56104/54 |    +76592/36 |    +68364/46 |        -7/52
+S1_FADE_V4              +78669/38 |        +0/ 0 |        +0/ 0 |     +7180/37
+S1_FADE_V5              -16234/60 |    -23941/52 |    +20581/58 |    -13091/58
+S8_ADAPTIVE            +104541/37 |    +76767/24 |    +79708/26 |    +76115/39
+S7_EXPIRY_SCALP         +78991/ 9 |        +0/ 0 |        +0/ 0 |    +45980/11
+S9_OI_SURGE             +99743/14 |    +92742/15 |    +66497/11 |    +59002/11
+S10_CANDLE_BREAK        +92726/27 |        +0/ 0 |        +0/ 0 |    +64830/27
+S11_TWO_HOUR_TREND      +14985/15 |        +0/ 0 |        +0/ 0 |     -1889/18
+S13_WRITER_FLOW         +45639/30 |     +7580/28 |    -32020/25 |    +22685/25
+S14_SURGE_FLOW          +36559/23 |    +48224/24 |     +1153/17 |     -5447/19
+S15_HYBRID             +133359/37 |    +81028/26 |    +65532/22 |    +91231/40
+S16_HYBRID_GROWTH      +113149/28 |    +83297/13 |    +95156/13 |    +63538/31
+S17_STEADY_WALL        +148422/61 |    +35702/33 |    +58516/46 |    +31760/59
+S12_SNAP_BACK           +56920/ 9 |    +55321/ 9 |    +40779/ 8 |    +15684/ 9
