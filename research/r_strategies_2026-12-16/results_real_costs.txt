@@ -1,0 +1,42 @@
+== R1
+  cost 0.5%, 2022-24 and 2026 (not chosen on) n  205 won 78% avg  +1140 tot   +234k pf 1.21 t +0.8 dd 280k worst -125k
+       by year 2022 -43k (52) 2023 +41k (52) 2024 +112k (51) 2025 +338k (53) 2026 +124k (50) | months in profit 30/48
+  cost 0.3%, 2022-24 and 2026 (not chosen on) n  205 won 78% avg  +1226 tot   +251k pf 1.23 t +0.9 dd 277k worst -124k
+       by year 2022 -39k (52) 2023 +42k (52) 2024 +116k (51) 2025 +341k (53) 2026 +133k (50) | months in profit 30/48
+  cost 0.2%, 2022-24 and 2026 (not chosen on) n  205 won 78% avg  +1263 tot   +259k pf 1.24 t +0.9 dd 276k worst -124k
+       by year 2022 -37k (52) 2023 +42k (52) 2024 +117k (51) 2025 +342k (53) 2026 +137k (50) | months in profit 30/48
+== R2
+  cost 0.5%, 2022-24 and 2026 (not chosen on) n  683 won 58% avg  -1370 tot   -935k pf 0.87 t -1.3 dd 1189k worst -177k
+       by year 2022 -431k (184) 2023 -372k (177) 2024 +144k (147) 2025 +837k (157) 2026 -276k (175) | months in profit 22/48
+  cost 0.3%, 2022-24 and 2026 (not chosen on) n  683 won 58% avg  -1095 tot   -748k pf 0.90 t -1.0 dd 1019k worst -176k
+       by year 2022 -379k (184) 2023 -346k (177) 2024 +189k (147) 2025 +878k (157) 2026 -211k (175) | months in profit 23/48
+  cost 0.2%, 2022-24 and 2026 (not chosen on) n  683 won 59% avg   -960 tot   -656k pf 0.91 t -0.9 dd 939k worst -176k
+       by year 2022 -354k (184) 2023 -333k (177) 2024 +211k (147) 2025 +898k (157) 2026 -179k (175) | months in profit 24/48
+== R3
+  cost 0.5%, 2022-24 and 2026 (not chosen on) n  953 won 68% avg   +651 tot   +621k pf 1.15 t +1.5 dd 278k worst -56k
+       by year 2022 +191k (230) 2023 +109k (244) 2024 +111k (244) 2025 +845k (247) 2026 +209k (235) | months in profit 33/48
+  cost 0.3%, 2022-24 and 2026 (not chosen on) n  953 won 69% avg   +942 tot   +898k pf 1.22 t +2.2 dd 223k worst -54k
+       by year 2022 +255k (230) 2023 +127k (244) 2024 +209k (244) 2025 +911k (247) 2026 +307k (235) | months in profit 34/48
+  cost 0.2%, 2022-24 and 2026 (not chosen on) n  953 won 69% avg  +1065 tot  +1015k pf 1.25 t +2.5 dd 219k worst -53k
+       by year 2022 +284k (230) 2023 +135k (244) 2024 +247k (244) 2025 +942k (247) 2026 +349k (235) | months in profit 36/48
+== R4
+  cost 0.5%, 2022-24 and 2026 (not chosen on) n  787 won 51% avg   +859 tot   +676k pf 1.09 t +1.0 dd 508k worst -86k
+       by year 2022 +140k (196) 2023 +306k (203) 2024 +253k (187) 2025 +351k (199) 2026 -22k (201) | months in profit 28/48
+  cost 0.3%, 2022-24 and 2026 (not chosen on) n  787 won 51% avg  +1168 tot   +919k pf 1.12 t +1.4 dd 478k worst -86k
+       by year 2022 +202k (196) 2023 +343k (203) 2024 +316k (187) 2025 +412k (199) 2026 +58k (201) | months in profit 29/48
+  cost 0.2%, 2022-24 and 2026 (not chosen on) n  787 won 51% avg  +1319 tot  +1038k pf 1.14 t +1.5 dd 463k worst -86k
+       by year 2022 +233k (196) 2023 +361k (203) 2024 +346k (187) 2025 +442k (199) 2026 +98k (201) | months in profit 29/48
+== R5
+  cost 0.5%, 2022-24 and 2026 (not chosen on) n  348 won 52% avg   -573 tot   -199k pf 0.89 t -0.8 dd 413k worst -46k
+       by year 2022 -51k (87) 2023 -236k (86) 2024 +87k (93) 2025 +202k (67) 2026 +1k (82) | months in profit 21/48
+  cost 0.3%, 2022-24 and 2026 (not chosen on) n  348 won 55% avg    +37 tot    +13k pf 1.01 t +0.0 dd 366k worst -45k
+       by year 2022 +2k (87) 2023 -206k (86) 2024 +153k (93) 2025 +231k (67) 2026 +64k (82) | months in profit 26/48
+  cost 0.2%, 2022-24 and 2026 (not chosen on) n  348 won 56% avg   +317 tot   +110k pf 1.07 t +0.4 dd 342k worst -45k
+       by year 2022 +27k (87) 2023 -191k (86) 2024 +179k (93) 2025 +247k (67) 2026 +95k (82) | months in profit 27/48
+== R6
+  cost 0.5%, 2022-24 and 2026 (not chosen on) n  146 won 45% avg  -3331 tot   -486k pf 0.89 t -0.6 dd 787k worst -104k
+       by year 2022 -340k (39) 2023 +199k (37) 2024 +5k (35) 2025 +785k (37) 2026 -350k (35) | months in profit 23/48
+  cost 0.3%, 2022-24 and 2026 (not chosen on) n  146 won 45% avg  -2392 tot   -349k pf 0.92 t -0.4 dd 751k worst -103k
+       by year 2022 -301k (39) 2023 +219k (37) 2024 +42k (35) 2025 +816k (37) 2026 -309k (35) | months in profit 23/48
+  cost 0.2%, 2022-24 and 2026 (not chosen on) n  146 won 45% avg  -1927 tot   -281k pf 0.94 t -0.3 dd 737k worst -103k
+       by year 2022 -282k (39) 2023 +229k (37) 2024 +60k (35) 2025 +832k (37) 2026 -289k (35) | months in profit 23/48

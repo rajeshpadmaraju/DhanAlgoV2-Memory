@@ -1,0 +1,8 @@
+=== cost 0.5% per fill; days with a leg outside the data at the exit: 74%
+  stale: 2022-24 + 2026                      n  953 won 68% avg   +662 tot   +631k pf 1.15 t +1.6 dd 281k worst -55k | 2022 +191k 2023 +109k 2024 +111k 2025 +837k 2026 +220k
+  model: 2022-24 + 2026                      n  953 won 62% avg  -1124 tot  -1071k pf 0.79 t -2.6 dd 1117k worst -61k | 2022 -164k 2023 +35k 2024 -411k 2025 +314k 2026 -531k
+  zero: 2022-24 + 2026                       n  953 won 50% avg  -5292 tot  -5043k pf 0.38 t -9.2 dd 5043k worst -144k | 2022 -1021k 2023 -261k 2024 -1568k 2025 -888k 2026 -2193k
+=== cost 0.2% per fill; days with a leg outside the data at the exit: 74%
+  stale: 2022-24 + 2026                      n  953 won 69% avg  +1074 tot  +1024k pf 1.26 t +2.5 dd 219k worst -52k | 2022 +283k 2023 +136k 2024 +248k 2025 +932k 2026 +357k
+  model: 2022-24 + 2026                      n  953 won 64% avg   -668 tot   -637k pf 0.87 t -1.5 dd 689k worst -59k | 2022 -75k 2023 +65k 2024 -289k 2025 +432k 2026 -337k
+  zero: 2022-24 + 2026                       n  953 won 50% avg  -4895 tot  -4665k pf 0.41 t -8.7 dd 4665k worst -141k | 2022 -929k 2023 -232k 2024 -1465k 2025 -718k 2026 -2039k

@@ -1,5 +1,20 @@
 # R strategies: new ideas from 2025, one test on 2026 (16 Dec 2026)
 
+> **CORRECTION 17 Dec 2026: the profit figures further down are wrong wherever a bought wing left the data.** Dhan's history only has ATM ±10 strikes of each minute. When NIFTY moved away, `sim.trade` kept the wing's last (too high) price; `multi1.hold` priced it at 0.05 (too low). On 74% of R3's days a leg was outside at the exit. Missing legs are now priced by extending the log price from the outermost strikes (error +0.03/−0.08 points at 50–100 points out, up to +1.8 at 300; checked on our recordings), and in-the-money ones by intrinsic value plus the opposite option. Code: `wing_check.py`, `fixed_prices.py`, `results_fixed_prices.txt`.
+>
+> Corrected, rules unchanged, 10 lots, thousand ₹ (cost 0.5% per fill as before / 0.2% as measured on our recordings):
+>
+> | Rule | 2022 | 2023 | 2024 | 2025 (chosen on) | 2026 | 2022–24 + 2026, 0.5% | same at 0.2% |
+> |---|---|---|---|---|---|---|---|
+> | R1 | −23 | +47 | +118 | +347 | +158 | **+300, PF 1.29, t +1.1** | +325, t +1.2 |
+> | R2 | −496 | −374 | +68 | +821 | −385 | −1,186, t −1.7 | −908 |
+> | R3 | −164 | +35 | −410 | +314 | −531 | **−1,071, t −2.6** | −636, t −1.5 |
+> | R4 | +104 | +303 | +94 | +324 | −136 | +365, PF 1.05, t +0.6 | +726, t +1.1 |
+> | R5 | −70 | −237 | +85 | +195 | −169 | −392 | −89 |
+> | R6 | −290 | +203 | −46 | +786 | −287 | −420, t −0.5 | −215 |
+>
+> So: R3 is a loser, not "positive in every year". R1 is the only one mildly positive at both costs, still not proven (worst trade −104k on 10 lots). Any further option-selling test on this data must use `fixed_prices.py`. The 2025 exploration (refine.py: wider wings look better) is contaminated by the same flaw. The S-strategy tests are not affected: they buy the at-the-money option.
+
 The user asked for completely new strategies (names R1, R2, ...), found on 2025, tested on 2026, and started on paper ONLY if the test looks good. Live S8 stays on (user's decision, 16 Dec).
 Code and outputs: research/r_strategies_2026-12-16 (bench.py, sim.py, explore*.py, ideas3.py, refine.py, frozen.py = rules + pass mark). Rules and pass mark committed as e539601 BEFORE 2026 was opened. After that only a data fill for 3 days with 2-4 missing first minutes changed. 650 quantity, 0.5% slippage per leg and side, charges included.
 
