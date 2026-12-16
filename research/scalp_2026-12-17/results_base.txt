@@ -1,0 +1,12 @@
+stop / target | trades | target hit | stop hit | neither in 15 min | win rate needed | average per trade | before costs | bars touching both
+2% / 2.0% | 80195 | 39% | 61% | 0% | win +1,198 loss -1,657 needs 58% of decided, got 39% | -552 | both 13.6% | 1 min
+2% / 4.0% | 80195 | 29% | 71% | 0% | win +2,502 loss -1,699 needs 40% of decided, got 29% | -484 | both 7.0% | 2 min
+3% / 3.0% | 80195 | 42% | 57% | 0% | win +1,851 loss -2,311 needs 56% of decided, got 42% | -550 | both 6.6% | 2 min
+3% / 6.0% | 80195 | 29% | 68% | 3% | win +3,719 loss -2,350 needs 39% of decided, got 29% | -517 | both 3.0% | 3 min
+5% / 2.5% | 80195 | 57% | 41% | 2% | win +1,500 loss -3,500 needs 70% of decided, got 58% | -604 | both 4.4% | 3 min
+5% / 5.0% | 80195 | 42% | 52% | 6% | win +3,082 loss -3,580 needs 54% of decided, got 45% | -589 | both 2.2% | 4 min
+5% / 10.0% | 80195 | 24% | 61% | 15% | win +5,905 loss -3,547 needs 38% of decided, got 28% | -584 | both 0.8% | 6 min
+10% / 3.0% | 80195 | 66% | 24% | 10% | win +1,774 loss -6,222 needs 78% of decided, got 73% | -610 | both 1.2% | 5 min
+10% / 5.0% | 80195 | 53% | 29% | 18% | win +2,989 loss -6,246 needs 68% of decided, got 64% | -615 | both 0.7% | 7 min
+10% / 10.0% | 80195 | 31% | 36% | 34% | win +5,660 loss -6,083 needs 52% of decided, got 46% | -629 | both 0.3% | 9 min
+10% / 20.0% | 80195 | 13% | 39% | 48% | win +9,597 loss -5,906 needs 38% of decided, got 25% | -580 | both 0.1% | 10 min

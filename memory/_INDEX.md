@@ -92,3 +92,4 @@
 | 2026-12-16 | Added `r-strategies-2026-12-16.md`: six new rules from 2025, tested once on 2026; none passed, R1 (expiry eve) is the near miss |
 | 2026-12-16 | Added `s8-v2-test-2026-12-16.md`: weak-signal lockout for S8, tested on our recordings; small unproven gain, not built |
 | 2026-12-17 | Added `session-2026-12-16.md` (live +4,601, paper −39,661) and `reports/report-2026-12-16.md`; R1/R3 2022–2024 test: not passed |
+| 2026-12-17 | Added `scalping-study-2026-12-17.md` (short stop/short target: no version works) and the correction in `r-strategies-2026-12-16.md` |

@@ -1,0 +1,22 @@
+A fade 15-min extreme 10/- 30m (2022, 2023, 2024): n 702 won 23% avg +811 total +569,266 t +2.1 | 2022: +94,374 2023: +26,314 2024: +448,579
+A fade 15-min extreme 10/- 30m (2025, 2026): n 534 won 18% avg -42 total -22,646 t -0.1 | 2025: +284,155 2026: -306,801
+B trend + OI + pullback 10/10 20m (2022, 2023, 2024): n 427 won 55% avg +172 total +73,630 t +1.0 | 2022: +1,953 2023: +36,570 2024: +35,108
+B trend + OI + pullback 10/10 20m (2025, 2026): n 249 won 42% avg -847 total -210,950 t -3.5 | 2025: -79,045 2026: -131,905
+
+the 1:2 scalp (5% stop, 10% target, 15 min) on 2025-2026, all days
+random-like: every 10 min CE/PE alternating n 12003 |  -524(-11.5)
+fresh OI 3m strong                         n 13207 |  -477(-10.8)
+fresh OI 3m + 15m                          n 11007 |  -554(-11.4)
+trend (VWAP, open)                         n  8803 |  -582(-10.7)
+trend + OI 15m                             n  5953 |  -685(-10.1)
+trend + OI 3m                              n  5981 |  -573(-8.3)
+trend + OI + pullback                      n  2361 |  -838(-7.5)
+trend + pullback                           n  2723 |  -639(-6.1)
+trend + OI + new 30m extreme               n  3975 |  -700(-8.2)
+burst: fast move + volume                  n  2023 |  -849(-6.8)
+fade the burst                             n  1991 |  -143(-1.2)
+squeeze break (30m range small)            n  5522 |  -659(-9.5)
+fade 15m extreme, flat day                 n  4578 |  -481(-6.7)
+first 30 min with the open move            n   905 |  -485(-2.5)
+opening fade                               n   431 |  -818(-3.0)
+put/call volume extreme + OI               n  1206 |  -534(-3.1)

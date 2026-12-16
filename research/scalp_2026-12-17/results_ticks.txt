@@ -1,0 +1,11 @@
+days 10 2026-12-03 2026-12-16
+stop 3% target 6% tick n 634 target hit 31% stop hit 65% avg -620
+stop 3% target 6% bar  n 572 target hit 28% stop hit 69% avg -613
+stop 5% target 5% tick n 634 target hit 44% stop hit 47% avg -611
+stop 5% target 5% bar  n 572 target hit 41% stop hit 52% avg -699
+stop 5% target 10% tick n 636 target hit 26% stop hit 60% avg -735
+stop 5% target 10% bar  n 572 target hit 25% stop hit 64% avg -734
+stop 10% target 5% tick n 636 target hit 56% stop hit 28% avg -669
+stop 10% target 5% bar  n 572 target hit 56% stop hit 32% avg -714
+stop 10% target 20% tick n 636 target hit 22% stop hit 53% avg -744
+stop 10% target 20% bar  n 572 target hit 21% stop hit 54% avg -821

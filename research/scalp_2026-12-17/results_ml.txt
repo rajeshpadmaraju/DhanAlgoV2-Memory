@@ -1,0 +1,21 @@
+5 min
+  linear, 2022-23 (learned on) corr +0.068 | top 20%: +1.50 pts top 5%: +1.97 pts top 1%: +2.25 pts | scalp 5%/10% on the top 5%: -159 per trade (n 8148)
+  linear, 2024 (new)           corr +0.015 | top 20%: +0.63 pts top 5%: +1.25 pts top 1%: -2.10 pts | scalp 5%/10% on the top 5%: -384 per trade (n 4142)
+  trees, 2022-23 (learned on)  corr +0.200 | top 20%: +4.84 pts top 5%: +7.68 pts top 1%: +10.60 pts | scalp 5%/10% on the top 5%: +1,100 per trade (n 8157)
+  trees, 2024 (new)            corr +0.012 | top 20%: +0.33 pts top 5%: +0.55 pts top 1%: +1.24 pts | scalp 5%/10% on the top 5%: -601 per trade (n 4158)
+10 min
+  linear, 2022-23 (learned on) corr +0.081 | top 20%: +2.71 pts top 5%: +3.29 pts top 1%: +3.57 pts | scalp 5%/10% on the top 5%: -130 per trade (n 8136)
+  linear, 2024 (new)           corr +0.024 | top 20%: +1.41 pts top 5%: +1.50 pts top 1%: -3.22 pts | scalp 5%/10% on the top 5%: -310 per trade (n 4141)
+  trees, 2022-23 (learned on)  corr +0.250 | top 20%: +8.35 pts top 5%: +13.17 pts top 1%: +17.26 pts | scalp 5%/10% on the top 5%: +922 per trade (n 8155)
+  trees, 2024 (new)            corr +0.012 | top 20%: +0.13 pts top 5%: +1.23 pts top 1%: +3.82 pts | scalp 5%/10% on the top 5%: -605 per trade (n 4156)
+15 min
+  linear, 2022-23 (learned on) corr +0.083 | top 20%: +3.23 pts top 5%: +4.17 pts top 1%: +5.73 pts | scalp 5%/10% on the top 5%: -197 per trade (n 8129)
+  linear, 2024 (new)           corr +0.028 | top 20%: +1.62 pts top 5%: +2.19 pts top 1%: +0.10 pts | scalp 5%/10% on the top 5%: -247 per trade (n 4137)
+  trees, 2022-23 (learned on)  corr +0.291 | top 20%: +11.90 pts top 5%: +17.63 pts top 1%: +23.36 pts | scalp 5%/10% on the top 5%: +976 per trade (n 8158)
+  trees, 2024 (new)            corr +0.008 | top 20%: -0.04 pts top 5%: +0.88 pts top 1%: +2.16 pts | scalp 5%/10% on the top 5%: -397 per trade (n 4153)
+   biggest linear weights: [(np.str_('cp_vol5'), -1.78), (np.str_('oi_flow3'), 1.14), (np.str_('cp_vol5_vs60'), 0.94), (np.str_('move60'), -0.73), (np.str_('place60'), 0.59), (np.str_('move30'), -0.54), (np.str_('day_place'), 0.52), (np.str_('oi_flow15'), 0.48), (np.str_('cp_vol1'), -0.47), (np.str_('vwap_dist'), 0.46)]
+30 min
+  linear, 2022-23 (learned on) corr +0.097 | top 20%: +5.28 pts top 5%: +6.70 pts top 1%: +9.61 pts | scalp 5%/10% on the top 5%: -217 per trade (n 8123)
+  linear, 2024 (new)           corr +0.036 | top 20%: +2.95 pts top 5%: +3.33 pts top 1%: +3.45 pts | scalp 5%/10% on the top 5%: -195 per trade (n 4133)
+  trees, 2022-23 (learned on)  corr +0.351 | top 20%: +19.72 pts top 5%: +29.28 pts top 1%: +37.97 pts | scalp 5%/10% on the top 5%: +945 per trade (n 8164)
+  trees, 2024 (new)            corr +0.019 | top 20%: +1.36 pts top 5%: +2.15 pts top 1%: +7.40 pts | scalp 5%/10% on the top 5%: -603 per trade (n 4153)
