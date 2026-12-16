@@ -1,0 +1,20 @@
+1216 days 2022-01-03 2026-12-15
+S8                                 n  3174 won  49% avg    -876 total   -2,780,006 t  -4.1 max fall 2,957,691
+S8 V2                              n  2978 won  49% avg    -888 total   -2,645,737 t  -4.3 max fall 2,742,618
+S8 fades                           n  1719 won  60% avg  -1,312 total   -2,255,734 t  -3.4 max fall 2,436,118
+S8 V2 fades                        n  1523 won  61% avg  -1,393 total   -2,121,465 t  -3.5 max fall 2,201,411
+expiry mornings (same in both)     n  1455 won  37% avg    -360 total     -524,272 t  -3.5 max fall 578,407
+2022: S8 597 trades -506,937 (-849 each) | V2 553 trades -468,439 (-847 each)
+2023: S8 613 trades -776,316 (-1,266 each) | V2 583 trades -365,373 (-627 each)
+2024: S8 552 trades +232,020 (+420 each) | V2 528 trades -8,887 (-17 each)
+2025: S8 641 trades -797,622 (-1,244 each) | V2 604 trades -930,921 (-1,541 each)
+2026: S8 771 trades -931,151 (-1,208 each) | V2 710 trades -872,117 (-1,228 each)
+S8's fades by what V2 says at the buy:
+   good                               n  1208 won  63% avg    -833 total   -1,006,009 t  -1.9 max fall 1,152,944
+   wall                               n    91 won  46% avg  -2,880 total     -262,071 t  -1.9 max fall 286,291
+   late                               n   420 won  55% avg  -2,352 total     -987,654 t  -2.5 max fall 1,076,797
+V2 minus S8 per day: mean +110 t +0.3; better on 214 days, worse on 212, same on 790
+months in profit: S8 18 V2 15 of 60
+S8 Jun-15 Dec 2026, open interest every minute as live n   530 won  42% avg    -954 total     -505,714 t  -3.8 max fall 603,587
+V2 Jun-15 Dec 2026, open interest every minute as live n   481 won  44% avg    -786 total     -377,829 t  -3.3 max fall 421,752
+fades by trading days to expiry: 1: S8 -247, V2 -240 | 2: S8 -1,576, V2 -2,191 | 3: S8 -2,284, V2 -1,949 | 4: S8 -1,633, V2 -1,765
