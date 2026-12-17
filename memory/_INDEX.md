@@ -39,6 +39,7 @@
 - `frontend-map.md` — Next.js app routes and key hooks/stores.
 - `strategies.md` — Strategy registry S1–S8 and engine overview (S7 = expiry-day momentum scalp; S8 = context-aware picker; V3/V4/V5 = paper trials of V2; day stop ₹1,000 per lot, S7 ₹2,000). All paper except S1_FADE_V2.
 - `s6-iron-condor-strangle.md` — S6 package layout and endpoints.
+- `s6-study-2026-12-18.md` — S6 in December (+34.5k, 8 trades) and on 2025 (no proven edge; 10%/15% targets make it worse).
 - `oi-and-auto-watch.md` — OI analysis + auto-subscribe behavior.
 - `environment.md` — Env vars (names only; values in local `.env`).
 - `dev-runbook.md` — Install, instruments CSV, run, test, market session.

@@ -1,0 +1,48 @@
+
+2026-12-01 n=176 10:41:34-12:17:15 exp=2026-12-01 spot 25952.7 -> 26000.75 lo 25866.15 hi 26000.75 vix 15.34->15.8
+   rej [('too_close_to_expiry', 96)]
+
+2026-12-02 n=515 10:51:54-15:29:31 exp=2026-12-08 spot 25557.4 -> 25670.0 lo 25537.95 hi 25670.0 vix 16.29->16.08
+   10:56:28 S6_STRANGLE 10 650 CE 26100.0 55.18 PE 25100.0 51.15 wings None None cr 106.33 -> 92.52 14:30:08 time_exit spot 25580.25 vix 16.21 16.07 gross 8976.5 ch 254.22 net 8722.28 peak 10419.5
+   rej [('warming_up: 1/10 snapshots of trend data', 1), ('warming_up: 2/10 snapshots of trend data', 1), ('warming_up: 3/10 snapshots of trend data', 1), ('warming_up: 4/10 snapshots of trend data', 1), ('warming_up: 5/10 snapshots of trend data', 1), ('warming_up: 6/10 snapshots of trend data', 1)]
+
+2026-12-03 n=721 09:15:16-15:29:58 exp=2026-12-08 spot 25806.85 -> 25613.65 lo 25481.85 hi 25815.65 vix 15.22->15.37
+   10:00:24 S6_STRANGLE 10 650 CE 26100.0 45.24 PE 25250.0 42.95 wings None None cr 88.19 -> 77.55 14:30:25 time_exit spot 25645.5 vix 15.26 15.58 gross 6916.0 ch 227.19 net 6688.81 peak 8281.0
+   rej []
+
+2026-12-04 n=722 09:15:05-15:29:33 exp=2026-12-08 spot 25635.65 -> 25698.9 lo 25471.35 hi 25801.55 vix 15.13->15.09
+   10:02:45 S6_STRANGLE 10 650 CE 26050.0 45.31 PE 25300.0 40.71 wings None None cr 86.02 -> 61.44 14:30:13 time_exit spot 25656.7 vix 15.53 15.13 gross 15977.0 ch 219.77 net 15757.23 peak 16653.0
+   rej [('credit_too_low=#_min=#', 5)]
+
+2026-12-07 n=737 09:15:17-15:29:37 exp=2026-12-08 spot 25746.9 -> 25846.35 lo 25681.55 hi 25846.35 vix 15.67->14.97
+   rej [('credit_too_low=#_min=#', 236)]
+
+2026-12-08 n=736 09:15:17-15:29:37 exp=2026-12-08 spot 25910.8 -> 25925.15 lo 25885.1 hi 26138.55 vix 14.57->14.42
+   rej [('too_close_to_expiry', 295)]
+
+2026-12-09 n=736 09:15:18-15:29:35 exp=2026-12-15 spot 25965.45 -> 25906.15 lo 25842.85 hi 26040.55 vix 14.47->14.45
+   10:00:28 S6_STRANGLE 10 650 CE 26450.0 50.11 PE 25550.0 45.51 wings None None cr 95.62 -> 81.3 14:30:17 time_exit spot 25987.1 vix 14.5 14.32 gross 9308.0 ch 237.56 net 9070.44 peak 10120.5
+   rej []
+
+2026-12-10 n=734 09:15:21-15:29:44 exp=2026-12-15 spot 25885.55 -> 25725.5 lo 25711.3 hi 26002.65 vix 14.29->14.55
+   10:04:34 S6_STRANGLE 10 650 CE 26300.0 41.84 PE 25550.0 43.36 wings None None cr 85.2 -> 90.39 14:30:21 time_exit spot 25902.95 vix 14.28 14.46 gross -3373.5 ch 227.22 net -3600.72 peak 9717.5
+   rej [('credit_too_low=#_min=#', 8)]
+
+2026-12-11 n=733 09:15:20-15:29:44 exp=2026-12-15 spot 25576.05 -> 25946.05 lo 25566.1 hi 25949.0 vix 15.13->14.86
+   10:00:00 S6_STRANGLE 10 650 CE 26100.0 38.98 PE 25400.0 40.66 wings None None cr 79.64 -> 86.23 14:30:05 time_exit spot 25741.25 vix 15.1 14.91 gross -4283.5 ch 219.06 net -4502.56 peak 9061.0
+   rej []
+
+2026-12-14 n=736 09:15:12-15:29:56 exp=2026-12-15 spot 26031.4 -> 25880.0 lo 25802.55 hi 26031.4 vix 14.75->14.96
+   rej [('credit_too_low=#_min=#', 235)]
+
+2026-12-15 n=731 09:15:17-15:29:55 exp=2026-12-15 spot 26004.65 -> 25943.3 lo 25822.85 hi 26043.75 vix 14.58->14.2
+   rej [('too_close_to_expiry', 294)]
+
+2026-12-16 n=736 09:15:23-15:29:29 exp=2026-12-22 spot 25825.6 -> 25649.35 lo 25644.35 hi 25867.05 vix 14.52->14.57
+   10:00:10 S6_STRANGLE 10 650 CE 26200.0 47.35 PE 25350.0 44.74 wings None None cr 92.09 -> 85.47 14:30:16 time_exit spot 25754.1 vix 14.73 14.56 gross 4303.0 ch 234.38 net 4068.62 peak 6168.5
+   rej []
+
+2026-12-17 n=735 09:15:23-15:29:50 exp=2026-12-22 spot 25522.7 -> 25661.15 lo 25461.15 hi 25663.9 vix 14.84->14.17
+   10:00:06 S6_STRANGLE 10 650 CE 25900.0 41.86 PE 25100.0 37.06 wings None None cr 78.92 -> 81.15 14:30:26 time_exit spot 25471.5 vix 14.77 14.12 gross -1449.5 ch 216.67 net -1666.17 peak 6643.0
+   rej []
+TOTAL 34537.93
