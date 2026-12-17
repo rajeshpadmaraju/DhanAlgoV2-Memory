@@ -103,6 +103,16 @@ User's instruction: if a sell order is waiting, don't place a new one; alert wit
 - Engine passes {sid: (LTP, bid)} for all chain options on every tick (`engine._option_prices`). Position fields: option_type, manual, manual_since, manual_ref, manual_orders, manual_warn_level, manual_squareoff_warned (persisted).
 - Tests: tests/test_live_manual_mode.py (20, incl. a 9 Dec replay); FakeDhan: place_in_app / fill / modify / cancel_app_order, GET /orders, RMS rejects a sell that would go short counting waiting sells. Frontend Live page: "Manual (your order)" pill + amber banner.
 
+### Exception to rule 8: the safety sell and Sell now cancel the order first (user decision 17 Dec 2026, "yes, cancel that order automatically and then sell")
+State: built and tested 17 Dec about 15:45, waits for commit of both projects, deploy + restart on the user's word. NOT on the server yet.
+- Which sells: the safety sell, Sell now (page, red bar, Telegram button), /sell, Sell everything; in both modes, also after an S8 signal was handed over. Which orders: every SELL order waiting for that contract in the Dhan app, stop-loss orders too.
+- How: the order is taken over into the ledger (`_take_over`, correlation id `-A1`), cancelled, and only after Dhan confirms the cancel is the rest sold, from the price at that moment. What the order sold meanwhile is booked from the order itself. Before selling, the order book's fills are compared with Dhan's positions (`_unseen_app_fills`), because positions can lag and the algo would sell twice.
+- Cancel not confirmed after about 7 s: nothing is sold; alert + Mac alarm "NOT SOLD YET", new buys halted (press Resume afterwards), tried again every 30 s and then sold by itself (`must_sell`, survives a restart).
+- UNCHANGED: S8's own sell in algo mode and the 15:10 sell still wait for the user's Dhan-app order. OPEN QUESTION to the user (asked 17 Dec): should they cancel it too? In algo mode there is no safety sell, so such an order leaves the trade without any stop until the user acts.
+- The alerts of rule 8 (handed over, price falling, opposite signal, 15:10 not filled) now carry the Sell now button.
+- Side effect to know: if the user also holds the same option by hand, its waiting sell order is cancelled too; only the algo's own quantity is sold.
+- Tests: `tests/test_live_cancel_and_sell.py` (43, the fake Dhan allows a double sell there, so one would show). Cancelling a Dhan-app order through the API has not been tried on the real account yet: watch the first one.
+
 ## Telegram commands (built 2026-12-09 night, user-approved incl. /sell + confirm)
 - `app/modules/live/telegram_commands.py` `TelegramCommands`: long-polls getUpdates (25 s) in the backend; started in `app/main.py` step 12 only when `TELEGRAM_COMMANDS_ENABLED=true` (server .env set true 2026-12-09 23:38, backup data/backup/env-before-telegram-commands-2026-12-09; Mac .env has no line → off; two pollers on one bot → HTTP 409).
 - Obeys only TELEGRAM_CHAT_ID; drops the backlog at start-up and any message dated before start (an old /yes never acts).
@@ -179,8 +189,7 @@ User's words: one button that places a sell order 1 point above whatever the buy
 - Cancel button: cancels the page's order or the one from the Dhan app; sells nothing. If the price is under the safety price by then, the safety sell acts.
 - It is the algo's own order: S8's exit in algo mode, Sell now, safety sell, 15:10, Sell everything, /sell cancel it first and sell what is left (about 1 second more). A signal in USER mode only asks; the order stays. The first-target half sale is skipped while it waits.
 - Fills noticed on the live tick, else every 30 s. Survives a restart. The page shows the user's Dhan-app orders within 30 s, before any signal.
-- Sell now is never silent any more when the user's Dhan-app order blocks it: the page and Telegram say so.
-- Rule 8 is otherwise unchanged: an untouched Dhan-app order still blocks the safety sell. OPEN QUESTION to the user: should the safety sell and Sell now cancel it by themselves?
+- An untouched Dhan-app order no longer blocks the safety sell and Sell now: see the exception under rule 8.
 - Code: `broker.py` rule 10, `dhan_orders.modify_order`, `router.py` `/live/positions/{id}/limit[?price=]` and `/limit/cancel`, page `LimitSell` in `LiveTradePanel.tsx`; tests `tests/test_live_limit_sell.py`. Changing or cancelling a Dhan-app order through the API follows Dhan's docs but has not been tried on the real account.
 - Net of +1 point at 5 lots: about ₹232 on a ₹59 option, ₹142 on a ₹176 option.
 
