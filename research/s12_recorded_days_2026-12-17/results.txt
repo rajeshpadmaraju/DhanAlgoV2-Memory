@@ -1,0 +1,49 @@
+2026-12-01 Tue recorded 10:41:34-12:17:15 ticks no  | trades 0 net +0
+2026-12-02 Wed recorded 10:51:54-15:29:31 ticks no  | trades 0 net +0
+2026-12-03 Thu recorded 09:15:16-15:29:58 ticks yes | trades 3 net +46,648
+     10:48:37 25550CE  650  221.55 -> 11:19:05  268.65 hold_time_exceeded   gross +30,615.00 net +30,167.58
+         Entry S12_STRETCHED_DOWN @ 25550.0 CE (spot 25574) | ['Spot 25573.5 is 83 pts below the session average 25656.3 (need 80) and has not extended in 5 min']
+     12:07:49 25550CE  650  203.81 -> 12:38:16  194.92 hold_time_exceeded   gross  -5,778.50 net  -6,128.69
+         Entry S12_STRETCHED_DOWN @ 25550.0 CE (spot 25532) | ['Spot 25532.2 is 97 pts below the session average 25629.2 (need 80) and has not extended in 5 min']
+     12:53:29 25500CE  650  213.79 -> 13:23:56  249.22 hold_time_exceeded   gross +23,029.50 net +22,608.61
+         Entry S12_STRETCHED_DOWN @ 25500.0 CE (spot 25499) | ['Spot 25499.4 is 107 pts below the session average 25606.1 (need 80) and has not extended in 5 min']
+2026-12-04 Fri recorded 09:15:05-15:29:33 ticks yes | trades 1 net -666
+     10:50:28 25750PE  650  136.65 -> 11:06:52  136.02 trailing_stop_exit   gross    -409.50 net    -666.50
+         Entry S12_STRETCHED_UP @ 25750.0 PE (spot 25765) | ['Spot 25764.7 is 109 pts above the session average 25655.3 (need 99) and has not extended in 5 min']
+2026-12-07 Mon recorded 09:15:17-15:29:37 ticks yes | trades 0 net +0
+2026-12-08 Tue recorded 09:15:17-15:29:37 ticks yes | trades 3 net -5,846
+     10:31:51 26100PE  650   50.25 -> 10:35:41   54.73 trailing_stop_exit   gross  +2,912.00 net  +2,781.77
+         Entry S12_STRETCHED_UP @ 26100.0 PE (spot 26111) | ['Spot 26111.0 is 126 pts above the session average 25985.3 (need 80) and has not extended in 5 min']
+     10:56:41 26100PE  650   51.38 -> 11:05:51   44.97 sl_premium           gross  -4,166.50 net  -4,284.88
+         Entry S12_STRETCHED_UP @ 26100.0 PE (spot 26094) | ['Spot 26093.8 is 85 pts above the session average 26009.1 (need 80) and has not extended in 5 min']
+     11:27:12 26100PE  650   38.52 -> 11:28:16   31.99 sl_premium           gross  -4,244.50 net  -4,342.91
+         Entry S12_STRETCHED_UP @ 26100.0 PE (spot 26114) | ['Spot 26113.7 is 84 pts above the session average 26030.2 (need 80) and has not extended in 5 min']
+2026-12-09 Wed recorded 09:15:18-15:29:35 ticks yes | trades 0 net +0
+2026-12-10 Thu recorded 09:15:21-15:29:44 ticks yes | trades 0 net +0
+2026-12-11 Fri recorded 09:15:20-15:29:44 ticks yes | trades 1 net -10,280
+     12:42:28 25800PE  650  123.54 -> 12:48:22  108.06 sl_premium           gross -10,062.00 net -10,280.26
+         Entry S12_STRETCHED_UP @ 25800.0 PE (spot 25817) | ['Spot 25816.6 is 123 pts above the session average 25693.7 (need 77) and has not extended in 5 min']
+2026-12-14 Mon recorded 09:15:12-15:29:56 ticks yes | trades 1 net +27,065
+     12:17:39 25800CE  650  108.89 -> 12:41:56  150.94 trailing_stop_exit   gross +27,332.50 net +27,065.00
+         Entry S12_STRETCHED_DOWN @ 25800.0 CE (spot 25810) | ['Spot 25810.2 is 87 pts below the session average 25897.4 (need 78) and has not extended in 5 min']
+2026-12-15 Tue recorded 09:15:17-15:29:55 ticks yes | trades 0 net +0
+2026-12-16 Wed recorded 09:15:23-15:29:29 ticks yes | trades 1 net +10,130
+     12:37:51 25700CE  650  186.18 -> 13:08:20  202.31 hold_time_exceeded   gross +10,484.50 net +10,130.25
+         Entry S12_STRETCHED_DOWN @ 25700.0 CE (spot 25676) | ['Spot 25676.5 is 91 pts below the session average 25767.7 (need 81) and has not extended in 5 min']
+2026-12-17 Thu recorded 09:15:23-15:29:50 ticks yes | trades 2 net +20,264
+     12:12:06 25650PE  650  136.43 -> 12:42:09  148.73 hold_time_exceeded   gross  +7,995.00 net  +7,722.20
+         Entry S12_STRETCHED_UP @ 25650.0 PE (spot 25644) | ['Spot 25644.3 is 87 pts above the session average 25556.9 (need 82) and has not extended in 5 min']
+     12:57:24 25650PE  650  132.81 -> 13:10:30  152.53 trailing_stop_exit   gross +12,818.00 net +12,541.52
+         Entry S12_STRETCHED_UP @ 25650.0 PE (spot 25656) | ['Spot 25655.5 is 82 pts above the session average 25573.1 (need 82) and has not extended in 5 min']
+TOTAL 12 trades net 87314 gross 90526 won 7 lost 5
+
+30s check moved (robustness):
+None total 87314 trades 12 | 01:+0.0/0 02:+0.0/0 03:+46.6/3 04:-0.7/1 07:+0.0/0 08:-5.8/3 09:+0.0/0 10:+0.0/0 11:-10.3/1 14:+27.1/1 15:+0.0/0 16:+10.1/1 17:+20.3/2
+5 total 82469 trades 11 | 03:+51.3/3 04:+0.1/1 07:+0.0/0 08:+10.1/3 09:+0.0/0 10:+0.0/0 11:-10.3/1 14:+11.2/1 15:+0.0/0 16:+10.4/1 17:+9.6/1
+10 total 48277 trades 11 | 03:+34.0/3 04:-1.1/1 07:+0.0/0 08:+5.1/3 09:+0.0/0 10:+0.0/0 11:-10.3/1 14:+12.5/1 15:+0.0/0 16:-1.2/1 17:+9.3/1
+15 total 49417 trades 11 | 03:+31.5/3 04:-1.6/1 07:+0.0/0 08:+7.9/3 09:+0.0/0 10:+0.0/0 11:-10.2/1 14:+12.8/1 15:+0.0/0 16:-1.1/1 17:+10.0/1
+20 total 60726 trades 12 | 03:+46.0/3 04:-11.6/1 07:+0.0/0 08:+12.4/3 09:+0.0/0 10:+0.0/0 11:-10.4/1 14:+12.4/1 15:+0.0/0 16:-1.6/1 17:+13.5/2
+25 total 84621 trades 12 | 03:+47.9/3 04:+0.6/1 07:+0.0/0 08:+3.9/3 09:+0.0/0 10:+0.0/0 11:-12.2/1 14:+13.4/1 15:+0.0/0 16:+7.8/1 17:+23.2/2
+server's previous days for all: {'08': (4, -9040), '09': (1, 4657), '10': (1, -14993), '11': (1, -10280), '14': (1, 27065), '15': (0, 0), '16': (1, 10130), '17': (2, 20264)}
+own previous days for 15 Dec on: {'15': (0, 0), '16': (1, 10130), '17': (1, 7722)}
+.venv/bin/python $R/run.py  19.48s user 0.34s system 98% cpu 20.188 total

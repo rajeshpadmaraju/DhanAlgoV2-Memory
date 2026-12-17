@@ -1,0 +1,13 @@
+three best trades [30168, 27065, 22609] sum 79841
+2026-12-03 10:48:37 25550CE buy 221.55 ticks then 215.50-220.70 | sell 268.65 ticks then 269.20-274.00 | during: low 215.50 (-2.7%) high 274.10 (+23.7%) | stop 194.96
+2026-12-03 12:07:49 25550CE buy 203.81 ticks then 198.70-205.80 | sell 194.92 ticks then 191.30-196.90 | during: low 192.25 (-5.7%) high 210.85 (+3.5%) | stop 179.35
+2026-12-03 12:53:29 25500CE buy 213.79 ticks then 210.00-213.65 | sell 249.22 ticks then 249.00-252.30 | during: low 208.00 (-2.7%) high 265.90 (+24.4%) | stop 188.14
+2026-12-04 10:50:28 25750PE buy 136.65 ticks then 129.00-138.45 | sell 136.02 ticks then 136.45-141.35 | during: low 128.40 (-6.0%) high 150.35 (+10.0%) | stop 120.25
+2026-12-08 10:31:51 26100PE buy 50.25 ticks then 49.80-53.30 | sell 54.73 ticks then 54.30-60.00 | during: low 50.10 (-0.3%) high 60.00 (+19.4%) | stop 44.22
+2026-12-08 10:56:41 26100PE buy 51.38 ticks then 47.30-52.05 | sell 44.97 ticks then 43.30-48.65 | during: low 45.35 (-11.7%) high 53.95 (+5.0%) | stop 45.21
+2026-12-08 11:27:12 26100PE buy 38.52 ticks then 38.25-40.10 | sell 31.99 ticks then 31.20-36.50 | during: low 34.00 (-11.7%) high 39.85 (+3.5%) | stop 33.90
+2026-12-11 12:42:28 25800PE buy 123.54 ticks then 121.90-125.15 | sell 108.06 ticks then 106.70-111.90 | during: low 109.05 (-11.7%) high 125.65 (+1.7%) | stop 108.72
+2026-12-14 12:17:39 25800CE buy 108.89 ticks then 105.70-109.50 | sell 150.94 ticks then 149.85-158.60 | during: low 103.40 (-5.0%) high 170.60 (+56.7%) | stop 95.82
+2026-12-16 12:37:51 25700CE buy 186.18 ticks then 181.25-187.65 | sell 202.31 ticks then 201.90-205.05 | during: low 185.15 (-0.6%) high 205.05 (+10.1%) | stop 163.84
+2026-12-17 12:12:06 25650PE buy 136.43 ticks then 134.70-137.90 | sell 148.73 ticks then 147.70-153.50 | during: low 133.85 (-1.9%) high 153.50 (+12.5%) | stop 120.06
+2026-12-17 12:57:24 25650PE buy 132.81 ticks then 130.55-136.70 | sell 152.53 ticks then 153.15-156.35 | during: low 131.95 (-0.6%) high 168.85 (+27.1%) | stop 116.87
