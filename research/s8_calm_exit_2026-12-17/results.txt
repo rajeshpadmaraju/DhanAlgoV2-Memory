@@ -1,0 +1,14 @@
+S8 now                             10 days  +99,250 (40) worst day -10,135 | six clocks avg  +51,332 better than now in 0/6 | gain/day     +0 se 0 up 0 down 0 | today  -6,432 | +17 +19 +8 +26 -2 +3 +33 -10 +13 -8
+fell 0.5% or broken                10 days  +68,412 (43) worst day -10,745 | six clocks avg  +47,362 better than now in 3/6 | gain/day   -397 se 2,866 up 5 down 2 | today  +6,785 | +23 +0 +1 +26 +4 +3 +19 -11 +13 -9
+fell 1% or broken                  10 days  +87,470 (39) worst day -10,745 | six clocks avg  +64,664 better than now in 3/6 | gain/day +1,333 se 1,750 up 5 down 3 | today  +8,355 | +19 +11 +5 +26 -1 +8 +18 -11 +13 -1
+fell 1.5% or broken                10 days +105,572 (37) worst day -11,982 | six clocks avg  +58,341 better than now in 4/6 | gain/day   +701 se 2,697 up 3 down 5 | today  +8,355 | +15 +36 +3 +26 -12 +8 +19 -11 +13 +8
+fell 2% or broken                  10 days  +95,880 (33) worst day -12,192 | six clocks avg  +35,582 better than now in 1/6 | gain/day -1,575 se 4,553 up 3 down 5 | today +24,697 | -12 +36 +3 +26 -11 +8 +28 -11 +13 +15
+fell 3% or broken                  10 days  +98,800 (33) worst day -36,136 | six clocks avg  +58,942 better than now in 3/6 | gain/day   +761 se 6,101 up 3 down 5 | today +21,972 | -12 +61 -6 +26 -36 +8 +35 -11 +13 +20
+fell 1%, no level check            10 days  +88,080 (39) worst day -10,135 | six clocks avg  +65,958 better than now in 3/6 | gain/day +1,463 se 1,723 up 5 down 3 | today  +8,355 | +19 +11 +5 +26 -1 +8 +18 -10 +13 -1
+fell 2%, no level check            10 days  +91,021 (33) worst day -16,513 | six clocks avg  +47,176 better than now in 2/6 | gain/day   -416 se 4,826 up 4 down 4 | today +24,697 | -17 +36 +3 +26 -11 +8 +28 -11 +13 +15
+two dips and fell 0.5%, or broken  10 days  +91,495 (39) worst day -10,745 | six clocks avg  +35,511 better than now in 0/6 | gain/day -1,582 se 1,645 up 3 down 4 | today  +6,785 | +25 +12 +1 +26 -2 +3 +32 -11 +13 -7
+two dips and fell 1%, or broken    10 days +107,402 (36) worst day -10,745 | six clocks avg  +49,566 better than now in 4/6 | gain/day   -177 se 2,343 up 4 down 4 | today  +8,355 | +19 +34 +1 +26 -10 +8 +27 -11 +13 +1
+only when broken                   10 days  +83,503 (24) worst day -30,679 | six clocks avg  +12,793 better than now in 1/6 | gain/day -3,854 se 4,362 up 4 down 4 | today      +0 | -12 +39 -16 +26 -10 +8 +78 -11 +13 -31
+S8 now [('10:30:08', 25550, 'CE', 'S8_FADE_PE', 176.38, '10:31:39', 167.58, 'wall_collapse_exit', -6028), ('10:58:05', 25600, 'CE', 'S8_FADE_PE', 164.24, '10:59:06', 164.08, 'wall_collapse_exit', -404)]
+fell 1% or broken [('10:30:08', 25550, 'CE', 'S8_FADE_PE', 176.38, '10:35:43', 189.75, 'wall_collapse_exit', 8355)]
+fell 2% or broken [('10:30:08', 25550, 'CE', 'S8_FADE_PE', 176.38, '10:48:55', 214.94, 'wall_collapse_exit', 24697)]

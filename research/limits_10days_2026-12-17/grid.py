@@ -8,7 +8,7 @@ import base, dataclasses, pickle, json, multiprocessing as mp; from concurrent.f
 import app.modules.strategies.replay as rp
 N="2026-12-16"; keep=lib.REC; lib.REC=Path(B+"/data/server/recordings"); s_,v_=load_recording(lib.REC/f"snapshots-{N}.jsonl"); lib._md[N]=(s_,cfs(s_),v_); lib.TICK_DAYS.append(N); lib.load_ticks(N); lib.REC=keep; full[N]=lib._md[N]
 D10=D+[N]; P=base.b.PRIMED; cls=type(next(iter(P.days.values()))); fs={f.name for f in dataclasses.fields(cls)}; OWN=dict(P.days)
-SRV={r["date"]:cls(**{k:v for k,v in r.items() if k in fs}) for r in json.load(open("/private/tmp/claude-501/s/054838970604/scratchpad/days.json"))}
+SRV={r["date"]:cls(**{k:v for k,v in r.items() if k in fs}) for r in json.load(open(__file__.rsplit("/",1)[0]+"/server_days.json"))}
 IDS=[i for i in rp.DETECTORS if i!="S6_IC_STRANGLE"]
 SL=[None,.02,.03,.05,.07,.10,.15,.20]; TG=[None,.02,.03,.05,.07,.10,.15,.20,.30]
 def job(a):

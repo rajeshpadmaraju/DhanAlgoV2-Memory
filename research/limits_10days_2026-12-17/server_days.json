@@ -1,0 +1,170 @@
+[
+ {
+  "date": "2026-12-07",
+  "open": 25746.9,
+  "high": 25846.35,
+  "low": 25681.55,
+  "close": 25846.35,
+  "first_ts": "2026-12-07T09:15:17+05:30",
+  "last_ts": "2026-12-07T15:29:37+05:30",
+  "snapshots": 737,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "TREND_UP": 102,
+   "RANGE": 260,
+   "TREND_DOWN": 52,
+   "DEAD": 263
+  },
+  "range30_q1": 25.6,
+  "range30_median": 44.0
+ },
+ {
+  "date": "2026-12-08",
+  "open": 25910.8,
+  "high": 26138.55,
+  "low": 25885.1,
+  "close": 25925.15,
+  "first_ts": "2026-12-08T09:15:17+05:30",
+  "last_ts": "2026-12-08T15:29:37+05:30",
+  "snapshots": 736,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "TREND_UP": 244,
+   "RANGE": 336,
+   "TREND_DOWN": 89,
+   "DEAD": 7
+  },
+  "range30_q1": 45.4,
+  "range30_median": 50.0
+ },
+ {
+  "date": "2026-12-09",
+  "open": 25965.45,
+  "high": 26040.55,
+  "low": 25842.85,
+  "close": 25906.15,
+  "first_ts": "2026-12-09T09:15:18+05:30",
+  "last_ts": "2026-12-09T15:29:35+05:30",
+  "snapshots": 736,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "TREND_UP": 42,
+   "RANGE": 351,
+   "TREND_DOWN": 226,
+   "DEAD": 57
+  },
+  "range30_q1": 41.7,
+  "range30_median": 49.9
+ },
+ {
+  "date": "2026-12-10",
+  "open": 25885.55,
+  "high": 26002.65,
+  "low": 25711.3,
+  "close": 25725.5,
+  "first_ts": "2026-12-10T09:15:21+05:30",
+  "last_ts": "2026-12-10T15:29:44+05:30",
+  "snapshots": 734,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "RANGE": 100,
+   "TREND_DOWN": 394,
+   "DEAD": 180
+  },
+  "range30_q1": 34.0,
+  "range30_median": 36.4
+ },
+ {
+  "date": "2026-12-11",
+  "open": 25576.05,
+  "high": 25949.0,
+  "low": 25566.1,
+  "close": 25909.85,
+  "first_ts": "2026-12-11T09:15:20+05:30",
+  "last_ts": "2026-12-11T15:13:27+05:30",
+  "snapshots": 701,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "TREND_UP": 315,
+   "RANGE": 226,
+   "TREND_DOWN": 67,
+   "DEAD": 33
+  },
+  "range30_q1": 49.2,
+  "range30_median": 58.6
+ },
+ {
+  "date": "2026-12-14",
+  "open": 26031.4,
+  "high": 26031.4,
+  "low": 25802.55,
+  "close": 25880.0,
+  "first_ts": "2026-12-14T09:15:12+05:30",
+  "last_ts": "2026-12-14T15:29:56+05:30",
+  "snapshots": 736,
+  "regime_snapshots": {
+   "WARMUP": 59,
+   "TREND_DOWN": 126,
+   "RANGE": 355,
+   "DEAD": 196
+  },
+  "range30_q1": 38.0,
+  "range30_median": 48.0
+ },
+ {
+  "date": "2026-12-15",
+  "open": 26004.65,
+  "high": 26043.75,
+  "low": 25822.85,
+  "close": 25930.35,
+  "first_ts": "2026-12-15T09:15:17+05:30",
+  "last_ts": "2026-12-15T15:04:17+05:30",
+  "snapshots": 681,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "TREND_DOWN": 104,
+   "RANGE": 234,
+   "TREND_UP": 125,
+   "DEAD": 158
+  },
+  "range30_q1": 38.5,
+  "range30_median": 45.5
+ },
+ {
+  "date": "2026-12-16",
+  "open": 25825.6,
+  "high": 25867.05,
+  "low": 25651.75,
+  "close": 25687.0,
+  "first_ts": "2026-12-16T09:15:23+05:30",
+  "last_ts": "2026-12-16T15:01:17+05:30",
+  "snapshots": 681,
+  "regime_snapshots": {
+   "WARMUP": 59,
+   "TREND_DOWN": 355,
+   "RANGE": 210,
+   "TREND_UP": 6,
+   "DEAD": 51
+  },
+  "range30_q1": 44.4,
+  "range30_median": 53.0
+ },
+ {
+  "date": "2026-12-17",
+  "open": 25522.7,
+  "high": 25617.05,
+  "low": 25461.15,
+  "close": 25594.4,
+  "first_ts": "2026-12-17T09:15:23+05:30",
+  "last_ts": "2026-12-17T10:57:04+05:30",
+  "snapshots": 201,
+  "regime_snapshots": {
+   "WARMUP": 60,
+   "TREND_DOWN": 30,
+   "RANGE": 87,
+   "TREND_UP": 24
+  },
+  "range30_q1": 77.6,
+  "range30_median": 85.5
+ }
+]

@@ -94,3 +94,4 @@
 | 2026-12-17 | Added `session-2026-12-16.md` (live +4,601, paper −39,661) and `reports/report-2026-12-16.md`; R1/R3 2022–2024 test: not passed |
 | 2026-12-17 | Added `scalping-study-2026-12-17.md` (short stop/short target: no version works) and the correction in `r-strategies-2026-12-16.md` |
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
+| 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
