@@ -195,3 +195,15 @@ User's words: one button that places a sell order 1 point above whatever the buy
 
 ### 17 Dec 12:55, 25650 CE: why −10,325 and not about −5,000
 Bought 325 @ 173.60 in USER mode. The user had placed SELL 325 @ 174.00 in the Dhan app. 12:58:30 safety price 158.20 reached: the safety sell was BLOCKED by that order (rule 8; alarm, Telegram). 13:00:27 S8 signalled a sell at 160.35. 13:04:41 and 13:04:44 the user pressed Sell now: also blocked, and the page said nothing (fault, fixed above). Sold by hand at 141.83. Day −12,525.50 gross; day stop reached 13:05, no new live trades that day.
+
+## Rule 11: the user decides the BUYS too (built 18 Dec 2026, user-specified; backend 52de04b, frontend 05f0edf; DEPLOYED 18 Dec 02:14, first run 18 Dec 09:05)
+User's words: "instead of algo taking trades by itself, make it user mode by default as always"; every buy signal of whichever strategy is live comes to the dashboard with chart, alarm and buttons and waits for the user; more than 10 minutes, then it cancels automatically.
+- Two switches, Buys and Sells, each You / Algo. BOTH start on You every morning (this replaces "every day starts with the algo" in rule 9). A restart keeps them. `LIVE_USER_MODE_DEFAULT`, `LIVE_SIGNAL_MINUTES`.
+- Works for whichever strategy `LIVE_STRATEGY_ID` names (it must be in `SUPPORTED_STRATEGIES`). Paper strategies never appear.
+- Signal: nothing ordered. Buy now = limit 1% above the price at the press (5% for expiry-morning trades), cancelled if not filled in 5 s, signal stays open. Typed price = ONE limit buy waiting at Dhan; another price changes it. Cancel order keeps the signal. Skip ends it.
+- Ends after 10 minutes, or earlier when the strategy closes its paper trade (user's choice by question); a waiting order is then cancelled. A fill during the cancel = the user owns the trade.
+- All entry rules are checked again at the press. Halt, HALT file, day stop and 15:10 also cancel a waiting buy order. Typed price more than 10% above the market is refused. Part filled: the rest is cancelled after 10 s.
+- Telegram: Buy now / Skip buttons tied to one signal; /user and /algo set both switches. Sound "signal" (alarm clock beeps every 4 s, up to 1 minute).
+- A signal is a separate record (`LiveSignal`), not a position, so no sell rule can act on it. Not bought = a NOT_ENTERED row with the reason.
+- Code: `broker.py` rule 11, `router.py` `/live/signals/{id}/buy[?price=]|cancel-order|skip` and `/live/user-buys`, page `BuySignalCard.tsx`, `OptionChart.tsx`; tests `tests/test_live_buy_signal.py` (4,000 extra random failure runs passed). Not yet seen on the real account: changing or cancelling a waiting BUY order.
+- S8's last 20 trades (11-17 Dec): median hold 5.6 min (0.5 to 14.3); price 60 s after the signal: mean -0.2%, single trades up to 11%.
