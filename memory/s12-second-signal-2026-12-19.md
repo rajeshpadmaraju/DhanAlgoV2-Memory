@@ -33,3 +33,13 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 | Both | 45 trades, 16 won, **+26,698** | +28,089 |
 - Every exit was target or stop (none to 15:10); adding S12's own exits changes nothing (they always come later).
 - Cuts November's loss by 27k, gives up 28k of December's gain (14 Dec +27,065 became -4,114). Same total as S12; no proven edge.
+
+## Every S12 signal with +20% target / -10% stop (user, 19 Dec)
+`results-all-signals-t20-s10.txt`. Longer trades: 9 signals skipped because our trade was still open, 2 days hit the day stop.
+| Period | +20% / -10% | (+10% / -5%) | S12 as it is |
+|---|---|---|---|
+| November | 22 trades, 6 won, **-17,985** | -12,362 | -39,411 |
+| 1-18 December | 14 trades, 6 won, **+29,580** | +39,060 | +67,500 |
+| Both | 36 trades, 12 won, **+11,595** | +26,698 | +28,089 |
+- With S12's own exits as well (whichever first): -60,114 + 68,357 = +8,243.
+- 25 Nov alone +64,935 (three +20% trades): without that day November is -82,920. Worse than +10% / -5%.

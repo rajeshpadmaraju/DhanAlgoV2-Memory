@@ -50,6 +50,6 @@ if __name__ == "__main__":
     nov = {d: (v[0], (lambda b, v=v: v[1].get((b["ot"], b["k"]), []))) for d, v in hd.items() if d < "2026-12-01"}
     dec = {d: (v, (lambda b, d=d: R.tick_path(d, b["sid"]))) for d, v in rd.items()}
     for own in (False, True):
-        tag = "+10% / -5% / 15:10" + (" + S12's own exits" if own else "")
+        tag = f"+{R.TARGET:.0%} / -{R.STOP:.0%} / 15:10" + (" + S12's own exits" if own else "")
         a = show(f"November, {tag}", simulate(nov, own)); b = show(f"December 1-18, {tag}", simulate(dec, own))
         print(f"\n### {tag}: November {a:+,} + December {b:+,} = {a + b:+,}")
