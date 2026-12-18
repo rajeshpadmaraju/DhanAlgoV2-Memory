@@ -70,6 +70,7 @@
 - `two-year-retest-2026-12-16.md` — **read first**: on 482 days every existing strategy loses; December was the exception; recommendation: stop live.
 - `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
+- `day-replay.md` — the Replay tab (19 Dec 2026): a recorded day plays again, the user trades its signals on a simulated exchange; how it is built and how accurate it is.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
 - `server-gcp.md` — backend runs on a personal Google Cloud VM (Mumbai) since 2026-12-06: setup, remote.sh/server.sh, schedule, token renewal caveat.
 - `bugfix-plan-2026-11.md` — Approved Nov 2026 bug-fix plan (B1–B6, F1–F5) with per-item status and backlog.
@@ -97,5 +98,6 @@
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
+| 2026-12-19 | `day-replay.md`: Replay tab built and tested, not yet committed or deployed |
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |
 | 2026-12-17 | `live-trading.md`: rule 9, USER MODE (one sell switch for the day), live trade section, Mac sounds |

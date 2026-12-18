@@ -1,0 +1,33 @@
+# Day replay: the "Replay" tab (built 19 Dec 2026, user-specified)
+
+User's words (18 Dec night): "I was busy today so didn't take action. I want to replay just like today morning live what had happened ... replays each buy alert and I will take action and see where I would have sold. NIFTY chart, option chart act same like real market ... ticks with real data ... I can place orders, it stays internal, no Dhan ... like paper trade but after market, recap ... so accurate." And: "I need to replay, not you" (the replay is the user's to play; I only test it).
+
+## What it is
+A new tab `/replay`. A recorded day plays again; each entry of one strategy arrives as a BUY signal at its second; the user buys / skips / holds / sells with the SAME panel as the Live page; a result table shows what it would have made, next to the strategy's own paper trade. Nothing can reach Dhan, Telegram or the Mac sounds.
+
+## How it is built
+- Backend `app/modules/day_replay/`: `exchange.py` (SimExchange, stands in for DhanOrderClient), `data.py` (ticks-DATE.csv.gz, snapshots-DATE.jsonl, the strategy's closed paper trades), `session.py` (replay clock driving the REAL `LiveBroker`, subclass `ReplayBroker`), `router.py` (`/api/v1/replay/...`, `/ws/replay`).
+- The rules are not copied: the live broker runs on a replay clock (`now_fn`, `_mono`) with its own folder `data/replay/runs/ID/`. So signals, limit orders, 10-minute end, safety sell, day stop, 15:10 are the live code.
+- Two small changes to `live/broker.py`: `self.log` (the replay's lines stay out of the server log) and `LiveBroker.SUPPORTED` (the replay allows every bought-option strategy; live is unchanged).
+- Trades come from Redis (last 1,000 only), so they are copied to `data/replay/days/trades-DATE.json` whenever the days are listed.
+- Frontend: `src/app/replay/page.tsx`, `hooks/useReplay.ts`, `hooks/useLiveSource.tsx` (tells `LiveTradePanel` / `BuySignalCard` whether they serve live or replay), `types/replay.ts`. Replay prices use security ids starting with "R:", so they can never mix with live prices.
+- Speeds 1, 2, 5, 10, 30, 60; "Next signal" (stops 20 s before it, only when nothing of the user's is open); the clock pauses when no Replay page has been open for 5 s; refused 09:00-15:35 on trading days while live trading is on.
+- Nothing of a later time is shown: a contract's chart, a signal and the strategy's own result appear when the clock reaches them.
+
+## Facts found while building (keep)
+- Snapshot `epoch` is IST written as UTC (+19,800 s), like tick `ltt`. Real time = the `ts` field.
+- The engine acted about 1 s after an option chain's time stamp (signals of 18 Dec: +0.6 to +1.6 s; buy orders of 16-17 Dec: +1.1 to +1.8 s). The replay uses 1.0 s.
+- A tick exit's `exit_time` is cut to the second; the causing tick comes later in that second. The replay plays the exit right after the first tick at `exit_ltp`.
+- Fill model: buy at LTP + (ask - LTP) of the last recorded chain, sell at LTP - (LTP - bid); each gap 0.05 to 1%. The paper model (mid + slippage) is about 0.3 points too pessimistic per side.
+
+## How accurate (measured 19 Dec)
+- 85 real fills of 7-17 Dec against the model: buys 0.02 points better than the model, sells 0.05 better, about 0.3 either way per fill.
+- Whole replay in algo mode against the real algo trades of 11-17 Dec: 17 buys, mean difference +0.03 points (abs mean 0.46); 10 sells +0.06 (abs mean 0.32); per-trade result within 0.47% of the buy price on average, worst 1.0%.
+- 18 Dec, S8, 5 lots, algo mode: -2,600 (paper model: -3,744).
+- Not checkable: a waiting limit order fills when a recorded tick touches its price; a real order may be behind others in the queue.
+
+## Tests
+`tests/test_day_replay.py` (24): exchange, day loader, timing, signals, fills, safety sell, day stop, jump, speeds, charts, no network, API, market-hours block. Whole suite 1,088 passed. Browser rehearsal on the Mac with the real recordings.
+
+## State
+Built and tested on the Mac on 19 Dec. NOT committed, NOT deployed (waiting for the user). A preview ran on the Mac (ports 3001 / 8011, scratch folder).
