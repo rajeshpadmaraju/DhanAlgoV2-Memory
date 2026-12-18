@@ -1,0 +1,56 @@
+
+===== November 2026 (1-minute history) =====
+2026-11-02  0 signal(s): no trade
+2026-11-03  0 signal(s): no trade
+2026-11-04  first 11:07 CE (+9,407)      | second 12:02:00 23800 CE buy  155.57 -> 12:14:00  139.31 stop -10%        net  -10,836 | S12's own exit of it  -12,905
+2026-11-05  first 13:26 PE (-12,308)     | second 13:54:00 24550 PE buy  148.83 -> 14:20:00  160.74 target +8%       net   +7,450 | S12's own exit of it  +13,068
+2026-11-06  first 10:35 PE (+15,525)     | second 12:32:00 24700 PE buy  161.40 -> 12:53:00  174.31 target +8%       net   +8,079 | S12's own exit of it  +14,119
+2026-11-09  1 signal(s): no trade
+2026-11-11  1 signal(s): no trade
+2026-11-12  0 signal(s): no trade
+2026-11-13  0 signal(s): no trade
+2026-11-16  0 signal(s): no trade
+2026-11-17  first 12:06 PE (-4,825)      | second 12:23:00 25500 PE buy   51.49 -> 12:28:00   46.11 stop -10%        net   -3,617 | S12's own exit of it   -4,402
+2026-11-18  first 12:49 CE (-14,353)     | second 13:32:00 25150 CE buy  191.87 -> 13:54:00  207.22 target +8%       net   +9,615 | S12's own exit of it  +13,910
+2026-11-19  first 12:04 PE (-4,081)      | second 13:46:00 25400 PE buy  124.44 -> 14:02:00  111.44 stop -10%        net   -8,673 | S12's own exit of it  -10,321
+2026-11-20  first 12:08 PE (-11,299)     | second 12:45:00 25700 PE buy  126.20 -> 13:07:00  113.01 stop -10%        net   -8,799 | S12's own exit of it  -10,466
+2026-11-23  first 10:57 CE (-6,716)      | second 12:08:00 25500 CE buy   74.11 -> 12:10:00   80.04 target +8%       net   +3,686 | S12's own exit of it   +2,849
+2026-11-25  first 11:12 PE (-6,047)      | second 11:57:00 25900 PE buy  202.93 -> 12:10:00  219.16 target +8%       net  +10,169 | S12's own exit of it   +7,769
+2026-11-26  1 signal(s): no trade
+2026-11-27  1 signal(s): no trade
+2026-11-30  0 signal(s): no trade
+RULE: 9 trades, 5 won, 4 lost, net +7,074 (gross +9,424); targets 5, stops 4, 15:10 0
+S12 as it is, every signal, same days: 29 trades, net -39,410
+
+===== December 1-18 (our recordings, every tick) =====
+2026-12-01  0 signal(s): no trade
+2026-12-02  0 signal(s): no trade
+2026-12-03  first 10:48 CE (+30,168)     | second 12:07:49 25550 CE buy  203.81 -> 12:50:02  182.43 stop -10% (gap)  net  -14,232 | S12's own exit of it   -6,129
+2026-12-04  1 signal(s): no trade
+2026-12-07  0 signal(s): no trade
+2026-12-08  first 10:31 PE (+2,782)      | second 10:56:41 26100 PE buy   51.38 -> 11:03:46   45.97 stop -10% (gap)  net   -3,636 | S12's own exit of it   -4,285
+2026-12-09  0 signal(s): no trade
+2026-12-10  0 signal(s): no trade
+2026-12-11  first 12:42 PE (-10,280)     | second 13:03:42 25850 PE buy  121.43 -> 13:06:54  108.70 stop -10% (gap)  net   -8,493 | S12's own exit of it  -10,329
+2026-12-14  1 signal(s): no trade
+2026-12-15  0 signal(s): no trade
+2026-12-16  1 signal(s): no trade
+2026-12-17  first 12:12 PE (+7,722)      | second 12:57:24 25650 PE buy  132.81 -> 13:00:35  143.43 target +8%       net   +6,638 | S12's own exit of it  +12,542
+2026-12-18  first 10:53 PE (-9,261)      | second 11:20:42 25750 PE buy  114.12 -> 11:28:24  123.25 target +8%       net   +5,700 | S12's own exit of it     -314
+RULE: 5 trades, 2 won, 3 lost, net -14,023 (gross -12,852); targets 2, stops 3, 15:10 0
+S12 as it is, every signal, same days: 16 trades, net +67,499
+
+===== December 1-15 (1-minute history, for comparison) =====
+2026-12-01  0 signal(s): no trade
+2026-12-02  0 signal(s): no trade
+2026-12-03  first 12:08 CE (-7,046)      | second 12:53:00 25500 CE buy  212.03 -> 13:04:00  228.99 target +8%       net  +10,629 | S12's own exit of it  +21,995
+2026-12-04  first 10:51 PE (-11,731)     | second 11:28:00 25800 PE buy  151.29 -> 11:38:00  163.39 target +8%       net   +7,570 | S12's own exit of it  +16,879
+2026-12-07  0 signal(s): no trade
+2026-12-08  first 10:32 PE (+12,543)     | second 10:58:00 26100 PE buy   52.79 -> 11:01:00   47.27 stop -10%        net   -3,710 | S12's own exit of it   -4,391
+2026-12-09  1 signal(s): no trade
+2026-12-10  0 signal(s): no trade
+2026-12-11  first 12:43 PE (-10,776)     | second 13:03:30 25850 PE buy  121.98 -> 13:07:00  109.23 stop -10%        net   -8,507 | S12's own exit of it  -10,194
+2026-12-14  1 signal(s): no trade
+2026-12-15  0 signal(s): no trade
+RULE: 4 trades, 2 won, 2 lost, net +5,982 (gross +7,013); targets 2, stops 2, 15:10 0
+S12 as it is, every signal, same days: 12 trades, net +21,933
