@@ -13,3 +13,13 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - 1-15 Dec on the 1-minute history instead: 4 trades, +5,982 (the 3 Dec signals come at other times there): the result depends on which data is used; the sample is small.
 - Rule against S12 on the same second signals: better on November, worse in December.
 - Not a proven edge: 14 trades. Stays an idea; S12 stays paper only.
+
+## Second try: +10% target, -5% stop (user, 19 Dec)
+| Period | Rule +10% / -5% | (+8% / -10%) |
+|---|---|---|
+| November | 9 trades, 3 won, **-2,241** | +7,074 |
+| 1-18 December (recordings) | 5 trades, 2 won, **+1,191** | -14,023 |
+| Both | 14 trades, 5 won, **-1,050** | -6,949 |
+- The same 14 trades; only the exits change. Losses smaller (-1,950 to -7,700), wins larger (+4,600 to +12,800), but only 5 of 14 reach +10%.
+- Three November trades stopped at -5% that went on to S12's own profit (5 Nov +13,068, 18 Nov +13,910): the tight stop cuts them.
+- Still no proven edge (about zero over 14 trades). Results: `results-target10-stop5.txt`.

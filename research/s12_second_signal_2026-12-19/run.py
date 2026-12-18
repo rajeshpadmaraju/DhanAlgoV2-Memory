@@ -18,7 +18,8 @@ H = Path(__file__).resolve().parent
 B = "/Users/rajesh/Developer/DhanAlgoBackendV2"
 sys.path[:0] = [str(H.parent / "history"), str(H.parent / "new_strategies_2026-12-15"), str(H.parent / "s12_recorded_days_2026-12-17"), B]
 from app.modules.strategies.charges import compute_charges
-S, QTY, TARGET, STOP, SLIP, SQ = "S12_SNAP_BACK", 650, 0.08, 0.10, 0.005, "15:10"
+S, QTY, SLIP, SQ = "S12_SNAP_BACK", 650, 0.005, "15:10"
+TARGET, STOP = (float(os.environ.get("S12_TARGET", "0.08")), float(os.environ.get("S12_STOP", "0.10")))
 ep = lambda iso: dt.datetime.fromisoformat(iso).timestamp()
 
 def pick(trades):
@@ -34,9 +35,9 @@ def exit_on(path, entry_at, buy, day):
     for t, o, h, l in path:
         if t <= entry_at: continue
         if t >= sq: return t, round(o * (1 - SLIP), 2), "15:10 sell"
-        if o <= stp: return t, round(o * (1 - SLIP), 2), "stop -10% (gap)"
-        if l <= stp: return t, round(min(stp, l if h == l else stp) * (1 - SLIP), 2), "stop -10%"
-        if h >= tgt: return t, tgt, "target +8%"
+        if o <= stp: return t, round(o * (1 - SLIP), 2), f"stop -{STOP:.0%} (gap)"
+        if l <= stp: return t, round(min(stp, l if h == l else stp) * (1 - SLIP), 2), f"stop -{STOP:.0%}"
+        if h >= tgt: return t, tgt, f"target +{TARGET:.0%}"
         last = l if h == l else o
     return None, round(last * (1 - SLIP), 2), "no price after"
 
@@ -131,4 +132,4 @@ if __name__ == "__main__":
     out = {"November (1-minute history)": table("November 2026 (1-minute history)", nov),
            "December 1-18 (our recordings, every tick)": table("December 1-18 (our recordings, every tick)", dec_r),
            "December 1-15 (1-minute history, for comparison)": table("December 1-15 (1-minute history, for comparison)", dec_h)}
-    json.dump(out, open(H / "results.json", "w"), indent=1, default=str)
+    json.dump(out, open(H / f"results-t{TARGET:g}-s{STOP:g}.json", "w"), indent=1, default=str)
