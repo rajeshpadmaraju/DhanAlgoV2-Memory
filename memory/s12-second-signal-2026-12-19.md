@@ -23,3 +23,13 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - The same 14 trades; only the exits change. Losses smaller (-1,950 to -7,700), wins larger (+4,600 to +12,800), but only 5 of 14 reach +10%.
 - Three November trades stopped at -5% that went on to S12's own profit (5 Nov +13,068, 18 Nov +13,910): the tight stop cuts them.
 - Still no proven edge (about zero over 14 trades). Results: `results-target10-stop5.txt`.
+
+## Every S12 signal with +10% target / -5% stop (user: "ignore all this", 19 Dec)
+`all_signals.py`, `results-all-signals-t10-s5.txt`. Same signals and prices; one trade at a time; day stop Rs 1,000/lot (never reached).
+| Period | +10% / -5% | S12 as it is |
+|---|---|---|
+| November (1-minute history) | 29 trades, 8 won, **-12,362** | -39,411 |
+| 1-18 December (recordings) | 16 trades, 8 won, **+39,060** | +67,500 |
+| Both | 45 trades, 16 won, **+26,698** | +28,089 |
+- Every exit was target or stop (none to 15:10); adding S12's own exits changes nothing (they always come later).
+- Cuts November's loss by 27k, gives up 28k of December's gain (14 Dec +27,065 became -4,114). Same total as S12; no proven edge.
