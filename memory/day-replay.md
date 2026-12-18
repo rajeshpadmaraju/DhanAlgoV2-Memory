@@ -39,4 +39,4 @@ A new tab `/replay`. A recorded day plays again; each entry of one strategy arri
 - Checked on a fake Dhan with Friday's recorded prices (signal card, open trade, review chart) and in the replay. 1,091 tests pass.
 
 ## State
-Built and tested on the Mac on 19 Dec. NOT committed, NOT deployed (asked three times; waiting for the user). A preview of the replay runs on the Mac (ports 3001 / 8011, scratch folder); it has the replay as of 01:15, not the later Live page work.
+Built and tested on the Mac on 19 Dec. The user committed the replay itself (backend 2c53d62, dc2fea5; frontend 86548c9, f2255cc). The Live page chart work and the 10-second live candles are NOT committed yet. Nothing is deployed (server still on 7f43a2e). A preview of the replay runs on the Mac (ports 3001 / 8011, scratch folder); it has the replay as of 01:15, not the later Live page work.
