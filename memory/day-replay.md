@@ -29,5 +29,14 @@ A new tab `/replay`. A recorded day plays again; each entry of one strategy arri
 ## Tests
 `tests/test_day_replay.py` (24): exchange, day loader, timing, signals, fills, safety sell, day stop, jump, speeds, charts, no network, API, market-hours block. Whole suite 1,088 passed. Browser rehearsal on the Mac with the real recordings.
 
+## Added later on 19 Dec (user asked while playing)
+- Click a signal in "Signal by signal": its option's chart opens and keeps moving after the exit, with the signal, the user's buy and sale and the strategy's sale marked, and "x% since your sale".
+- 10-second candles next to 1-minute ones (a buy and a sale a minute apart sat on one candle), "Zoom to trade", prices on the arrows; charts open on the trade, not on the whole day.
+- User then asked for the same on the Live page ("all the important features like charts and buttons, any fixes, relevant for the Live page"):
+  - shared components `OptionChart` (controls), `TradeReviewChart`, `NiftyChart` in `src/components/live/`;
+  - Live page: chart button on every row of "Today: live vs paper", NIFTY chart with arrows at the day's signals, candle size choice and buy / sell-signal arrows on the signal card and the open trade;
+  - backend `app/modules/market_data/fine_candles.py`: 10-second option candles in memory (a tick callback, no Redis; lost on a restart during the day; page falls back to 1-minute), `GET /api/v1/market/fine-candles/{sid}`; `buy_signal_at` / `buy_signal_price` on each position in `/live/status`.
+- Checked on a fake Dhan with Friday's recorded prices (signal card, open trade, review chart) and in the replay. 1,091 tests pass.
+
 ## State
-Built and tested on the Mac on 19 Dec. NOT committed, NOT deployed (waiting for the user). A preview ran on the Mac (ports 3001 / 8011, scratch folder).
+Built and tested on the Mac on 19 Dec. NOT committed, NOT deployed (asked three times; waiting for the user). A preview of the replay runs on the Mac (ports 3001 / 8011, scratch folder); it has the replay as of 01:15, not the later Live page work.
