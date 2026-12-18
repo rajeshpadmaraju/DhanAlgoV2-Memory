@@ -43,3 +43,14 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 | Both | 36 trades, 12 won, **+11,595** | +26,698 | +28,089 |
 - With S12's own exits as well (whichever first): -60,114 + 68,357 = +8,243.
 - 25 Nov alone +64,935 (three +20% trades): without that day November is -82,920. Worse than +10% / -5%.
+
+## Every S12 signal, -5% stop + S12's own exits, no target (user, 19 Dec)
+`results-all-signals-stop5-own-exits.txt`, sweep `results-stop-sweep-own-exits.txt`.
+| Period | -5% stop + own exits | S12 as it is |
+|---|---|---|
+| November | 29 trades, 8 won, **-3,670** | -39,411 |
+| 1-18 December | 16 trades, 7 won, **+50,062** | +67,500 |
+| Both | 45 trades, 15 won, **+46,392** | +28,089 |
+- Best of all exits tried. The stop cut 14 Dec (+27,065 -> -4,114) but saved more on the losers.
+- Stop level matters a lot (Nov + Dec): 3% +12,324 | 4% +68,318 | 5% +46,392 | 6% +34,203 | 7% +40,926 | 8% +23,497 (no stop +28,089). November swings from -56k to +14k with 1 point of stop: noisy.
+- Every stop level beats or matches S12 alone in total; 4-5% best. 45 trades, 2 months: not proven. Worth a paper version (S12 + 5% stop) to collect evidence; the user decides.

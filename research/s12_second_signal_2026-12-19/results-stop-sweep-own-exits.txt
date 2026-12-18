@@ -1,0 +1,5 @@
+stop 0.03: ### +9900% / -3% / 15:10 + S12's own exits: November -48,781 + December +61,105 = +12,324
+stop 0.04: ### +9900% / -4% / 15:10 + S12's own exits: November +14,247 + December +54,071 = +68,318
+stop 0.06: ### +9900% / -6% / 15:10 + S12's own exits: November -45,501 + December +79,704 = +34,203
+stop 0.07: ### +9900% / -7% / 15:10 + S12's own exits: November -41,368 + December +82,294 = +40,926
+stop 0.08: ### +9900% / -8% / 15:10 + S12's own exits: November -56,208 + December +79,705 = +23,497
