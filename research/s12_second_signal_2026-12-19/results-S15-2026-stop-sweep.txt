@@ -1,0 +1,3 @@
+stop 0.05: 2026        819  172   -642,134 |     -893,653 Months in profit: 2 of 12 
+stop 0.07: 2026        781  199   -740,578 |     -893,653 Months in profit: 2 of 12 
+stop 0.10: 2026        745  235   -444,763 |     -893,653 Months in profit: 4 of 12 

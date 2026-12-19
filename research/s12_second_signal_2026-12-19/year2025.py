@@ -21,8 +21,8 @@ if __name__ == "__main__":
     base = {d: v[0] for d, v in hd.items()}
     T = [r for r in rows if "net" in r]
     stop = f"{R.STOP:.0%}"
-    print(f"S12 {YEAR} ({min(hd)} to {max(hd)}), every signal, -{stop} stop + S12's own exits, 10 lots, after charges. {len(hd)} trading days.\n")
-    head = f"{'Month':8s} {'Trades':>6s} {'Won':>4s} {'Net':>10s} | {'S12 as it is':>12s} | {'Best trade':>34s} | {'Worst trade':>34s} | {'Best day':>17s} | {'Worst day':>17s}"
+    print(f"{R.S} {YEAR} ({min(hd)} to {max(hd)}), every signal, -{stop} stop + S12's own exits, 10 lots, after charges. {len(hd)} trading days.\n")
+    head = f"{'Month':8s} {'Trades':>6s} {'Won':>4s} {'Net':>10s} | {'As it is':>12s} | {'Best trade':>34s} | {'Worst trade':>34s} | {'Best day':>17s} | {'Worst day':>17s}"
     print(head); print("-" * len(head))
     months = collections.defaultdict(list)
     for r in T: months[r["day"][:7]].append(r)
@@ -50,4 +50,4 @@ if __name__ == "__main__":
     for r in sorted(T, key=lambda r: (r["day"], r["e"])):
         eq += r["net"]; peak = max(peak, eq); dd = min(dd, eq - peak)
     print(f"Largest fall from a high (drawdown): {dd:+,}")
-    json.dump(rows, open(os.path.join(H, f"results-{YEAR}-stop{R.STOP:g}-own-exits.json"), "w"), indent=1, default=str)
+    json.dump(rows, open(os.path.join(H, f"results-{R.S}-{YEAR}-stop{R.STOP:g}-own-exits.json"), "w"), indent=1, default=str)

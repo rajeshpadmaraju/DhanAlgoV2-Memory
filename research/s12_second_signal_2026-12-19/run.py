@@ -18,7 +18,7 @@ H = Path(__file__).resolve().parent
 B = "/Users/rajesh/Developer/DhanAlgoBackendV2"
 sys.path[:0] = [str(H.parent / "history"), str(H.parent / "new_strategies_2026-12-15"), str(H.parent / "s12_recorded_days_2026-12-17"), B]
 from app.modules.strategies.charges import compute_charges
-S, QTY, SLIP, SQ = "S12_SNAP_BACK", 650, 0.005, "15:10"
+S, QTY, SLIP, SQ = os.environ.get("STRAT", "S12_SNAP_BACK"), 650, 0.005, "15:10"
 TARGET, STOP = (float(os.environ.get("S12_TARGET", "0.08")), float(os.environ.get("S12_STOP", "0.10")))
 ep = lambda iso: dt.datetime.fromisoformat(iso).timestamp()
 
@@ -42,8 +42,9 @@ def exit_on(path, entry_at, buy, day):
     return None, round(last * (1 - SLIP), 2), "no price after"
 
 def result(b, xt, xp, why):
-    gross = (xp - b["ep"]) * QTY
-    ch = compute_charges(b["ep"] * QTY, xp * QTY, 2)["total"]
+    q = b.get("q", QTY)                                # the strategy's own quantity (half-size trades exist)
+    gross = (xp - b["ep"]) * q
+    ch = compute_charges(b["ep"] * q, xp * q, 2)["total"]
     return dict(day=b["e"][:10], first=None, e=b["e"][11:19], ot=b["ot"], k=b["k"], buy=b["ep"], x=(dt.datetime.fromtimestamp(xt).strftime("%H:%M:%S") if xt else "-"),
                 sell=xp, why=why, gross=round(gross), net=round(gross - ch))
 
@@ -58,7 +59,7 @@ def history_days(first="2026-11-01", last="2026-12-15"):
     for day in [d for d in hist.DAYS if first <= d <= last]:
         with contextlib.redirect_stdout(io.StringIO()):
             tr = [t for t in hist.run(day, [S]) if t.strategy == S]
-        T = [dict(e=t.entry_time, x=t.exit_time, ot=t.option_type.value, k=t.strike, ep=t.entry_price, xp=t.exit_price, why=t.exit_reason, net=t.net_pnl) for t in tr]
+        T = [dict(e=t.entry_time, x=t.exit_time, ot=t.option_type.value, k=t.strike, ep=t.entry_price, xp=t.exit_price, why=t.exit_reason, net=t.net_pnl, q=t.quantity, gross=t.gross_pnl) for t in tr]
         bars = {}
         with gzip.open(f"{hist.HIST}/{day}.csv.gz", "rt") as fh:
             for r in csv.DictReader(fh):

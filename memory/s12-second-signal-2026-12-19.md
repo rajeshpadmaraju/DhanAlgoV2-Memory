@@ -74,3 +74,9 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - Worst months Oct -82,860, Jan -74,901, Apr -56,477. Drawdown -3,65,395. 175 stops (-7,14,327), 59 S12 exits (+4,20,618).
 - Other stops: 5% -2,14,023 (3 months), 7% -3,25,899, 10% -4,06,029. The stop halves S12's 2026 loss but never makes it profitable.
 - With 2025: two full years lose. Final: do not build; S12 stays paper only.
+
+## S15 Hybrid with the 4% stop, 2026 (user, 20 Dec): FAILS
+`results-S15-2026-stop4.txt`, `results-S15-2026-stop-sweep.txt` (`STRAT=S15_HYBRID YEAR=2026 year2025.py`; S12 rerun unchanged at -2,93,709).
+- 832 trades, 158 won (19%), **-4,75,439**; S15 as it is (engine, day stop off) -8,93,653. 3 of 12 months in profit (Jan +63,380, Aug +18,882, Dec 1-15 +4,882).
+- 630 stops -17,44,576; 202 own exits +12,69,137. 75 signals skipped by the day stop. Drawdown -5,89,008.
+- Other stops: 5% -6,42,134, 7% -7,40,578, 10% -4,44,763 (4 months). Halves the loss, never profitable.

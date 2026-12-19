@@ -29,6 +29,8 @@ def simulate(days, own_exit):
             if own_exit and (xt is None or why == "no price after"):
                 xt, xp, why = R.ep(b["x"]), b["xp"], f"S12's own ({b['why']})"
             r = R.result(b, xt, xp, why); r["s12_net"] = round(b["net"])
+            if why.startswith("S12's own") and "gross" in b:   # its own exit: its own result (it may have sold half earlier)
+                r["net"], r["gross"] = round(b["net"]), round(b["gross"])
             rows.append(r); day_net += r["net"]; free = xt or at
     return rows
 
