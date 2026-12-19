@@ -30,3 +30,16 @@ GZip middleware (a year of 1m candles: ~7 MB JSON, 1.2 MB gzipped).
 candles (exact), downloaded 20 Dec 02:11 IST after the new token (`python -m scripts.nifty_history download YEAR`).
 The spot-built days they replaced were 2-6 points short at the highs/lows (12-month high 26,371.05 -> 26,373.20,
 low 22,185.65 -> 22,179.90). New days are added from the recorded ticks at each start-up (exact too).
+
+## In the Replay tab (20 Dec, frontend only, not committed yet)
+
+- The Replay page shows the same chart (shared `src/components/nifty50/NiftyWorkspace.tsx`): 12 months before the
+  replayed day, then that day from the replay stream up to its clock; the strategy's signals as blue arrows; the
+  indicator rules as arrows (no analysis table there). Own settings and drawings (`nalgo.replay.*`).
+- "NIFTY now" (`NiftyNow.tsx`, both pages): trend vs EMA 20/50 and SMA 200, Supertrend, RSI, MACD, ADX, vs yesterday's
+  H/L, CPR and the opening range, today's move and place in the day's range, at the newest candle. The user asked
+  for it to judge a signal when it comes. Replay order now: controls, your trade (the BUY card), NIFTY now, chart.
+- Fixed an old Replay bug: opening the page during a replay could leave the NIFTY chart with only the minutes after
+  opening (prices were cleared after the stream had sent the whole day, which it sends once a connection). Now a new
+  connection is opened for each replay, after the clearing.
+- Tested with one replay of 18 Dec on the server (signal 1 at 10:31:57); that test run was deleted afterwards.
