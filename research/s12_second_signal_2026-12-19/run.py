@@ -77,8 +77,8 @@ def recorded_days():
         with contextlib.redirect_stdout(io.StringIO()):
             tr = [t for t in rec.lib.run(day, [S], day_stop=0) if t.strategy == S]
         out[day] = [dict(e=t.entry_time, x=t.exit_time, ot=t.option_type.value, k=t.strike, ep=t.entry_price, xp=t.exit_price, why=t.exit_reason, net=t.net_pnl, sid=str(t.security_id)) for t in tr]
-    srv = json.load(open("/private/tmp/claude-501/s/054838970604/scratchpad/rp/data/days/trades-2026-12-18.json"))   # 18 Dec: the server's own paper trades
-    out["2026-12-18"] = [dict(e=t["entry_time"], x=t["exit_time"], ot=t["option_type"], k=t["strike"], ep=t["entry_price"], xp=t["exit_price"], why=t["exit_reason"], net=t["net_pnl"], sid=t["security_id"]) for t in srv if t["strategy"] == S]
+    srv = json.load(open(H / "s12_trades_2026-12-18.json"))   # 18 Dec: the server's own paper trades
+    out["2026-12-18"] = sorted([dict(e=t["entry_time"], x=t["exit_time"], ot=t["option_type"], k=t["strike"], ep=t["entry_price"], xp=t["exit_price"], why=t["exit_reason"], net=t["net_pnl"], sid=t["security_id"]) for t in srv if t["strategy"] == S], key=lambda t: t["e"])
     return out
 
 def tick_path(day, sid):

@@ -54,3 +54,9 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - Best of all exits tried. The stop cut 14 Dec (+27,065 -> -4,114) but saved more on the losers.
 - Stop level matters a lot (Nov + Dec): 3% +12,324 | 4% +68,318 | 5% +46,392 | 6% +34,203 | 7% +40,926 | 8% +23,497 (no stop +28,089). November swings from -56k to +14k with 1 point of stop: noisy.
 - Every stop level beats or matches S12 alone in total; 4-5% best. 45 trades, 2 months: not proven. Worth a paper version (S12 + 5% stop) to collect evidence; the user decides.
+
+## 4% stop + S12's own exits (user, 19 Dec)
+`results-all-signals-stop4-own-exits.txt`. November 29 trades, 8 won, **+14,247**; December 16 trades, 7 won, **+54,071**; both **+68,318** (5%: +46,392).
+- Same trades and same 15 winners as 5%: every stop just loses about 1% less (about +900 a stop, 28 stops -> +22k).
+- 3% loses the winners: November 2 won of 26, -48,781. So 4% sits right next to a cliff; the best value on 45 trades is partly luck.
+- Fix on 19 Dec: 18 Dec trades now kept in `s12_trades_2026-12-18.json` (sorted by time; the server lists newest first, which skipped the 10:53 trade in one run).

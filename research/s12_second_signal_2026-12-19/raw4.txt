@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/rajesh/Documents/GitHub/DhanAlgoV2-Memory/research/s12_second_signal_2026-12-19/all_signals.py", line 49, in <module>
+    hd, rd = R.history_days(), R.recorded_days()
+                               ~~~~~~~~~~~~~~~^^
+  File "/Users/rajesh/Documents/GitHub/DhanAlgoV2-Memory/research/s12_second_signal_2026-12-19/run.py", line 80, in recorded_days
+    srv = json.load(open("/private/tmp/claude-501/s/054838970604/scratchpad/rp/data/days/trades-2026-12-18.json"))   # 18 Dec: the server's own paper trades
+                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/claude-501/s/054838970604/scratchpad/rp/data/days/trades-2026-12-18.json'

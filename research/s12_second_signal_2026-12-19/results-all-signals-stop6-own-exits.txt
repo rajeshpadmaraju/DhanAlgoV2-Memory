@@ -1,0 +1,52 @@
+===== November, +9900% / -6% / 15:10 + S12's own exits =====
+2026-11-04 11:07:00 23800 CE buy  171.55 -> 11:25:38  186.53 S12's own (trailing_stop_exit)   net   +9,407 | S12's own exit   +9,407
+2026-11-04 12:02:00 23800 CE buy  155.57 -> 12:13:00  145.51 stop -6%                         net   -6,813 | S12's own exit  -12,905
+2026-11-05 13:26:00 24500 PE buy  146.67 -> 13:33:00  137.18 stop -6%                         net   -6,430 | S12's own exit  -12,308
+2026-11-05 13:54:00 24550 PE buy  148.83 -> 14:24:00  169.40 S12's own (hold_time_exceeded)   net  +13,068 | S12's own exit  +13,068
+2026-11-06 10:35:00 24700 PE buy  183.52 -> 10:47:38  207.96 S12's own (trailing_stop_exit)   net  +15,525 | S12's own exit  +15,525
+2026-11-06 12:32:00 24700 PE buy  161.40 -> 13:02:00  183.62 S12's own (hold_time_exceeded)   net  +14,119 | S12's own exit  +14,119
+2026-11-06 13:22:00 24750 PE buy  161.75 -> 13:27:00  151.28 stop -6%                         net   -7,089 | S12's own exit  -13,395
+2026-11-09 11:42:00 25000 PE buy   65.82 -> 11:43:00   61.56 stop -6%                         net   -2,912 | S12's own exit   +3,977
+2026-11-11 13:40:00 25200 CE buy  255.17 -> 13:49:00  238.66 stop -6%                         net  -11,151 | S12's own exit  -21,116
+2026-11-17 12:06:00 25500 PE buy   56.92 -> 12:07:00   53.23 stop -6%                         net   -2,529 | S12's own exit   -4,825
+2026-11-17 12:23:00 25500 PE buy   51.49 -> 12:25:00   48.16 stop -6%                         net   -2,287 | S12's own exit   -4,402
+2026-11-18 12:49:00 25200 CE buy  169.19 -> 13:07:00  158.24 stop -6%                         net   -7,412 | S12's own exit  -14,353
+2026-11-18 13:32:00 25150 CE buy  191.87 -> 13:35:00  179.46 stop -6%                         net   -8,394 | S12's own exit  +13,910
+2026-11-19 12:04:00 25350 PE buy  125.15 -> 12:34:00  119.23 S12's own (hold_time_exceeded)   net   -4,081 | S12's own exit   -4,081
+2026-11-19 13:46:00 25400 PE buy  124.44 -> 14:01:00  116.39 stop -6%                         net   -5,461 | S12's own exit  -10,321
+2026-11-20 12:08:00 25650 PE buy  136.16 -> 12:17:00  127.35 stop -6%                         net   -5,973 | S12's own exit  -11,299
+2026-11-20 12:45:00 25700 PE buy  126.20 -> 12:50:00  118.04 stop -6%                         net   -5,535 | S12's own exit  -10,466
+2026-11-20 13:22:00  skipped: day stop
+2026-11-23 10:57:00 25550 CE buy   79.75 -> 11:00:00   74.59 stop -6%                         net   -3,518 | S12's own exit   -6,716
+2026-11-23 12:08:00 25500 CE buy   74.11 -> 12:15:38   78.75 S12's own (trailing_stop_exit)   net   +2,849 | S12's own exit   +2,849
+2026-11-23 12:34:00 25500 CE buy   74.16 -> 12:35:00   69.36 stop -6%                         net   -3,275 | S12's own exit   -6,474
+2026-11-23 12:54:00 25500 CE buy   50.13 -> 12:55:00   46.88 stop -6%                         net   -2,233 | S12's own exit   -4,257
+2026-11-25 11:12:00 25900 PE buy  209.82 -> 11:17:00  196.24 stop -6%                         net   -9,181 | S12's own exit   -6,047
+2026-11-25 11:57:00 25900 PE buy  202.93 -> 12:13:36  215.46 S12's own (trailing_stop_exit)   net   +7,769 | S12's own exit   +7,769
+2026-11-25 13:05:00 25700 CE buy  259.14 -> 13:06:40  226.61 S12's own (sl_premium)           net  -21,550 | S12's own exit  -21,550
+2026-11-25 13:22:00  skipped: day stop
+2026-11-25 13:59:00  skipped: day stop
+2026-11-26 10:59:00 25950 PE buy  189.81 -> 11:29:00  212.55 S12's own (hold_time_exceeded)   net  +14,413 | S12's own exit  +14,413
+2026-11-27 11:27:00 25700 CE buy  155.77 -> 11:30:00  145.69 stop -6%                         net   -6,827 | S12's own exit     +744
+TOTAL 26 trades, 7 won, 19 lost, net -45,501 (gross -38,601); targets 0, stops 17, 15:10 0, S12's own 9 | S12 as it is on the same signals: -68,734
+
+===== December 1-18, +9900% / -6% / 15:10 + S12's own exits =====
+2026-12-03 10:48:37 25550 CE buy  221.55 -> 11:19:05  268.65 S12's own (hold_time_exceeded)   net  +30,168 | S12's own exit  +30,168
+2026-12-03 12:07:49 25550 CE buy  203.81 -> 12:38:16  194.92 S12's own (hold_time_exceeded)   net   -6,129 | S12's own exit   -6,129
+2026-12-03 12:53:29 25500 CE buy  213.79 -> 13:23:56  249.22 S12's own (hold_time_exceeded)   net  +22,609 | S12's own exit  +22,609
+2026-12-04 10:50:28 25750 PE buy  136.65 -> 11:00:03  127.76 stop -6% (gap)                   net   -6,025 | S12's own exit     -666
+2026-12-08 10:31:51 26100 PE buy   50.25 -> 10:35:41   54.73 S12's own (trailing_stop_exit)   net   +2,782 | S12's own exit   +2,782
+2026-12-08 10:56:41 26100 PE buy   51.38 -> 10:57:06   47.76 stop -6% (gap)                   net   -2,475 | S12's own exit   -4,285
+2026-12-08 11:27:12 26100 PE buy   38.52 -> 11:27:54   35.27 stop -6% (gap)                   net   -2,215 | S12's own exit   -4,343
+2026-12-11 12:42:28 25800 PE buy  123.54 -> 12:46:31  115.47 stop -6% (gap)                   net   -5,473 | S12's own exit  -10,280
+2026-12-11 13:03:42 25850 PE buy  121.43 -> 13:05:49  113.18 stop -6% (gap)                   net   -5,587 | S12's own exit  -10,329
+2026-12-11 13:45:33  skipped: day stop
+2026-12-14 12:17:39 25800 CE buy  108.89 -> 12:41:56  150.94 S12's own (trailing_stop_exit)   net  +27,065 | S12's own exit  +27,065
+2026-12-16 12:37:51 25700 CE buy  186.18 -> 13:08:20  202.31 S12's own (hold_time_exceeded)   net  +10,130 | S12's own exit  +10,130
+2026-12-17 12:12:06 25650 PE buy  136.43 -> 12:42:09  148.73 S12's own (hold_time_exceeded)   net   +7,722 | S12's own exit   +7,722
+2026-12-17 12:57:24 25650 PE buy  132.81 -> 13:10:30  152.53 S12's own (trailing_stop_exit)   net  +12,542 | S12's own exit  +12,542
+2026-12-18 10:53:46 25700 PE buy  110.55 -> 11:02:20  103.03 stop -6% (gap)                   net   -5,096 | S12's own exit   -9,261
+2026-12-18 11:20:42 25750 PE buy  114.12 -> 11:38:52  113.98 S12's own (trailing_stop_exit)   net     -314 | S12's own exit     -314
+TOTAL 15 trades, 7 won, 8 lost, net +79,704 (gross +83,577); targets 0, stops 6, 15:10 0, S12's own 9 | S12 as it is on the same signals: +67,411
+
+### +9900% / -6% / 15:10 + S12's own exits: November -45,501 + December +79,704 = +34,203

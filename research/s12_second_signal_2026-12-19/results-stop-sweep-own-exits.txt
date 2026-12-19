@@ -1,5 +1,6 @@
-stop 0.03: ### +9900% / -3% / 15:10 + S12's own exits: November -48,781 + December +61,105 = +12,324
-stop 0.04: ### +9900% / -4% / 15:10 + S12's own exits: November +14,247 + December +54,071 = +68,318
-stop 0.06: ### +9900% / -6% / 15:10 + S12's own exits: November -45,501 + December +79,704 = +34,203
-stop 0.07: ### +9900% / -7% / 15:10 + S12's own exits: November -41,368 + December +82,294 = +40,926
-stop 0.08: ### +9900% / -8% / 15:10 + S12's own exits: November -56,208 + December +79,705 = +23,497
+stop 3%: November -48,781 + December +61,105 = +12,324 | 26 trades, 2 won, 24 lost, net -48,781|16 trades, 7 won, 9 lost, net +61,105|
+stop 4%: November +14,247 + December +54,071 = +68,318 | 29 trades, 8 won, 21 lost, net +14,247|16 trades, 7 won, 9 lost, net +54,071|
+stop 5%: November -3,670 + December +50,062 = +46,392 | 29 trades, 8 won, 21 lost, net -3,670|16 trades, 7 won, 9 lost, net +50,062|
+stop 6%: November -45,501 + December +79,704 = +34,203 | 26 trades, 7 won, 19 lost, net -45,501|15 trades, 7 won, 8 lost, net +79,704|
+stop 7%: November -41,368 + December +82,294 = +40,926 | 24 trades, 7 won, 17 lost, net -41,368|15 trades, 7 won, 8 lost, net +82,294|
+stop 8%: November -56,208 + December +79,705 = +23,497 | 23 trades, 7 won, 16 lost, net -56,208|15 trades, 7 won, 8 lost, net +79,705|
