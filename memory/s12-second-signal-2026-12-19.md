@@ -86,3 +86,10 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - +2% / -2%: S12 250 trades, 76 won, -3,10,202 (generous -2,26,165); S15 900 trades, 283 won, -7,13,212 (generous -4,71,923). 0 of 12 months.
 - Grid: 0 of 72 cells positive for S12 and 0 of 72 for S15 (careful and generous counting). Best S12 +2%/-5% -1,84,691 (generous); best S15 +1.5%/-1% -3,83,721 (generous).
 - Why: at 10 lots a 1-2% move is Rs 1,000-2,500, charges about 500 a trade plus spread; entries are about 1 in 3 right. Matches "scalping does not work" (17 Dec).
+
+## S8 Adaptive (the LIVE strategy) with the 4% stop, 2026 (user, 20 Dec): FAILS
+`results-S8-2026-stop4.txt`, `results-S8-2026-stop-sweep.txt`.
+- 913 trades, 222 won (24%), **-5,86,838**; S8 as it is (engine on the 1-minute history, day stop off) -7,39,229. 1 of 12 months in profit (Feb +20,008).
+- 633 stops -17,55,826; 280 own exits +11,68,988. 61 signals skipped by the day stop. Drawdown -6,40,642.
+- Other stops: 5% -7,12,325, 7% -8,85,018, 10% -5,88,634 (4 months). Never profitable.
+- S8 itself: 2026 history -7.39 lakh, only Feb, Nov, Dec positive; matches the two-year retest (16 Dec). Live S8 continues by the user's decision (16 Dec); user buys and sells by hand since 18 Dec.
