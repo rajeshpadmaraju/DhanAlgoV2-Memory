@@ -48,14 +48,14 @@ def result(b, xt, xp, why):
                 sell=xp, why=why, gross=round(gross), net=round(gross - ch))
 
 # ── November and 1-15 Dec: the 1-minute history ──────────────────────────────
-def history_days():
+def history_days(first="2026-11-01", last="2026-12-15"):
     with contextlib.redirect_stdout(io.StringIO()):
         import hist
         from app.modules.strategies import config as cfg
         cfg.DAY_STOP_LOSS_PER_LOT = 0.0
         hist.context_days()
     out = {}
-    for day in [d for d in hist.DAYS if "2026-11-01" <= d <= "2026-12-15"]:
+    for day in [d for d in hist.DAYS if first <= d <= last]:
         with contextlib.redirect_stdout(io.StringIO()):
             tr = [t for t in hist.run(day, [S]) if t.strategy == S]
         T = [dict(e=t.entry_time, x=t.exit_time, ot=t.option_type.value, k=t.strike, ep=t.entry_price, xp=t.exit_price, why=t.exit_reason, net=t.net_pnl) for t in tr]

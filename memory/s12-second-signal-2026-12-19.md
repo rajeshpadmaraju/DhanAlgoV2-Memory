@@ -60,3 +60,10 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - Same trades and same 15 winners as 5%: every stop just loses about 1% less (about +900 a stop, 28 stops -> +22k).
 - 3% loses the winners: November 2 won of 26, -48,781. So 4% sits right next to a cliff; the best value on 45 trades is partly luck.
 - Fix on 19 Dec: 18 Dec trades now kept in `s12_trades_2026-12-18.json` (sorted by time; the server lists newest first, which skipped the 10:53 trade in one run).
+
+## 2025 test of the 4% stop + S12's own exits (user, 19 Dec): FAILS
+`year2025.py`, `results-2025-stop4.txt`, `results-2025-stop-sweep.txt`. 1-minute history, same simulation, 247 days.
+- 235 trades, 47 won (20%), **-4,41,217**; S12 as it is -4,08,850. **0 of 12 months in profit**; worst April -91,359; drawdown -4,41,648.
+- 163 trades hit the stop (-6,13,640); 72 S12 exits (+1,72,423). 33 signals skipped by the day stop.
+- Other stops 2025: 5% -3,84,674, 7% -4,67,063, 10% -4,20,722 (1 month in profit). No stop level saves it.
+- So the Nov-Dec 2026 gain (+68k) was those two months. Do NOT build "S12 + 4% stop". S12 stays paper only (matches the two-year retest of 16 Dec).

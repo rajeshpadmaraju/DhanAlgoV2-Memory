@@ -70,7 +70,7 @@
 - `two-year-retest-2026-12-16.md` — **read first**: on 482 days every existing strategy loses; December was the exception; recommendation: stop live.
 - `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
-- `s12-second-signal-2026-12-19.md` — S12 with "skip the first signal, take a same-side second one, +8% / -10%": Nov +7,074, Dec -14,023, both -6,949 (14 trades); with +10% / -5%: -1,050.
+- `s12-second-signal-2026-12-19.md` — S12 with "skip the first signal, take a same-side second one, +8% / -10%": Nov +7,074, Dec -14,023, both -6,949 (14 trades); with +10% / -5%: -1,050. Every signal + 4% stop: Nov-Dec 2026 +68k but 2025 -4.41 lakh, 0 of 12 months.
 - `nifty-year-chart.md` — NIFTY chart with the whole year (19 Dec 2026): where the data comes from, how exact it is, how it stays up to date.
 - `day-replay.md` — the Replay tab (19 Dec 2026): a recorded day plays again, the user trades its signals on a simulated exchange; how it is built and how accurate it is.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
