@@ -1,6 +1,7 @@
 # NIFTY 50 tab (built 20 Dec 2026)
 
-Status: built and tested locally; **not committed, not deployed**. Asked for on 20 Dec: a new tab with the full
+Status: committed (backend 0d3fc7a, frontend a63b352) and **deployed 20 Dec 02:03 IST** with everything from 18-19 Dec
+(Replay, fine candles, S6 V2/V3, NIFTY history); server tests 1096 passed; backend restarted, NIFTY history serves. Asked for on 20 Dec: a new tab with the full
 last 12 months of NIFTY 50, easy to analyse with signals, with drawing tools. Strategies come later, as more rules.
 
 ## What it is
@@ -30,7 +31,7 @@ spot column (+10 recorded days exact). Highs/lows of spot days are ~3-5 points s
 `python -m scripts.nifty_history download 2025` and `... 2026` outside market hours once a fresh token is in (the
 20 Dec attempt got HTTP 401).
 
-## Before it works on the server
+## Open
 
-The server runs code from 18 Dec: Replay, fine candles, S6 V2/V3 and the NIFTY history store (19 Dec) are not on it
-yet. Deploying this tab means deploying all of those too.
+- The Dhan token had expired on 20 Dec (401 on REST, 429 on the feed): a new token is needed before Monday 09:05.
+- Then download Dhan's exact candles for 2025 and 2026 (see above).
