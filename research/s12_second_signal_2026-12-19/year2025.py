@@ -1,5 +1,5 @@
 """
-S12 Snap Back, every signal of 2025, with a 4% stop and S12's own exits (whichever first): month-by-month report.
+S12 Snap Back, every signal of a year (YEAR=2025 default), with a 4% stop and S12's own exits (whichever first): month-by-month report.
 Signals: S12's own engine on the 1-minute option history (research/history/hist.py), day stop off in the engine.
 Price path for the stop: 1-minute bars of the traded strike (a bar is known at its end; a bar that opens under the stop
 sells at its open). Stop fills 0.5% worse. One trade at a time; day stop Rs 1,000 per lot (no new trade once the day is
@@ -14,13 +14,14 @@ R = load("run"); A = load("all_signals")
 A.R = R
 
 if __name__ == "__main__":
-    hd = R.history_days("2025-01-01", "2025-12-31")
+    YEAR = os.environ.get("YEAR", "2025")
+    hd = R.history_days(f"{YEAR}-01-01", f"{YEAR}-12-31")
     days = {d: (v[0], (lambda b, v=v: v[1].get((b["ot"], b["k"]), []))) for d, v in hd.items()}
     rows = A.simulate(days, own_exit=True)
     base = {d: v[0] for d, v in hd.items()}
     T = [r for r in rows if "net" in r]
     stop = f"{R.STOP:.0%}"
-    print(f"S12 2025, every signal, -{stop} stop + S12's own exits, 10 lots, after charges. {len(hd)} trading days.\n")
+    print(f"S12 {YEAR} ({min(hd)} to {max(hd)}), every signal, -{stop} stop + S12's own exits, 10 lots, after charges. {len(hd)} trading days.\n")
     head = f"{'Month':8s} {'Trades':>6s} {'Won':>4s} {'Net':>10s} | {'S12 as it is':>12s} | {'Best trade':>34s} | {'Worst trade':>34s} | {'Best day':>17s} | {'Worst day':>17s}"
     print(head); print("-" * len(head))
     months = collections.defaultdict(list)
@@ -39,7 +40,7 @@ if __name__ == "__main__":
         print(f"{m:8s} {len(X):6d} {sum(r['net'] > 0 for r in X):4d} {sum(r['net'] for r in X):+10,} | {s12:+12,.0f} | {f(best):>34s} | {f(worst):>34s} | "
               f"{bd[8:]}: {byday[bd]:+9,} | {wd[8:]}: {byday[wd]:+9,}")
     print("-" * len(head))
-    print(f"{'2025':8s} {tot['n']:6d} {tot['w']:4d} {tot['net']:+10,} | {tot['s12']:+12,.0f}")
+    print(f"{YEAR:8s} {tot['n']:6d} {tot['w']:4d} {tot['net']:+10,} | {tot['s12']:+12,.0f}")
     stops = [r for r in T if r["why"].startswith("stop")]; own = [r for r in T if not r["why"].startswith("stop")]
     print(f"\nExits: {len(stops)} at the stop (net {sum(r['net'] for r in stops):+,}), {len(own)} by S12's own exit (net {sum(r['net'] for r in own):+,}).")
     print(f"Skipped signals: {sum('skip' in r for r in rows)} ({collections.Counter(r['skip'] for r in rows if 'skip' in r)})")
@@ -49,4 +50,4 @@ if __name__ == "__main__":
     for r in sorted(T, key=lambda r: (r["day"], r["e"])):
         eq += r["net"]; peak = max(peak, eq); dd = min(dd, eq - peak)
     print(f"Largest fall from a high (drawdown): {dd:+,}")
-    json.dump(rows, open(os.path.join(H, f"results-2025-stop{R.STOP:g}-own-exits.json"), "w"), indent=1, default=str)
+    json.dump(rows, open(os.path.join(H, f"results-{YEAR}-stop{R.STOP:g}-own-exits.json"), "w"), indent=1, default=str)

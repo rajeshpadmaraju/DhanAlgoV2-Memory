@@ -67,3 +67,10 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - 163 trades hit the stop (-6,13,640); 72 S12 exits (+1,72,423). 33 signals skipped by the day stop.
 - Other stops 2025: 5% -3,84,674, 7% -4,67,063, 10% -4,20,722 (1 month in profit). No stop level saves it.
 - So the Nov-Dec 2026 gain (+68k) was those two months. Do NOT build "S12 + 4% stop". S12 stays paper only (matches the two-year retest of 16 Dec).
+
+## 2026 (1 Jan - 15 Dec, 1-minute history) with the 4% stop + S12's own exits (user, 19/20 Dec): FAILS
+`results-2026-stop4.txt`, `results-2026-stop-sweep.txt` (`year2025.py` with YEAR=2026).
+- 234 trades, 50 won, **-2,93,709**; S12 as it is -5,77,328. 3 of 12 months in profit (Jun +4,002, Nov +14,247, Dec 1-15 +14,413).
+- Worst months Oct -82,860, Jan -74,901, Apr -56,477. Drawdown -3,65,395. 175 stops (-7,14,327), 59 S12 exits (+4,20,618).
+- Other stops: 5% -2,14,023 (3 months), 7% -3,25,899, 10% -4,06,029. The stop halves S12's 2026 loss but never makes it profitable.
+- With 2025: two full years lose. Final: do not build; S12 stays paper only.
