@@ -1,0 +1,60 @@
+Level 2 (user, 20 Dec 2026): does OI build-up between 09:15 and 10:30 tell the direction of NIFTY?
+Data: 1-minute option history (ATM-10..ATM+10, CE and PE, OI at the end of each minute, NIFTY spot), 2026 and 2025.
+At each decision minute t from 09:30 to 10:30 (every minute), near the money = the 11 strikes ATM-5..ATM+5:
+
+ Signal 1, "writing balance": (PE OI added - CE OI added) / near-money OI at the start, over a lookback L
+          (15 minutes, and since 09:15). More PE written = support below = UP; more CE written = DOWN.
+ Signal 2, "build-up type" of the ATM CE and the ATM PE over the last 15 minutes (price and OI together):
+          long build-up (price up, OI up), short build-up (price down, OI up), short covering (price up, OI down),
+          long unwinding (price down, OI down). Bullish read: CE long build-up / short covering, PE short build-up / long
+          unwinding; bearish the mirror. Both legs agreeing = signal.
+ Outcome: NIFTY's move over the next 15 and 30 minutes, in the signal's direction; and the trade: buy the ATM option of
+          the signal's side at its close + 0.5%, sell 15 / 30 minutes later at its close - 0.5%.
+Strength: the 2026 values are cut into fifths (quintiles); the same cut points are used on 2025 (no peeking).
+Run: cd ~/Developer/DhanAlgoBackendV2 && .venv/bin/python <this file>
+
+-- Signal 1: writing balance over the last 15 minutes, 2026 --
+fifth (by 2026 cut points)      cases  days | NIFTY 15m right    pts | NIFTY 30m right    pts | option 15m  won | option 30m  won
+strong DOWN (bottom fifth)       2831   176 |             49%   -0.9 |             54%   +0.5 |     -1.66%  43% |     -1.88%  46%
+down                             2830   215 |             49%   -1.3 |             50%   -0.6 |     -1.77%  43% |     -1.65%  42%
+neutral                          2831   225 |       (no side)
+up                               2830   213 |             49%   -0.7 |             50%   +0.0 |     -0.63%  40% |     -1.00%  41%
+strong UP (top fifth)            2830   170 |             52%   +0.4 |             51%   -1.5 |     -0.67%  44% |     -1.45%  43%
+
+-- Signal 1: writing balance over the last 15 minutes, 2025 --
+fifth (by 2026 cut points)      cases  days | NIFTY 15m right    pts | NIFTY 30m right    pts | option 15m  won | option 30m  won
+strong DOWN (bottom fifth)       2905   175 |             55%   +4.7 |             56%   +6.9 |     +0.97%  46% |     +0.65%  46%
+down                             3296   226 |             48%   +0.3 |             48%   -1.9 |     -1.68%  39% |     -2.83%  39%
+neutral                          3394   238 |       (no side)
+up                               3209   218 |             53%   +0.8 |             54%   +0.4 |     -0.69%  45% |     -0.89%  47%
+strong UP (top fifth)            2263   154 |             53%   +2.4 |             52%   +2.5 |     +0.41%  45% |     -0.10%  44%
+
+-- Signal 1: writing balance since 09:15, 2026 --
+fifth (by 2026 cut points)      cases  days | NIFTY 15m right    pts | NIFTY 30m right    pts | option 15m  won | option 30m  won
+strong DOWN (bottom fifth)       2833    89 |             55%   +2.8 |             59%   +4.4 |     -0.67%  47% |     -1.37%  48%
+down                             2828   138 |             47%   -2.8 |             53%   -1.1 |     -2.56%  40% |     -1.54%  44%
+neutral                          2830   154 |       (no side)
+up                               2832   142 |             51%   -1.3 |             51%   -2.5 |     -0.91%  43% |     -1.36%  45%
+strong UP (top fifth)            2828    92 |             50%   +0.1 |             53%   -1.1 |     -1.03%  42% |     -1.98%  43%
+
+-- Signal 1: writing balance since 09:15, 2025 --
+fifth (by 2026 cut points)      cases  days | NIFTY 15m right    pts | NIFTY 30m right    pts | option 15m  won | option 30m  won
+strong DOWN (bottom fifth)       2484    80 |             48%   -0.8 |             48%   -3.7 |     -3.20%  39% |     -6.10%  36%
+down                             3683   159 |             47%   +0.4 |             48%   -0.1 |     -1.31%  39% |     -1.54%  39%
+neutral                          4085   179 |       (no side)
+up                               2699   124 |             52%   -1.0 |             51%   -0.7 |     -1.51%  43% |     -1.00%  45%
+strong UP (top fifth)            2115    65 |             47%   +0.2 |             45%   -3.7 |     -2.26%  38% |     -6.22%  38%
+
+-- Signal 2: ATM CE and PE build-up agree (DOWN / mixed / UP), 2026 --
+fifth (by 2026 cut points)      cases  days | NIFTY 15m right    pts | NIFTY 30m right    pts | option 15m  won | option 30m  won
+strong DOWN (bottom fifth)       6216   230 |             50%   -1.2 |             51%   -0.9 |     -1.82%  43% |     -1.75%  43%
+neutral                          1449   222 |       (no side)
+strong UP (top fifth)            6455   232 |             52%   +0.2 |             51%   -0.2 |     -0.90%  43% |     -1.14%  43%
+   most common: CE short / PE long 4406, CE long / PE short 4309, CE covering / PE short 1709, CE short / PE covering 1323, CE short / PE short 1088, CE unwinding / PE long 473
+
+-- Signal 2: ATM CE and PE build-up agree (DOWN / mixed / UP), 2025 --
+fifth (by 2026 cut points)      cases  days | NIFTY 15m right    pts | NIFTY 30m right    pts | option 15m  won | option 30m  won
+strong DOWN (bottom fifth)       6213   245 |             51%   +1.4 |             51%   +2.1 |     -0.85%  42% |     -0.80%  42%
+neutral                          2253   240 |       (no side)
+strong UP (top fifth)            6508   247 |             53%   +0.9 |             53%   +1.4 |     -0.39%  45% |     -1.03%  45%
+   most common: CE long / PE short 4195, CE short / PE long 4185, CE covering / PE short 1782, CE short / PE short 1644, CE short / PE covering 1490, CE unwinding / PE long 518

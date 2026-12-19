@@ -1,0 +1,8 @@
+2026 read at 09:45 -> NIFTY at 12:00: strongest fifths right 64% | most PE written: NIFTY +4.3 pts | most CE written: -23.6 pts | days 232
+2026 read at 09:45 -> NIFTY at 15:15: strongest fifths right 58% | most PE written: NIFTY +13.7 pts | most CE written: -58.0 pts | days 232
+2026 read at 10:15 -> NIFTY at 12:00: strongest fifths right 54% | most PE written: NIFTY -1.8 pts | most CE written: +0.0 pts | days 232
+2026 read at 10:15 -> NIFTY at 15:15: strongest fifths right 55% | most PE written: NIFTY -12.7 pts | most CE written: -16.1 pts | days 232
+2025 read at 09:45 -> NIFTY at 12:00: strongest fifths right 54% | most PE written: NIFTY -2.1 pts | most CE written: +2.8 pts | days 247
+2025 read at 09:45 -> NIFTY at 15:15: strongest fifths right 56% | most PE written: NIFTY +13.8 pts | most CE written: +11.6 pts | days 247
+2025 read at 10:15 -> NIFTY at 12:00: strongest fifths right 51% | most PE written: NIFTY -11.0 pts | most CE written: -2.3 pts | days 247
+2025 read at 10:15 -> NIFTY at 15:15: strongest fifths right 52% | most PE written: NIFTY -16.1 pts | most CE written: -15.6 pts | days 247
