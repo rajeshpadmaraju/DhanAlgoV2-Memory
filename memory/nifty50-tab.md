@@ -26,12 +26,7 @@ GZip middleware (a year of 1m candles: ~7 MB JSON, 1.2 MB gzipped).
 
 ## Data on the server
 
-`data/nifty/nifty-1m-2025.csv.gz` (248 days) and `-2026.csv.gz` (238 days) built on 20 Dec from the option history's
-spot column (+10 recorded days exact). Highs/lows of spot days are ~3-5 points short. Dhan's exact candles: run
-`python -m scripts.nifty_history download 2025` and `... 2026` outside market hours once a fresh token is in (the
-20 Dec attempt got HTTP 401).
-
-## Open
-
-- The Dhan token had expired on 20 Dec (401 on REST, 429 on the feed): a new token is needed before Monday 09:05.
-- Then download Dhan's exact candles for 2025 and 2026 (see above).
+`data/nifty/nifty-1m-2025.csv.gz` (249 days) and `-2026.csv.gz` (239 days, to 18 Dec): all Dhan's own 1-minute index
+candles (exact), downloaded 20 Dec 02:11 IST after the new token (`python -m scripts.nifty_history download YEAR`).
+The spot-built days they replaced were 2-6 points short at the highs/lows (12-month high 26,371.05 -> 26,373.20,
+low 22,185.65 -> 22,179.90). New days are added from the recorded ticks at each start-up (exact too).
