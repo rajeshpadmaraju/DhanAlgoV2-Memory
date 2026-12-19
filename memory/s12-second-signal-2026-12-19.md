@@ -80,3 +80,9 @@ User's rule: skip the day's first S12 signal; if the second signal is on the sam
 - 832 trades, 158 won (19%), **-4,75,439**; S15 as it is (engine, day stop off) -8,93,653. 3 of 12 months in profit (Jan +63,380, Aug +18,882, Dec 1-15 +4,882).
 - 630 stops -17,44,576; 202 own exits +12,69,137. 75 signals skipped by the day stop. Drawdown -5,89,008.
 - Other stops: 5% -6,42,134, 7% -7,40,578, 10% -4,44,763 (4 months). Halves the loss, never profitable.
+
+## Small targets and stops on 2026 (user, 20 Dec): NONE positive
+`grid.py`, `grid-2026.txt`, `results-*-2026-t2-s2.txt`. Every signal, +T% / -S%, else 15:10, T and S each 1, 1.5, 2, 3, 4, 5%.
+- +2% / -2%: S12 250 trades, 76 won, -3,10,202 (generous -2,26,165); S15 900 trades, 283 won, -7,13,212 (generous -4,71,923). 0 of 12 months.
+- Grid: 0 of 72 cells positive for S12 and 0 of 72 for S15 (careful and generous counting). Best S12 +2%/-5% -1,84,691 (generous); best S15 +1.5%/-1% -3,83,721 (generous).
+- Why: at 10 lots a 1-2% move is Rs 1,000-2,500, charges about 500 a trade plus spread; entries are about 1 in 3 right. Matches "scalping does not work" (17 Dec).

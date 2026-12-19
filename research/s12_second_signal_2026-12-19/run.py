@@ -36,8 +36,11 @@ def exit_on(path, entry_at, buy, day):
         if t <= entry_at: continue
         if t >= sq: return t, round(o * (1 - SLIP), 2), "15:10 sell"
         if o <= stp: return t, round(o * (1 - SLIP), 2), f"stop -{STOP:.0%} (gap)"
-        if l <= stp: return t, round(min(stp, l if h == l else stp) * (1 - SLIP), 2), f"stop -{STOP:.0%}"
-        if h >= tgt: return t, tgt, f"target +{TARGET:.0%}"
+        hit_stop, hit_tgt = l <= stp, h >= tgt
+        if hit_stop and hit_tgt and os.environ.get("BOTH") == "target":   # a bar that touched both: optimistic reading
+            return t, tgt, f"target +{TARGET:.0%} (bar touched both)"
+        if hit_stop: return t, round(min(stp, l if h == l else stp) * (1 - SLIP), 2), f"stop -{STOP:.0%}" + (" (bar touched both)" if hit_tgt else "")
+        if hit_tgt: return t, tgt, f"target +{TARGET:.0%}"
         last = l if h == l else o
     return None, round(last * (1 - SLIP), 2), "no price after"
 
