@@ -1,0 +1,39 @@
+2026-12-08: entry 09:20:21, NIFTY 25918.45, strike 25900, straddle 128.00 = 0.49% of NIFTY, spread CE 0.20 PE 0.10
+   CE: sold 76.10 (LTP 76.10, ask 76.30); stop 95.12 touched 09:33:41 at 96.55 (ticks); bought back 101.25 at 09:34:02 = +6.4% past the stop; leg -16,348
+   PE: sold 51.90 (LTP 52.00, ask 52.00); no stop (ticks, 25148 ticks); bought back 1.00 at 15:10:12; leg +33,085
+   NET on our recording (650 qty, after charges): +16,495
+   1-minute history backtest, same day: stop at its price +16,721, next minute's close +14,990, minute's high +14,107
+
+2026-12-15: entry 09:20:21, NIFTY 26009.70, strike 26000, straddle 133.35 = 0.51% of NIFTY, spread CE 0.10 PE 0.05
+   CE: sold 77.95 (LTP 78.10, ask 78.05); stop 97.44 touched 09:21:46 at 97.70 (ticks); bought back 99.30 at 09:21:53 = +1.9% past the stop; leg -13,877
+   PE: sold 55.40 (LTP 55.50, ask 55.45); stop 69.25 touched 09:24:31 at 71.70 (ticks); bought back 71.70 at 09:24:56 = +3.5% past the stop; leg -10,595
+   NET on our recording (650 qty, after charges): -24,740
+   1-minute history backtest, same day: stop at its price +44,547, next minute's close +36,770, minute's high +39,319
+
+Other entry times and stops on the recorded days (net ₹):
+  entry 09:20: stop 20%: +22,055 / -21,716 | stop 25%: +16,495 / -24,740 | stop 30%: +16,495 / -26,821   (8 Dec / 15 Dec)
+  entry 09:30: stop 20%: +18,460 / +37,131 | stop 25%: +17,192 / +29,490 | stop 30%: +15,209 / +29,490   (8 Dec / 15 Dec)
+  entry 09:45: stop 20%: -1,795 / -20,938 | stop 25%: -1,795 / -23,767 | stop 30%: -1,795 / -31,538   (8 Dec / 15 Dec)
+  entry 10:00: stop 20%: -19,245 / -21,107 | stop 25%: -20,643 / +31,079 | stop 30%: -21,976 / +27,600   (8 Dec / 15 Dec)
+15 Dec and 8 Dec, 25% stop, by the exact entry time (net ₹ on our recording):
+history file, 15 Dec, the 26000 strike around the entry (minute, type, open, high, low, close):
+entry 09:19:30:  8 Dec   +21,695   15 Dec   -27,149
+entry 09:20:00:  8 Dec   +16,495   15 Dec   -24,740
+entry 09:20:30:  8 Dec   +20,397   15 Dec   -24,122
+entry 09:21:00:  8 Dec   +23,553   15 Dec   +42,728
+entry 09:21:30:  8 Dec   +15,878   15 Dec   +29,010
+entry 09:22:00:  8 Dec   +24,269   15 Dec   +28,296
+entry 09:23:00:  8 Dec   +19,819   15 Dec   +27,127
+entry 09:25:00:  8 Dec   +26,515   15 Dec   +26,473
+hist 09:19 CE o 78.95 h 79.5 l 71.1 c 77.2 spot 26005.15
+hist 09:19 PE o 57.35 h 65.3 l 56.65 c 57.5 spot 26005.15
+hist 09:20 CE o 77.25 h 85.45 l 77.2 c 84.85 spot 26019.7
+hist 09:20 PE o 56.65 h 57.5 l 49.8 c 50.25 spot 26019.7
+hist 09:21 CE o 84.3 h 102.15 l 80.5 c 101.35 spot 26049.0
+hist 09:21 PE o 49.75 h 52.6 l 39.4 c 39.65 spot 26049.0
+hist 09:22 CE o 102.4 h 102.8 l 93.25 c 95.7 spot 26042.25
+hist 09:22 PE o 38.85 h 42.6 l 38.6 c 40.25 spot 26042.25
+hist 09:23 CE o 95.1 h 95.7 l 74.05 c 74.7 spot 26003.0
+hist 09:23 PE o 40.55 h 59.85 l 40.25 c 59.85 spot 26003.0
+hist 09:24 CE o 72.0 h 74.7 l 62.35 c 65.15 spot 25984.0
+hist 09:24 PE o 64.85 h 72.85 l 59.85 c 68.3 spot 25984.0

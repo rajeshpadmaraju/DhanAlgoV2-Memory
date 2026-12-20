@@ -28,3 +28,14 @@ Status: the first thing in all these studies that was chosen on old years and he
 live: depends on stop fills, not checked against our own tick recordings, needs margin and is option SELLING (the user
 buys). Proposed to the user: paper only (needs a two-leg paper strategy like S6's engine), and check fills on recorded
 expiry days (8, 15 Dec) first. The skew direction signal is the second lead, paper only.
+
+## Fill check on our own recorded expiry days (8 and 15 Dec; recorded_check.py, results_recorded_check.txt)
+Sold at the recorded bid, bought back at the recorded ask, stop seen on the leg's ticks, filled at the next 30 s chain's ask.
+- Prices agree: the history's minute bars match our ticks; spreads at 09:20 are 0.05-0.20 on ₹50-80 options.
+- Stops fill 1.9% to 6.4% past the stop price (3 stops seen), i.e. about the "next minute's close" assumption.
+- 8 Dec: recording +16,495; history +14,107 to +16,721. Matches.
+- 15 Dec: recording −24,740 at 09:20:21, history +44,547. Cause: the history enters at the END of the 09:20 minute
+  (≈09:21:00). On our recording entry 09:20:00-09:20:30 gives −24k (both legs whipsawed out 09:21-09:25), entry
+  09:21:00 gives +42,728, 09:21:30-09:25 +26k to +29k. So a single day swings ±₹65k on 40 seconds of entry time.
+- Meaning: fills are realistic, the backtest is not flattered by prices; but day results are very noisy, two days prove
+  nothing either way, and the paper rule must enter at 09:21:00 exactly as tested. Still paper only.
