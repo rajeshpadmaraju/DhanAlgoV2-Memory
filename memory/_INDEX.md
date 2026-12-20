@@ -102,6 +102,7 @@
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
+| 2026-12-21 | `s8-conditions-search-2026-12-21.md`: 15 conditions and 629 pairs on S8 2025+2026: nothing positive in both years beyond chance |
 | 2026-12-21 | `cross-rule-recorded-days-2026-12-21.md`: the cross-10:00-14:30 rule on our recorded Dec days: S8 15 trades +45.7k (all 49: +67.9k), S12 0 trades (all 14: +77.7k) |
 | 2026-12-21 | `trend-filter-s8-s12-2026-12-21.md`: S8/S12 only when EMA20/50 and EMA50/SMA200 agree with the signal (2026): S8 loss halved but still −973/trade, S12 never passes |
 | 2026-12-21 | `day-replay.md`: buy a signal's option again any time that day ("YOU" desk); built and tested, not committed or deployed |

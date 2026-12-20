@@ -1,0 +1,102 @@
+S8 trades with a full reading: 2025 639 ( 639  -1,255  49% t -2.4), 2026 771 ( 771  -1,208  43% t -3.0)
+
+== 1. EVERY SINGLE CONDITION (trades, ₹ per trade, won, t) ==
+condition                                      | 2025                       | 2026                       | verdict
+side = CE                                      |  310  -1,239  47% t -1.5 |  383  -1,308  40% t -2.3 | 
+side = PE                                      |  329  -1,270  50% t -2.0 |  388  -1,108  46% t -2.0 | 
+
+signal = FADE_CE                               |   65  -3,360  38% t -1.1 |   76  -1,352  39% t -0.6 | 
+signal = FADE_PE                               |   67  -2,285  40% t -0.7 |  107  -1,064  38% t -0.6 | 
+signal = MOMO_DOWN                             |  158    -433  35% t -1.5 |  139    -883  35% t -2.5 | 
+signal = MOMO_UP                               |  151    -245  35% t -0.8 |  118    -462  37% t -1.4 | 
+signal = QUIET_CE                              |  106  -1,237  78% t -1.7 |  173  -1,183  58% t -1.8 | 
+signal = QUIET_PE                              |   92  -2,110  73% t -2.1 |  158  -2,106  43% t -3.6 | bad both years (worse than avg)
+
+time = 09:15-10:30                             |  102    -752  33% t -2.1 |   89  -1,056  36% t -2.3 | 
+time = 10:30-11:30                             |  318  -1,088  53% t -1.1 |  354  -1,464  45% t -2.2 | 
+time = 11:30-12:30                             |  123  -1,489  41% t -2.3 |  141  -1,041  40% t -1.9 | 
+time = 12:30-13:30                             |   69  -1,523  62% t -1.2 |  130  -1,200  48% t -1.0 | 
+time = 13:30+                                  |   27  -3,384  56% t -1.7 |   57    -284  44% t -0.2 | 
+
+EMA50/SMA200 = against                         |  272  -1,243  47% t -1.6 |  312  -1,494  41% t -2.4 | 
+EMA50/SMA200 = with                            |  367  -1,265  49% t -1.8 |  459  -1,013  44% t -1.9 | 
+
+EMA20/EMA50 = against                          |  148  -1,086  47% t -1.9 |  164    -276  43% t -0.3 | 
+EMA20/EMA50 = with                             |  491  -1,306  49% t -2.0 |  607  -1,459  43% t -3.3 | 
+
+price/EMA50 = against                          |   58  -1,693  66% t -1.1 |   94  -1,515  46% t -1.0 | 
+price/EMA50 = with                             |  581  -1,212  47% t -2.2 |  677  -1,165  43% t -2.8 | 
+
+RSI = against (<45)                            |   36    +919  78% t +0.4 |   62  -3,212  44% t -2.0 | 
+RSI = neutral                                  |   64  -4,652  53% t -2.4 |  116     -65  53% t -0.1 | 
+RSI = with (>55)                               |  539    -997  46% t -1.8 |  593  -1,222  41% t -2.9 | 
+
+ADX = 20-30                                    |  273  -1,036  50% t -1.3 |  297  -1,149  42% t -1.9 | 
+ADX = <20                                      |  192    -535  52% t -0.7 |  273    -831  45% t -1.4 | 
+ADX = >30                                      |  174  -2,395  42% t -1.9 |  201  -1,806  42% t -1.9 | 
+
+day move = against                             |  247    -554  48% t -0.7 |  297  -1,053  43% t -1.4 | 
+day move = with                                |  392  -1,697  49% t -2.4 |  474  -1,305  43% t -2.9 | 
+
+place in day range = far in signal's way       |  389  -1,415  50% t -2.0 |  457  -1,030  43% t -2.0 | 
+place in day range = far the other way         |   93  -1,225  44% t -1.2 |   98  -2,048  36% t -2.2 | 
+place in day range = middle                    |  157    -877  48% t -0.9 |  216  -1,203  46% t -1.5 | 
+
+cross = not today                              |  305  -1,111  48% t -1.5 |  334    -912  43% t -1.6 | 
+cross = today, 30-120 min                      |  183  -1,648  46% t -1.6 |  246  -1,623  47% t -2.3 | 
+cross = today, <30 min ago                     |   95  -1,560  47% t -1.2 |  102  -1,067  41% t -0.7 | 
+cross = today, >2 h                            |   56    -244  59% t -0.2 |   89  -1,329  38% t -1.6 | 
+
+trade of the day = 1st                         |  239  -1,527  55% t -1.2 |  233  -2,514  44% t -2.8 | 
+trade of the day = 2nd                         |  129  -2,311  47% t -2.5 |  177    -645  45% t -0.6 | 
+trade of the day = 3rd+                        |  271    -513  44% t -1.5 |  361    -641  42% t -1.6 | 
+
+after = a loss                                 |  175    -214  37% t -0.7 |  269  -1,024  36% t -3.1 | 
+after = a win                                  |  225  -1,777  50% t -2.8 |  269    -260  49% t -0.3 | 
+after = first                                  |  239  -1,527  55% t -1.2 |  233  -2,514  44% t -2.8 | 
+
+weekday = Fri                                  |   74  -5,207  53% t -2.1 |  128  -1,417  48% t -1.5 | 
+weekday = Mon                                  |  101    +614  68% t +0.4 |  166    -182  55% t -0.2 | 
+weekday = Sat                                  |    2 -16,114  50% t -0.9 |    0      +0   0% t +0.0 | 
+weekday = Sun                                  |    0      +0   0% t +0.0 |    3 +15,934  67% t +0.6 | 
+weekday = Thu                                  |  209  -1,214  33% t -2.8 |  128  -1,768  39% t -1.4 | 
+weekday = Tue                                  |  156  -1,187  46% t -1.3 |  228    -657  35% t -2.6 | 
+weekday = Wed                                  |   97     -78  61% t -0.1 |  118  -3,315  42% t -2.4 | 
+
+option price = 120-200                         |   95  -4,356  51% t -1.7 |  238  -1,600  42% t -1.8 | 
+option price = 60-120                          |  235  -1,562  58% t -2.0 |  282  -1,028  44% t -2.6 | 
+option price = <60                             |  296    -155  40% t -0.7 |  187     -10  41% t -0.0 | 
+option price = >200                            |   13  +1,879  54% t +0.2 |   64  -4,041  50% t -1.4 | 
+
+== 2. PAIRS OF CONDITIONS: positive in BOTH years, at least 30 trades in each ==
+pairs with enough trades: 629; positive in 2025: 66; of those also positive in 2026: 7
+  side = CE  AND  weekday = Mon                    | 2025   43  +1,938  65% t +0.6 | 2026   88    +569  51% t +0.5
+  time = 11:30-12:30  AND  option price = <60                    | 2025   89     +85  38% t +0.2 | 2026   60    +235  35% t +0.4
+  EMA50/SMA200 = with  AND  option price = <60                    | 2025  146    +109  40% t +0.3 | 2026  115     +55  40% t +0.2
+  EMA20/EMA50 = with  AND  option price = <60                    | 2025  200     +45  42% t +0.1 | 2026  131     +27  40% t +0.1
+  EMA50/SMA200 = with  AND  day move = against                | 2025   33     +83  42% t +0.1 | 2026   70    +777  51% t +0.4
+  signal = MOMO_DOWN  AND  cross = today, 30-120 min      | 2025   37    +451  38% t +0.5 | 2026   44     +25  45% t +0.0
+  EMA50/SMA200 = with  AND  weekday = Mon                    | 2025   62  +1,241  69% t +0.5 | 2026   95     +21  57% t +0.0
+by pure chance (2026 results shuffled, 200 times) that count would be 9.8 on average, up to 16 in 95% of tries
+
+== 3. PAIRS that are BAD in both years (the risky moments): per trade below -3,000 both years, 30+ trades each ==
+  ADX = 20-30  AND  trade of the day = 2nd                    | 2025   52  -3,954  44% t -3.0 | 2026   67  -3,798  39% t -3.3
+  time = 10:30-11:30  AND  cross = today, <30 min ago     | 2025   39  -3,166  44% t -1.0 | 2026   33  -3,666  27% t -1.4
+  trade of the day = 1st  AND  weekday = Thu                    | 2025   47  -3,628  36% t -2.6 | 2026   47  -3,156  38% t -1.4
+  after = first  AND  weekday = Thu                    | 2025   47  -3,628  36% t -2.6 | 2026   47  -3,156  38% t -1.4
+  after = a win  AND  weekday = Wed                    | 2025   39  -3,020  54% t -1.7 | 2026   39  -3,494  31% t -1.5
+
+== 4. A RULE CHOSEN ON 2025 ONLY, then tried on 2026 ==
+  #1 best of 2025: cross = today, >2 h AND trade of the day = 3rd+                   | 2025   43    +657  58% t +1.1 | 2026   61  -1,400  39% t -1.7
+  #2 best of 2025: time = 10:30-11:30 AND weekday = Mon                    | 2025   64  +2,585  77% t +1.1 | 2026   79  -1,175  54% t -1.0
+  #3 best of 2025: signal = MOMO_UP AND weekday = Tue                    | 2025   52    +548  50% t +1.1 | 2026  108    -364  37% t -1.0
+  #4 best of 2025: after = a loss AND weekday = Tue                    | 2025   54    +447  46% t +1.0 | 2026  117    -692  30% t -1.9
+  #5 best of 2025: day move = against AND option price = 60-120                 | 2025   73  +1,311  71% t +0.9 | 2026  108  -1,292  45% t -2.0
+  #6 best of 2025: trade of the day = 1st AND weekday = Mon                    | 2025   49  +2,813  69% t +0.9 | 2026   48    -791  56% t -0.5
+  #7 best of 2025: after = first AND weekday = Mon                    | 2025   49  +2,813  69% t +0.9 | 2026   48    -791  56% t -0.5
+  #8 best of 2025: signal = MOMO_DOWN AND time = 10:30-11:30            | 2025   58    +435  43% t +0.9 | 2026   49    -800  37% t -1.7
+  #9 best of 2025: place in day range = far in signal's way AND weekday = Mon                    | 2025   58  +2,226  71% t +0.9 | 2026   90    -687  48% t -0.6
+  #10 best of 2025: trade of the day = 1st AND weekday = Wed                    | 2025   46  +2,207  67% t +0.9 | 2026   48  -5,089  44% t -2.0
+  skip the 10 worst pairs of 2025, take all other S8 trades:
+    2025: kept  233    +937  56% t +0.9 | skipped  406  -2,514  44% t -4.5
+    2026: kept  323    -808  45% t -1.3 | skipped  448  -1,496  42% t -2.9
