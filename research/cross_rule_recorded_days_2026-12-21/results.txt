@@ -1,0 +1,89 @@
+TRADES
+| Day | Time | Str | Option | Buy → Sell | Exit | Net ₹ | EMA50−SMA200 | Last cross | Rule |
+|---|---|---|---|---|---|---|---|---|---|
+| 03 Dec Thu | 10:48 | S12* | 25550 CE | 221.55 → 268.65 (11:19) | hold_time_exceeded | +30,168 | -24.5 | down 10:22 | skip: cross against the signal |
+| 03 Dec Thu | 11:06 | S8* | 25650 CE | 202.31 → 206.74 (11:21) | wall_collapse_exit | +2,515 | -26.5 | down 10:22 | skip: cross against the signal |
+| 03 Dec Thu | 12:07 | S12* | 25550 CE | 203.81 → 194.92 (12:38) | hold_time_exceeded | -6,129 | -48.9 | down 10:22 | skip: cross against the signal |
+| 03 Dec Thu | 12:53 | S12* | 25500 CE | 213.79 → 249.22 (13:23) | hold_time_exceeded | +22,609 | -69.3 | down 10:22 | skip: cross against the signal |
+| 03 Dec Thu | 13:08 | S8* | 25550 CE | 226.05 → 220.09 (13:17) | wall_collapse_exit | -4,262 | -53.5 | down 10:22 | skip: cross against the signal |
+| 03 Dec Thu | 13:32 | S8* | 25600 CE | 204.82 → 224.10 (13:35) | wall_collapse_exit | +12,145 | -20.5 | down 10:22 | skip: cross against the signal |
+| 03 Dec Thu | 13:58 | S8* | 25600 CE | 212.11 → 222.55 (14:00) | profit_target_exit | +6,399 | +13.2 | up 13:43 | **TAKE** |
+| 04 Dec Fri | 10:30 | S8* | 25650 CE | 193.49 → 217.71 (10:35) | wall_collapse_exit | +15,367 | +38.1 | up 13:43 (03 Dec) | skip: no cross today |
+| 04 Dec Fri | 10:50 | S12* | 25750 PE | 136.65 → 136.02 (11:06) | trailing_stop_exit | -666 | +76.4 | up 13:43 (03 Dec) | skip: cross against the signal |
+| 04 Dec Fri | 10:50 | S8* | 25750 CE | 180.78 → 186.36 (10:56) | wall_collapse_exit | +3,294 | +76.4 | up 13:43 (03 Dec) | skip: no cross today |
+| 04 Dec Fri | 11:15 | S8* | 25800 CE | 163.76 → 158.48 (11:30) | wall_collapse_exit | -3,725 | +99.9 | up 13:43 (03 Dec) | skip: no cross today |
+| 04 Dec Fri | 11:52 | S8* | 25750 PE | 154.12 → 158.85 (12:07) | wall_collapse_exit | +2,784 | +73.5 | up 13:43 (03 Dec) | skip: cross against the signal |
+| 04 Dec Fri | 13:11 | S8* | 25700 PE | 117.64 → 111.84 (13:14) | wall_collapse_exit | -3,991 | -17.4 | down 12:45 | **TAKE** |
+| 04 Dec Fri | 13:33 | S8* | 25700 CE | 173.24 → 181.75 (13:37) | profit_target_exit | +5,207 | -18.1 | down 12:45 | skip: cross against the signal |
+| 07 Dec Mon | 10:30 | S8* | 25750 CE | 110.20 → 115.60 (10:35) | profit_target_exit | +3,286 | +11.8 | up 14:55 (04 Dec) | skip: no cross today |
+| 07 Dec Mon | 11:04 | S8* | 25750 CE | 129.65 → 136.05 (11:16) | profit_target_exit | +3,905 | +7.2 | up 14:55 (04 Dec) | skip: no cross today |
+| 07 Dec Mon | 11:42 | S8* | 25750 CE | 114.64 → 113.43 (11:45) | wall_collapse_exit | -1,009 | +12.9 | up 14:55 (04 Dec) | skip: no cross today |
+| 07 Dec Mon | 12:30 | S8* | 25750 PE | 101.25 → 106.25 (12:30) | profit_target_exit | +3,041 | -16.4 | down 12:02 | **TAKE** |
+| 07 Dec Mon | 12:47 | S8* | 25750 CE | 111.38 → 110.54 (12:55) | wall_collapse_exit | -764 | -2.8 | down 12:02 | skip: cross against the signal |
+| 08 Dec Tue | 09:46 | S8* | 25950 CE | 70.98 → 70.42 (09:56) | hold_time_exceeded | -284 | +113.4 | up 14:48 (07 Dec) | skip: no cross today |
+| 08 Dec Tue | 10:09 | S8* | 26000 CE | 50.05 → 97.76 (10:19) | hold_time_exceeded | +15,390 | +130.4 | up 14:48 (07 Dec) | skip: no cross today |
+| 08 Dec Tue | 10:31 | S12* | 26100 PE | 50.25 → 54.73 (10:35) | trailing_stop_exit | +2,782 | +165.1 | up 14:48 (07 Dec) | skip: cross against the signal |
+| 08 Dec Tue | 10:56 | S12* | 26100 PE | 51.38 → 44.97 (11:05) | sl_premium | -4,285 | +165.7 | up 14:48 (07 Dec) | skip: cross against the signal |
+| 08 Dec Tue | 11:20 | S8* | 26100 CE | 67.18 → 77.11 (11:30) | hold_time_exceeded | +3,122 | +148.0 | up 14:48 (07 Dec) | skip: no cross today |
+| 08 Dec Tue | 11:27 | S12* | 26100 PE | 38.52 → 31.99 (11:28) | sl_premium | -4,343 | +141.7 | up 14:48 (07 Dec) | skip: cross against the signal |
+| 08 Dec Tue | 11:51 | S8* | 26100 PE | 44.42 → 69.08 (12:01) | hold_time_exceeded | +7,918 | +111.6 | up 14:48 (07 Dec) | skip: cross against the signal |
+| 09 Dec Wed | 10:30 | S8* | 25950 PE | 175.90 → 185.99 (10:44) | wall_collapse_exit | +6,228 | -5.1 | down 10:25 | **TAKE** |
+| 09 Dec Wed | 11:24 | S8* | 25950 CE | 214.82 → 216.26 (11:34) | wall_collapse_exit | +556 | -34.2 | down 10:25 | skip: cross against the signal |
+| 09 Dec Wed | 11:49 | S8* | 25950 PE | 163.36 → 160.49 (12:03) | wall_collapse_exit | -2,161 | -15.1 | down 10:25 | **TAKE** |
+| 09 Dec Wed | 12:40 | S8* | 25950 CE | 230.65 → 221.71 (12:41) | wall_collapse_exit | -6,202 | -10.6 | down 10:25 | skip: cross against the signal |
+| 10 Dec Thu | 12:33 | S8* | 25850 PE | 139.62 → 138.01 (12:37) | wall_collapse_exit | -1,307 | -21.6 | down 10:26 | **TAKE** |
+| 10 Dec Thu | 13:10 | S8* | 25800 PE | 128.82 → 135.15 (13:16) | profit_target_exit | +3,861 | -22.2 | down 10:26 | **TAKE** |
+| 11 Dec Fri | 11:21 | S8 | 25650 CE | 166.65 → 164.40 (11:26) | wall_collapse_exit | -1,764 | -40.8 | down 10:26 (10 Dec) | skip: cross against the signal |
+| 11 Dec Fri | 11:47 | S8 | 25700 CE | 159.29 → 158.98 (11:53) | wall_collapse_exit | -494 | -25.1 | down 10:26 (10 Dec) | skip: cross against the signal |
+| 11 Dec Fri | 12:33 | S8 | 25800 CE | 143.14 → 180.49 (12:47) | wall_collapse_exit | +23,963 | +34.4 | up 12:16 | **TAKE** |
+| 11 Dec Fri | 12:42 | S12* | 25800 PE | 123.54 → 108.06 (12:48) | sl_premium | -10,280 | +52.8 | up 12:16 | skip: cross against the signal |
+| 11 Dec Fri | 13:02 | S8 | 25850 CE | 171.48 → 185.39 (13:15) | wall_collapse_exit | +8,713 | +94.3 | up 12:16 | **TAKE** |
+| 11 Dec Fri | 13:52 | S8 | 25850 CE | 165.57 → 169.40 (13:56) | wall_collapse_exit | +2,182 | +117.3 | up 12:16 | **TAKE** |
+| 14 Dec Mon | 10:37 | S8 | 25950 CE | 96.56 → 81.24 (10:44) | wall_collapse_exit | -10,135 | +4.3 | up 12:16 (11 Dec) | skip: no cross today |
+| 14 Dec Mon | 11:37 | S8 | 25900 CE | 95.65 → 100.35 (11:38) | profit_target_exit | +2,855 | -21.8 | down 10:44 | skip: cross against the signal |
+| 14 Dec Mon | 11:54 | S8 | 25900 CE | 89.95 → 74.38 (12:05) | wall_collapse_exit | -10,287 | -21.9 | down 10:44 | skip: cross against the signal |
+| 14 Dec Mon | 12:17 | S12* | 25800 CE | 108.89 → 150.94 (12:41) | trailing_stop_exit | +27,065 | -47.2 | down 10:44 | skip: cross against the signal |
+| 15 Dec Tue | 09:46 | S8 | 25900 PE | 66.51 → 106.94 (09:56) | hold_time_exceeded | +13,016 | +45.5 | up 15:18 (14 Dec) | skip: cross against the signal |
+| 15 Dec Tue | 10:48 | S8 | 25900 CE | 49.24 → 43.43 (10:55) | trailing_stop_exit | -1,970 | -12.3 | down 10:16 | skip: cross against the signal |
+| 15 Dec Tue | 11:25 | S8 | 25900 CE | 54.07 → 58.58 (11:36) | hold_time_exceeded | +1,374 | -5.6 | down 10:16 | skip: cross against the signal |
+| 15 Dec Tue | 11:58 | S8 | 25850 PE | 35.60 → 25.92 (12:01) | sl_premium | -3,215 | +4.8 | up 11:31 | skip: cross against the signal |
+| 15 Dec Tue | 12:16 | S8 | 25900 CE | 44.52 → 56.89 (12:26) | hold_time_exceeded | +3,931 | +2.7 | up 11:31 | **TAKE** |
+| 16 Dec Wed | 10:30 | S8 | 25800 CE | 188.26 → 194.72 (10:34) | wall_collapse_exit | +3,854 | -99.7 | down 14:58 (15 Dec) | skip: cross against the signal |
+| 16 Dec Wed | 11:00 | S8 | 25750 CE | 212.98 → 214.05 (11:07) | wall_collapse_exit | +319 | -64.8 | down 14:58 (15 Dec) | skip: cross against the signal |
+| 16 Dec Wed | 11:39 | S8 | 25750 PE | 162.99 → 146.51 (11:44) | wall_collapse_exit | -10,990 | -42.9 | down 14:58 (15 Dec) | skip: no cross today |
+| 16 Dec Wed | 12:37 | S12 | 25700 CE | 186.18 → 202.31 (13:08) | hold_time_exceeded | +10,130 | -51.1 | down 14:58 (15 Dec) | skip: cross against the signal |
+| 16 Dec Wed | 13:39 | S8 | 25700 PE | 152.63 → 151.76 (13:42) | wall_collapse_exit | -847 | -33.5 | down 14:58 (15 Dec) | skip: no cross today |
+| 17 Dec Thu | 10:30 | S8 | 25550 CE | 176.38 → 167.58 (10:31) | wall_collapse_exit | -6,028 | -87.2 | down 14:58 (15 Dec) | skip: cross against the signal |
+| 17 Dec Thu | 10:58 | S8 | 25600 CE | 164.24 → 164.08 (10:59) | wall_collapse_exit | -404 | -30.1 | down 14:58 (15 Dec) | skip: cross against the signal |
+| 17 Dec Thu | 12:12 | S12 | 25650 PE | 136.43 → 148.73 (12:42) | hold_time_exceeded | +7,722 | +36.0 | up 11:53 | skip: cross against the signal |
+| 17 Dec Thu | 12:55 | S8 | 25650 CE | 174.67 → 159.40 (13:00) | wall_collapse_exit | -10,223 | +55.6 | up 11:53 | **TAKE** |
+| 17 Dec Thu | 12:57 | S12 | 25650 PE | 132.81 → 152.53 (13:10) | trailing_stop_exit | +12,542 | +55.8 | up 11:53 | skip: cross against the signal |
+| 18 Dec Fri | 10:31 | S8 | 25650 CE | 147.46 → 154.70 (10:40) | profit_target_exit | +4,423 | +12.7 | up 10:16 | **TAKE** |
+| 18 Dec Fri | 10:53 | S12 | 25700 PE | 110.55 → 96.61 (11:05) | sl_premium | -9,261 | +41.2 | up 10:16 | skip: cross against the signal |
+| 18 Dec Fri | 11:03 | S8 | 25750 CE | 135.37 → 139.62 (11:39) | wall_collapse_exit | +2,501 | +50.9 | up 10:16 | **TAKE** |
+| 18 Dec Fri | 11:20 | S12 | 25750 PE | 114.12 → 113.98 (11:38) | trailing_stop_exit | -314 | +72.0 | up 10:16 | skip: cross against the signal |
+| 18 Dec Fri | 13:31 | S8 | 25700 PE | 104.77 → 85.99 (13:42) | wall_collapse_exit | -12,392 | +7.4 | up 10:16 | skip: cross against the signal |
+| 18 Dec Fri | 13:58 | S8 | 25750 CE | 134.37 → 131.94 (14:12) | wall_collapse_exit | -1,831 | +8.7 | up 10:16 | **TAKE** |
+
+DAYS
+| Day | S8 all | S8 rule | S12 all | S12 rule | Both, all | Both, rule |
+|---|---|---|---|---|---|---|
+| 03 Dec Thu | +16,797 (4) | +6,399 (1) | +46,648 (3) | — | +63,444 (7) | +6,399 (1) |
+| 04 Dec Fri | +18,936 (6) | -3,991 (1) | -666 (1) | — | +18,270 (7) | -3,991 (1) |
+| 07 Dec Mon | +8,459 (5) | +3,041 (1) | — | — | +8,459 (5) | +3,041 (1) |
+| 08 Dec Tue | +26,146 (4) | — | -5,846 (3) | — | +20,300 (7) | — |
+| 09 Dec Wed | -1,580 (4) | +4,067 (2) | — | — | -1,580 (4) | +4,067 (2) |
+| 10 Dec Thu | +2,554 (2) | +2,554 (2) | — | — | +2,554 (2) | +2,554 (2) |
+| 11 Dec Fri | +32,601 (5) | +34,858 (3) | -10,280 (1) | — | +22,320 (6) | +34,858 (3) |
+| 14 Dec Mon | -17,567 (3) | — | +27,065 (1) | — | +9,498 (4) | — |
+| 15 Dec Tue | +13,137 (5) | +3,931 (1) | — | — | +13,137 (5) | +3,931 (1) |
+| 16 Dec Wed | -7,664 (4) | — | +10,130 (1) | — | +2,466 (5) | — |
+| 17 Dec Thu | -16,655 (3) | -10,223 (1) | +20,264 (2) | — | +3,609 (5) | -10,223 (1) |
+| 18 Dec Fri | -7,299 (4) | +5,093 (3) | -9,575 (2) | — | -16,874 (6) | +5,093 (3) |
+| **Total** | **+67,865 (49)** | **+45,728 (15)** | **+77,739 (14)** | **+0 (0)** | **+145,603 (63)** | **+45,728 (15)** |
+
+SUMMARY
+S8: all 49 trades, 27 won, net +67,865, +1,385 each | TAKEN 15 trades, 10 won, net +45,728, +3,049 each | skipped 34 trades, 17 won, net +22,136, +651 each
+   skipped because: cross against the signal 22 (+4,760); no cross today 12 (+17,376)
+S12: all 14 trades, 7 won, net +77,739, +5,553 each | TAKEN 0 trades, 0 won, net +0 | skipped 14 trades, 7 won, net +77,739, +5,553 each
+   skipped because: cross against the signal 14 (+77,739)
