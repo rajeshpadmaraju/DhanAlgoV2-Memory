@@ -56,4 +56,4 @@ The user asked to pick any number of strategies for a replay; all their signals 
   strategies of 18 Dec (47 signals) play the whole day in 8.1 s; S8 + S15 signalled 10:31:57 together and both were
   held at once. The test run was deleted.
 - Note: switching Sells to Algo AFTER a sell signal has passed does not sell that trade (live broker rule, as before).
-- State: not committed, not deployed (server on 0d3fc7a). Until the backend is deployed only the first ticked strategy plays.
+- State: committed (backend d87b86b, frontend d688ed7) and deployed 21 Dec 02:25 IST; server tests 1,099 passed; backend restarted.
