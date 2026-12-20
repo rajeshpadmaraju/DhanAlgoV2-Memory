@@ -1,0 +1,55 @@
+== S8_ADAPTIVE (2026, 1 Jan - 15 Dec; 10 lots = 650 qty, after charges) ==
+all trades (as built)            771 trades  43.2% won  net    -931,153  per trade  -1,208  t  -3.0  on 233 days
+TAKEN: EMA50/SMA200 agrees       459 trades  44.4% won  net    -465,013  per trade  -1,013  t  -1.9  on 200 days
+skipped: EMA50/SMA200 against    312 trades  41.3% won  net    -466,139  per trade  -1,494  t  -2.4  on 163 days
+  taken CE                       225 trades  41.8% won  net    -228,277  per trade  -1,015  t  -1.3  on 121 days
+  skipped CE                     158 trades  37.3% won  net    -272,839  per trade  -1,727  t  -2.0  on 101 days
+  taken PE                       234 trades  47.0% won  net    -236,737  per trade  -1,012  t  -1.4  on 108 days
+  skipped PE                     154 trades  45.5% won  net    -193,300  per trade  -1,255  t  -1.5  on 95 days
+
+== S12_SNAP_BACK (2026, 1 Jan - 15 Dec; 10 lots = 650 qty, after charges) ==
+all trades (as built)            180 trades  40.0% won  net    -362,381  per trade  -2,013  t  -2.8  on 112 days
+TAKEN: EMA50/SMA200 agrees        11 trades  63.6% won  net      14,933  per trade   1,358  t   0.5  on 10 days
+skipped: EMA50/SMA200 against    169 trades  38.5% won  net    -377,314  per trade  -2,233  t  -3.0  on 107 days
+  taken CE                         3 trades  100.0% won  net      21,345  per trade   7,115  t   3.6  on 3 days
+  skipped CE                     101 trades  34.7% won  net    -281,796  per trade  -2,790  t  -3.0  on 63 days
+  taken PE                         8 trades  50.0% won  net      -6,413  per trade    -802  t  -0.3  on 7 days
+  skipped PE                      68 trades  44.1% won  net     -95,518  per trade  -1,405  t  -1.2  on 48 days
+
+== both (2026, 1 Jan - 15 Dec; 10 lots = 650 qty, after charges) ==
+all trades (as built)            951 trades  42.6% won  net  -1,293,534  per trade  -1,360  t  -3.9  on 234 days
+TAKEN: EMA50/SMA200 agrees       470 trades  44.9% won  net    -450,081  per trade    -958  t  -1.9  on 202 days
+skipped: EMA50/SMA200 against    481 trades  40.3% won  net    -843,453  per trade  -1,754  t  -3.7  on 196 days
+  taken CE                       228 trades  42.5% won  net    -206,931  per trade    -908  t  -1.2  on 123 days
+  skipped CE                     259 trades  36.3% won  net    -554,635  per trade  -2,141  t  -3.3  on 135 days
+  taken PE                       242 trades  47.1% won  net    -243,149  per trade  -1,005  t  -1.4  on 112 days
+  skipped PE                     222 trades  45.0% won  net    -288,818  per trade  -1,301  t  -1.9  on 127 days
+
+== Month by month, net ₹ (trades) ==
+month                  S8 all            S8 taken             S12 all           S12 taken
+2026-01       -124,363 ( 46)     -109,763 ( 28)      -59,697 ( 21)        9,598 (  1)
+2026-02        103,008 ( 50)       34,667 ( 30)      -38,155 ( 15)            0 (  0)
+2026-03        -71,089 ( 45)       42,793 ( 25)       29,893 ( 15)       21,623 (  2)
+2026-04       -124,089 ( 44)      -49,784 ( 21)      -76,107 ( 14)            0 (  0)
+2026-05       -208,900 ( 56)      -95,346 ( 27)       -9,161 ( 11)      -11,708 (  1)
+2026-06       -175,062 ( 79)     -109,959 ( 47)       -5,206 ( 20)            0 (  0)
+2026-07       -145,214 ( 87)      -97,566 ( 55)      -10,429 (  8)            0 (  0)
+2026-08        -42,409 ( 77)      -27,616 ( 48)      -23,304 ( 13)            0 (  0)
+2026-09       -111,599 ( 81)     -113,040 ( 50)      -20,011 ( 11)       -7,769 (  3)
+2026-10       -104,218 ( 76)      -33,791 ( 47)      -84,899 ( 21)      -10,195 (  2)
+2026-11         -1,517 ( 85)       30,718 ( 60)      -80,988 ( 22)       13,384 (  2)
+2026-12         74,299 ( 45)       63,673 ( 21)       15,684 (  9)            0 (  0)
+months positive: S8 all 2 of 12, S8 taken 4 of 12, S12 all 2 of 12, S12 taken 3 of 12
+first half (Jan-Jun) / second half (Jul-Dec), taken: S8_ADAPTIVE -287,392 / -177,622, S12_SNAP_BACK 19,513 / -4,580
+
+== Taken trades by how far apart EMA50 and SMA200 were (points) ==
+S8_ gap 0-10                      68 trades  41.2% won  net    -102,724  per trade  -1,511  t  -1.0  on 63 days
+S8_ gap 10-25                     84 trades  40.5% won  net    -151,512  per trade  -1,804  t  -2.0  on 64 days
+S8_ gap 25-+                     307 trades  46.3% won  net    -210,777  per trade    -687  t  -1.0  on 150 days
+S12 gap 0-10                       1 trades   0.0% won  net     -12,535  per trade -12,535  t   0.0  on 1 days
+S12 gap 10-25                      3 trades  66.7% won  net        -157  per trade     -52  t  -0.0  on 3 days
+S12 gap 25-+                       7 trades  71.4% won  net      27,625  per trade   3,946  t   1.3  on 7 days
+
+== Why the taken trades ended ==
+S8_ADAPTIVE: wall_collapse_exit 190 (-513,026), hold_time_exceeded 90 (86,713), profit_target_exit 85 (337,890), sl_premium 45 (-560,231), trailing_stop_exit 25 (14,554), time_exit 14 (258,163), sl_spot 7 (-209,064), t2_full 3 (119,987)
+S12_SNAP_BACK: trailing_stop_exit 5 (35,325), sl_premium 4 (-32,342), hold_time_exceeded 2 (11,949)

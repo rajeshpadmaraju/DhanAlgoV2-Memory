@@ -1,0 +1,28 @@
+== S8_ADAPTIVE (2026, 10 lots = 650 qty, after charges) ==
+all trades                                     771 trades  43.2% won  net    -931,153  per trade  -1,208  t  -3.0  months+ 2/12
+A. last cross on the signal's side (any day)   459 trades  44.4% won  net    -465,013  per trade  -1,013  t  -1.9  months+ 4/12
+B. ...and that cross happened today            293 trades  45.4% won  net    -286,434  per trade    -978  t  -1.3  months+ 4/12
+C. only the first signal after each cross      211 trades  47.4% won  net    -384,895  per trade  -1,824  t  -1.9  months+ 3/12
+D. signal within 60 min after the cross        138 trades  44.2% won  net    -203,486  per trade  -1,475  t  -1.2  months+ 5/12
+D. signal within 30 min after the cross         83 trades  42.2% won  net    -109,996  per trade  -1,325  t  -0.7  months+ 5/12
+   (cross today, but signal against it)        172 trades  40.7% won  net    -351,369  per trade  -2,043  t  -3.2  months+ 2/12
+
+== S12_SNAP_BACK (2026, 10 lots = 650 qty, after charges) ==
+all trades                                     180 trades  40.0% won  net    -362,381  per trade  -2,013  t  -2.8  months+ 2/12
+A. last cross on the signal's side (any day)    11 trades  63.6% won  net      14,933  per trade   1,358  t   0.5  months+ 3/6
+B. ...and that cross happened today              4 trades  75.0% won  net       3,381  per trade     845  t   0.2  months+ 2/3
+C. only the first signal after each cross       10 trades  70.0% won  net      19,396  per trade   1,940  t   0.7  months+ 3/6
+D. signal within 60 min after the cross          0 trades
+D. signal within 30 min after the cross          0 trades
+   (cross today, but signal against it)        130 trades  38.5% won  net    -283,165  per trade  -2,178  t  -2.6  months+ 4/12
+
+== both (2026, 10 lots = 650 qty, after charges) ==
+all trades                                     951 trades  42.6% won  net  -1,293,534  per trade  -1,360  t  -3.9  months+ 2/12
+A. last cross on the signal's side (any day)   470 trades  44.9% won  net    -450,081  per trade    -958  t  -1.9  months+ 4/12
+B. ...and that cross happened today            297 trades  45.8% won  net    -283,053  per trade    -953  t  -1.3  months+ 4/12
+C. only the first signal after each cross      221 trades  48.4% won  net    -365,499  per trade  -1,654  t  -1.8  months+ 3/12
+D. signal within 60 min after the cross        138 trades  44.2% won  net    -203,486  per trade  -1,475  t  -1.2  months+ 5/12
+D. signal within 30 min after the cross         83 trades  42.2% won  net    -109,996  per trade  -1,325  t  -0.7  months+ 5/12
+   (cross today, but signal against it)        302 trades  39.7% won  net    -634,535  per trade  -2,101  t  -4.1  months+ 2/12
+
+EMA50/SMA200 crosses on 1-minute candles in 2026: 537 (about 2.2 a day)

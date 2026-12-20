@@ -23,3 +23,22 @@ minute before the entry (no look-ahead). Code/output: research/history/trend_fil
   the trend by design; 168 of 180 signals had both crosses against them.
 - Caveat: this 1-minute history test is harsher than the live recording (S8 about ₹874 per trade on the 9 recorded
   days); even with that added back the rule is about break-even, not a proven edge. One test, not tuned.
+
+## Follow-up: EMA50/SMA200 only, "first the cross, then the strategy's signal" (same day)
+The user then asked: CE only when EMA50 > SMA200, PE only when below, and the cross must come first, then the
+strategy's own signal on that side. Per trade, 10 lots, after charges, 2026 (trend_filter_50_200.py,
+cross_then_signal.py, results_*.txt):
+
+| version | S8 trades | S8 per trade | S8 net | S12 trades | S12 net |
+|---|---|---|---|---|---|
+| all trades | 771 | −1,208 | −931,153 | 180 | −362,381 |
+| A. last cross on the signal's side | 459 | −1,013 | −465,013 | 11 | +14,933 |
+| B. ...and the cross was today | 293 | −978 | −286,434 | 4 | +3,381 |
+| C. only the first signal after each cross | 211 | −1,824 | −384,895 | 10 | +19,396 |
+| D. signal within 60 min of the cross | 138 | −1,475 | −203,486 | 0 | |
+| D. within 30 min | 83 | −1,325 | −109,996 | 0 | |
+| signal AGAINST a cross of today | 172 | −2,043 | −351,369 | 130 | −283,165 |
+
+S8 loses in every version (−978 to −1,824 per trade, at best 5 of 12 months positive). Being against a fresh cross is
+clearly worse (−2,043), but being with it does not make S8 win. S12 is positive only on 4-11 trades: too few to say
+anything. 537 EMA50/SMA200 crosses on 1-minute candles in 2026 (about 2 a day): on this chart it is a short-term signal.
