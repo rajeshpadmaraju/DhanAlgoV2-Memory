@@ -1,0 +1,25 @@
+# Trend filter on S8 and S12, 2026 (21 Dec 2026)
+
+The user's idea: take an S8 / S12 trade only when the 1-minute trend agrees with the signal on BOTH crosses:
+CE only when EMA20 > EMA50 and EMA50 > SMA200; PE only when both are below. Otherwise no trade.
+
+Data: the 16 Dec retest's trades (real engine on Dhan's 1-minute option history, 10 lots = 650 qty, after charges,
+day stop ₹1,000/lot), 1 Jan - 15 Dec 2026; trend from Dhan's exact 1-minute NIFTY candles, read on the last FINISHED
+minute before the entry (no look-ahead). Code/output: research/history/trend_filter.py, results_trend_filter.txt.
+
+| | trades | won | net | per trade | t |
+|---|---|---|---|---|---|
+| S8 all | 771 | 43.2% | −931,153 | −1,208 | −3.0 |
+| S8 taken by the rule | 430 | 44.4% | −418,545 | −973 | −1.8 |
+| S8 skipped, trend mixed | 206 | 40.8% | −513,769 | −2,494 | −3.8 |
+| S8 skipped, both crosses against | 135 | 43.0% | +1,162 | +9 | 0.0 |
+| S12 all | 180 | 40.0% | −362,381 | −2,013 | −2.8 |
+| S12 taken by the rule | 0 | | | | |
+
+- S8: the rule halves the loss, but only because it drops the "mixed" times (EMA20/50 and EMA50/200 disagree), the
+  worst trades. Trades WITH the trend (−973 each) did no better than trades AGAINST it (+9 each): no directional edge.
+  Taken trades still lose in 8 of 12 months (positive: Feb, Mar, Nov, Dec). EMA50/SMA200 alone gives the same (−958).
+- S12 never passes: it buys a PE after NIFTY ran far ABOVE its average (and a CE after far below), i.e. always against
+  the trend by design; 168 of 180 signals had both crosses against them.
+- Caveat: this 1-minute history test is harsher than the live recording (S8 about ₹874 per trade on the 9 recorded
+  days); even with that added back the rule is about break-even, not a proven edge. One test, not tuned.
