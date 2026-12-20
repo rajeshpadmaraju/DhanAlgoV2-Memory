@@ -48,7 +48,7 @@ minute 09:16-09:31, 25% stop, stress fills: every minute is positive over the fi
 luck. The edge fades after about 09:30.
 
 ## Built as paper strategy E1_EXPIRY_STRADDLE ("E1 Expiry Straddle"), 21 Dec 2026
-The user: "build it as a paper strategy and name it differently". Not committed, not deployed yet.
+The user: "build it as a paper strategy and name it differently". Committed (backend ca3662c, frontend 47f93d8) and deployed 21 Dec 04:43 IST; first expiry day for it: Tue 22 Dec.
 - Backend `app/modules/strategies/e1_expiry_straddle.py` (rules + evidence in its header), config `E1_*`, registered in
   STRATEGY_REGISTRY (kind "Option selling", not an experiment), member of S6_FAMILY_IDS (charges, margin, legs, not
   replayable in the Replay tab), engine `_detect_e1` + its own exit in `_monitor_positions`, replay DETECTORS.
