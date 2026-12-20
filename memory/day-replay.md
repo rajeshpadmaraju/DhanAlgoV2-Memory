@@ -57,3 +57,17 @@ The user asked to pick any number of strategies for a replay; all their signals 
   held at once. The test run was deleted.
 - Note: switching Sells to Algo AFTER a sell signal has passed does not sell that trade (live broker rule, as before).
 - State: committed (backend d87b86b, frontend d688ed7) and deployed 21 Dec 02:25 IST; server tests 1,099 passed; backend restarted.
+
+## Buy a signal's option again, any time that day (21 Dec 2026)
+The user asked: after a signal (bought or not, over or skipped) its option must stay buyable and sellable all day.
+- Backend: a separate "YOU" desk in the replay (`OwnBroker` + its own SimExchange, folder runs/ID/you). `POST
+  /replay/signals/{id}/again` opens a buy card for that signal's option (buy now / limit / skip, 10 minutes), only for
+  signals that have come. Own trades are never "orphan"-sold (always alive), the 15:10 sell and the day stop apply;
+  unlike a strategy, several own trades may be open at once. The strategies' brokers are never touched.
+- Results: rows with strategy_id "YOU" (+ `of` = the signal), in "you" totals and `by_strategy["YOU"]`, never in the
+  strategy totals. Alerts say "YOUR OWN BUY".
+- Frontend: "Options of today's signals" under the trade panel (each option, which strategies signalled it, price now,
+  Buy); card titled "YOUR OWN BUY"; YOU badge in the results.
+- Checked: 29 replay tests (2 new), 1,101 in all; on a test copy (server port 8001, scratch frontend copy on 3001, both
+  removed): 18 Dec, S8 signal skipped, at 10:55 bought again at 178.65, sold 178.10, -363 after charges. Test run deleted.
+- State: not committed, not deployed.
