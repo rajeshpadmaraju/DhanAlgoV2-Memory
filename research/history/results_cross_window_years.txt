@@ -1,0 +1,24 @@
+trades without a trend reading (skipped): 3
+NIFTY 1m: 01 Jan 2025 .. 18 Dec 2026
+== 2025 S8_ADAPTIVE ==
+all trades                                     639 trades  48.5% won  net    -802,163  per trade  -1,255  t  -2.4  months+ 2/12
+RULE: cross today 10:00-14:30 -> same-side signal   100 trades  48.0% won  net    -282,703  per trade  -2,827  t  -2.0  months+ 5/12
+  ...CE                                         44 trades  45.5% won  net     -82,824  per trade  -1,882  t  -0.7  months+ 4/11
+  ...PE                                         56 trades  50.0% won  net    -199,879  per trade  -3,569  t  -2.4  months+ 2/12
+== 2025 S12_SNAP_BACK ==
+all trades                                     193 trades  40.4% won  net    -357,539  per trade  -1,853  t  -2.9  months+ 2/12
+RULE: cross today 10:00-14:30 -> same-side signal     0 trades
+  ...CE                                          0 trades
+  ...PE                                          0 trades
+
+== 2026 S8_ADAPTIVE ==
+all trades                                     771 trades  43.2% won  net    -931,153  per trade  -1,208  t  -3.0  months+ 2/12
+RULE: cross today 10:00-14:30 -> same-side signal   148 trades  46.6% won  net     -99,397  per trade    -672  t  -0.5  months+ 6/12
+  ...CE                                         64 trades  43.8% won  net      14,768  per trade     231  t   0.1  months+ 5/12
+  ...PE                                         84 trades  48.8% won  net    -114,165  per trade  -1,359  t  -1.0  months+ 7/12
+== 2026 S12_SNAP_BACK ==
+all trades                                     180 trades  40.0% won  net    -362,381  per trade  -2,013  t  -2.8  months+ 2/12
+RULE: cross today 10:00-14:30 -> same-side signal     0 trades
+  ...CE                                          0 trades
+  ...PE                                          0 trades
+

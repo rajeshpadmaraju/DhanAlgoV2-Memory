@@ -42,3 +42,15 @@ cross_then_signal.py, results_*.txt):
 S8 loses in every version (−978 to −1,824 per trade, at best 5 of 12 months positive). Being against a fresh cross is
 clearly worse (−2,043), but being with it does not make S8 win. S12 is positive only on 4-11 trades: too few to say
 anything. 537 EMA50/SMA200 crosses on 1-minute candles in 2026 (about 2 a day): on this chart it is a short-term signal.
+
+## Follow-up 2: the cross TODAY between 10:00 and 14:30, then the strategy's signal on that side
+(cross_window_years.py, results_cross_window_years.txt; 10 lots, after charges)
+
+| | 2025 S8 | 2026 S8 |
+|---|---|---|
+| all trades | 639, −1,255 each, −802,163 | 771, −1,208 each, −931,153 |
+| the rule | 100, **−2,827** each, −282,703 | 148, **−672** each, −99,397 (6 of 12 months +) |
+
+S12: 0 trades in both years (it never signals with the trend). The 2026 improvement does NOT hold in 2025: there the
+rule makes S8 worse than taking every trade. The rule was the 5th version tried on 2026, so the 2026 figure was
+partly luck. Conclusion: no version of the EMA50/SMA200 filter gives S8 or S12 an edge.
