@@ -39,3 +39,10 @@ Sold at the recorded bid, bought back at the recorded ask, stop seen on the leg'
   09:21:00 gives +42,728, 09:21:30-09:25 +26k to +29k. So a single day swings ±₹65k on 40 seconds of entry time.
 - Meaning: fills are realistic, the backtest is not flattered by prices; but day results are very noisy, two days prove
   nothing either way, and the paper rule must enter at 09:21:00 exactly as tested. Still paper only.
+
+## Entry minute, all 259 expiry days (entry_minute.py, results_entry_minute.txt)
+The user asked whether entering at 09:20 instead of 09:21 (or a late order) loses money. Entry at the end of every
+minute 09:16-09:31, 25% stop, stress fills: every minute is positive over the five years. 09:20:00 +5,147 a day,
+09:21:00 +6,294, 09:22-09:28 +4,955 to +5,445 (t 3.1-3.5), 09:30 +3,335, 09:31 +1,936. 2025-26 alone: +1,006 to
++7,281 except 09:17 (−1,763). So a delay of seconds or a few minutes costs nothing on average; 15 Dec was one day's
+luck. The edge fades after about 09:30.
