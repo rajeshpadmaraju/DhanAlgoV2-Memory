@@ -102,6 +102,7 @@
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
+| 2026-12-21 | `day-replay.md`: several strategies in one replay, side by side (one broker each); built and tested, not committed or deployed |
 | 2026-12-20 | `nifty50-tab.md`: NIFTY 50 tab (12 months, indicators, 8 signal rules with analysis, drawing tools) built, committed and deployed 20 Dec (with the 18-19 Dec work) |
 | 2026-12-19 | `day-replay.md`: Replay tab built and tested, not yet committed or deployed |
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |

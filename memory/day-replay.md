@@ -40,3 +40,20 @@ A new tab `/replay`. A recorded day plays again; each entry of one strategy arri
 
 ## State
 Built and tested on the Mac on 19 Dec. The user committed the replay itself (backend 2c53d62, dc2fea5; frontend 86548c9, f2255cc). The Live page chart work and the 10-second live candles are NOT committed yet. Nothing is deployed (server still on 7f43a2e). A preview of the replay runs on the Mac (ports 3001 / 8011, scratch folder); it has the replay as of 01:15, not the later Live page work.
+
+## Several strategies in one replay (21 Dec 2026)
+The user asked to pick any number of strategies for a replay; all their signals come side by side.
+- Each chosen strategy gets its OWN copy of the live broker on its OWN simulated exchange (`ReplaySession.brokers` /
+  `.exchanges`, keyed by strategy). So each plays exactly as if it were the live strategy: its own one-trade-at-a-time
+  rule, its own day stop (₹1,000 per lot), its own signals. The live broker code was not changed (S8 trades live on it).
+- One clock for all; a tick goes only to the strategies that trade that contract. The Buys / Sells switches apply to all.
+  Buy / Skip / Sell go to the broker of the strategy that signalled (`broker_of(trade_id)`).
+- `/replay/start?strategies=A,B,...` (max 30; `strategy=` alone still works). `/replay/status` "live" is ONE merged
+  ledger (all signals, positions, alerts with `strategy`); results have `strategy_id` per row and `by_strategy` totals.
+- Frontend: tick boxes per strategy of that day (All / Only S8 shortcuts), "S8 + S12 + S15 · 5 lots each", every open
+  trade shown with its strategy badge, a "you against each strategy" table, a Strategy column per signal.
+- Checked: 27 replay tests (3 new), 1,099 in all. On the server with a test copy (port 8001, then removed): all 15
+  strategies of 18 Dec (47 signals) play the whole day in 8.1 s; S8 + S15 signalled 10:31:57 together and both were
+  held at once. The test run was deleted.
+- Note: switching Sells to Algo AFTER a sell signal has passed does not sell that trade (live broker rule, as before).
+- State: not committed, not deployed (server on 0d3fc7a). Until the backend is deployed only the first ticked strategy plays.
