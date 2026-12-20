@@ -47,8 +47,8 @@ def features(t, nth, prev):
     d0=first_of_day[day(i)]; hi=max(H[d0:i+1]); lo=min(L[d0:i+1]); pos=(C[i]-lo)/(hi-lo) if hi>lo else .5
     pos=pos if ce else 1-pos                                    # 1 = price already far in the signal's direction
     j=i; up=E50[i]>S200[i]
-    while j>0 and (E50[j-1]>S200[j-1])==up and day(j-1)==day(i): j-=1
-    crossed_today = j>d0 and (E50[j-1]>S200[j-1])!=up
+    while j>0 and S200[j-1] is not None and (E50[j-1]>S200[j-1])==up and day(j-1)==day(i): j-=1
+    crossed_today = j>d0 and S200[j-1] is not None and (E50[j-1]>S200[j-1])!=up
     mins=i-j
     pc=prev_close.get(day(i)); hm=e.strftime("%H:%M")
     r=RSI[i] if ce else 100-RSI[i]

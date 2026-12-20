@@ -1,0 +1,67 @@
+== A. EVERY STRATEGY AS BUILT (trades, ₹ per trade, won, t) ==
+S10_CANDLE_BREAK     | 2025  576  -1,107  37% t -2.6 | 2026  579    +174  42% t +0.3
+S11_TWO_HOUR_TREND   | 2025  149  -1,787  34% t -2.7 | 2026  170  -1,123  37% t -1.3
+S12_SNAP_BACK        | 2025  193  -1,853  40% t -2.9 | 2026  180  -2,013  40% t -2.8
+S13_WRITER_FLOW      | 2025  780  -1,135  39% t -3.4 | 2026  740  -1,425  38% t -3.8
+S14_SURGE_FLOW       | 2025  473    -714  38% t -2.0 | 2026  557  -1,087  37% t -2.6
+S15_HYBRID           | 2025  528    -768  38% t -1.1 | 2026  694  -1,060  39% t -2.2
+S16_HYBRID_GROWTH    | 2025  481    -215  38% t -0.3 | 2026  508    -723  38% t -1.2
+S17_STEADY_WALL      | 2025  370  -3,271  38% t -3.3 | 2026  864    -527  45% t -1.4
+S1_FADE              | 2025  366  -2,752  36% t -2.8 | 2026  883    -693  39% t -1.8
+S1_FADE_V2           | 2025  369  -2,963  38% t -3.0 | 2026  878    -581  41% t -1.6
+S1_FADE_V3           | 2025  369  -2,970  38% t -3.0 | 2026  868    -500  45% t -1.3
+S1_FADE_V4           | 2025  291    -790  42% t -0.6 | 2026  525  -1,131  42% t -1.8
+S1_FADE_V5           | 2025  934  -1,231  80% t -4.3 | 2026 1208    -876  59% t -4.5
+S4_OI_BUILDUP        | 2025   71  -1,365  39% t -1.3 | 2026   43  -2,020  44% t -1.7
+S7_EXPIRY_SCALP      | 2025  311    -646  35% t -1.6 | 2026  262  -1,181  36% t -2.4
+S8_ADAPTIVE          | 2025  639  -1,255  49% t -2.4 | 2026  771  -1,208  43% t -3.0
+S9_OI_SURGE          | 2025  283    -834  39% t -1.6 | 2026  368    -126  43% t -0.2
+
+== B. CONDITIONS AND PAIRS POSITIVE IN BOTH YEARS ==
+tested 7,872 (30+ trades in each year); positive in both years: 240; pure chance would give 256 (95% of tries: up to 310)
+with real strength in both years (t at least 1.5 each): 0
+
+The 25 best by the weaker of the two years (t):
+  S1_FADE_V2         time = 12:30-13:30 AND EMA20/EMA50 = against                           | 2025   31  +4,673  61% t +1.8 | 2026  100  +1,006  51% t +1.4
+  S10_CANDLE_BREAK   time = 10:30-11:30 AND EMA20/EMA50 = against                           | 2025   39  +1,744  54% t +1.2 | 2026   36  +3,376  53% t +1.2
+  S16_HYBRID_GROWTH  time = 11:30-12:30 AND cross = not today                               | 2025   46  +2,466  43% t +1.4 | 2026   38  +3,141  32% t +1.1
+  S1_FADE_V3         time = 12:30-13:30 AND EMA20/EMA50 = against                           | 2025   31  +4,673  61% t +1.8 | 2026   97    +829  48% t +1.1
+  S16_HYBRID_GROWTH  time = 11:30-12:30 AND place in day range = middle                     | 2025   36  +2,454  36% t +1.1 | 2026   31  +2,983  32% t +1.1
+  S1_FADE_V4         trade of the day = 1st AND option price = <60                          | 2025   45  +1,658  51% t +1.0 | 2026   32  +1,555  56% t +1.0
+  S1_FADE_V4         after = first AND option price = <60                                   | 2025   45  +1,658  51% t +1.0 | 2026   32  +1,555  56% t +1.0
+  S17_STEADY_WALL    time = 12:30-13:30                                                     | 2025   51  +2,210  57% t +1.0 | 2026  231    +710  46% t +1.3
+  S14_SURGE_FLOW     ADX = >30 AND trade of the day = 2nd                                   | 2025   49  +1,181  49% t +0.9 | 2026   48  +2,848  38% t +1.0
+  S16_HYBRID_GROWTH  ADX = >30 AND option price = <60                                       | 2025   50  +1,083  34% t +1.2 | 2026   31    +683  45% t +0.9
+  S10_CANDLE_BREAK   EMA20/EMA50 = against AND option price = 120-200                       | 2025   37  +2,807  57% t +1.2 | 2026   47  +1,913  47% t +0.9
+  S16_HYBRID_GROWTH  cross = today, 30-120 min AND option price = <60                       | 2025   69    +822  33% t +1.2 | 2026   60    +466  45% t +0.9
+  S17_STEADY_WALL    time = 12:30-13:30 AND EMA50/SMA200 = with                             | 2025   36  +2,181  61% t +0.9 | 2026  143  +1,248  48% t +1.7
+  S16_HYBRID_GROWTH  time = 11:30-12:30 AND option price = <60                              | 2025   89    +468  38% t +1.0 | 2026   59    +497  36% t +0.8
+  S10_CANDLE_BREAK   place in day range = middle AND weekday = Tue                          | 2025   45  +1,967  47% t +1.1 | 2026   32  +1,054  41% t +0.8
+  S1_FADE_V4         side = PE AND option price = <60                                       | 2025   56  +1,105  50% t +0.8 | 2026   46  +1,605  59% t +1.3
+  S1_FADE_V4         signal = S1V4_FADE_CE AND option price = <60                           | 2025   56  +1,105  50% t +0.8 | 2026   46  +1,605  59% t +1.3
+  S1_FADE_V2         time = 12:30-13:30                                                     | 2025   52  +1,626  54% t +0.7 | 2026  236    +693  47% t +1.4
+  S1_FADE_V3         time = 12:30-13:30                                                     | 2025   52  +1,626  54% t +0.7 | 2026  226    +666  45% t +1.2
+  S15_HYBRID         day move = against AND place in day range = middle                     | 2025   85  +1,291  40% t +0.7 | 2026  106  +1,488  44% t +0.8
+  S10_CANDLE_BREAK   time = 11:30-12:30 AND ADX = 20-30                                     | 2025   89    +849  42% t +0.7 | 2026   89  +1,023  40% t +0.9
+  S10_CANDLE_BREAK   ADX = 20-30 AND day move = against                                     | 2025   98    +695  43% t +0.7 | 2026   99  +1,794  45% t +1.3
+  S14_SURGE_FLOW     ADX = >30 AND option price = 120-200                                   | 2025   35  +1,870  46% t +0.7 | 2026   72  +1,538  50% t +0.7
+  S10_CANDLE_BREAK   EMA50/SMA200 = with AND place in day range = middle                    | 2025   37  +2,178  43% t +0.9 | 2026   51  +1,215  51% t +0.7
+  S10_CANDLE_BREAK   price/EMA50 = with AND cross = today, <30 min ago                      | 2025   68    +813  38% t +0.6 | 2026   82  +2,070  44% t +1.3
+
+per strategy: finds positive in both years
+  S10_CANDLE_BREAK 40, S11_TWO_HOUR_TREND 0, S12_SNAP_BACK 0, S13_WRITER_FLOW 8, S14_SURGE_FLOW 18, S15_HYBRID 19, S16_HYBRID_GROWTH 39, S17_STEADY_WALL 10, S1_FADE 6, S1_FADE_V2 8, S1_FADE_V3 9, S1_FADE_V4 25, S1_FADE_V5 5, S4_OI_BUILDUP 0, S7_EXPIRY_SCALP 11, S8_ADAPTIVE 7, S9_OI_SURGE 35
+
+== C. HIGHEST WIN RATES in both years (60%+ won each year, 30+ trades) and what they earned ==
+358 found; of them positive in both years: 4
+  S1_FADE_V5         trade of the day = 2nd AND option price = <60                          | 2025   50    -264  82% t -0.6 | 2026   33    +425  82% t +1.0
+  S1_FADE_V5         trade of the day = 2nd AND weekday = Tue                               | 2025   40  -1,296  80% t -0.9 | 2026   41     -44  80% t -0.1
+  S1_FADE_V5         ADX = >30 AND weekday = Tue                                            | 2025   55    -739  84% t -0.6 | 2026   53    -371  79% t -0.7
+  S1_FADE_V5         cross = today, <30 min ago AND weekday = Tue                           | 2025   39  -2,276  79% t -1.4 | 2026   32     -41  78% t -0.1
+  S1_FADE_V5         cross = today, <30 min ago AND option price = <60                      | 2025   47    -461  83% t -0.9 | 2026   32    +405  78% t +1.1
+  S1_FADE_V5         time = 10:30-11:30 AND option price = <60                              | 2025  166    -213  85% t -0.8 | 2026  128      +5  77% t +0.0
+  S1_FADE_V5         RSI = neutral AND weekday = Tue                                        | 2025   57    -548  81% t -0.6 | 2026   91    -206  76% t -0.5
+  S1_FADE_V5         time = 10:30-11:30 AND weekday = Tue                                   | 2025  117    -897  83% t -1.1 | 2026  149    -626  75% t -1.7
+  S1_FADE_V5         price/EMA50 = with AND option price = <60                              | 2025  198    -189  84% t -0.8 | 2026  173     -43  75% t -0.2
+  S1_FADE_V5         RSI = neutral AND ADX = >30                                            | 2025   48    +417  83% t +0.4 | 2026   44  +1,443  75% t +2.4
+  S1_FADE_V5         trade of the day = 1st AND option price = <60                          | 2025   50    +206  88% t +0.5 | 2026   36     -20  75% t -0.0
+  S1_FADE_V5         after = first AND option price = <60                                   | 2025   50    +206  88% t +0.5 | 2026   36     -20  75% t -0.0

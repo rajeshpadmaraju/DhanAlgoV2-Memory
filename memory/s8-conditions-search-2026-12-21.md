@@ -21,3 +21,12 @@ weekday, option price. Every single condition, and all 629 pairs with 30+ trades
   both years (−155 / −10) only because less money is at stake.
 - Conclusion told to the user: S8's entries have no edge that these filters can uncover; filters only shrink the loss
   by trading less. Caveat: the history test is harsher than live (about ₹874 per S8 trade on recorded days).
+
+## The same search for every strategy (all_strategies.py, results_all_strategies.txt)
+17 strategies, 2025 + 2026, per strategy every condition and pair (7,872 with 30+ trades in each year).
+- As built: every strategy loses in both years except S10 in 2026 (+174 per trade, t +0.3; 2025 −1,107).
+- **Positive in both years: 240. Pure chance gives 256 (up to 310).** With t ≥ 1.5 in both years: **0**. Nothing real.
+- High win rate is not profit: 358 conditions win 60%+ of trades in both years, only 4 make money in both. S1_FADE_V5
+  wins 80% of trades (2025) and loses −1,231 per trade: small wins, big losses.
+- Least bad leads, if anything is paper-watched: fades at 12:30-13:30 (S17 +2,210 / +710, V2/V3 +1,626 / +690),
+  S10 with ADX 20-30 against the day's move (+695 / +1,794). All within chance.
