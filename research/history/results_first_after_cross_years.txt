@@ -1,0 +1,4 @@
+2025 10:00-14:30:  59 days traded of 239, 28 won (47%), net -188,711, per trade -3,198, t -1.5, months positive 5/12   | all S8 trades -802,163 (639)
+2025 any time  : 115 days traded of 239, 58 won (50%), net -415,968, per trade -3,617, t -2.2, months positive 3/12   | all S8 trades -802,163 (639)
+2026 10:00-14:30:  87 days traded of 233, 38 won (44%), net -163,350, per trade -1,878, t -1.0, months positive 5/12   | all S8 trades -931,153 (771)
+2026 any time  : 142 days traded of 233, 67 won (47%), net -286,099, per trade -2,015, t -1.6, months positive 2/12   | all S8 trades -931,153 (771)

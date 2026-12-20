@@ -23,3 +23,14 @@ the ₹1,500/lot day stop (3 S8 trades; today's rule would stop after 1). 1-2 De
 - But: December is the month the rules were tuned on, 15 trades is a small sample, and the same rule on the 1-minute
   history made S8 worse in 2025 (−2,827 per trade) and only −672 in 2026 (see trend-filter-s8-s12-2026-12-21.md).
   Not enough to make it a live rule.
+
+## One S8 trade a day: the first signal on the side of today's cross, then stop (21 Dec)
+The user's scenario: the cross says CE; S8 then signals 1. PE (skip), 2. CE (take), 3. CE (ignored: stop for the day).
+first_after_cross.py / results_first_after_cross.txt (recorded days), history/first_after_cross_years.py.
+
+- Recorded days 3-18 Dec: **9 trades, 6 won, +32,463** (+3,607 each) against all 49 S8 trades +67,865. No trade on
+  8, 14, 16 Dec. Same result with the cross at any time of the day or only 10:00-14:30.
+- 1-minute history (10 lots, after charges), cross 10:00-14:30: **2025: 59 trades, −3,198 each, −188,711**;
+  **2026: 87 trades, −1,878 each, −163,350** (5 of 12 months positive both years). Cross at any time: 2025 −3,617 each,
+  2026 −2,015 each. All S8 trades: −1,255 (2025) and −1,208 (2026) each: the rule's single trade a day is WORSE per
+  trade than taking every S8 trade. December's profit is the tuned month, not the rule.

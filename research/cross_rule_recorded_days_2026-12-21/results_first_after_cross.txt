@@ -1,0 +1,34 @@
+
+=== cross today between 10:00 and 14:30: first same-side S8 signal, then stop for the day ===
+| Day | Today's cross(es) | S8 signals that day (in order) | Taken | Net ₹ | S8 all that day |
+|---|---|---|---|---|---|
+| 03 Dec Thu | down 10:22, up 13:43 | 11:06 CE, 13:08 CE, 13:32 CE, 13:58 CE ✔ | 13:58 25600 CE (profit_target_exit) | +6,399 | +16,797 (4) |
+| 04 Dec Fri | down 12:45 | 10:30 CE, 10:50 CE, 11:15 CE, 11:52 PE, 13:11 PE ✔, 13:33 CE | 13:11 25700 PE (wall_collapse_exit) | -3,991 | +18,936 (6) |
+| 07 Dec Mon | down 12:02 | 10:30 CE, 11:04 CE, 11:42 CE, 12:30 PE ✔, 12:47 CE | 12:30 25750 PE (profit_target_exit) | +3,041 | +8,459 (5) |
+| 08 Dec Tue | none before the signals | 09:46 CE, 10:09 CE, 11:20 CE, 11:51 PE | no trade | — | +26,146 (4) |
+| 09 Dec Wed | down 10:25 | 10:30 PE ✔, 11:24 CE, 11:49 PE, 12:40 CE | 10:30 25950 PE (wall_collapse_exit) | +6,228 | -1,580 (4) |
+| 10 Dec Thu | down 10:26 | 12:33 PE ✔, 13:10 PE | 12:33 25850 PE (wall_collapse_exit) | -1,307 | +2,554 (2) |
+| 11 Dec Fri | up 12:16 | 11:21 CE, 11:47 CE, 12:33 CE ✔, 13:02 CE, 13:52 CE | 12:33 25800 CE (wall_collapse_exit) | +23,963 | +32,601 (5) |
+| 14 Dec Mon | down 10:44 | 10:37 CE, 11:37 CE, 11:54 CE | no trade | — | -17,567 (3) |
+| 15 Dec Tue | down 10:16, up 11:31 | 09:46 PE, 10:48 CE, 11:25 CE, 11:58 PE, 12:16 CE ✔ | 12:16 25900 CE (hold_time_exceeded) | +3,931 | +13,137 (5) |
+| 16 Dec Wed | none before the signals | 10:30 CE, 11:00 CE, 11:39 PE, 13:39 PE | no trade | — | -7,664 (4) |
+| 17 Dec Thu | up 11:53 | 10:30 CE, 10:58 CE, 12:55 CE ✔ | 12:55 25650 CE (wall_collapse_exit) | -10,223 | -16,655 (3) |
+| 18 Dec Fri | up 10:16 | 10:31 CE ✔, 11:03 CE, 13:31 PE, 13:58 CE | 10:31 25650 CE (profit_target_exit) | +4,423 | -7,299 (4) |
+| **Total** | | | **9 trades, 6 won** | **+32,463** | **+67,865 (49)** |
+
+=== cross today, any time: first same-side S8 signal, then stop for the day ===
+| Day | Today's cross(es) | S8 signals that day (in order) | Taken | Net ₹ | S8 all that day |
+|---|---|---|---|---|---|
+| 03 Dec Thu | down 10:22, up 13:43 | 11:06 CE, 13:08 CE, 13:32 CE, 13:58 CE ✔ | 13:58 25600 CE (profit_target_exit) | +6,399 | +16,797 (4) |
+| 04 Dec Fri | down 12:45 | 10:30 CE, 10:50 CE, 11:15 CE, 11:52 PE, 13:11 PE ✔, 13:33 CE | 13:11 25700 PE (wall_collapse_exit) | -3,991 | +18,936 (6) |
+| 07 Dec Mon | down 12:02 | 10:30 CE, 11:04 CE, 11:42 CE, 12:30 PE ✔, 12:47 CE | 12:30 25750 PE (profit_target_exit) | +3,041 | +8,459 (5) |
+| 08 Dec Tue | none before the signals | 09:46 CE, 10:09 CE, 11:20 CE, 11:51 PE | no trade | — | +26,146 (4) |
+| 09 Dec Wed | down 10:25 | 10:30 PE ✔, 11:24 CE, 11:49 PE, 12:40 CE | 10:30 25950 PE (wall_collapse_exit) | +6,228 | -1,580 (4) |
+| 10 Dec Thu | down 10:26 | 12:33 PE ✔, 13:10 PE | 12:33 25850 PE (wall_collapse_exit) | -1,307 | +2,554 (2) |
+| 11 Dec Fri | up 12:16 | 11:21 CE, 11:47 CE, 12:33 CE ✔, 13:02 CE, 13:52 CE | 12:33 25800 CE (wall_collapse_exit) | +23,963 | +32,601 (5) |
+| 14 Dec Mon | down 10:44 | 10:37 CE, 11:37 CE, 11:54 CE | no trade | — | -17,567 (3) |
+| 15 Dec Tue | down 10:16, up 11:31 | 09:46 PE, 10:48 CE, 11:25 CE, 11:58 PE, 12:16 CE ✔ | 12:16 25900 CE (hold_time_exceeded) | +3,931 | +13,137 (5) |
+| 16 Dec Wed | none before the signals | 10:30 CE, 11:00 CE, 11:39 PE, 13:39 PE | no trade | — | -7,664 (4) |
+| 17 Dec Thu | up 11:53 | 10:30 CE, 10:58 CE, 12:55 CE ✔ | 12:55 25650 CE (wall_collapse_exit) | -10,223 | -16,655 (3) |
+| 18 Dec Fri | up 10:16 | 10:31 CE ✔, 11:03 CE, 13:31 PE, 13:58 CE | 10:31 25650 CE (profit_target_exit) | +4,423 | -7,299 (4) |
+| **Total** | | | **9 trades, 6 won** | **+32,463** | **+67,865 (49)** |
