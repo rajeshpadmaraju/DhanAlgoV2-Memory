@@ -1,0 +1,35 @@
+expiry days: 259; ATM straddle at 09:20 = 0.50% of NIFTY (median)
+All lines: 650 qty, charges, slippage 0.5% or 10 paise per fill (whichever is more).
+
+-- how the stop is filled (09:20 entry, 25% stop, exit 15:10) --
+stop filled at the stop price                        | 22-24 156  +4,964  54% t +2.5 | 2025  53  +7,435  53% t +1.9 | 2026  50 +10,307  60% t +2.5 | worst   -38,891 | total  +1,683,733
+stop filled at the NEXT minute's close               | 22-24 156  +6,209  54% t +3.3 | 2025  53  +5,388  53% t +1.3 | 2026  50  +7,520  60% t +1.8 | worst   -54,749 | total  +1,630,196
+stop filled at that minute's HIGH (worst case)       | 22-24 156    +546  52% t +0.3 | 2025  53  +2,752  51% t +0.6 | 2026  50  +5,736  60% t +1.3 | worst   -60,826 | total    +517,900
+
+-- stop size (09:20 entry, stop filled at the next minute's close) --
+stop 15%                                             | 22-24 156  +3,979  43% t +2.4 | 2025  53  +5,243  45% t +1.4 | 2026  50  +3,622  42% t +0.9 | worst   -64,291 | total  +1,079,650
+stop 20%                                             | 22-24 156  +4,742  47% t +2.8 | 2025  53  +5,733  49% t +1.3 | 2026  50  +5,497  54% t +1.3 | worst   -64,291 | total  +1,318,470
+stop 25%                                             | 22-24 156  +6,209  54% t +3.3 | 2025  53  +5,388  53% t +1.3 | 2026  50  +7,520  60% t +1.8 | worst   -54,749 | total  +1,630,196
+stop 30%                                             | 22-24 156  +6,525  60% t +3.4 | 2025  53  +6,366  62% t +1.5 | 2026  50  +7,430  66% t +1.7 | worst   -54,749 | total  +1,726,717
+stop 40%                                             | 22-24 156  +8,453  69% t +3.6 | 2025  53  +2,948  68% t +0.6 | 2026  50  +3,365  68% t +0.8 | worst   -90,319 | total  +1,643,119
+stop 50%                                             | 22-24 156  +8,407  72% t +3.4 | 2025  53  +3,770  68% t +0.8 | 2026  50  +1,715  68% t +0.4 | worst   -91,103 | total  +1,597,061
+stop none                                            | 22-24 156  -1,055  54% t -0.2 | 2025  53  +4,721  60% t +0.5 | 2026  50    +123  66% t +0.0 | worst  -267,730 | total     +91,755
+
+-- entry time (25% stop, next minute's close) --
+entry 09:20                                          | 22-24 156  +6,209  54% t +3.3 | 2025  53  +5,388  53% t +1.3 | 2026  50  +7,520  60% t +1.8 | worst   -54,749 | total  +1,630,196
+entry 09:30                                          | 22-24 156  +1,755  51% t +1.0 | 2025  53  +1,942  53% t +0.6 | 2026  50  +2,496  54% t +0.6 | worst   -64,143 | total    +501,517
+entry 09:45                                          | 22-24 156    +982  53% t +0.5 | 2025  53    +887  47% t +0.3 | 2026  50  +7,423  60% t +1.9 | worst   -55,328 | total    +571,378
+entry 10:00                                          | 22-24 156  +2,048  55% t +1.1 | 2025  53  +7,473  57% t +2.3 | 2026  50  -2,425  44% t -0.7 | worst   -58,665 | total    +594,364
+entry 10:30                                          | 22-24 156  +1,206  52% t +0.6 | 2025  53  +5,847  58% t +1.9 | 2026  50  +5,120  58% t +1.6 | worst  -104,746 | total    +754,042
+
+-- exit time (09:20, 25% stop, next minute's close) --
+exit 13:00                                           | 22-24 156  +4,742  58% t +3.0 | 2025  53  +3,117  55% t +0.8 | 2026  50  +5,261  64% t +1.5 | worst   -54,749 | total  +1,168,049
+exit 14:30                                           | 22-24 156  +5,522  55% t +3.1 | 2025  53  +4,747  55% t +1.2 | 2026  50  +6,039  60% t +1.5 | worst   -54,749 | total  +1,414,878
+exit 15:10                                           | 22-24 156  +6,209  54% t +3.3 | 2025  53  +5,388  53% t +1.3 | 2026  50  +7,520  60% t +1.8 | worst   -54,749 | total  +1,630,196
+
+-- year by year, the middle version (09:20, 25% stop at the next minute's close, exit 15:10) --
+  2022:  52  +6,564  60% t +2.2  total   +341,332  worst day   -29,053 (2022-09-01)  deepest fall from a peak   -97,133  both legs stopped on 20 days
+  2023:  52  +3,324  48% t +1.4  total   +172,840  worst day   -21,672 (2023-03-16)  deepest fall from a peak   -82,992  both legs stopped on 26 days
+  2024:  52  +8,740  54% t +2.2  total   +454,468  worst day   -43,466 (2024-12-05)  deepest fall from a peak   -72,011  both legs stopped on 25 days
+  2025:  53  +5,388  53% t +1.3  total   +285,538  worst day   -52,325 (2025-02-13)  deepest fall from a peak  -141,771  both legs stopped on 25 days
+  2026:  50  +7,520  60% t +1.8  total   +376,017  worst day   -54,749 (2026-10-19)  deepest fall from a peak  -121,755  both legs stopped on 20 days

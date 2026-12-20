@@ -1,0 +1,81 @@
+days: 2022-24 734, 2025 247, 2026 235; scenarios: 630 (180 sell straddle, 90 buy straddle, 360 direction)
+
+== 0. THE PLAIN ONES, year by year (trades, ₹ per trade, won, t) ==
+SELL straddle 09:20-15:10 | every day            2022  246    -892  59% t -0.4 | 2023  244    +516  64% t +0.3 | 2024  244    -572  63% t -0.2 | 2025  247  +5,333  64% t +2.0 | 2026  234  -1,773  62% t -0.7
+SELL straddle 09:20-15:10 stop25 | every day     2022  246  +2,811  59% t +1.7 | 2023  244    +337  54% t +0.3 | 2024  244  +3,711  59% t +1.8 | 2025  247  +3,338  59% t +1.7 | 2026  234    -555  55% t -0.3
+SELL straddle 09:20-15:10 pair30 | every day     2022  246    +752  55% t +0.4 | 2023  244  +1,359  59% t +1.1 | 2024  244  +1,674  59% t +0.7 | 2025  247  +3,890  58% t +1.8 | 2026  234  -1,692  57% t -0.8
+BUY straddle 09:20-15:10 | every day             2022  246  -1,011  38% t -0.4 | 2023  244  -1,855  32% t -1.1 | 2024  244  -1,464  36% t -0.4 | 2025  247  -7,191  33% t -2.7 | 2026  234    -445  36% t -0.2
+SELL straddle 13:00-15:10 | every day            2022  246    +770  63% t +0.7 | 2023  244     -21  66% t -0.0 | 2024  244  +2,700  70% t +1.5 | 2025  247  +1,566  63% t +1.3 | 2026  234    -541  60% t -0.4
+SELL straddle 09:20-11:00 | every day            2022  246  +1,159  60% t +1.4 | 2023  244  +1,421  68% t +2.5 | 2024  244    +148  63% t +0.1 | 2025  247  +1,542  64% t +1.1 | 2026  234    +980  61% t +0.9
+
+== 1. CHOSEN ON 2022-2024 (t >= 2, positive in 2+ of the 3 years): 47 of 630 scenarios ==
+   (by luck alone about 14 would reach t >= 2)
+   positive in BOTH 2025 and 2026: 27 of 47; also positive at 0.5% slippage: 27
+
+-- sell straddle: 37 chosen, 25 hold in both later years --
+  SELL straddle 09:20-15:10 stop25 | expiry day                                  | 22-24  156  +5,406  54% t +2.8 | 2025   53  +7,889  53% t +2.0 | 2026   50 +10,847  60% t +2.6 | 25-26 @0.5%  +8,864
+  SELL straddle 09:20-15:10 stop40 | expiry day                                  | 22-24  156  +8,526  69% t +3.6 | 2025   53  +6,157  66% t +1.5 | 2026   50  +6,789  66% t +1.5 | 25-26 @0.5%  +5,995
+  SELL straddle 09:20-11:00 | gap under 0.3%                                     | 22-24  404  +1,639  67% t +2.1 | 2025  165  +1,724  68% t +1.1 | 2026  115  +1,960  66% t +1.4 | 25-26 @0.5%    +970
+  SELL straddle 09:20-11:00 | after a big day (1%+)                              | 22-24   93  +4,080  67% t +2.5 | 2025   17  +5,701  71% t +1.1 | 2026   34  +5,010  71% t +1.1 | 25-26 @0.5%  +4,057
+  SELL straddle 09:20-15:10 stop40 | IV above its 20-day median                  | 22-24  371  +3,969  62% t +2.5 | 2025  115  +5,909  63% t +1.9 | 2026  120  +3,185  61% t +1.1 | 25-26 @0.5%  +3,624
+  SELL straddle 13:00-15:10 stop25 | every day                                   | 22-24  734  +1,241  59% t +2.2 | 2025  247  +2,693  57% t +2.9 | 2026  234  +1,033  59% t +0.9 | 25-26 @0.5%  +1,045
+  SELL straddle 09:20-15:10 stop40 | IV 10%+ above median                        | 22-24  273  +5,918  64% t +3.2 | 2025   79  +8,051  63% t +2.0 | 2026   91  +2,973  59% t +0.8 | 25-26 @0.5%  +4,447
+  SELL straddle 09:20-15:10 stop40 | every day                                   | 22-24  734  +2,284  62% t +2.3 | 2025  247  +3,375  64% t +1.7 | 2026  234  +1,447  61% t +0.7 | 25-26 @0.5%  +1,497
+  SELL straddle 11:00-15:10 stop25 | IV above its 20-day median                  | 22-24  371  +2,443  57% t +2.0 | 2025  115  +1,558  58% t +0.6 | 2026  120  +2,545  56% t +1.0 | 25-26 @0.5%  +1,243
+  SELL straddle 09:20-15:10 stop25 | IV above its 20-day median                  | 22-24  371  +4,426  58% t +3.0 | 2025  115  +3,982  55% t +1.3 | 2026  120  +2,035  53% t +0.6 | 25-26 @0.5%  +2,089
+  SELL straddle 11:00-15:10 stop25 | gap under 0.3%                              | 22-24  404  +2,997  60% t +3.0 | 2025  165  +1,009  58% t +0.6 | 2026  115  +3,574  62% t +1.7 | 25-26 @0.5%  +1,270
+  SELL straddle 13:00-15:10 stop25 | IV above its 20-day median                  | 22-24  371  +2,004  57% t +2.2 | 2025  115  +4,314  60% t +2.6 | 2026  120  +1,119  62% t +0.6 | 25-26 @0.5%  +1,921
+  SELL straddle 09:20-15:10 stop25 | straddle prices less than the usual day move | 22-24  128  +5,228  54% t +2.5 | 2025   43  +1,967  47% t +0.6 | 2026   38  +8,460  58% t +1.9 | 25-26 @0.5%  +4,538
+  SELL straddle 11:00-15:10 stop25 | expiry day                                  | 22-24  156  +5,474  60% t +3.7 | 2025   53  +3,709  55% t +1.5 | 2026   50  +1,656  46% t +0.5 | 25-26 @0.5%  +2,354
+
+-- buy straddle: 0 chosen, 0 hold in both later years --
+
+-- direction: 10 chosen, 2 hold in both later years --
+  11:00 put IV minus call IV (skew): high -> CE, low -> PE, exit eod             | 22-24  488  +5,371  45% t +2.8 | 2025  185  +1,717  42% t +0.7 | 2026  157  +7,648  45% t +2.0 | 25-26 @0.5%  +4,038
+  10:00 put IV minus call IV (skew): high -> CE, low -> PE, exit eod             | 22-24  488  +5,631  43% t +2.6 | 2025  189  +2,038  41% t +0.7 | 2026  170  +2,639  47% t +0.8 | 25-26 @0.5%  +1,903
+  11:00 change in skew since 09:16: high -> CE, low -> PE, exit trail20          | 22-24  488  +2,674  35% t +2.4 | 2025  146    -133  35% t -0.1 | 2026  127  +5,208  38% t +1.9 | 25-26 @0.5%  +1,897
+  09:20 change in put/call OI since 09:16: high -> CE, low -> PE, exit eod       | 22-24  488  +4,819  46% t +2.1 | 2025  179  -1,182  40% t -0.3 | 2026  190  +1,561  45% t +0.4 | 25-26 @0.5%    -251
+  11:00 put IV minus call IV (skew): high -> CE, low -> PE, exit trail20         | 22-24  488  +3,173  33% t +2.6 | 2025  185    -826  30% t -0.8 | 2026  157  +1,912  29% t +0.8 | 25-26 @0.5%     +41
+  10:00 put IV minus call IV (skew): high -> CE, low -> PE, exit trail20         | 22-24  488  +3,013  35% t +2.5 | 2025  189    -931  32% t -0.8 | 2026  170     -10  36% t -0.0 | 25-26 @0.5%    -906
+  11:00 move since the open: high -> CE, low -> PE, exit eod                     | 22-24  488  +3,866  47% t +2.1 | 2025  157  -2,808  38% t -1.1 | 2026  168    -261  40% t -0.1 | 25-26 @0.5%  -1,953
+  11:00 move since the open: high -> CE, low -> PE, exit trail20                 | 22-24  488  +2,692  36% t +2.6 | 2025  157  -2,251  27% t -1.4 | 2026  168    -216  27% t -0.1 | 25-26 @0.5%  -1,662
+  09:20 put/call OI ratio: high -> CE, low -> PE, exit eod                       | 22-24  488  +5,574  43% t +2.3 | 2025  162  -6,417  37% t -1.8 | 2026  170  +1,211  42% t +0.3 | 25-26 @0.5%  -3,012
+  10:00 put/call OI ratio: high -> CE, low -> PE, exit trail20                   | 22-24  488  +2,443  36% t +2.2 | 2025  186    -438  34% t -0.3 | 2026  178  -3,332  25% t -2.1 | 25-26 @0.5%  -2,319
+
+== 2. THE SURVIVORS IN DETAIL (positive 2025 and 2026, t >= 1 in each) ==
+5 scenarios
+  SELL straddle 09:20-15:10 stop25 | expiry day
+     2022:   52  +6,947  62% t +2.2  total   +361,269  worst   -31,153  best   +49,022
+     2023:   52  +3,218  50% t +1.3  total   +167,352  worst   -18,691  best   +41,835
+     2024:   52  +6,053  50% t +1.4  total   +314,739  worst   -36,304  best   +79,690
+     2025:   53  +7,889  53% t +2.0  total   +418,099  worst   -26,535  best  +120,584
+     2026:   50 +10,847  60% t +2.6  total   +542,331  worst   -37,897  best   +70,762
+     2025-26 quarters positive: 8 of 8; at 0.5% slippage per trade +8,864
+  SELL straddle 09:20-15:10 stop40 | expiry day
+     2022:   52  +7,070  77% t +2.2  total   +367,627  worst   -49,362  best   +38,569
+     2023:   52  +4,695  65% t +1.7  total   +244,147  worst   -29,594  best   +39,356
+     2024:   52 +13,814  65% t +2.4  total   +718,323  worst   -57,533  best  +124,804
+     2025:   53  +6,157  66% t +1.5  total   +326,331  worst   -42,037  best  +120,584
+     2026:   50  +6,789  66% t +1.5  total   +339,469  worst   -60,638  best   +55,299
+     2025-26 quarters positive: 8 of 8; at 0.5% slippage per trade +5,995
+  SELL straddle 09:20-15:10 stop40 | IV above its 20-day median
+     2022:  120  +4,781  66% t +2.0  total   +573,738  worst   -56,766  best   +68,948
+     2023:  127  +1,109  59% t +0.6  total   +140,819  worst   -75,529  best   +39,356
+     2024:  124  +6,111  61% t +1.7  total   +757,779  worst  -109,406  best  +124,804
+     2025:  115  +5,909  63% t +1.9  total   +679,575  worst   -89,757  best  +120,584
+     2026:  120  +3,185  61% t +1.1  total   +382,166  worst  -104,566  best   +73,751
+     2025-26 quarters positive: 7 of 8; at 0.5% slippage per trade +3,624
+  SELL straddle 09:20-11:00 | gap under 0.3%
+     2022:   84  +2,179  62% t +2.3  total   +183,063  worst   -19,822  best   +28,622
+     2023:  149  +1,846  70% t +2.6  total   +274,993  worst   -40,266  best   +25,255
+     2024:  171  +1,194  66% t +0.7  total   +204,097  worst   -66,048  best   +63,816
+     2025:  165  +1,724  68% t +1.1  total   +284,472  worst   -83,866  best   +59,482
+     2026:  115  +1,960  66% t +1.4  total   +225,358  worst   -64,770  best   +54,889
+     2025-26 quarters positive: 8 of 8; at 0.5% slippage per trade +970
+  SELL straddle 09:20-11:00 | after a big day (1%+)
+     2022:   46  +4,652  70% t +2.4  total   +213,992  worst   -28,637  best   +41,223
+     2023:   10  -1,783  50% t -0.3  total    -17,826  worst   -45,016  best   +20,604
+     2024:   37  +4,954  68% t +1.7  total   +183,316  worst   -33,332  best   +40,064
+     2025:   17  +5,701  71% t +1.1  total    +96,924  worst   -45,905  best   +40,564
+     2026:   34  +5,010  71% t +1.1  total   +170,331  worst   -82,211  best   +78,614
+     2025-26 quarters positive: 5 of 6; at 0.5% slippage per trade +4,057

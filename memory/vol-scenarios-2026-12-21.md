@@ -1,0 +1,30 @@
+# Volatility / option-chain scenarios, chosen on 2022-24, tested on 2025 and 2026 (21 Dec 2026)
+
+After the indicator searches found nothing, the user asked me to make my own scenarios from other inputs (OI, option
+chain, volatility, exits) and backtest them. `research/vol_scenarios_2026-12-21/` (extract.py, analyse.py, robust.py,
+results.txt, results_robust.txt). 1-minute option history, 1,216 days 2022-2026, 650 qty, charges + 0.2% slippage per
+fill (0.5% stress). Decision on the previous minute's close, trade at the minute's close.
+
+630 scenarios in three families, selection on 2022-2024 ONLY (t >= 2, positive in 2+ of 3 years, 40+ trades):
+- 47 chosen (luck alone: ~14). **27 of the 47 stay positive in both 2025 and 2026**, all 27 also at 0.5% slippage.
+- Buy the straddle: 0 chosen (buying volatility loses everywhere; 2025 −7,191 per day).
+- Sell the ATM straddle (180 scenarios): 37 chosen, 25 hold. Without a stop it earns nothing (tails: worst −267k);
+  with a stop on each leg it is positive. Best: **expiry day, 09:20 to 15:10, 25% stop per leg**:
+  2022 +6.9k, 2023 +3.2k, 2024 +6.1k, 2025 +7.9k, 2026 +10.8k per day (10 lots), 8 of 8 quarters of 2025-26 positive.
+- Direction (360): 10 chosen, 2 hold: at 11:00 (and 10:00), high put-minus-call IV skew -> buy CE, low -> buy PE, hold
+  to 15:10: 22-24 +5,371 (t 2.8), 2025 +1,717 (t 0.7), 2026 +7,648 (t 2.0). OI ratio and price-move signals fail later.
+
+Stress test of the expiry-day straddle (robust.py; slippage 0.5% or 10 paise per fill):
+- Stop filled at the next minute's close: 22-24 +6,209, 2025 +5,388, 2026 +7,520 per day; total +16.3 lakh over 259
+  expiry days; worst day −54,749; deepest fall from a peak −1.42 lakh (2025).
+- Stop filled at the minute's HIGH (worst case): +546 / +2,752 / +5,736: still positive, but thin in 2022-24.
+- Stop 15-30% all positive every period; 40-50% weaker after 2024; no stop: nothing.
+- **Entry time matters a lot: 09:20 +6.2k, 09:30 +1.8k, 09:45 +1.0k (2022-24).** So part of the 09:20 figure is the
+  opening minutes' rich premium; a real result is more likely +1k to +5k a day per 10 lots than +6k to +10k.
+- Both legs get stopped on ~45% of the days. Naked short: about ₹1.3-1.6 lakh margin per lot; wings (hedge) are not
+  testable on this data (strikes beyond ATM±10 missing, see r-strategies correction).
+
+Status: the first thing in all these studies that was chosen on old years and held on two new ones. NOT proven for
+live: depends on stop fills, not checked against our own tick recordings, needs margin and is option SELLING (the user
+buys). Proposed to the user: paper only (needs a two-leg paper strategy like S6's engine), and check fills on recorded
+expiry days (8, 15 Dec) first. The skew direction signal is the second lead, paper only.
