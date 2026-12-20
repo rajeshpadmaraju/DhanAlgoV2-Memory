@@ -46,3 +46,19 @@ minute 09:16-09:31, 25% stop, stress fills: every minute is positive over the fi
 09:21:00 +6,294, 09:22-09:28 +4,955 to +5,445 (t 3.1-3.5), 09:30 +3,335, 09:31 +1,936. 2025-26 alone: +1,006 to
 +7,281 except 09:17 (−1,763). So a delay of seconds or a few minutes costs nothing on average; 15 Dec was one day's
 luck. The edge fades after about 09:30.
+
+## Built as paper strategy E1_EXPIRY_STRADDLE ("E1 Expiry Straddle"), 21 Dec 2026
+The user: "build it as a paper strategy and name it differently". Not committed, not deployed yet.
+- Backend `app/modules/strategies/e1_expiry_straddle.py` (rules + evidence in its header), config `E1_*`, registered in
+  STRATEGY_REGISTRY (kind "Option selling", not an experiment), member of S6_FAMILY_IDS (charges, margin, legs, not
+  replayable in the Replay tab), engine `_detect_e1` + its own exit in `_monitor_positions`, replay DETECTORS.
+  Not in the live broker's SUPPORTED_STRATEGIES.
+- Rules: expiry day only (snap.expiry == today), first 30 s check from 09:21:00 to 09:29, sell ATM CE + PE at the bid,
+  leg stop = sale price × 1.25 on the leg's last price, stopped leg bought back at the ask (kept in
+  exit_levels ce_closed / pe_closed), rest bought back at 15:10. One trade a day. Checked every 30 s (no tick stops).
+- Tests: tests/test_e1_expiry_straddle.py (9); 1,112 pass in all. Real engine on our recordings (scripts.replay,
+  10 lots): 8 Dec +23,512, 15 Dec +42,684, 16 Dec (not expiry) no trade: same as the manual replays at 09:21.
+- Frontend: strategy page shows E1 with the sellers' legs and payoff plus an "E1 rules" panel with each leg's stop
+  (S6's VIX / regime / exit monitor hidden); charges.ts SELLERS; exit label "Both legs stopped".
+- 2026 by month (history, 25% stop filled at the next minute's close, 10 lots): Jan −1k, Feb +166k, Mar −82k,
+  Apr +88k, May +61k, Jun −3k, Jul +3k, Aug +51k, Sep −48k, Oct +35k, Nov +73k, Dec +34k; 30 of 50 days won, +3.76 lakh.
