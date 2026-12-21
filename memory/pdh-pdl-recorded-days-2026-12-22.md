@@ -55,3 +55,20 @@ Fixed before looking: all strikes within 500 points of NIFTY (both sides of the 
 - A wall by this definition is at the level on 71-74% of touches, and NIFTY goes through about as often with or without one (2025 60 min: 54% vs 57%; 2026: 59% vs 51%).
 - The usual reading (wall → bounce) is mixed: 2025 60 min +24,564, 2026 −1,39,000; hold to 15:15 2025 −5.6 lakh, 2026 +2.3 lakh.
 - **Verdict: the earlier recorded-day result was a measurement artefact; the touch of yesterday's high/low with or without an OI wall shows no edge in 2025 or 2026.** Closed.
+
+## Built as paper strategies A1-A6 (22 Dec, the user asked: "Build these paper strategies and make name like A1")
+
+The user chose to paper-trade the reverse wall rule (wall → break, no wall → bounce) with the app's own wall definition, after being told it failed the 2025 history check. Code: `app/modules/strategies/a_levels.py`, tests `tests/test_a_levels.py` (28). Not committed or deployed yet.
+
+| Id | Entry / exit |
+|---|---|
+| A1_LEVEL_WALL_60M | at the touch, sell after 60 min |
+| A2_LEVEL_WALL_30M | at the touch, 30 min |
+| A3_LEVEL_WALL_15M | at the touch, 15 min |
+| A4_LEVEL_WALL_CONFIRM | after a confirming 1-minute close within 15 min of the touch, 60 min |
+| A5_LEVEL_WALL_PTS15 | at the touch, NIFTY stop 15 / target 30 points |
+| A6_LEVEL_WALL_PTS20 | at the touch, NIFTY stop 20 / target 40 points |
+
+- Yesterday's high/low from Dhan's 1-minute candles (NIFTY history file), else the market context's snapshot summary. Touch on the 30 s snapshot or a live NIFTY tick in between (the offline replay now feeds the recorded NIFTY ticks: `run_replay(nifty_ticks=...)`, `load_nifty_ticks`). Wall from the snapshot before the touch. Everything sold at 15:15; one trade per level per day; max 2 open; day stop ₹1,000/lot; no entry on expiry afternoon (shared rule). A2-A6 are trial versions of A1 (out of the combined totals). Not in the live broker's supported strategies.
+- Bug found while checking: `Snapshot.epoch` is the chart clock (unix + 5:30), not unix time; the module reads the time from `snap.ts`. Tests use chart-clock epochs (16 fail with the old code).
+- Engine replay of 3-21 Dec (10 lots, recorded ticks): A1 13 trades, 11 won, +3,22,410 (≈ +1.61 lakh at 5 lots, backtest +1.59 lakh, same break/bounce call on every touch); A2 +2,39,064; A3 +1,56,238; A4 12 trades +2,60,066; A5 +8,258; A6 +30,607. In-sample: these are the days the rule was read from.
