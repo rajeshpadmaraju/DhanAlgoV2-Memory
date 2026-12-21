@@ -1,0 +1,88 @@
+skipped {'no OI': 1, 'no price': 1}
+
+NIFTY after the touch (one row per touch; + = through the level)
+  2025           top-3 wall  n 100  15m thru  52% avg   +2.5  30m thru  55% avg   +3.9  60m thru  55% avg   +1.8
+  2025           no wall     n  88  15m thru  51% avg   +8.8  30m thru  50% avg   +6.2  60m thru  56% avg   -1.1
+  2026 Jan-Nov   top-3 wall  n 106  15m thru  58% avg   +7.3  30m thru  56% avg   +6.8  60m thru  64% avg  +10.8
+  2026 Jan-Nov   no wall     n  61  15m thru  36% avg   -3.6  30m thru  39% avg   -8.8  60m thru  44% avg   -3.5
+  2026 Dec 1-15  top-3 wall  n   6  15m thru  67% avg  -31.6  30m thru  50% avg  -48.7  60m thru  50% avg  -61.0
+  2026 Dec 1-15  no wall     n   4  15m thru  75% avg  -19.3  30m thru  75% avg  -25.4  60m thru  25% avg  -52.6
+
+OPTION TRADES, 5 lots, after charges
+  version                            exit     period            n   won        net per trade w/o best 2
+  WALL RULE (wall->break, else bounce) 15m      2025            188   38%    -181994      -968    -229337
+  WALL RULE (wall->break, else bounce) 15m      2026 Jan-Nov    168   54%      89562       533      23638
+  WALL RULE (wall->break, else bounce) 15m      2026 Dec 1-15    10   40%     -18866     -1887     -49795
+  WALL RULE (wall->break, else bounce) 30m      2025            188   41%    -125366      -667    -195354
+  WALL RULE (wall->break, else bounce) 30m      2026 Jan-Nov    168   49%     140476       836      64679
+  WALL RULE (wall->break, else bounce) 30m      2026 Dec 1-15    10   30%     -28839     -2884     -75342
+  WALL RULE (wall->break, else bounce) 60m      2025            188   39%     -89638      -477    -201906
+  WALL RULE (wall->break, else bounce) 60m      2026 Jan-Nov    168   51%     125436       747      16515
+  WALL RULE (wall->break, else bounce) 60m      2026 Dec 1-15    10   50%     -14961     -1496     -67871
+  WALL RULE (wall->break, else bounce) 1515     2025            187   36%    -574011     -3070    -741312
+  WALL RULE (wall->break, else bounce) 1515     2026 Jan-Nov    168   38%    -231336     -1377    -411994
+  WALL RULE (wall->break, else bounce) 1515     2026 Dec 1-15    10   30%    -100152    -10015    -142201
+  WALL RULE (wall->break, else bounce) pts15/30 2025            188   32%    -116491      -620    -144016
+  WALL RULE (wall->break, else bounce) pts15/30 2026 Jan-Nov    168   36%     -91390      -544    -113392
+  WALL RULE (wall->break, else bounce) pts15/30 2026 Dec 1-15    10   30%     -18237     -1824     -34207
+  WALL RULE (wall->break, else bounce) pts20/40 2025            188   32%    -141149      -751    -169396
+  WALL RULE (wall->break, else bounce) pts20/40 2026 Jan-Nov    168   37%     -45543      -271     -69740
+  WALL RULE (wall->break, else bounce) pts20/40 2026 Dec 1-15    10   30%     -17559     -1756     -34651
+
+  usual (wall->bounce, else break)   15m      2025            188   46%      37442       199     -35458
+  usual (wall->bounce, else break)   15m      2026 Jan-Nov    167   34%    -255202     -1528    -306352
+  usual (wall->bounce, else break)   15m      2026 Dec 1-15    10   50%      27552      2755     -26253
+  usual (wall->bounce, else break)   30m      2025            188   43%     -29303      -156     -97572
+  usual (wall->bounce, else break)   30m      2026 Jan-Nov    167   36%    -282507     -1692    -347284
+  usual (wall->bounce, else break)   30m      2026 Dec 1-15    10   50%      47466      4747     -26271
+  usual (wall->bounce, else break)   60m      2025            188   42%    -165086      -878    -260798
+  usual (wall->bounce, else break)   60m      2026 Jan-Nov    167   34%    -398278     -2385    -468146
+  usual (wall->bounce, else break)   60m      2026 Dec 1-15    10   30%      36622      3662     -52834
+  usual (wall->bounce, else break)   1515     2025            187   37%    -473943     -2534    -633451
+  usual (wall->bounce, else break)   1515     2026 Jan-Nov    167   41%      66633       399    -145147
+  usual (wall->bounce, else break)   1515     2026 Dec 1-15    10   50%      63475      6347     -20848
+  usual (wall->bounce, else break)   pts15/30 2025            188   39%     -27883      -148     -53017
+  usual (wall->bounce, else break)   pts15/30 2026 Jan-Nov    167   37%     -88757      -531    -112663
+  usual (wall->bounce, else break)   pts15/30 2026 Dec 1-15    10   60%      11624      1162     -11074
+  usual (wall->bounce, else break)   pts20/40 2025            188   35%    -118432      -630    -145158
+  usual (wall->bounce, else break)   pts20/40 2026 Jan-Nov    167   32%    -138978      -832    -163823
+  usual (wall->bounce, else break)   pts20/40 2026 Dec 1-15    10   30%     -12486     -1249     -38003
+
+  bounce always                      15m      2025            188   44%    -165188      -879    -214928
+  bounce always                      15m      2026 Jan-Nov    167   45%    -127679      -765    -175037
+  bounce always                      15m      2026 Dec 1-15    10   40%      48284      4828     -26857
+  bounce always                      30m      2025            188   43%    -128055      -681    -184528
+  bounce always                      30m      2026 Jan-Nov    167   44%     -67647      -405    -119584
+  bounce always                      30m      2026 Dec 1-15    10   40%      78817      7882     -11704
+  bounce always                      60m      2025            188   37%     -50610      -269    -180698
+  bounce always                      60m      2026 Jan-Nov    167   35%    -246388     -1475    -343061
+  bounce always                      60m      2026 Dec 1-15    10   50%     111528     11153      13713
+  bounce always                      1515     2025            187   35%    -562673     -3009    -683869
+  bounce always                      1515     2026 Jan-Nov    167   37%    -193359     -1158    -393103
+  bounce always                      1515     2026 Dec 1-15    10   50%      32195      3220     -43043
+  bounce always                      pts15/30 2025            188   32%    -135381      -720    -158863
+  bounce always                      pts15/30 2026 Jan-Nov    167   35%    -116964      -700    -134301
+  bounce always                      pts15/30 2026 Dec 1-15    10   50%      21431      2143      -6088
+  bounce always                      pts20/40 2025            188   30%    -167286      -890    -191589
+  bounce always                      pts20/40 2026 Jan-Nov    167   35%    -127372      -763    -147445
+  bounce always                      pts20/40 2026 Dec 1-15    10   30%       6956       696     -20563
+
+  break always                       15m      2025            188   40%      20636       110     -49868
+  break always                       15m      2026 Jan-Nov    168   42%     -37961      -226    -105584
+  break always                       15m      2026 Dec 1-15    10   50%     -39598     -3960     -49190
+  break always                       30m      2025            188   40%     -26615      -142    -103880
+  break always                       30m      2026 Jan-Nov    168   41%     -74384      -443    -162544
+  break always                       30m      2026 Dec 1-15    10   40%     -60190     -6019     -71010
+  break always                       60m      2025            188   45%    -204113     -1086    -292175
+  break always                       60m      2026 Jan-Nov    168   49%     -26455      -157    -109297
+  break always                       60m      2026 Dec 1-15    10   30%     -89867     -8987    -102208
+  break always                       1515     2025            187   39%    -485281     -2595    -671814
+  break always                       1515     2026 Jan-Nov    168   41%      28656       171    -161985
+  break always                       1515     2026 Dec 1-15    10   30%     -68872     -6887    -120006
+  break always                       pts15/30 2025            188   39%      -8992       -48     -36101
+  break always                       pts15/30 2026 Jan-Nov    168   38%     -63184      -376     -89400
+  break always                       pts15/30 2026 Dec 1-15    10   40%     -28044     -2804     -37853
+  break always                       pts20/40 2025            188   37%     -92295      -491    -120126
+  break always                       pts20/40 2026 Jan-Nov    168   35%     -57149      -340     -83751
+  break always                       pts20/40 2026 Dec 1-15    10   30%     -37000     -3700     -51196
+

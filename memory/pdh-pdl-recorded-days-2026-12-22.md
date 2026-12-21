@@ -26,5 +26,22 @@ Wall as the engine's `_identify_walls`: touch from below → call OI on strikes 
 
 - **The usual reading fails:** bounce when there is a wall loses in every version (top-3 wall: 7 touches, −6k to −71k; biggest wall: 2 touches). Break when there is no wall loses in every version too (6 touches, −16k to −86k).
 - **The data says the reverse:** with a top-3 wall at the level NIFTY went through it 6 of 7 at 15 and 60 min (+45 pts on average after 60 min); without one it came back 5 of 6 at 60 min (−80 pts).
-- **Reverse rule** (wall → break, no wall → bounce), at the touch, sell after 60 min: 13 trades, 11 won, +142,866; without the best one +89,498, without the best two +43,468. Every timed exit positive (15 min +96k, 30 min +117k); points stop/targets about zero; confirmed entries a bit weaker.
+- **Reverse rule** (wall → break, no wall → bounce), at the touch, sell after 60 min: 13 trades, 11 won, +142,866; without the best one +89,498, without the best two +43,468. (Corrected later the same day: 2 Dec's high was 25,813.85, not 25,717.95; with it +159,142, 11 of 13; the tables above still use the wrong 3 Dec PDH.) Every timed exit positive (15 min +96k, 30 min +117k); points stop/targets about zero; confirmed entries a bit weaker.
 - **Not proven:** the rule was read off these same 13 touches after trying several wall versions both ways. 4 Dec and 15 Dec (both "no wall → bounce") are again the two biggest trades. Needs a test on data it was not chosen on: the 1-minute option history has OI for ATM ±10 strikes (2022-2026), so it can be checked there, on the user's request (five-year rule).
+
+## Out-of-sample check on the 1-minute history (22 Dec, the user asked) — `history.py`, `results_history.txt`
+
+Rule frozen as above. NIFTY from Dhan's 1-minute candles (`data/server/nifty`, copied from the server); touch = first candle 09:16-14:59 reaching the level; wall from the option history's OI (ATM ±10 strikes) at the minute before the touch; ATM bought at the next minute's open +0.5%; 5 lots of 65; charges.
+
+| Wall rule (wall → break, no wall → bounce) | Touches | Won | 15 min | 30 min | 60 min | 15:15 |
+|---|---|---|---|---|---|---|
+| 2025 | 188 | 38-41% | −1,81,994 | −1,25,366 | −89,638 | −5,74,011 |
+| 2026 Jan-Nov | 168 | 49-54% | +89,562 | +1,40,476 | +1,25,436 | −2,31,336 |
+| 2026 1-15 Dec | 10 | 30-50% | −18,866 | −28,839 | −14,961 | −1,00,152 |
+
+- NIFTY after the touch: 2025 no difference (wall: through 55% at 60 min, no wall 56%); 2026 Jan-Nov the pattern is there (64% vs 44%). One year for, one against.
+- 2026 Jan-Nov at 60 min: +747 a trade, +16,515 without the best two. Points stops/targets lose in both years; holding to 15:15 loses badly in both.
+- Plain bounce/break and the usual reading also lose in both years (bounce 60 min 2025 −50.6k, 2026 −246k).
+- **Why the history loses on the same December days:** on 3 Dec PDH and 4 Dec PDL the wall rank flips between sources, because NIFTY was a few points either side of the strike at the level (4 Dec: 25,506 at 10:04 → 25,500 put counts, rank 2, break, −34.7k; 25,486 at the 10:05:17 snapshot → it does not, rank 5, bounce, +53.4k). The two best recorded trades depend on that detail.
+- Also found: the option history's spot column misses some 09:15 highs (2 Dec: 25,717.95 against Dhan's 25,813.85). Use Dhan's candles for day highs/lows.
+- **Verdict: not an edge.** Not built. If revisited: a wall definition that does not depend on which side of the strike NIFTY is (e.g. OI at the strikes within 50 points of the level, both sides), tested on 2025 first.

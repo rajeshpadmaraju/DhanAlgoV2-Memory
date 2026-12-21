@@ -1,0 +1,98 @@
+WALL AT EACH TOUCH (from below = call OI above spot; from above = put OI below spot)
+day        lvl from  time        level wall strike rank        OI  10m chg  biggest 30m thru
+2026-12-03 PDH below 09:17:33    25814       25850    7     35398   +50.7%    26000   -147.9
+2026-12-03 PDL above 11:57:08    25537       25500    2    123685    -2.3%    25000     -4.8
+2026-12-04 PDL above 10:05:22    25481       25450    5     65691    -9.4%    25000   -225.0
+2026-12-07 PDH below 14:57:02    25802       25800    2    296820   -15.7%    26000    +31.3
+2026-12-09 PDL above 13:29:03    25876       25850    7     39333    -0.5%    25700    +20.8
+2026-12-10 PDL above 12:47:37    25840       25800    3    102134    -0.2%    25500    +38.0
+2026-12-11 PDL below 09:31:15    25704       25700    7     99761   +50.4%    26000    +22.3
+2026-12-14 PDH above 09:17:05    25954       25950   12     56036   +30.1%    25500    +37.8
+2026-12-15 PDH below 09:21:57    26045       26050    5    222899  +121.0%    26100   -166.5
+2026-12-16 PDL above 09:24:59    25815       25800    1     96396  +108.9%    25800    +94.9
+2026-12-17 PDL below 12:03:51    25638       25650   10     48741    +8.4%    26000     -3.9
+2026-12-18 PDH below 10:38:20    25679       25700    3    226658    +2.9%    26000    +83.8
+2026-12-21 PDL above 12:57:23    25543       25500    1    259435    +2.2%    25500    -43.1
+
+THROUGH THE LEVEL AFTER 15/30/60 MIN, by wall
+  any (no filter)                n=13  m15: thru 8/13 avg  -16.1  m30: thru 7/13 avg  -20.2  m60: thru 6/13 avg  -38.7
+  wall1 (biggest wall at level)  n= 2  m15: thru 1/2 avg   +8.8  m30: thru 1/2 avg  +25.9  m60: thru 1/2 avg   +6.1
+  wall3 (top-3 wall at level)    n= 6  m15: thru 5/6 avg  +21.6  m30: thru 4/6 avg  +33.3  m60: thru 5/6 avg  +31.5
+  wall3 and growing              n= 3  m15: thru 2/3 avg  +26.8  m30: thru 2/3 avg  +45.2  m60: thru 2/3 avg  +28.0
+  no wall3                       n= 7  m15: thru 3/7 avg  -48.4  m30: thru 3/7 avg  -66.1  m60: thru 1/7 avg  -98.9
+  wall3 and falling              n= 2  m15: thru 2/2 avg  +23.6  m30: thru 1/2 avg  +13.3  m60: thru 2/2 avg  +29.4
+  no wall3 or falling            n= 9  m15: thru 5/9 avg  -32.4  m30: thru 4/9 avg  -48.4  m60: thru 3/9 avg  -70.4
+
+OPTION TRADES by wall (5 lots, after charges)   n won net  | net without best trade
+  bounce wall1 (biggest wall at level)  touch   15m        2   1     -4400 |    -10967
+  bounce wall1 (biggest wall at level)  touch   30m        2   1    -11727 |    -17358
+  bounce wall1 (biggest wall at level)  touch   60m        2   0    -10662 |     -9127
+  bounce wall1 (biggest wall at level)  touch   1515       2   1    -25960 |    -26427
+  bounce wall1 (biggest wall at level)  touch   pts15/30   2   2      8849 |      4315
+  bounce wall1 (biggest wall at level)  touch   pts20/40   2   1        38 |     -5416
+  bounce wall1 (biggest wall at level)  confirm 15m        2   1     -3538 |    -10967
+  bounce wall1 (biggest wall at level)  confirm 30m        2   1    -11655 |    -17358
+  bounce wall1 (biggest wall at level)  confirm 60m        2   0    -10219 |     -9127
+  bounce wall1 (biggest wall at level)  confirm 1515       2   1    -25388 |    -26427
+  bounce wall1 (biggest wall at level)  confirm pts15/30   2   1       755 |     -4351
+  bounce wall1 (biggest wall at level)  confirm pts20/40   2   1      2078 |     -4948
+  bounce wall3 (top-3 wall at level)    touch   15m        6   1    -22144 |    -28711
+  bounce wall3 (top-3 wall at level)    touch   30m        6   2    -36684 |    -42315
+  bounce wall3 (top-3 wall at level)    touch   60m        6   0    -40718 |    -39184
+  bounce wall3 (top-3 wall at level)    touch   1515       6   2    -54855 |    -71814
+  bounce wall3 (top-3 wall at level)    touch   pts15/30   6   2     -2650 |     -7183
+  bounce wall3 (top-3 wall at level)    touch   pts20/40   6   1    -14366 |    -19819
+  bounce wall3 (top-3 wall at level)    confirm 15m        5   2    -12647 |    -20077
+  bounce wall3 (top-3 wall at level)    confirm 30m        5   2    -31286 |    -36989
+  bounce wall3 (top-3 wall at level)    confirm 60m        5   0    -37290 |    -36198
+  bounce wall3 (top-3 wall at level)    confirm 1515       5   2    -50345 |    -66601
+  bounce wall3 (top-3 wall at level)    confirm pts15/30   5   1     -7935 |    -13041
+  bounce wall3 (top-3 wall at level)    confirm pts20/40   5   1     -8080 |    -15106
+  bounce wall3 and growing              touch   15m        3   1    -15911 |    -22478
+  bounce wall3 and growing              touch   30m        3   1    -26739 |    -32370
+  bounce wall3 and growing              touch   60m        3   0    -24448 |    -22914
+  bounce wall3 and growing              touch   1515       3   1    -52221 |    -52688
+  bounce wall3 and growing              touch   pts15/30   3   2      5488 |       954
+  bounce wall3 and growing              touch   pts20/40   3   1     -4711 |    -10165
+  bounce wall3 and growing              confirm 15m        3   1    -11985 |    -19414
+  bounce wall3 and growing              confirm 30m        3   1    -27138 |    -32841
+  bounce wall3 and growing              confirm 60m        3   0    -25266 |    -24175
+  bounce wall3 and growing              confirm 1515       3   1    -51845 |    -52884
+  bounce wall3 and growing              confirm pts15/30   3   1     -2657 |     -7763
+  bounce wall3 and growing              confirm pts20/40   3   1     -2577 |     -9602
+  break  no wall3                       touch   15m        7   2    -44504 |    -51658
+  break  no wall3                       touch   30m        7   3    -64966 |    -70136
+  break  no wall3                       touch   60m        7   0   -101437 |   -100636
+  break  no wall3                       touch   1515       7   2    -57591 |    -92319
+  break  no wall3                       touch   pts15/30   7   2    -15730 |    -18128
+  break  no wall3                       touch   pts20/40   7   0    -40114 |    -39207
+  break  no wall3                       confirm 15m        6   1    -53793 |    -54329
+  break  no wall3                       confirm 30m        6   0    -61232 |    -59949
+  break  no wall3                       confirm 60m        6   0    -86439 |    -79974
+  break  no wall3                       confirm 1515       6   2    -39430 |    -73553
+  break  no wall3                       confirm pts15/30   6   1    -16385 |    -19036
+  break  no wall3                       confirm pts20/40   6   0    -34960 |    -30477
+  break  wall3 and falling              touch   15m        2   2      3527 |      1571
+  break  wall3 and falling              touch   30m        2   1       445 |     -1239
+  break  wall3 and falling              touch   60m        2   2      6706 |      1684
+  break  wall3 and falling              touch   1515       2   1    -15935 |    -17619
+  break  wall3 and falling              touch   pts15/30   2   1      1865 |     -2562
+  break  wall3 and falling              touch   pts20/40   2   2     14694 |      6848
+  break  wall3 and falling              confirm 15m        2   2      3263 |      1545
+  break  wall3 and falling              confirm 30m        2   1      1182 |      -424
+  break  wall3 and falling              confirm 60m        2   1      1391 |      -424
+  break  wall3 and falling              confirm 1515       2   0    -17700 |    -17276
+  break  wall3 and falling              confirm pts15/30   2   1      3376 |     -1574
+  break  wall3 and falling              confirm pts20/40   2   1      8734 |      -424
+  break  no wall3 or falling            touch   15m        9   4    -40977 |    -48131
+  break  no wall3 or falling            touch   30m        9   4    -64521 |    -69691
+  break  no wall3 or falling            touch   60m        9   2    -94731 |    -99754
+  break  no wall3 or falling            touch   1515       9   3    -73526 |   -108254
+  break  no wall3 or falling            touch   pts15/30   9   3    -13865 |    -18292
+  break  no wall3 or falling            touch   pts20/40   9   2    -25420 |    -33266
+  break  no wall3 or falling            confirm 15m        8   3    -50529 |    -52248
+  break  no wall3 or falling            confirm 30m        8   1    -60051 |    -61656
+  break  no wall3 or falling            confirm 60m        8   1    -85048 |    -86863
+  break  no wall3 or falling            confirm 1515       8   2    -57130 |    -91253
+  break  no wall3 or falling            confirm pts15/30   8   2    -13009 |    -17959
+  break  no wall3 or falling            confirm pts20/40   8   1    -26226 |    -35384

@@ -187,7 +187,7 @@ def confirm_time(d, e, kind):
 def main():
     ticks, snaps = files("ticks", ".csv.gz"), files("snapshots", ".jsonl")
     days = sorted(set(ticks) & set(snaps))
-    prev = {"2026-12-03": (25717.95, 25538.65)}  # 2 Dec from the option history (ticks start 3 Dec)
+    prev = {"2026-12-03": (25813.85, 25536.8)}  # 2 Dec from Dhan's 1-minute candles (ticks start 3 Dec; the option history's spot column misses the 09:15 high)
     rows, moves = [], []
     for day in days:
         d = Day(day, ticks[day], snaps[day])
