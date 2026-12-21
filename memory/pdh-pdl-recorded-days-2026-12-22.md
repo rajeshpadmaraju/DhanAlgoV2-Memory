@@ -45,3 +45,13 @@ Rule frozen as above. NIFTY from Dhan's 1-minute candles (`data/server/nifty`, c
 - **Why the history loses on the same December days:** on 3 Dec PDH and 4 Dec PDL the wall rank flips between sources, because NIFTY was a few points either side of the strike at the level (4 Dec: 25,506 at 10:04 → 25,500 put counts, rank 2, break, −34.7k; 25,486 at the 10:05:17 snapshot → it does not, rank 5, bounce, +53.4k). The two best recorded trades depend on that detail.
 - Also found: the option history's spot column misses some 09:15 highs (2 Dec: 25,717.95 against Dhan's 25,813.85). Use Dhan's candles for day highs/lows.
 - **Verdict: not an edge.** Not built. If revisited: a wall definition that does not depend on which side of the strike NIFTY is (e.g. OI at the strikes within 50 points of the level, both sides), tested on 2025 first.
+
+## Wall that ignores which side of the strike NIFTY is (22 Dec, the user asked) — `wall2.py`, `results_wall2.txt`
+
+Fixed before looking: all strikes within 500 points of NIFTY (both sides of the price; the recorded chain cut to the history's width), call OI for a touch from below, put OI from above; wall = a strike within 50 points of the level among the 3 biggest. Rule unchanged (wall → break, else bounce).
+
+- **Stable now:** ticks and history give the same answer on all 9 shared touches (4 Dec: rank 2 vs 1, both a wall).
+- **But it loses everywhere**, recorded days included. At 60 min: recorded 3-21 Dec −20,121 (13), 2025 −2,79,287 (188), 2026 Jan-Nov −1,33,843 (168). Every exit negative in every period.
+- A wall by this definition is at the level on 71-74% of touches, and NIFTY goes through about as often with or without one (2025 60 min: 54% vs 57%; 2026: 59% vs 51%).
+- The usual reading (wall → bounce) is mixed: 2025 60 min +24,564, 2026 −1,39,000; hold to 15:15 2025 −5.6 lakh, 2026 +2.3 lakh.
+- **Verdict: the earlier recorded-day result was a measurement artefact; the touch of yesterday's high/low with or without an OI wall shows no edge in 2025 or 2026.** Closed.
