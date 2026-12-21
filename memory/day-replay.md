@@ -71,3 +71,18 @@ The user asked: after a signal (bought or not, over or skipped) its option must 
 - Checked: 29 replay tests (2 new), 1,101 in all; on a test copy (server port 8001, scratch frontend copy on 3001, both
   removed): 18 Dec, S8 signal skipped, at 10:55 bought again at 178.65, sold 178.10, -363 after charges. Test run deleted.
 - State: not committed, not deployed.
+
+## The Live page like the Replay page (21 Dec 2026, during market hours)
+The user: "live trading chart and other also just like replay ... all buy and charts should be same".
+- Frontend (applied to the user's frontend at ~11:40 after testing a scratch copy through a READ-ONLY relay to the live
+  backend; not committed): Live page = trade panel, "Options of today's signals", then the NiftyWorkspace (NIFTY now,
+  indicators, drawings; own settings/drawings `nalgo.live.*`) instead of the old NiftyChart. The options section is now
+  shared (`components/live/SignalOptions.tsx`) by Live and Replay; "buy again" is a LiveControl kind ("again"), sent to
+  /live or /replay by useLiveSource. Own cards: strategy "YOU" (replay) or trade id "you-..." (live).
+- Backend (not committed, not deployed: market hours): LiveBroker.buy_again / POST /live/signals/{id}/again. A new card
+  `you-N-<signal id>` through the SAME live broker (a second broker on the account would break reconcile), offered
+  quietly (no Telegram, no Mac sound; alert "YOUR OWN BUY: waiting for you"). Ids starting "you-" are always alive in
+  on_tick, so the card/position is never ended or "orphan"-sold when the strategy's paper trade ends. Live rules stay:
+  one live trade at a time, day stop, max entries, safety sell, 15:10. Status has `day_signals` (all of today's).
+  3 tests in tests/test_live_buy_signal.py; 1,115 pass. The options section shows only once the backend has day_signals.
+- NOT done on purpose: other strategies' signals on the Live page (they are paper only; only S8 trades live).
