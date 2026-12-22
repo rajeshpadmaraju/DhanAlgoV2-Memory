@@ -129,3 +129,13 @@ One change each from A4, from the single-change table of the A4 versions backtes
 | A4_OPPOSITE_V6 | wall → bounce, no wall → break (signals A_PDx_BOUNCE_WALL / A_PDx_BREAK_NOWALL) |
 
 Code: the touch is shared; each strategy makes its own call on it (`a_levels.call_for`; the touch keeps the approach side's strikes ranked by OI). Tests `tests/test_a4_versions.py` (10); full suite 1,181 passed. Engine replay 3-21 Dec (10 lots): A1-A6 unchanged; V1 11 trades +2,52,169; V2 13 +2,12,732; V3 12 +1,65,569; V4 12 +97,054; V5 12 +97,437; V6 9 trades, 1 won, −2,03,602. In-sample only; the 2022-2024 check with Dhan's exact candles is still to run (15:47 today).
+
+## The BUILT strategies through the real engine on 2025-2026 (22 Dec, the user asked: "check this version backtest, what's coming with our developed strategy") — `engine_history.py`, `engine_vs_research.py`, `results_engine_vs_research.txt`
+
+Every minute of the history became two engine snapshots (hh:mm:01 open prices with the minute before's OI, hh:mm:59 close prices with this minute's OI) and two NIFTY ticks (the minute's high and low at hh:mm:30), all real Dhan data (NIFTY candles + option history). `run_replay` with all 12 A strategies, 10 lots, per day.
+
+- **Bug found in the built code (all 12 A strategies, also the A1-A6 already on the server):** the approach side was fixed on the FIRST snapshot of the day (~09:15:01, the opening price), not where NIFTY was just before 09:16. On days NIFTY opened on one side of a level and was on the other by 09:16 (e.g. 27 Mar 2025: open 23,434 below PDL 23,451.7, 23,452.7 at 09:15:59) it bought the wrong option (PE for a bounce from above). Fixed in `a_levels.observe` (sides wait for 09:16); test `test_the_side_is_read_at_0916_not_at_the_open`. Before the fix the engine made A4 2025 −15,784 / V2 +3.03 lakh; after it, it matches the research.
+- **After the fix the built V2 matches the research backtest:** 2025 +5,55,544 (research +5,56,824), 2026 Jan-Nov +2,05,098 (+2,41,723); same trades and direction on 270 of 271 days; 2 days only in the research (+34,922).
+- Built V2 by year: 2025 141 trades 46% won, 9 of 12 months up, −12,101 without the best 5 days, drawdown 2.28 lakh; 2026 Jan-Nov 135 trades 44% won, 7 of 11 months up, −1.60 lakh without the best 5 days; Dec 1-15 −15,275. April 2025 alone +2.81 lakh.
+- Other built versions (engine, 2025 / 2026 Jan-Nov): A4 +2.35 / +1.69 lakh; V1 +3.14 / +1.75; V3 +1.13 / +2.38; V4 −8.15 / −1.97; V5 −1.65 / +2.33; V6 −1.52 / −4.90; A1 −69k / +1.28; A2 −2.27 / +2.43; A3 −3.35 / +1.28; A5 −2.93 / −1.54; A6 −3.03 / −91k.
+- Recorded 3-21 Dec engine replay unchanged by the fix.

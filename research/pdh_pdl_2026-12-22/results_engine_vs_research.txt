@@ -1,0 +1,81 @@
+BUILT STRATEGIES THROUGH THE REAL ENGINE, 2025-2026 history (real Dhan data), 10 lots, after charges
+  strategy           period            n  won  engine net  w/o best5    mo+  drawdown |   research    n
+  A4                 2025            141  45%      234753    -244184  5/12     270255 |     236064  141
+  A4                 2026 Jan-Nov    138  49%      169133    -191604  6/11     143301 |     207719  139
+  A4                 2026 Dec 1-15     9  56%       18628    -101950  1/1       75494 |      18626    9
+
+  A4 V1 confirm 5m   2025            133  47%      313569    -165368  5/12     247572 |     321951  132
+  A4 V1 confirm 5m   2026 Jan-Nov    117  53%      174694    -162664  5/11     121641 |     213284  118
+  A4 V1 confirm 5m   2026 Dec 1-15     8  50%       14627    -101150  1/1       79495 |      18626    9
+
+  A4 V2 wall 25      2025            141  46%      555544     -12101  9/12     228385 |     556824  141
+  A4 V2 wall 25      2026 Jan-Nov    135  44%      205098    -160391  7/11     209072 |     241723  136
+  A4 V2 wall 25      2026 Dec 1-15     8  38%      -15275    -107745  0/1      106815 |     -23322    9
+
+  A4 V3 hold 30      2025            141  45%      112711    -222858  7/12     151149 |     111824  141
+  A4 V3 hold 30      2026 Jan-Nov    139  49%      238146     -35069  5/11     175367 |     266061  140
+  A4 V3 hold 30      2026 Dec 1-15     8  38%      -16065    -108346  0/1      106913 |     -13133    9
+
+  A4 V4 to 15:15     2025            144  35%     -815249   -1451746  3/12     934397 |    -771633  143
+  A4 V4 to 15:15     2026 Jan-Nov    141  40%     -197397   -1006318  5/11     760220 |    -211549  142
+  A4 V4 to 15:15     2026 Dec 1-15     8  38%     -120566    -194292  0/1      168860 |    -155081    9
+
+  A4 V5 target 30    2025            141  59%     -164774    -297541  5/12     292129 |    -206722  141
+  A4 V5 target 30    2026 Jan-Nov    139  68%      233259     120649  7/11     146152 |     271682  140
+  A4 V5 target 30    2026 Dec 1-15     8  62%      -35171     -92572  0/1       70506 |     -16426    9
+
+  A4 V6 opposite     2025            143  43%     -151721    -428692  5/12     255673 |    -141090  142
+  A4 V6 opposite     2026 Jan-Nov    133  35%     -489763    -781249  2/11     611085 |    -543733  132
+  A4 V6 opposite     2026 Dec 1-15     9  22%       21193     -79736  1/1      108590 |      21195    9
+
+  A1                 2025            177  41%      -69053    -564976  5/12     402209 |          -
+  A1                 2026 Jan-Nov    155  52%      127974    -225753  6/11     185119 |          -
+  A1                 2026 Dec 1-15     9  56%      -37825    -154778  0/1      130394 |          -
+
+  A2                 2025            177  41%     -226530    -567148  5/12     459779 |          -
+  A2                 2026 Jan-Nov    154  50%      243236     -48164  5/11     170886 |          -
+  A2                 2026 Dec 1-15     9  44%      -56237    -143249  0/1      140224 |          -
+
+  A3                 2025            179  39%     -334703    -557741  4/12     463092 |          -
+  A3                 2026 Jan-Nov    155  52%      128265    -111323  5/11     169540 |          -
+  A3                 2026 Dec 1-15    10  40%      -36997     -96299  0/1       96779 |          -
+
+  A5                 2025            177  34%     -293309    -406496  5/12     338216 |          -
+  A5                 2026 Jan-Nov    158  38%     -153613    -268914  3/11     254158 |          -
+  A5                 2026 Dec 1-15    10  40%      -44464     -69030  0/1       61407 |          -
+
+  A6                 2025            176  35%     -303344    -431695  5/12     351307 |          -
+  A6                 2026 Jan-Nov    158  39%      -90651    -236071  5/11     201107 |          -
+  A6                 2026 Dec 1-15    10  40%      -39261     -72644  0/1       56204 |          -
+
+A4 V2 (wall within 25) by month, engine
+  2025-01  12 trades   4 won      11565  running      11565
+  2025-02  10 trades   2 won     -61316  running     -49751
+  2025-03  11 trades   6 won      60468  running      10717
+  2025-04   7 trades   4 won     281030  running     291747
+  2025-05  10 trades   5 won      90686  running     382433
+  2025-06  15 trades   8 won      54474  running     436908
+  2025-07  16 trades   5 won     -61602  running     375306
+  2025-08   9 trades   6 won     116038  running     491344
+  2025-09  12 trades   5 won      10611  running     501955
+  2025-10  14 trades   4 won     -45969  running     455986
+  2025-11  10 trades   7 won      39965  running     495951
+  2025-12  15 trades   9 won      59593  running     555544
+  2026-01  17 trades   9 won     153372  running     708917
+  2026-02  14 trades   5 won      -7831  running     701086
+  2026-03   6 trades   2 won      -1751  running     699335
+  2026-04  10 trades   6 won      54112  running     753447
+  2026-05  12 trades   4 won      13543  running     766990
+  2026-06  10 trades   5 won       2765  running     769755
+  2026-07  12 trades   7 won      26851  running     796605
+  2026-08  16 trades   6 won     -51052  running     745554
+  2026-09  10 trades   3 won        545  running     746099
+  2026-10  16 trades   6 won     -28504  running     717596
+  2026-11  12 trades   7 won      43047  running     760643
+  2026-12   8 trades   3 won     -15275  running     745368
+  best 5 trades: 2025-04-25 A_PDH_BOUNCE 135288, 2026-10-23 A_PDH_BOUNCE 123610, 2026-12-15 A_PDH_BOUNCE 91540, 2025-04-25 A_PDL_BREAK 90922, 2025-04-17 A_PDH_BREAK 85297
+
+V2 trade-by-trade: engine vs research, same day and same direction
+  days with a trade: research 273, engine 271, both 271, same direction(s) 270
+  on the same-direction days: engine minus research total 1212, median per day 0
+  research only: 2 days, net 34922; engine only: 0 days, net 0

@@ -136,7 +136,7 @@ def sim(D, P):
             buy, sell = p_in * (1 + SLIP), max(0.05, p_out * (1 - SLIP))
             net = (sell - buy) * QTY - charges(buy * QTY, sell * QTY, 2)
             done.append((x, net))
-            trades.append((d["day"], net, kind, wall))
+            trades.append((d["day"], net, kind, wall, name, typ, k, e, x, p_in, p_out))
     return trades
 
 
