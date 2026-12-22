@@ -103,7 +103,7 @@ Same history and limits as `a_strategies.py` (10 lots). One change at a time fro
 
 ## A4 on 2022-2024, unseen (22 Dec, the user asked) — `a4_holdout.py`, `results_a4_holdout_spot.txt`
 
-Lead fixed before looking: A4 with the wall within 25 pts. NIFTY for 2022-2024 from the option history's spot column (Dhan's exact candles for those years are not stored; the download is refused in market hours). **First pass, rough:** the spot column puts yesterday's high/low a few points off on ~180 of ~190 touches a year and flips the wall call on 16-20 touches a year; on 2026 it turns A4 as built from +2.08 lakh (Dhan candles) to −55,338, so it is not good enough to settle this.
+**VOID — not real data; the user rule is real data only. Do not use these numbers.** Lead fixed before looking: A4 with the wall within 25 pts. NIFTY for 2022-2024 from the option history's spot column (Dhan's exact candles for those years are not stored; the download is refused in market hours). **First pass, rough:** the spot column puts yesterday's high/low a few points off on ~180 of ~190 touches a year and flips the wall call on 16-20 touches a year; on 2026 it turns A4 as built from +2.08 lakh (Dhan candles) to −55,338, so it is not good enough to settle this.
 
 | 2022-2024, spot column, 10 lots | n | net | w/o best 5 days | months + |
 |---|---|---|---|---|
