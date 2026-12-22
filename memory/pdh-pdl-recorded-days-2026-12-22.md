@@ -72,3 +72,21 @@ The user chose to paper-trade the reverse wall rule (wall → break, no wall →
 - Yesterday's high/low from Dhan's 1-minute candles (NIFTY history file), else the market context's snapshot summary. Touch on the 30 s snapshot or a live NIFTY tick in between (the offline replay now feeds the recorded NIFTY ticks: `run_replay(nifty_ticks=...)`, `load_nifty_ticks`). Wall from the snapshot before the touch. Everything sold at 15:15; one trade per level per day; max 2 open; day stop ₹1,000/lot; no entry on expiry afternoon (shared rule). A2-A6 are trial versions of A1 (out of the combined totals). Not in the live broker's supported strategies.
 - Bug found while checking: `Snapshot.epoch` is the chart clock (unix + 5:30), not unix time; the module reads the time from `snap.ts`. Tests use chart-clock epochs (16 fail with the old code).
 - Engine replay of 3-21 Dec (10 lots, recorded ticks): A1 13 trades, 11 won, +3,22,410 (≈ +1.61 lakh at 5 lots, backtest +1.59 lakh, same break/bounce call on every touch); A2 +2,39,064; A3 +1,56,238; A4 12 trades +2,60,066; A5 +8,258; A6 +30,607. In-sample: these are the days the rule was read from.
+
+## Backtest of A1-A6 as built (22 Dec, the user asked: "backtest these") — `a_strategies.py`, `results_a_strategies.txt`
+
+Same rule and limits as the code: one trade per level per day, no entry from 13:00 on expiry day, day stop ₹1,000/lot, 15:15 exit, A4 = entry after the first 1-minute close on the expected side within 15 min. 1-minute history (Dhan NIFTY candles, option history OI at the minute before the touch), **10 lots** (the server's paper size), 0.5% slippage each side, Dhan charges. Points exits checked on minute closes.
+
+| | 2025 | 2026 Jan-Nov | 2026 Dec 1-15 (history) | recorded 3-21 Dec (engine, ticks) |
+|---|---|---|---|---|
+| A1 60 min | −67,594 (177, 40%) | +2,38,430 (155, 51%) | −40,295 (9) | +3,22,410 (13, 11 won) |
+| A2 30 min | −1,96,578 | +3,28,125 | −56,498 | +2,39,064 |
+| A3 15 min | −3,37,011 | +1,92,827 | −37,260 | +1,56,238 |
+| A4 confirmed, 60 min | +2,32,984 (141, 45%) | +2,07,719 (139, 50%) | +18,626 | +2,60,066 (12) |
+| A5 15/30 pts | −3,56,019 | −79,985 | −42,456 | +8,258 |
+| A6 20/40 pts | −2,75,718 | −48,084 | −39,487 | +30,607 |
+
+- **A4 is the only one positive in both years, but on a few days:** 2025 without April 2025 (tariff crash month, +2.65 lakh) is −31,860; without its best 5 days 2025 −2.46 lakh, 2026 −1.53 lakh. Positive in 12 of 24 months. Max drawdown 2.74 lakh.
+- A1/A2/A3 swing year to year (2025 loses, 2026 wins); all lose without their best 5 days except A2 2026 (+40,911). A5/A6 lose in every period of the history.
+- **History and recordings disagree on 3 and 4 Dec**: the history's OI (ATM ±10, minute bars) reads a top-3 wall → break, −53,521 and −69,318; the recorded snapshots read no wall → bounce, +76,942 and +1,08,877. One trade per day decides the month, and which way it goes depends on the OI source.
+- **Verdict: no proven edge.** Stays paper; nothing to promote.
