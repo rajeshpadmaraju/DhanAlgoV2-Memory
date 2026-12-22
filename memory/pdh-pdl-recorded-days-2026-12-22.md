@@ -113,7 +113,25 @@ Same history and limits as `a_strategies.py` (10 lots). One change at a time fro
 | wall 25 + confirm 5 | 380 | −4,51,253 | −8,15,140 | 16/36 |
 | opposite rule / always bounce / always break | | −12.3 / −2.2 / −10.4 lakh | | |
 
-Every version loses in 2022 and 2023; only A4 as built (+22,169) and always-bounce (+29,022) are positive in 2024. Exact rerun with Dhan's candles (`a4_holdout.py --dhan`) once they are downloaded after 15:40.
+Every version loses in 2022 and 2023; only A4 as built (+22,169) and always-bounce (+29,022) are positive in 2024. The spot-column run was far off: with real candles the same versions differ by up to ₹4L a year (A4 as built 2022: −1.04 lakh spot vs +1.26 lakh Dhan).
+
+### A4 on 2022-2024 with Dhan's exact candles (22 Dec, 15:47) — `a4_holdout.py --dhan`, `results_a4_holdout_dhan.txt`
+
+Real data: Dhan 1-minute NIFTY candles downloaded on the server after 15:40 (2022: 252 days, 2023: 245, 2024: 248, all `src=dhan`), stored in `data/server/nifty/`. Option prices and OI from the option history. 10 lots, after charges. Lead (wall within 25 pts = built A4 V2) fixed before looking.
+
+| 10 lots | 2022 | 2023 | 2024 | 2022-2024 | w/o best 5 days (3 yrs) | months + |
+|---|---|---|---|---|---|---|
+| A4 as built (wall 50) | +1,25,691 | −2,96,129 | −2,94,738 | −4,65,176 | −8,59,627 | 12/36 |
+| **LEAD wall 25 (V2)** | +1,58,809 | −47,871 | +1,50,814 | **+2,61,752** | −1,32,698 | 20/36 |
+| confirm 5 min (V1) | +1,12,329 | −3,36,247 | −6,07,059 | −8,30,976 | −11,66,344 | 11/36 |
+| wall 25 + confirm 5 | +1,35,095 | −79,716 | −1,58,168 | −1,02,789 | −4,36,740 | 17/36 |
+| control: opposite rule | −4,62,273 | −72,109 | −4,30,956 | −9,65,338 | | 12/36 |
+| control: always bounce | +1,16,733 | −1,52,714 | +42,627 | +6,646 | −3,97,711 | 17/36 |
+| control: always break | −5,08,514 | −1,96,031 | −5,69,223 | −12,73,767 | | 12/36 |
+
+Without each year's 5 best days the lead loses every year: 2022 −1,20,274, 2023 −2,08,533, 2024 −2,10,327. Worst drawdown 3.96 lakh; January 2024 alone −1.84 lakh.
+
+**Verdict: not proven.** The 25-point wall is the only version positive over 2022-2024 and it beats A4 as built and always-bounce in every year, so the narrow wall holds up as the better reading. But it lost in 2023, it is a loss without its best 5 days in each of the five years 2022-2026, and over 2022-2024 it beats always-bounce by about ₹85k a year at 10 lots on a 3.96 lakh drawdown. A4 as built loses 4.65 lakh on 2022-2024: its 2025-2026 result does not hold. The opposite (usual) rule loses heavily in all three years, which supports the reverse rule over the usual one. A1-A6 and A4 V1-V6 stay paper only.
 
 ## Built A4 V1-V6 as paper strategies (22 Dec, the user asked: "A4 versions like v1, v2 ... build it for the above scenarios")
 
@@ -128,7 +146,7 @@ One change each from A4, from the single-change table of the A4 versions backtes
 | A4_TARGET_30_V5 | NIFTY 30 pts for the trade, else 60 min |
 | A4_OPPOSITE_V6 | wall → bounce, no wall → break (signals A_PDx_BOUNCE_WALL / A_PDx_BREAK_NOWALL) |
 
-Code: the touch is shared; each strategy makes its own call on it (`a_levels.call_for`; the touch keeps the approach side's strikes ranked by OI). Tests `tests/test_a4_versions.py` (10); full suite 1,181 passed. Engine replay 3-21 Dec (10 lots): A1-A6 unchanged; V1 11 trades +2,52,169; V2 13 +2,12,732; V3 12 +1,65,569; V4 12 +97,054; V5 12 +97,437; V6 9 trades, 1 won, −2,03,602. In-sample only; the 2022-2024 check with Dhan's exact candles is still to run (15:47 today).
+Code: the touch is shared; each strategy makes its own call on it (`a_levels.call_for`; the touch keeps the approach side's strikes ranked by OI). Tests `tests/test_a4_versions.py` (10); full suite 1,181 passed. Engine replay 3-21 Dec (10 lots): A1-A6 unchanged; V1 11 trades +2,52,169; V2 13 +2,12,732; V3 12 +1,65,569; V4 12 +97,054; V5 12 +97,437; V6 9 trades, 1 won, −2,03,602. 2022-2024 with Dhan's exact candles: see the section above — V2 +2.62 lakh over three years but a loss without its best 5 days in every year; A4 as built −4.65 lakh.
 
 ## The BUILT strategies through the real engine on 2025-2026 (22 Dec, the user asked: "check this version backtest, what's coming with our developed strategy") — `engine_history.py`, `engine_vs_research.py`, `results_engine_vs_research.txt`
 

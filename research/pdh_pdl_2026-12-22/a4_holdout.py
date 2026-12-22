@@ -149,7 +149,7 @@ def show(label, s):
 
 
 def main():
-    S = prepare_spot()
+    S = S_spot = prepare_spot()
     if "--dhan" in sys.argv:
         S = prepare_dhan()
         if S is None:
@@ -158,10 +158,15 @@ def main():
     D = prepare()
     head = f"  {'':30} {'n':>4} {'won':>4} {'net':>10} {'w/o best5':>10} {'mo+':>7} {'drawdown':>9}"
     print("10 lots, after charges. w/o best5 = net without the 5 best days; mo+ = months positive\n")
-    print("CALIBRATION: same years, Dhan candles vs the spot column (2026 = Jan-Nov)")
+    if "--dhan" in sys.argv:
+        print("CHECK: 2022-2024, Dhan candles vs the spot column (how far the void run was off)")
+        a_src, b_src, yrs = S, S_spot, ("2022", "2023", "2024")
+    else:
+        print("CALIBRATION: same years, Dhan candles vs the spot column (2026 = Jan-Nov)")
+        a_src, b_src, yrs = D, S, ("2025", "2026")
     for label, P in VERSIONS[:4]:
-        a, b = sim(D, P), sim(S, P)
-        for y in ("2025", "2026"):
+        a, b = sim(a_src, P), sim(b_src, P)
+        for y in yrs:
             sa, sb = stats(a, y), stats(b, y)
             print(f"  {label:30} {y}  Dhan {sa['n']:4} {sa['net']:10.0f}   spot {sb['n']:4} {sb['net']:10.0f}")
     da = {(t[0]) for t in sim(D, BASE)}
