@@ -114,3 +114,18 @@ Same history and limits as `a_strategies.py` (10 lots). One change at a time fro
 | opposite rule / always bounce / always break | | −12.3 / −2.2 / −10.4 lakh | | |
 
 Every version loses in 2022 and 2023; only A4 as built (+22,169) and always-bounce (+29,022) are positive in 2024. Exact rerun with Dhan's candles (`a4_holdout.py --dhan`) once they are downloaded after 15:40.
+
+## Built A4 V1-V6 as paper strategies (22 Dec, the user asked: "A4 versions like v1, v2 ... build it for the above scenarios")
+
+One change each from A4, from the single-change table of the A4 versions backtest. Trial versions of A4 (`experiment_of` A4, out of the combined totals), paper only, badge "A4 V1" ... "A4 V6".
+
+| Id | Change |
+|---|---|
+| A4_CONFIRM_5M_V1 | confirming close within 5 min (not 15) |
+| A4_WALL_25_V2 | wall within 25 pts of the level (not 50) |
+| A4_HOLD_30M_V3 | sold after 30 min |
+| A4_HOLD_1515_V4 | held to 15:15 |
+| A4_TARGET_30_V5 | NIFTY 30 pts for the trade, else 60 min |
+| A4_OPPOSITE_V6 | wall → bounce, no wall → break (signals A_PDx_BOUNCE_WALL / A_PDx_BREAK_NOWALL) |
+
+Code: the touch is shared; each strategy makes its own call on it (`a_levels.call_for`; the touch keeps the approach side's strikes ranked by OI). Tests `tests/test_a4_versions.py` (10); full suite 1,181 passed. Engine replay 3-21 Dec (10 lots): A1-A6 unchanged; V1 11 trades +2,52,169; V2 13 +2,12,732; V3 12 +1,65,569; V4 12 +97,054; V5 12 +97,437; V6 9 trades, 1 won, −2,03,602. In-sample only; the 2022-2024 check with Dhan's exact candles is still to run (15:47 today).
