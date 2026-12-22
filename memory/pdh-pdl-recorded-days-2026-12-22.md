@@ -90,3 +90,13 @@ Same rule and limits as the code: one trade per level per day, no entry from 13:
 - A1/A2/A3 swing year to year (2025 loses, 2026 wins); all lose without their best 5 days except A2 2026 (+40,911). A5/A6 lose in every period of the history.
 - **History and recordings disagree on 3 and 4 Dec**: the history's OI (ATM ±10, minute bars) reads a top-3 wall → break, −53,521 and −69,318; the recorded snapshots read no wall → bounce, +76,942 and +1,08,877. One trade per day decides the month, and which way it goes depends on the OI source.
 - **Verdict: no proven edge.** Stays paper; nothing to promote.
+
+## Versions of A4 (22 Dec, the user asked: "backtest different versions of A4 and see what could be best") — `a4_versions.py`, `results_a4_versions.txt`
+
+Same history and limits as `a_strategies.py` (10 lots). One change at a time from A4 as built, then a 1,200-version grid (rule: reverse / usual / always break / always bounce / first confirmation either way × confirm window 5/10/15/30 min × buffer beyond the level 0/5/10/20 pts × hold 15/30/60/90 min or 15:15 × NIFTY stop none/20/30), ranked on 2025 only, checked on 2026 Jan-Nov.
+
+- **A4 as built:** 2025 +2,36,064, 2026 +2,07,719; without the best 5 days −2.43 lakh / −1.53 lakh.
+- **No version holds up:** 94 of 1,200 are positive in both years, **none** stays positive in both without its best 5 days. The 50 best on 2025 were positive in 2026 only 6 times (12%), worse than the rest (236/1,150, 21%): doing well in 2025 does not predict 2026.
+- **Only the reverse rule (A4's) survives as a family:** median 2025 +77,584 / 2026 +25,767, positive in both for 35% of its versions; usual, always-break, always-bounce and first-confirmation are positive in both for 0-3%.
+- Single changes: confirm within 5 min +3.22 / +2.13 lakh (small gain, same days). Wall within 25 pts of the level (not 50) is the strongest: 2025 +5,56,824 (9 of 12 months, −10,818 without the best 5 days), 2026 +2,41,723 (−1.24 lakh without them); found by looking at both years, so not a test. Hold to 15:15, the usual rule, top-1/top-2 walls and 100-pt walls all lose.
+- **Verdict: no best version; A4 as built is already near the top and its result rests on a few days.** Possible next check if wanted: wall within 25 pts on 2022-2024 (unseen).
