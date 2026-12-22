@@ -1,0 +1,89 @@
+10 lots, after charges. w/o best5 = net without the 5 best days; mo+ = months positive
+
+CALIBRATION: same years, Dhan candles vs the spot column (2026 = Jan-Nov)
+  A4 as built (wall within 50)   2025  Dhan  141     236064   spot  143     374692
+  A4 as built (wall within 50)   2026  Dhan  139     207719   spot  142     -55338
+  LEAD: wall within 25           2025  Dhan  141     556824   spot  132     530189
+  LEAD: wall within 25           2026  Dhan  136     241723   spot  131    -312904
+  confirm within 5 min           2025  Dhan  132     321951   spot  132     524388
+  confirm within 5 min           2026  Dhan  118     213284   spot  125      46194
+  wall 25 + confirm 5 min        2025  Dhan  128     645551   spot  114     641250
+  wall 25 + confirm 5 min        2026  Dhan  113     312894   spot  105    -117490
+
+2022 (unseen)
+                                    n  won        net  w/o best5     mo+  drawdown
+  A4 as built (wall within 50)    147  41%    -103707    -311391   6/12     252994
+  LEAD: wall within 25            141  38%     -83502    -306693   7/12     180002
+  confirm within 5 min            125  42%     -74723    -266349   7/12     211413
+  wall 25 + confirm 5 min         114  39%     -60188    -262007   6/12     165885
+  control: opposite rule          161  43%    -443261    -660257   2/12     443261
+  control: always bounce          134  37%     -21764    -224947   6/12     147317
+  control: always break           172  46%    -499542    -711760   3/12     508964
+
+2023 (unseen)
+                                    n  won        net  w/o best5     mo+  drawdown
+  A4 as built (wall within 50)    153  42%    -162952    -364924   3/12     237208
+  LEAD: wall within 25            141  43%    -137952    -361147   4/12     216906
+  confirm within 5 min            148  42%    -181085    -378300   3/12     226296
+  wall 25 + confirm 5 min         127  42%    -174879    -390814   4/12     226758
+  control: opposite rule          143  43%    -220404    -352106   4/12     321763
+  control: always bounce          122  43%    -227190    -375455   2/12     260976
+  control: always break           174  43%    -130609    -315441   4/12     324093
+
+2024 (unseen)
+                                    n  won        net  w/o best5     mo+  drawdown
+  A4 as built (wall within 50)    166  42%      22169    -377437   7/12     290617
+  LEAD: wall within 25            158  42%    -102521    -501301   6/12     329745
+  confirm within 5 min            150  41%    -184975    -526558   5/12     413018
+  wall 25 + confirm 5 min         139  42%    -216186    -531885   6/12     333601
+  control: opposite rule          162  36%    -562399    -883425   4/12     762189
+  control: always bounce          142  41%      29022    -321483   7/12     176294
+  control: always break           185  39%    -413346    -779791   5/12     530843
+
+2022-2024 together
+                                    n  won        net  w/o best5     mo+  drawdown
+  A4 as built (wall within 50)    466  42%    -244490    -652478  16/36     495991
+  LEAD: wall within 25            440  41%    -323976    -754125  17/36     552573
+  confirm within 5 min            423  42%    -440783    -801435  15/36     529413
+  wall 25 + confirm 5 min         380  41%    -451253    -815140  16/36     586246
+  control: opposite rule          466  41%   -1226064   -1556943  10/36    1266147
+  control: always bounce          398  40%    -219931    -570437  15/36     399723
+  control: always break           531  43%   -1043497   -1419150  12/36    1075713
+
+LEAD by month, 2022-2024
+  2022-01  14    -44587     -44587
+  2022-02  14     59938      15350
+  2022-03  13    -96308     -80958
+  2022-04   7     37276     -43682
+  2022-05  10    108688      65006
+  2022-06  14    -36975      28030
+  2022-07  12    -71307     -43277
+  2022-08   8     66509      23232
+  2022-09  11   -129999    -106767
+  2022-10   9      9675     -97092
+  2022-11  14      7634     -89458
+  2022-12  15      5956     -83502
+  2023-01   9    -31095    -114597
+  2023-02  13     70773     -43825
+  2023-03  13    -41352     -85177
+  2023-04  12     -3586     -88763
+  2023-05  12    -40185    -128948
+  2023-06  12    -16975    -145924
+  2023-07  15    -12945    -158868
+  2023-08   9     18246    -140622
+  2023-09  14     10682    -129940
+  2023-10   9    -31657    -161597
+  2023-11  11     16246    -145351
+  2023-12  12    -76103    -221454
+  2024-01  10   -139966    -361421
+  2024-02  19    -19178    -380598
+  2024-03  11    116664    -263935
+  2024-04  11     10865    -253070
+  2024-05  13    101216    -151853
+  2024-06  13      7581    -144273
+  2024-07  11    -32092    -176365
+  2024-08  15     84557     -91808
+  2024-09  11     46358     -45451
+  2024-10  16   -126405    -171856
+  2024-11  11    -86162    -258017
+  2024-12  17    -65958    -323976

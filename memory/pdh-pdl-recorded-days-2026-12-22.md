@@ -100,3 +100,17 @@ Same history and limits as `a_strategies.py` (10 lots). One change at a time fro
 - **Only the reverse rule (A4's) survives as a family:** median 2025 +77,584 / 2026 +25,767, positive in both for 35% of its versions; usual, always-break, always-bounce and first-confirmation are positive in both for 0-3%.
 - Single changes: confirm within 5 min +3.22 / +2.13 lakh (small gain, same days). Wall within 25 pts of the level (not 50) is the strongest: 2025 +5,56,824 (9 of 12 months, −10,818 without the best 5 days), 2026 +2,41,723 (−1.24 lakh without them); found by looking at both years, so not a test. Hold to 15:15, the usual rule, top-1/top-2 walls and 100-pt walls all lose.
 - **Verdict: no best version; A4 as built is already near the top and its result rests on a few days.** Possible next check if wanted: wall within 25 pts on 2022-2024 (unseen).
+
+## A4 on 2022-2024, unseen (22 Dec, the user asked) — `a4_holdout.py`, `results_a4_holdout_spot.txt`
+
+Lead fixed before looking: A4 with the wall within 25 pts. NIFTY for 2022-2024 from the option history's spot column (Dhan's exact candles for those years are not stored; the download is refused in market hours). **First pass, rough:** the spot column puts yesterday's high/low a few points off on ~180 of ~190 touches a year and flips the wall call on 16-20 touches a year; on 2026 it turns A4 as built from +2.08 lakh (Dhan candles) to −55,338, so it is not good enough to settle this.
+
+| 2022-2024, spot column, 10 lots | n | net | w/o best 5 days | months + |
+|---|---|---|---|---|
+| A4 as built | 466 | −2,44,490 | −6,52,478 | 16/36 |
+| LEAD: wall within 25 | 440 | −3,23,976 | −7,54,125 | 17/36 |
+| confirm within 5 min | 423 | −4,40,783 | −8,01,435 | 15/36 |
+| wall 25 + confirm 5 | 380 | −4,51,253 | −8,15,140 | 16/36 |
+| opposite rule / always bounce / always break | | −12.3 / −2.2 / −10.4 lakh | | |
+
+Every version loses in 2022 and 2023; only A4 as built (+22,169) and always-bounce (+29,022) are positive in 2024. Exact rerun with Dhan's candles (`a4_holdout.py --dhan`) once they are downloaded after 15:40.
