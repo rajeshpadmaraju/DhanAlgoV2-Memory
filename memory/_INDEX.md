@@ -77,7 +77,7 @@
 - `nifty-year-chart.md` — NIFTY chart with the whole year (19 Dec 2026): where the data comes from, how exact it is, how it stays up to date.
 - `day-replay.md` — the Replay tab (19 Dec 2026): a recorded day plays again, the user trades its signals on a simulated exchange; how it is built and how accurate it is.
 - `live-trading.md` — real Dhan orders for S1 V2: design, safety rules, settings, tests, open risks, go-live path. Built 2026-12-05, off by default, never run against Dhan.
-- `server-gcp.md` — backend runs on a personal Google Cloud VM (Mumbai) since 2026-12-06: setup, remote.sh/server.sh, schedule, token renewal caveat.
+- `server-gcp.md` — backend runs on a personal Google Cloud VM (Mumbai) since 2026-12-06: setup, remote.sh/server.sh, schedule, token renewal caveat, how a running backend takes a new token (built 24 Dec 2026).
 - `bugfix-plan-2026-11.md` — Approved Nov 2026 bug-fix plan (B1–B6, F1–F5) with per-item status and backlog.
 
 ## Maintenance log
