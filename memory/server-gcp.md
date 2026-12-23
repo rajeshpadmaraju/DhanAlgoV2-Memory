@@ -38,11 +38,11 @@ Startup had been ~5 min on the VM because the instrument loader used `DataFrame.
 - 2026-12-16 01:04 IST: deployed backend 660ddcb (5% live buy limit for expiry-morning trades); 596 tests passed on the server; restarted with a new token. Live: S8_ADAPTIVE, 5 lots, day stop 5,000.
 - 2026-12-16 ~02:00 IST: deployed backend 1dfb2a5 (records the feed's OI to `oi-DATE.csv.gz`, observation only); 598 tests passed; restarted. Live unchanged: S8_ADAPTIVE, 5 lots, day stop 5,000.
 
-## The token of a running backend (built 24 Dec 2026, NOT deployed yet)
+## The token of a running backend (live on the server since 24 Dec 2026, 3e07cf2)
 - **What went wrong on 23 Dec 2026:** the backend started at 09:05 with the previous day's token. A new one was pasted at 09:51, but a running backend kept the token it had started with. From 10:30 Dhan answered 401 to every option-chain call: no strategy ran for the rest of the day and no alert came. `status` said "valid" because it checked the token in `.env`, not the one in use.
 - **Fix** (`app/core/dhan_token.py`, wired in `app/main.py`): `.env` is looked at twice a second. A new token is tried on Dhan's `/profile` (must be the same account), then given to the data client, the live order client and the price feed, without a restart. A token that does not work is told once and the old one stays.
 - **Messages:** Dhan refuses the token (at once, then every 10 minutes in market hours); the token ends before 15:30 today (at the start and 15 minutes before); requests refused although the token is valid; new token in use.
 - `scripts/remote.sh token` now also starts a stopped backend (Mon-Fri 09:05-15:30, not on a listed holiday), with the same checks as the 09:05 start. `server.sh status` shows both the saved token and the one in use (`GET /health/token`).
 - Halted live buys stay halted after a new token: press Resume.
-- **Until it is deployed:** a token pasted while the backend runs needs `scripts/remote.sh restart`.
+- Deployed 2026-12-24 ~04:05 IST (1215 server tests passed); previous code in `data/backup/code-before-token-keeper-2026-12-24.tgz`. Checked on the server against the real Dhan with the backend stopped; the first switch in a running backend is still to be seen.
 - `scripts/nse_holidays.txt` has no dates in it (found 24 Dec 2026), so the server also starts on NSE holidays.
