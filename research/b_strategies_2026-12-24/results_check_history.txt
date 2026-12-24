@@ -1,0 +1,4 @@
+checked: {'trades': 4620, 'entry rule': 4351, 'buy price': 4620, 'sell price': 4620, 'signals B1-B4': 6991}
+do not agree: {'MISSED': 3}
+what became of every B1-B4 signal: {'traded': 2977, 'day stop': 1329, '15-minute pause': 681, 'outside 09:30-14:45': 1293, 'expiry afternoon': 488, 'under 10 points to the target': 70, 'already in a trade': 118, 'option under Rs 20 (or no price)': 32}
+MISSED ['B1 2025-10-24 12:10 1', 'B1 2025-10-24 12:25 1', 'B1 2026-11-11 12:15 -1']

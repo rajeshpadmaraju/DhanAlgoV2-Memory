@@ -1,0 +1,10 @@
+482 days, 4620 trades in 9 s; skipped {}; days without earlier candles: [('2025-10-23', '2025-10-21 has too few candles in the NIFTY history'), ('2026-11-09', '2026-11-08 has too few candles in the NIFTY history')]
+  B1_SQUEEZE_BREAKOUT      150     -317,788
+  B2_BAND_WALK             473   -1,016,371
+  B3_BAND_REENTRY          982   -1,175,110
+  B4_DOUBLE_BANDS         1379   -1,116,178
+  B5_BAND_RSI              325     -345,059
+  B6_W_BOTTOM_M_TOP         44       -3,764
+  B7_MIDDLE_PULLBACK       214      -13,738
+  B8_BREAKOUT_OI_FLOW      470     -366,840
+  B9_BAND_WALL_FADE        583     -769,530

@@ -105,6 +105,7 @@
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
+| 2026-12-24 | `b-strategies-2026-12-24.md`: B1-B9 as built on 2025 and 2026: 2025 -35.69 lakh (all nine lose), 2026 -16.64 lakh (4 of 12 months up); no edge, paper only |
 | 2026-12-24 | `b-strategies-2026-12-24.md`: B1-B9 Bollinger Bands paper strategies + their own page built and tested (branch `bollinger-b-strategies`, not committed or deployed); recorded days: 97 trades, -2.29 lakh |
 | 2026-12-24 | `bollinger-finder-2026-12.md`: strategy finder built; Bollinger Bands on 2025 (2,884 combinations) then 2026: 0 pass, 2 watch, 3 fail; best 2025 rule t 2.13 against a luck bar of 3.10; nothing built |
 | 2026-12-24 | `bollinger-finder-plan-2026-12.md`: approved plan for a strategy finder (Bollinger Bands first): find on 2025, check on 2026, luck check, build nothing if nothing passes |
