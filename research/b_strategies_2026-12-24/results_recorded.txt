@@ -1,0 +1,16 @@
+recorded days replayed: 13 (2026-12-03 to 2026-12-21); 10 lots, after charges
+  2026-12-01 skipped: only 176 snapshots recorded
+  2026-12-02 skipped: only 515 snapshots recorded
+  2026-12-22 skipped: 244 of 375 NIFTY minutes in the history
+
+strategy               trades   won        net      best     worst  exits
+B1_SQUEEZE_BREAKOUT         3    0%    -37,697    -8,739   -15,580  band_close_exit 2, time_exit 1
+B2_BAND_WALK               10   20%    -78,146    44,431   -32,207  band_close_exit 7, sl_premium 2, time_exit 1
+B3_BAND_REENTRY            24   42%     53,814    36,885   -24,087  sl_spot 12, band_target 10, sl_premium 2
+B4_DOUBLE_BANDS            25   16%   -166,925     3,344   -19,045  band_close_exit 24, sl_premium 1
+B5_BAND_RSI                 9   67%     52,531    25,093   -15,203  band_target 6, sl_spot 2, sl_premium 1
+B6_W_BOTTOM_M_TOP           2    0%    -38,341   -16,804   -21,538  sl_premium 1, sl_spot 1
+B7_MIDDLE_PULLBACK          3   33%    -12,010     1,123    -6,716  band_close_exit 2, time_exit 1
+B8_BREAKOUT_OI_FLOW         8   12%    -80,682    24,867   -30,684  band_close_exit 4, sl_premium 2, time_exit 2
+B9_BAND_WALL_FADE          13   54%     78,135    36,885   -12,244  band_target 7, sl_spot 4, sl_premium 2
+all                        97   32%   -229,323

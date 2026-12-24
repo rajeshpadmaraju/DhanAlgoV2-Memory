@@ -25,6 +25,7 @@
 | conventions, PR scope, tests | `coding-conventions.md` |
 | security id, NIFTY 13, BANKNIFTY 25, segments | `instruments-and-ids.md` |
 | bugs, known issues, fix plan, status, backlog | `bugfix-plan-2026-11.md` |
+| B1-B9, Bollinger Bands strategies, bollinger page, strategy group | `b-strategies-2026-12-24.md` |
 | Bollinger Bands, strategy finder, test a new idea, luck check | `bollinger-finder-2026-12.md` (tool: `research/strategy_finder/`) |
 | plans, finalized plan, where plans live | `00-ai-instructions.md` (Plans section) |
 
@@ -104,6 +105,7 @@
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
+| 2026-12-24 | `b-strategies-2026-12-24.md`: B1-B9 Bollinger Bands paper strategies + their own page built and tested (branch `bollinger-b-strategies`, not committed or deployed); recorded days: 97 trades, -2.29 lakh |
 | 2026-12-24 | `bollinger-finder-2026-12.md`: strategy finder built; Bollinger Bands on 2025 (2,884 combinations) then 2026: 0 pass, 2 watch, 3 fail; best 2025 rule t 2.13 against a luck bar of 3.10; nothing built |
 | 2026-12-24 | `bollinger-finder-plan-2026-12.md`: approved plan for a strategy finder (Bollinger Bands first): find on 2025, check on 2026, luck check, build nothing if nothing passes |
 | 2026-12-22 | `pdh-pdl-recorded-days-2026-12-22.md`: built as paper strategies A1-A6 (reverse wall rule, six exits) at the user's request; not committed or deployed yet |
