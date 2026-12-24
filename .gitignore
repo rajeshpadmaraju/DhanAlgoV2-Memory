@@ -8,3 +8,7 @@ secrets/
 .vscode/__pycache__/
 *.pyc
 .gstack/
+
+# rebuilt by research/pdh_pdl_2026-12-22/a4_holdout.py; over GitHub's 100 MB limit
+research/pdh_pdl_2026-12-22/a4_days_dhan_2022_2024.pkl
+research/pdh_pdl_2026-12-22/a4_days_spot.pkl
