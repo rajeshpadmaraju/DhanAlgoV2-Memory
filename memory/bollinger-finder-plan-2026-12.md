@@ -3,7 +3,7 @@ name: bollinger-finder-plan-2026-12
 description: Approved plan (24 Dec 2026) for a reusable strategy finder, first used on Bollinger Bands; find on 2025, check on 2026
 metadata:
   type: plan
-  status: in progress
+  status: done
 ---
 
 ## Status
@@ -11,11 +11,13 @@ metadata:
 | Step | Status |
 |---|---|
 | 1. Plan saved and indexed | done |
-| 2. Data, indicators, simulator and their checks | todo |
-| 3. Bollinger ideas, `find` on 2025, finalists committed | todo |
-| 4. `check` on 2026 Jan-Nov, `recorded` on December | todo |
-| 5. Report `bollinger-finder-2026-12.md` | todo |
-| 6. Result shown to the user; building on paper is a separate plan | todo |
+| 2. Data, indicators, simulator and their checks | done |
+| 3. Bollinger ideas, `find` on 2025, finalists committed | done |
+| 4. `check` on 2026 Jan-Nov, `recorded` on December | done |
+| 5. Report `bollinger-finder-2026-12.md` | done |
+| 6. Result shown to the user; building on paper is a separate plan | done: nothing passed (0 PASS, 2 WATCH, 3 FAIL), nothing built |
+
+Changed from the plan: quiet bands use "narrowest 20% / 10%" instead of width 2.0 / 2.5 (the width does not change how narrow the bands rank).
 
 # Bollinger strategy finder
 

@@ -1,0 +1,28 @@
+recorded days: 13 (2026-12-03 to 2026-12-21); on the history: 9
+
+BUY: re-entry, 5-min candles, width 2.0 + EMA 20/50 trend + 09:20-10:59; exit at the middle band
+   recorded: 3 trades, 100% won, net +52,400; to 15 Dec: recorded 3 trades +52,400, history 3 trades +45,647
+      2026-12-04 10:10-11:45 CE +18,505
+      2026-12-09 09:50-10:05 PE +28,747
+      2026-12-14 11:00-11:45 CE +5,147
+
+BUY: band walk, 15-min candles, width 2.0 + 09:20-10:59 + IV skew; hold 30 min
+   recorded: 1 trades, 100% won, net +14,620; to 15 Dec: recorded 0 trades +0, history 0 trades +0
+      2026-12-21 09:45-10:15 PE +14,620
+
+BUY: squeeze breakout, 5-min candles, width 2.5 + EMA 20/50 trend + RSI extreme; hold 30 min
+   recorded: 4 trades, 50% won, net -17,719; to 15 Dec: recorded 2 trades -52,766, history 2 trades -57,370
+      2026-12-11 09:20-09:50 PE -20,972
+      2026-12-15 09:20-09:50 CE -31,794
+      2026-12-16 09:20-09:50 PE +32,702
+      2026-12-17 09:20-09:50 PE +2,345
+
+BUY: band walk, 15-min candles, width 2.0 + IV skew; hold 30 min
+   recorded: 1 trades, 100% won, net +14,620; to 15 Dec: recorded 0 trades +0, history 1 trades -26,815
+      2026-12-21 09:45-10:15 PE +14,620
+
+BUY: re-entry, 5-min candles, width 2.0 + OI wall within 25 + IV skew; 20% trailing stop
+   recorded: 3 trades, 67% won, net +7,576; to 15 Dec: recorded 3 trades +7,576, history 4 trades -11,850
+      2026-12-07 09:45-10:25 PE +12,800
+      2026-12-09 14:45-15:10 PE +3,415
+      2026-12-15 12:45-12:50 PE -8,639

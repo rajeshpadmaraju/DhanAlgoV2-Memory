@@ -178,3 +178,32 @@ def test_2026_is_closed_to_the_search(monkeypatch):
     monkeypatch.delenv("FINDER_2026", raising=False)
     with pytest.raises(RuntimeError):
         F.load(*F.CHECK)
+
+
+def _whole_path(signal, name, P, tmp_path, monkeypatch):
+    monkeypatch.setattr(F, "HERE", str(tmp_path))                                    # its own finalists, results and log
+    monkeypatch.setenv("FINDER_2026", "1"); monkeypatch.setenv("R_UNLOCK_2026", "1")
+    idea = _idea(signal, name)
+    F.find(idea, shuffles=60, P=P)
+    return [x["verdict"] for x in F.check(idea)["finalists"]]
+
+
+def test_the_whole_path_can_say_pass(P, tmp_path, monkeypatch):
+    def signal(st, k):
+        g = np.random.default_rng(st[1] * 10 + st[2])
+        n = 60 // st[1]; c = k["c"]
+        ahead = np.sign(np.r_[c[n:], np.full(n, c[-1])] - c)
+        right = np.where(g.random(len(c)) < .70, ahead, -ahead)
+        return np.where(g.random(len(c)) < .04, right, 0).astype(int)
+    v = _whole_path(signal, "planted-path", P, tmp_path, monkeypatch)
+    print(v)
+    assert "PASS" in v
+
+
+def test_the_whole_path_rejects_random_signals(P, tmp_path, monkeypatch):
+    def signal(st, k):
+        g = np.random.default_rng([77, st[1], st[2]])
+        return np.where(g.random(len(k["c"])) < .04, g.choice([-1, 1], len(k["c"])), 0)
+    v = _whole_path(signal, "random-path", P, tmp_path, monkeypatch)
+    print(v)
+    assert "PASS" not in v

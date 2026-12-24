@@ -1,0 +1,10 @@
+FAIL  BUY: re-entry, 5-min candles, width 2.0 + EMA 20/50 trend + 09:20-10:59; exit at the middle band
+      2026: 38 trades, 55% won, net -103,577, t -0.81, months up 5, without best 5 days -233,340, double slippage -133,817, without the bands -1,545 a trade (rule -2,726)
+FAIL  BUY: band walk, 15-min candles, width 2.0 + 09:20-10:59 + IV skew; hold 30 min
+      2026: 54 trades, 39% won, net -115,521, t -1.27, months up 3, without best 5 days -232,469, double slippage -156,511, without the bands -573 a trade (rule -2,139)
+WATCH BUY: squeeze breakout, 5-min candles, width 2.5 + EMA 20/50 trend + RSI extreme; hold 30 min
+      2026: 38 trades, 34% won, net +99,111, t 0.67, months up 6, without best 5 days -145,440, double slippage +66,643, without the bands -825 a trade (rule +2,608)
+FAIL  BUY: band walk, 15-min candles, width 2.0 + IV skew; hold 30 min
+      2026: 69 trades, 41% won, net -195,607, t -1.79, months up 3, without best 5 days -312,555, double slippage -248,388, without the bands -668 a trade (rule -2,835)
+WATCH BUY: re-entry, 5-min candles, width 2.0 + OI wall within 25 + IV skew; 20% trailing stop
+      2026: 124 trades, 36% won, net +76,133, t 0.27, months up 6, without best 5 days -348,378, double slippage -24,595, without the bands -182 a trade (rule +614)
