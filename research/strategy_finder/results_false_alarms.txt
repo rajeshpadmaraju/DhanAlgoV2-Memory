@@ -1,0 +1,2 @@
+100 random ideas: 29 have a rule that meets the 2025 conditions without the luck check, 3 also with it (3%)
+partners in those that got through: {'IV skew': 4, 'not expiry day': 1, '09:20-10:59': 2}

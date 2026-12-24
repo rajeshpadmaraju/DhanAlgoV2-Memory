@@ -1,0 +1,31 @@
+2025: 247 days, 53 expiry days (0 s)
+2884 combinations with trades (0 s)
+shuffled days: best t of a search is 2.27 typically, 95% are below 3.10 (2 s)
+
+2040 combinations with 40+ trades: 552 profitable, 2 with t 2 or more; 1 meet the 2025 conditions before the luck check
+  re-entry            658 tried,  240 profitable, average trade    -694, without partner   -1675
+  squeeze breakout    508 tried,  107 profitable, average trade   -1542, without partner   -2018
+  band walk           636 tried,  131 profitable, average trade   -1666, without partner   -2559
+  middle pullback     147 tried,   43 profitable, average trade    -864, without partner    -735
+  quiet bands          91 tried,   31 profitable, average trade    -232, without partner    -135
+
+1. BUY: re-entry, 5-min candles, width 2.0 + EMA 20/50 trend + 09:20-10:59; exit at the middle band
+   2025: 68 trades, 69% won, net +310,774, t 2.13, months up 9, without best 5 days +114,802, deepest fall 65,322; without the bands +86 a trade (rule +4,570)
+   missed: beats luck
+
+2. BUY: band walk, 15-min candles, width 2.0 + 09:20-10:59 + IV skew; hold 30 min
+   2025: 49 trades, 55% won, net +262,302, t 2.01, months up 10, without best 5 days +40,236, deepest fall 40,010; without the bands -1,285 a trade (rule +5,353)
+   missed: similar settings profitable, beats luck
+
+3. BUY: squeeze breakout, 5-min candles, width 2.5 + EMA 20/50 trend + RSI extreme; hold 30 min
+   2025: 43 trades, 58% won, net +200,090, t 1.90, months up 8, without best 5 days +20,547, deepest fall 32,276; without the bands -370 a trade (rule +4,653)
+   missed: t 2.0 or more, beats luck
+
+4. BUY: band walk, 15-min candles, width 2.0 + IV skew; hold 30 min
+   2025: 64 trades, 48% won, net +256,446, t 1.90, months up 10, without best 5 days +34,311, deepest fall 36,730; without the bands -822 a trade (rule +4,007)
+   missed: t 2.0 or more, similar settings profitable, beats luck
+
+5. BUY: re-entry, 5-min candles, width 2.0 + OI wall within 25 + IV skew; 20% trailing stop
+   2025: 110 trades, 40% won, net +358,721, t 1.80, months up 9, without best 5 days +67,142, deepest fall 85,451; without the bands +185 a trade (rule +3,261)
+   missed: t 2.0 or more, similar settings profitable, beats luck
+done in 18 s
