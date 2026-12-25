@@ -38,6 +38,9 @@ Startup had been ~5 min on the VM because the instrument loader used `DataFrame.
 - 2026-12-16 01:04 IST: deployed backend 660ddcb (5% live buy limit for expiry-morning trades); 596 tests passed on the server; restarted with a new token. Live: S8_ADAPTIVE, 5 lots, day stop 5,000.
 - 2026-12-16 ~02:00 IST: deployed backend 1dfb2a5 (records the feed's OI to `oi-DATE.csv.gz`, observation only); 598 tests passed; restarted. Live unchanged: S8_ADAPTIVE, 5 lots, day stop 5,000.
 
+- 2026-12-25 09:08 IST (NSE holiday, `deploy --force`): deployed backend 0f60ee9 (B1-B9 Bollinger Bands paper strategies); 1295 tests passed on the server; restarted, all nine listed under `/api/v1/strategies/group/bollinger`. Previous code saved as data/backup/code-before-0f60ee9-2026-12-25.tgz. Live unchanged: S8_ADAPTIVE, 5 lots, day stop 5,000. The saved token had expired at 03:47: a new one is needed before Mon 28 Dec 09:05.
+- 2026-12-25 06:49 IST: Ubuntu's automatic security updates restarted the running backend twice (libc6); it came back by itself.
+
 ## The token of a running backend (live on the server since 24 Dec 2026, 3e07cf2)
 - **What went wrong on 23 Dec 2026:** the backend started at 09:05 with the previous day's token. A new one was pasted at 09:51, but a running backend kept the token it had started with. From 10:30 Dhan answered 401 to every option-chain call: no strategy ran for the rest of the day and no alert came. `status` said "valid" because it checked the token in `.env`, not the one in use.
 - **Fix** (`app/core/dhan_token.py`, wired in `app/main.py`): `.env` is looked at twice a second. A new token is tried on Dhan's `/profile` (must be the same account), then given to the data client, the live order client and the price feed, without a restart. A token that does not work is told once and the old one stays.

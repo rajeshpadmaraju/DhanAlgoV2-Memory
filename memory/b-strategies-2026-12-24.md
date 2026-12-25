@@ -1,6 +1,6 @@
 ---
 name: b-strategies-2026-12-24
-description: B1-B9, the Bollinger Bands paper strategies and their own page (built 24 Dec 2026; not committed or deployed yet)
+description: B1-B9, the Bollinger Bands paper strategies and their own page (built 24 Dec 2026; on the server since 25 Dec 2026)
 metadata:
   type: project
 ---
@@ -11,7 +11,7 @@ The user asked for a new group "Bollinger Bands strategies" (B1, B2, ...) with i
 nothing existing changed. Asked right after the finder found no Bollinger edge (`bollinger-finder-2026-12.md`):
 these are the published rules, built to be watched. **Never live unasked.**
 
-**Status: committed (backend 0f60ee9 on Working-BRANCH_v1, website 5e4ee6c on main). Backend deploy planned for 24 Dec after 15:36 IST (see server-gcp.md for whether it happened).**
+**Status: committed (backend 0f60ee9 on Working-BRANCH_v1, website 5e4ee6c on main). Deployed to the server 25 Dec 2026 09:08 IST; first trading day Mon 28 Dec.**
 
 ## Rules (5-minute NIFTY candles, bands 20 / 2 SD as the NIFTY 50 page; judged once when a candle closes)
 
