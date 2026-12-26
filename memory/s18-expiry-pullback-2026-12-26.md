@@ -3,7 +3,7 @@ name: s18-expiry-pullback-2026-12-26
 description: S18_EXPIRY_PULLBACK (Near-Expiry Pullback), a paper-only strategy built 26 Dec 2026 from the October pattern study; rule, how it is built, real-engine results on 2022-2026 and December
 metadata:
   type: strategy
-  status: built and tested, not committed, not deployed
+  status: deployed 26 Dec 2026, paper only
 ---
 
 # S18 Near-Expiry Pullback (paper only, built 26 Dec 2026)
@@ -70,5 +70,8 @@ About one trade in three wins and a few big days make the year, so many paper da
 week, about one trade every second one of them. Do not tune the values on 2022-2026 again. Never live unasked.
 
 ## Status
-- 26 Dec 2026: built and tested on the Mac. **Not committed, not pushed, not deployed** (waiting for the user).
-  Backend branch `Working-BRANCH_v1` on top of be8babc; website main on top of 038498f.
+- 26 Dec 2026: built and tested on the Mac.
+- 26 Dec 2026 22:10 IST: committed, pushed and deployed after the user's yes (backend 9dccfb1, website ca2054e). Server tests
+  1,379 passed, 3 skipped; backend restarted; 40 strategies on the page, S18 among them; live settings unchanged (S8,
+  5 lots, day stop 5,000). Previous code: `data/backup/code-before-s18-2026-12-26.tgz`. First trading day Mon 28 Dec
+  2026 (the day before expiry).

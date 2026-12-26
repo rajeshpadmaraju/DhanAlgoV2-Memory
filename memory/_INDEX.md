@@ -74,7 +74,7 @@
 - `session-2026-12-11.md` — night of 10/11 Dec: S7 day stop ₹2,000, day-by-day table of every strategy, confirmation rule for S8, review findings fixed (a missing import that would have broken every strategy page), 452 tests; nothing committed or deployed yet.
 - `session-2026-12-10.md` — worst live day (−38.7k, 20 lots); V2 over 8 days has no proven edge (t 0.53); entry-filter study (momentum rule rejected; range + not-against-move kept) → S1_FADE_V4 paper; day-stop and sizing recommendations.
 - `october-pattern-2026-12-26.md` — why S11 won on 19 and 26 Oct 2026; swing reversal fails on 2022-2026; lead: near-expiry pullback held to 15:10 (+15 lakh, t 2.55, weak since Tuesday expiry); built as S18.
-- `s18-expiry-pullback-2026-12-26.md` — S18_EXPIRY_PULLBACK (paper only, built 26 Dec 2026): the rule, how it is built, real engine on 2022-2026 (+14.1 lakh, t 2.44, +1.1 without the best 10 days; 2025 and December 2026 negative); not committed or deployed yet.
+- `s18-expiry-pullback-2026-12-26.md` — S18_EXPIRY_PULLBACK (paper only, built 26 Dec 2026): the rule, how it is built, real engine on 2022-2026 (+14.1 lakh, t 2.44, +1.1 without the best 10 days; 2025 and December 2026 negative); deployed 26 Dec 2026 (backend 9dccfb1, website ca2054e).
 - `oi-direction-2026-12-20.md` — new strategy level 2: OI build-up 09:15-10:30 does not predict direction (49-55% right, option trades lose); 09:45 balance to 12:00 64% in 2026 only.
 - `s7-expiry-days-2026.md` — S7 on all 50 expiry days of 2026 with exact NIFTY candles: -2.98 lakh, 3 of 12 months up; December was its best month.
 - `intraday-timing-2026-12-20.md` — new strategy level 1: NIFTY moves most 09:15-10:30; a 5-minute push predicts nothing (50%); no time window where a quick option buy works on price alone.
@@ -89,6 +89,7 @@
 
 | Date | Change |
 |------|--------|
+| 2026-12-26 | `s18-expiry-pullback-2026-12-26.md`: S18 committed, pushed and deployed (backend 9dccfb1, website ca2054e); first trading day 28 Dec |
 | 2026-12-26 | `s18-expiry-pullback-2026-12-26.md`: S18 Near-Expiry Pullback built as a paper strategy and run through the real engine (264 trades, +14.10 lakh, study +15.00); not committed or deployed |
 | 2026-11-29 | Initial memory repo seeded from DhanAlgoBackendV2 + DhanAlgoV2 @ main (Jul 2026 S6 release). |
 | 2026-11-29 | Added `bugfix-plan-2026-11.md` (approved fix plan) and the Plans rule in `00-ai-instructions.md`. |
