@@ -58,9 +58,10 @@ Code and results: `research/playbook_2026-12-26/` (build.py, rules.py, search.py
   no rule 1 result (23 Dec was not busy enough anyway).
 
 ## Built: P1-P3, the playbook (paper only), 26 Dec 2026
-Backend be8babc, website 038498f: committed on the Mac, NOT deployed and not pushed (auto mode blocked the deploy on
-26 Dec; it waits for the user's word). Once deployed and restarted, its first trading day is the next one; Mon 28 Dec
-2026 is a day before expiry. The server's NIFTY history was completed on 26 Dec (scripts.nifty_history download 2026).
+Backend be8babc, website 038498f, both pushed. Deployed 26 Dec 2026 21:40 IST (1,345 server tests passed) and the
+backend restarted: 39 strategies listed, P1-P3 among them; live settings unchanged (S8, 5 lots, day stop 5,000).
+Previous code: `data/backup/code-before-playbook-2026-12-26.tgz`. First trading day Mon 28 Dec 2026 (a day before
+expiry). The server's NIFTY history was completed on 26 Dec (scripts.nifty_history download 2026).
 - `app/modules/strategies/playbook.py`: the facts (days_to_expiry, atr, range_squeeze, range_used, gap, drift,
   long_trend, short_trend, wall_up, wall_down, walls_gap, iv_skew, skew_side), `judge`, entries and exits.
   A play is data: `cfg.PLAYBOOK[id] = Play(code, kind, entry_from, entry_until, exit_minute, conditions, leg_stop_pct,
