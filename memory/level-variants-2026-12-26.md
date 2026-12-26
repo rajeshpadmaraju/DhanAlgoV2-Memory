@@ -35,3 +35,20 @@ Nothing built. `days.pkl` (77 MB) is rebuilt by the script and not committed.
 - No exit is up on average in both years (best: level fails or 60 min, +5k / −77k). Holding to 15:15 is the worst on 2025 (−7.84 lakh average). V6's rule is the worst direction rule (−3.69 / −1.61 lakh average, 6 of 476 up in both years).
 - The 3 that passed are one idea: yesterday's high/low from 11:26, always bounce, entry on a close 10 points back from the level, exits hold 60 / premium −20/+40 / −25/+25 (2025 +4.07 / +4.36 / +3.61 lakh, 2026 +4.71 / +3.58 / +2.90 lakh, 73 and 88 trades).
 - **That idea on 2022-2024 (never seen, `holdout_2022_2024.py`, frozen before the run): −59k / −11k / −1.43 lakh over three years, t −0.18 / −0.03 / −0.49; a loss without the best 5 days in every year.** It was luck (3 of 2,312). Nothing built.
+
+## A7 built as a paper strategy (27 Dec, the user: "yes build it")
+
+**Correction to the third round first.** Checking the built strategy against the research showed 76 more engine trade days: `entries_exits.py` read every "15 min" entry with a 5-minute window (`"5 min" in "..., 15 min"`). Fixed; "close 10 pts past, 5 min" added; grid rerun (2,652 versions: 232 up in both years, 3 without the best 5 days, 0 with t above 2 in both; correlation 0.03). The three survivors are the same numbers but their entry is **a close 10 points back within 5 minutes**, not 15. With 15 minutes the same idea is +2.30 / +3.06 lakh (engine), a loss without the best 5 days in both years. 2022-2024: 5 min −59k (t −0.18); 15 min +1.28 lakh (t 0.31). Verdict unchanged: not proven.
+
+**Built:** `A7_LATE_LEVEL_BOUNCE` ("Late Level Bounce", badge A7) in `app/modules/strategies/a_levels.py`, config-driven like A4 V1-V6:
+- levels: yesterday's high / low from 11:26 to the close (`A_LEVEL_FROM_MINUTE_BY`), exact candles from the NIFTY history only; no trade that day if the history lacks yesterday, the context knows a later day, or under 90% of the window's candles are there (`A_LEVEL_MIN_COVERAGE`). This closes the 23 Dec wrong-level gap for A7 (A1-A6 unchanged).
+- always the bounce (`A_BOUNCE_ONLY_IDS`), wall noted in the trade note but not used; signal `A_PDH_BOUNCE` / `A_PDL_BOUNCE`.
+- entry after a 1-minute close 10 points back from the level (`A_CONFIRM_BUFFER_BY`) within 5 minutes of the touch (`A_CONFIRM_MINUTES_BY`); sold after 60 minutes or at 15:15.
+- its touches are tracked apart from A1-A6's (`engine._a_levels_late[686]`); standalone (no `experiment_of`), `A_PARAMS`, not in the live broker.
+- A1-A6 and A4 V1-V6 logic unchanged. Tests `tests/test_a7_late_bounce.py` (17); full suite 1,399 passed.
+
+**Built A7 through the real engine on 2025-2026** (`engine_a7.py`, `results_engine_a7.txt`): 2025 75 trades, 49% won, +4,54,893 (+97,507 without the best 5 days, 9 of 12 months up, t 1.90); 2026 88 trades, 48% won, +4,24,028 (+27,171, 7 of 12, t 1.60). Research: +4,06,547 / +4,70,590. Same trade days on 154 of 157; +3,714 apart on the shared days.
+
+**Recorded days 10-24 Dec, replay, 10 lots:** 10 Dec +15,755; 11 Dec +957 (2 trades); 15 Dec −22,708; 16 Dec +26,947; 18 Dec +40,510; 23 Dec PE 25400 bought 09:32 at 124.67, open at the recording's end (10:29); none on 14, 17, 21, 22, 24 Dec.
+
+Status: built and tested, NOT committed, NOT deployed (waiting for the user). Paper only; never live unasked.

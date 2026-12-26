@@ -1,7 +1,8 @@
 """Entry and exit combinations on the level touch (26 Dec 2026). The user: "why hold 60 minutes ..
 different rules or signals for exit, and for entry also different combinations".
 
-4 levels x 5 direction rules x 7 entries x 17 exits. 10 lots, 0.5% slippage each side, Dhan charges,
+4 levels x 5 direction rules x 8 entries x 17 exits.
+(27 Dec: the first run read every '15 min' entry with a 5-minute window; fixed, and 'close 10 pts past, 5 min' added.) 10 lots, 0.5% slippage each side, Dhan charges,
 day stop Rs 1,000 per lot, no entry from 13:00 on expiry day, one trade per level per day, all out 15:15.
 Signals on a minute's close, filled at the next minute's open. Chosen on 2025, checked on 2026 (to 24 Dec).
 """
@@ -23,7 +24,7 @@ LEVELS = {"yesterday high/low": ("days.pkl", "yesterday, full day (A4 V6 as buil
           "biggest OI strike each side": ("days2.pkl", "LIQ biggest OI strike each side")}
 RULES = {"V6 (wall bounce, no wall break)": "usual", "A4 (wall break, no wall bounce)": "reverse",
          "always bounce": "bounce", "always break": "break", "whichever confirms first": "first"}
-ENTRIES = ["at the touch", "1-min close, 5 min", "1-min close, 15 min", "close 10 pts past, 15 min", "two closes in a row",
+ENTRIES = ["at the touch", "1-min close, 5 min", "1-min close, 15 min", "close 10 pts past, 5 min", "close 10 pts past, 15 min", "two closes in a row",
            "5-min candle close", "retest after confirm"]
 EXITS = ["hold 15", "hold 30", "hold 60", "hold 120", "to 15:15", "NIFTY stop 20 / target 40",
          "premium -15% / +30%", "premium -20% / +40%", "premium -30% / +60%", "premium -25% / +25%",
@@ -55,8 +56,8 @@ def entry(c, L, want, how):
     ok = lambda k: want in (k, None)
     if how == "at the touch":
         return (t, want) if want else None
-    if how in ("1-min close, 5 min", "1-min close, 15 min", "close 10 pts past, 15 min", "retest after confirm"):
-        w = 5 if "5 min" in how else 15; buf = 10 if "10 pts" in how else 0
+    if how in ("1-min close, 5 min", "1-min close, 15 min", "close 10 pts past, 5 min", "close 10 pts past, 15 min", "retest after confirm"):
+        w = 5 if how.endswith(", 5 min") else 15; buf = 10 if "10 pts" in how else 0
         hit = None
         for m in range(t, min(t + w, 374)):
             if ok("BREAK") and thru(m) >= buf:

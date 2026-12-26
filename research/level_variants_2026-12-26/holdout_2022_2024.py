@@ -66,9 +66,10 @@ if __name__ == "__main__":
     ee.D = prepare()
     print(f"{len(ee.D)} days 2022-2024, 10 lots (650), after charges\n")
     print(f"  {'level':30} {'exit':22} | " + " | ".join(f"{y}: n  won      net     w/o5     t" for y in ("2022", "2023", "2024")) + " | 3 years")
-    for lv in LV:
+    for lv, en in [(l, e) for l in LV for e in ("close 10 pts past, 5 min", "close 10 pts past, 15 min")]:
+        print(f"  entry: {en}")
         for x in ("hold 60", "premium -20% / +40%", "premium -25% / +25%"):
-            tr = trades((lv, "always bounce", "close 10 pts past, 15 min", x))
+            tr = trades((lv, "always bounce", en, x))
             s = [stats(tr, y) for y in ("2022", "2023", "2024")]
             byd = defaultdict(float)
             for d_, n in tr:

@@ -1,98 +1,99 @@
-2312 versions, 10 lots, after charges. 2025 = choose, 2026 (to 24 Dec) = check. w/o5 = without the 5 best days
+2652 versions, 10 lots, after charges. 2025 = choose, 2026 (to 24 Dec) = check. w/o5 = without the 5 best days
 
-up in 2025: 719; up in 2026: 694; up in both: 214; up in both without the best 5 days: 3; t above 2 in both: 0
-2025 vs 2026 across versions: correlation 0.06; average version 2025 -189938, 2026 -126648
+up in 2025: 812; up in 2026: 803; up in both: 232; up in both without the best 5 days: 3; t above 2 in both: 0
+2025 vs 2026 across versions: correlation 0.03; average version 2025 -188571, 2026 -126360
 
 CHOSEN ON 2025 (t above 2): 2 versions; in 2026: 0 up, average -134473, average t -0.59
 
 BEST 20 ON 2025 and their 2026
   level                      | rule                     | entry                    | exit                      |    n  2025 net      w/o5     t |    n  2026 net      w/o5     t
+  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 15 mi | premium -30% / +60%       |  208    852093    289557  1.74 |  220   -510685  -1177416 -0.87
   turning points, 3 days     | A4 (wall break, no wall  | two closes in a row      | hold 60                   |  243    804211    207410  1.84 |  238   -373593   -970666 -0.83
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | hold 60                   |  244    762127    181531  1.72 |  217   -445219   -927938 -1.14
+  turning points, 3 days     | A4 (wall break, no wall  | 1-min close, 15 min      | hold 60                   |  285    743379    107257  1.55 |  278   -644108  -1321490 -1.28
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | premium -30% / +60%       |  240    715405    165917  1.43 |  215   -459020  -1105218 -0.83
   turning points, 3 days     | A4 (wall break, no wall  | at the touch             | hold 60                   |  337    698990     45522  1.30 |  326   -362852  -1136441 -0.63
   turning points, 3 days     | A4 (wall break, no wall  | two closes in a row      | premium -30% / +60%       |  236    674268    112716  1.32 |  234   -389764  -1027677 -0.67
   turning points, 3 days     | A4 (wall break, no wall  | two closes in a row      | hold 120                  |  244    668916   -214137  1.10 |  240   -363482  -1061678 -0.66
-  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 15 mi | hold 120                  |  155    668152   -167710  1.21 |  163   -423396   -970057 -0.96
-  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 15 mi | premium -30% / +60%       |  150    657672    162134  1.57 |  162   -660857  -1165408 -1.45
+  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 5 min | hold 120                  |  155    668152   -167710  1.21 |  163   -423396   -970057 -0.96
+  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 15 mi | hold 60                   |  218    660064     71383  1.53 |  222   -390233  -1022925 -0.84
+  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 5 min | premium -30% / +60%       |  150    657672    162134  1.57 |  162   -660857  -1165408 -1.45
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | hold 120                  |  244    631703   -170632  1.05 |  220   -531028  -1181408 -1.01
   turning points, 3 days     | A4 (wall break, no wall  | 5-min candle close       | hold 120                  |  159    613066   -237962  1.08 |  164    -19988   -576454 -0.05
+  turning points, 3 days     | A4 (wall break, no wall  | close 10 pts past, 15 mi | hold 120                  |  217    607172   -258018  1.03 |  223   -388258  -1088491 -0.70
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | trail 20% from peak       |  236    602514    -88970  1.31 |  211    -23785   -980237 -0.04
+  turning points, 3 days     | always bounce            | close 10 pts past, 15 mi | premium -20% / +40%       |  204    593837    304911  1.94 |  217   -742781   -987265 -2.15
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | 10-min structure break    |  238    589579      8621  1.49 |  208   -279151   -573697 -1.26
+  turning points, 3 days     | A4 (wall break, no wall  | 1-min close, 15 min      | premium -30% / +60%       |  277    585356     12167  1.10 |  273   -780804  -1461138 -1.18
   turning points, 3 days     | A4 (wall break, no wall  | 1-min close, 5 min       | hold 60                   |  255    582126    -53996  1.24 |  251   -419493  -1085524 -0.87
-  turning points, 3 days     | A4 (wall break, no wall  | 1-min close, 15 min      | hold 60                   |  255    582126    -53996  1.24 |  251   -419493  -1085524 -0.87
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | level fails or +50%       |  236    559929    209413  1.80 |  218   -299001   -737671 -1.05
-  turning points, 3 days     | A4 (wall break, no wall  | 1-min close, 5 min       | premium -30% / +60%       |  248    556890      7457  1.08 |  246   -663989  -1275050 -1.09
-  turning points, 3 days     | A4 (wall break, no wall  | 1-min close, 15 min      | premium -30% / +60%       |  248    556890      7457  1.08 |  246   -663989  -1275050 -1.09
-  turning points, 3 days     | always bounce            | close 10 pts past, 15 mi | premium -30% / +60%       |  152    556259    194820  1.56 |  164   -418379   -754814 -1.07
-  turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | hold 30                   |  246    535794    150280  1.72 |  218   -279973   -520341 -1.07
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | hold 120                  |   73    517413     66869  1.85 |   89    186022   -207139  0.65
 
 UP IN BOTH YEARS WITHOUT THE BEST 5 DAYS
   level                      | rule                     | entry                    | exit                      |    n  2025 net      w/o5     t |    n  2026 net      w/o5     t
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | hold 60                   |   73    406547     49167  1.74 |   88    470590     73744  1.76
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | premium -20% / +40%       |   73    436047    118967  1.97 |   89    358372     82048  1.42
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | premium -25% / +25%       |   73    360652    125510  1.93 |   89    289819     77367  1.25
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | hold 60                   |   73    406547     49167  1.74 |   88    470590     73744  1.76
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | premium -20% / +40%       |   73    436047    118967  1.97 |   89    358372     82048  1.42
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | premium -25% / +25%       |   73    360652    125510  1.93 |   89    289819     77367  1.25
 
 BEST 15 BY THE WEAKER YEAR'S t
   level                      | rule                     | entry                    | exit                      |    n  2025 net      w/o5     t |    n  2026 net      w/o5     t
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | hold 60                   |   73    406547     49167  1.74 |   88    470590     73744  1.76
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | premium -20% / +40%       |   73    436047    118967  1.97 |   89    358372     82048  1.42
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | premium -25% / +25%       |   73    360652    125510  1.93 |   89    289819     77367  1.25
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | hold 60                   |   73    406547     49167  1.74 |   88    470590     73744  1.76
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | premium -20% / +40%       |   73    436047    118967  1.97 |   89    358372     82048  1.42
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | premium -25% / +25%       |   73    360652    125510  1.93 |   89    289819     77367  1.25
   yesterday high/low         | A4 (wall break, no wall  | 5-min candle close       | hold 60                   |   79    341900    -75994  1.21 |   85    238461    -45518  1.20
   yesterday high/low         | A4 (wall break, no wall  | two closes in a row      | hold 60                   |  111    355392   -117972  1.14 |  139    321683    -32514  1.23
   turning points, 3 days     | A4 (wall break, no wall  | retest after confirm     | level fails               |  236    497056   -236447  1.05 |  216    677094   -373269  1.13
   yesterday high/low         | A4 (wall break, no wall  | 5-min candle close       | hold 30                   |   79    198565   -100395  1.04 |   86    192303    -25003  1.15
   yesterday high/low         | A4 (wall break, no wall  | 5-min candle close       | NIFTY stop 20 / target 40 |   80    185461     50641  1.64 |   86    115843    -14799  0.97
   biggest OI strike each sid | whichever confirms first | 5-min candle close       | level fails               |  105    496418   -290560  1.14 |  118    404136   -351443  0.96
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | premium -30% / +60%       |   73    267957   -109398  0.95 |   88    541434    159442  1.62
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | premium -30% / +60%       |   73    267957   -109398  0.95 |   88    541434    159442  1.62
   yesterday high/low         | A4 (wall break, no wall  | 5-min candle close       | premium -15% / +30%       |   79    148054    -55710  0.97 |   85    169682    -21899  0.94
   yesterday high/low         | A4 (wall break, no wall  | 1-min close, 5 min       | hold 60                   |  130    340058   -138877  0.99 |  130    261699   -120641  0.91
-  yesterday high/low         | A4 (wall break, no wall  | 1-min close, 15 min      | hold 60                   |  130    340058   -138877  0.99 |  130    261699   -120641  0.91
-  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | trail 30% from peak       |   72    221848   -205149  0.89 |   89    549765    -66472  1.46
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 5 min | trail 30% from peak       |   72    221848   -205149  0.89 |   89    549765    -66472  1.46
   biggest OI strike each sid | whichever confirms first | two closes in a row      | level fails               |  107    346968   -448082  0.79 |  117    440634   -324225  1.03
+  yesterday high/low from 11 | always bounce            | close 10 pts past, 15 mi | premium -25% / +25%       |  120    177297    -57845  0.78 |  126    293531     38986  1.07
 
 AVERAGE OVER ALL VERSIONS BY LEVEL
                                    versions  2025 avg  2026 avg  up both avg trades/yr
-  biggest OI strike each side           578   -105373    -45337       42            84
-  yesterday high/low                    578   -112160   -106145       87           128
-  yesterday high/low from 11:26         578   -247956    -74849       61           152
-  turning points, 3 days                578   -294262   -280259       24           243
+  biggest OI strike each side           663   -104574    -31482       48            84
+  yesterday high/low                    663   -121983   -111631       93           129
+  yesterday high/low from 11:26         663   -248412    -72962       62           153
+  turning points, 3 days                663   -279314   -289364       29           245
 
 AVERAGE OVER ALL VERSIONS BY RULE
                                    versions  2025 avg  2026 avg  up both avg trades/yr
-  A4 (wall break, no wall bounce)       476     33551    -78946       96           143
-  always bounce                         476   -109363    -52301       84           137
-  always break                          476   -240387   -178560       11           150
-  whichever confirms first              408   -277414   -168765       17           191
-  V6 (wall bounce, no wall break)       476   -368573   -160683        6           144
+  A4 (wall break, no wall bounce)       544     36074    -72263      108           143
+  always bounce                         544   -101096    -61338       84           138
+  always break                          544   -245719   -173456       13           150
+  whichever confirms first              476   -274203   -160403       20           192
+  V6 (wall bounce, no wall break)       544   -368613   -168597        7           145
 
 AVERAGE OVER ALL VERSIONS BY ENTRY
                                    versions  2025 avg  2026 avg  up both avg trades/yr
-  close 10 pts past, 15 min             340    -86837    -45405       49           112
+  close 10 pts past, 5 min              340    -86837    -45405       49           112
   5-min candle close                    340   -130209    -59783       47           123
+  close 10 pts past, 15 min             340   -162026    -83325       28           145
   1-min close, 5 min                    340   -148596   -159563       36           164
-  1-min close, 15 min                   340   -148596   -159563       36           164
+  1-min close, 15 min                   340   -165844   -200642       26           178
   two closes in a row                   340   -226644   -154134       27           161
   retest after confirm                  340   -332713   -102931       12           144
   at the touch                          272   -272481   -224780        7           204
 
 AVERAGE OVER ALL VERSIONS BY EXIT
                                    versions  2025 avg  2026 avg  up both avg trades/yr
-  level fails or 60 min                 136      5071    -77339       25           152
-  level fails                           136   -321994    157094       22           151
-  hold 30                               136    -90578    -90258       15           154
-  hold 15                               136    -53188   -140500       10           153
-  level fails or +50%                   136    -53500   -160506       12           152
-  hold 60                               136   -115758   -110822       20           154
-  NIFTY stop 20 / target 40             136    -94490   -167853        7           151
-  NIFTY crosses 20 EMA                  136    -39334   -225805        0           153
-  10-min structure break                136    -80437   -221997        2           151
-  trail 20% from peak                   136   -170540   -135061       24           149
-  premium -20% / +40%                   136   -162727   -163130       11           149
-  premium -15% / +30%                   136   -181221   -145662       11           148
-  premium -25% / +25%                   136   -227677   -167434        7           151
-  premium -30% / +60%                   136   -216535   -189828        6           151
-  trail 30% from peak                   136   -411550    -51218       21           150
-  hold 120                              136   -230718   -233650       12           155
-  to 15:15                              136   -783769    -29041        9           157
+  level fails or 60 min                 156     10497    -78560       28           153
+  level fails                           156   -328542    167656       26           152
+  hold 30                               156    -88854    -92743       15           155
+  hold 15                               156    -53177   -143156       11           154
+  level fails or +50%                   156    -54774   -163650       13           152
+  hold 60                               156   -115558   -113541       22           155
+  NIFTY stop 20 / target 40             156    -93281   -163443        9           152
+  NIFTY crosses 20 EMA                  156    -38173   -224461        0           154
+  10-min structure break                156    -78353   -221089        3           152
+  trail 20% from peak                   156   -171545   -136042       26           150
+  premium -15% / +30%                   156   -179698   -141587       10           149
+  premium -20% / +40%                   156   -149539   -188300       12           150
+  premium -25% / +25%                   156   -225891   -174056        7           152
+  premium -30% / +60%                   156   -210875   -198344        6           152
+  trail 30% from peak                   156   -410959    -44304       22           151
+  hold 120                              156   -231874   -224555       13           156
+  to 15:15                              156   -785108     -7943        9           158

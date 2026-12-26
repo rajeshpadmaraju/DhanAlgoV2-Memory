@@ -1,0 +1,9 @@
+489 days, 0 skipped; 10 lots, after charges
+             year     n  won       net      w/o5   mo+     t
+  engine     2025    75  49%    454893     97507  9/12  1.90
+  engine     2026    88  48%    424028     27171  7/12  1.60
+  research   2025    73  49%    406547     49167  8/12  1.74
+  research   2026    88  49%    470590     73744  8/12  1.76
+  days with a trade: engine 157, research 155, both 154; engine only 3 (41034), research only 1 (42965); on shared days engine minus research 3714
+  reasons: {'time_exit': 4, 'hold_time_exceeded': 159}
+  engine only: ['2025-01-01', '2025-01-06', '2026-07-20']  research only: ['2026-11-09']
