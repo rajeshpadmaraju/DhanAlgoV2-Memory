@@ -51,7 +51,7 @@ Nothing built. `days.pkl` (77 MB) is rebuilt by the script and not committed.
 
 **Recorded days 10-24 Dec, replay, 10 lots:** 10 Dec +15,755; 11 Dec +957 (2 trades); 15 Dec −22,708; 16 Dec +26,947; 18 Dec +40,510; 23 Dec PE 25400 bought 09:32 at 124.67, open at the recording's end (10:29); none on 14, 17, 21, 22, 24 Dec.
 
-Status: built and tested, NOT committed, NOT deployed (waiting for the user). Paper only; never live unasked.
+Status: committed (9a4ddeb, Working-BRANCH_v1, not pushed) and deployed to the server 27 Dec 00:41, backend restarted; server tests 1,398 passed. Runs on paper from Mon 28 Dec. Paper only; never live unasked.
 
 ## A7 with 12:00 in place of 11:26 (27 Dec, the user: "after 12PM: do backtest")
 
