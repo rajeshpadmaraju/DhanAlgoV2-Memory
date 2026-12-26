@@ -79,3 +79,10 @@ expiry). The server's NIFTY history was completed on 26 Dec (scripts.nifty_histo
   P1 +5,151 (+5,040) and P3 +204 (+363), 10 Dec P3 +30,522 (+31,746), 24 Dec P3 +13,525 (+14,894); no trade on the
   nine other days in both. 22 Dec: P3 -9,708 (the study had no NIFTY candles for that day).
 
+## P3 in 2026, month by month (results_p3_2026.txt; the user asked 26 Dec)
+59 trades to 24 Dec (24 calls, 35 puts), 54% won, +279,575 (10 lots, after costs); average win +20,112, average loss
+-13,482; 8 of 12 months up; deepest fall 84,675. **November alone is +198,694, and without the best 5 days the year is
+-23,025** (best: 6 Nov +85,490, 24 Mar +63,748, 20 Nov +60,647, 4 Nov +52,784, 12 May +39,932). Worst day 5 May
+-32,503 (an expiry-day put that went to 1.50: there is no stop, the most a trade can lose is its premium).
+So P3 lives on a few trend afternoons a year; most months are small either way.
+
