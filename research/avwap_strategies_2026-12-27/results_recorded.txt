@@ -1,0 +1,22 @@
+2026-12-07: 374 price minutes, 375 volume minutes; no recording of 2026-12-04: the week line cannot be worked out today; AV3 11:39 SELL -34,017
+2026-12-08: 374 price minutes, 375 volume minutes; no recording of 2026-12-04: the week line cannot be worked out today; no trade
+2026-12-09: 374 price minutes, 375 volume minutes; the week began today (the week before is not known: no recording of 2026-12-04); AV5 09:57 PE +17,831, AV1 09:57 PE +17,831, AV3 11:51 SELL -15,734, AV2 12:00 PE -3,960
+2026-12-10: 374 price minutes, 375 volume minutes; week line from 2026-12-09 and today; no trade
+2026-12-11: 374 price minutes, 375 volume minutes; week line from 2026-12-09, 2026-12-10 and today; AV4 13:30 PE -1,641
+2026-12-14: 374 price minutes, 375 volume minutes; week line from 2026-12-09, 2026-12-10, 2026-12-11 and today; AV5 13:27 PE -2,751
+2026-12-15: 374 price minutes, 375 volume minutes; week line from 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14 and today; AV2 10:45 PE -17,616, AV3 11:39 SELL +12,395
+2026-12-16: 374 price minutes, 375 volume minutes; the week began today (the candles before it: the week of 2026-12-09 to 2026-12-15); AV2 10:15 PE -13,126, AV5 10:57 PE -4,065, AV1 10:57 PE -4,065
+2026-12-17: 374 price minutes, 375 volume minutes; week line from 2026-12-16 and today; AV5 14:30 CE -19,110
+2026-12-18: 374 price minutes, 375 volume minutes; week line from 2026-12-16, 2026-12-17 and today; no trade
+2026-12-21: 374 price minutes, 375 volume minutes; week line from 2026-12-16, 2026-12-17, 2026-12-18 and today; AV3 13:27 SELL -8,035
+2026-12-24: 374 price minutes, 375 volume minutes; the recording of 2026-12-23 has too little option volume: the week line cannot be worked out today; no trade
+  2026-12-22 skipped: only 478 snapshots recorded
+  2026-12-23 skipped: only 147 snapshots recorded
+
+strategy               trades   won        net
+AV1_MORNING_RECLAIM         2   50%     13,766
+AV2_WEEK_PULLBACK           3    0%    -34,702
+AV3_PINNED_STRADDLE         4   25%    -45,391
+AV4_STRETCH_FADE            1    0%     -1,641
+AV5_WEEK_RECLAIM            4   25%     -8,095
+all                        14   21%    -76,062

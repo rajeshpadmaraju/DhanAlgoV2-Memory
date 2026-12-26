@@ -29,6 +29,7 @@
 | S18, near-expiry pullback, expiry day and the day before, hold to 15:10 | `s18-expiry-pullback-2026-12-26.md` |
 | Bollinger Bands, strategy finder, test a new idea, luck check | `bollinger-finder-2026-12.md` (tool: `research/strategy_finder/`) |
 | AVWAP, anchored VWAP, option-volume average price, pullback / reclaim / stretch / pinned | `avwap-finder-2026-12.md` (idea file: `research/strategy_finder/ideas/avwap.py`) |
+| AV1-AV5, AVWAP strategies, avwap page, week line, option volume from recordings | `avwap-strategies-2026-12-27.md` |
 | plans, finalized plan, where plans live | `00-ai-instructions.md` (Plans section) |
 
 ## Files (canonical list)
@@ -128,5 +129,6 @@
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |
 | 2026-12-17 | `live-trading.md`: rule 9, USER MODE (one sell switch for the day), live trade section, Mac sounds |
 | 2026-12-27 | `avwap-finder-2026-12.md`: AVWAP (weighted by option volume) in the strategy finder, 9,358 combinations on 2025 then 2026: 0 pass, 2 watch, 3 fail; best 2025 rule t 3.29 against a luck bar of 3.30; nothing built |
+| 2026-12-27 | `avwap-strategies-2026-12-27.md`: AV1-AV5 AVWAP paper strategies + their own page built and tested (not committed or deployed); as built 2025 +16.44 lakh (the year they were chosen on), 2026 -2.78 lakh; no week line on 28-29 Dec |
 - `playbook-study-2026-12-26.md` — 26 Dec 2026: rules from many market facts (gap, trends, drift, OI walls, IV skew, Sensex, Bank Nifty, VIX). 2026 alone: nothing beats luck. Five years: three rules hold every year (day-before-expiry sell at 12:00; boxed-in sell at 10:30; IV skew direction buy at 12:00). Built as paper strategies P1-P3 (playbook.py, cfg.PLAYBOOK).
 - `level-variants-2026-12-26.md` — 26 Dec 2026: A4 V6 paper check 16-24 Dec (23 Dec trade not real: wrong level + no exit) and 76 versions with other highs/lows (yesterday's windows, 2-5 days, today's opening range). Nothing passed; nothing built.

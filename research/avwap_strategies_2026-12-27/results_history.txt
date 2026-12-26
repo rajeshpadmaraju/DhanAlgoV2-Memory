@@ -1,0 +1,6 @@
+489 days, 746 trades in 21 s; skipped {}; days without a week line: {}
+  AV1_MORNING_RECLAIM       80      276,711
+  AV2_WEEK_PULLBACK        148      -14,113
+  AV3_PINNED_STRADDLE      210      320,691
+  AV4_STRETCH_FADE         137      399,846
+  AV5_WEEK_RECLAIM         171      382,612

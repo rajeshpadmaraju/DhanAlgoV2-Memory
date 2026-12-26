@@ -1,0 +1,20 @@
+
+2025: 247 days (2025-01-01 to 2025-12-31)
+                       trades   won         net per trade     t months up  w/o best 5  worst day deepest fall
+AV1_MORNING_RECLAIM        41   61%     315,952     7,706   2.6     11/12      96,598    -18,975       36,221
+AV2_WEEK_PULLBACK          74   53%     334,510     4,520   2.4      9/12     155,526    -33,658       71,534
+AV3_PINNED_STRADDLE       115   65%     390,268     3,394   2.3      7/12     178,811    -46,431       72,764
+AV4_STRETCH_FADE           60   58%     281,590     4,693   2.3     10/12      63,763    -23,778       23,778
+AV5_WEEK_RECLAIM           86   52%     321,882     3,743   2.1      9/12      85,768    -22,201       36,997
+all                       376   58%   1,644,202     4,373   4.6     12/12   1,151,855    -57,497       96,393
+exits: hold_time_exceeded 256, time_exit 108, both_legs_stopped 12
+
+2026: 242 days (2026-01-01 to 2026-12-24)
+                       trades   won         net per trade     t months up  w/o best 5  worst day deepest fall
+AV1_MORNING_RECLAIM        39   46%     -39,240    -1,006  -0.5      3/12    -122,568    -30,134      113,764
+AV2_WEEK_PULLBACK          74   38%    -348,623    -4,711  -1.9      2/12    -570,128    -48,408      488,387
+AV3_PINNED_STRADDLE        95   53%     -69,577      -732  -0.4      4/12    -256,905    -55,866      245,343
+AV4_STRETCH_FADE           77   49%     118,256     1,536   0.8      7/12    -126,722    -25,279       65,518
+AV5_WEEK_RECLAIM           85   48%      60,730       714   0.5      8/12    -117,446    -34,981       76,438
+all                       370   47%    -278,454      -753  -0.8      4/12    -661,236   -101,118      516,128
+exits: hold_time_exceeded 263, time_exit 94, both_legs_stopped 13
