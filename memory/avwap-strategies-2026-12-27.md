@@ -1,6 +1,6 @@
 ---
 name: avwap-strategies-2026-12-27
-description: AV1-AV5, the AVWAP paper strategies and their own page (built 27 Dec 2026; not committed or deployed yet)
+description: AV1-AV5, the AVWAP paper strategies and their own page (built 27 Dec 2026; on the server since 27 Dec 2026)
 metadata:
   type: project
 ---
@@ -11,7 +11,7 @@ The user asked for AVWAP strategies of my own design and a backtest; the search 
 (`avwap-finder-2026-12.md`), and the user then said "yes build them as paper only strategies". These are the
 search's five finalists, built to be watched. **Never live unasked.**
 
-**Status: built and tested in the working trees (backend `Working-BRANCH_v1`, website `main`). Not committed, not deployed.**
+**Status: committed and pushed (backend b9dac9d on Working-BRANCH_v1, website afeb576 on main). Deployed to the server 27 Dec 2026 01:46 IST after the user's yes (server tests 1,437 passed), backend restarted; first trading day Mon 28 Dec.**
 
 ## Rules (judged once, on the first 30 s check after the candle closes)
 
