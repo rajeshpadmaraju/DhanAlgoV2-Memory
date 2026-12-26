@@ -56,8 +56,8 @@ def spread(k, values, n_days, first_day, none=np.nan):
     return flat.reshape(n_days, 375)
 
 
-def frame(first, last, warm, keep):
-    """Candles and indicators of a period. keep(day) = is it traded."""
+def frame(first, last, warm, keep, idea=None):
+    """Candles and indicators of a period. keep(day) = is it traded. An idea with prepare() adds its own arrays."""
     P = D.Period()
     C = D.nifty(warm, last)
     names = list(C)
@@ -80,6 +80,8 @@ def frame(first, last, warm, keep):
     P.rsi_extreme = per_minute(5, ext) == 1
     P.minute = np.tile(np.arange(375), (len(P.days), 1))
     P.mid_sign = {tf: np.nan_to_num(per_minute(tf, np.sign(P.candles[tf]["c"] - D.sma(P.candles[tf]["c"], 20)))) for tf in D.TFS}
+    if hasattr(idea, "prepare"):
+        idea.prepare(P, C, per_minute)                    # may add its own exit lines to P.mid_sign
     return P
 
 
@@ -96,26 +98,41 @@ def attach(P, rows):
     return P
 
 
+def mids(P, i):
+    return {k: v[i] for k, v in P.mid_sign.items()}
+
+
 def price(P, slip):
     """Net rupees of every possible trade at this slippage."""
     P.bnet = {e: S.net_buy(P.bi, v, slip) for e, v in P.bo.items()}
     P.snet = {e: S.net_straddle(P.si, v, slip) for e, v in P.so.items()}
 
 
-def load(first, last):
+def load(first, last, idea=None):
+    """An idea with prepare() (its own arrays and exit lines) gets its own cache file."""
     if last >= "2026" and not os.environ.get("FINDER_2026"):
         raise RuntimeError("2026 is closed: only `check` opens it")
     os.makedirs(D.CACHE, exist_ok=True)
-    f = f"{D.CACHE}/{first}_{last}.pkl"
+    own = hasattr(idea, "prepare")
+    f = f"{D.CACHE}/{first}_{last}{'-' + idea.NAME if own else ''}.pkl"
     if os.path.exists(f):
         return pickle.load(open(f, "rb"))
     have = set(D.bench.ALL)
-    P = frame(first, last, WARM[first[:4]], lambda x: x in have)
+    P = frame(first, last, WARM[first[:4]], lambda x: x in have, idea if own else None)
     D.bench.pmap(D.bench.build, P.days)
-    rows = D.bench.pmap(_day_job, [(x, P.close[i], {tf: P.mid_sign[tf][i] for tf in D.TFS}) for i, x in enumerate(P.days)])
+    rows = D.bench.pmap(_day_job, [(x, P.close[i], mids(P, i)) for i, x in enumerate(P.days)])
     attach(P, rows)
+    finish(P, idea)
     pickle.dump(P, open(f, "wb"))
     return P
+
+
+def finish(P, idea):
+    """The idea's own exits made from the priced ones (e.g. one line for calls, another for puts)."""
+    if hasattr(idea, "compose"):
+        idea.compose(P)
+        price(P, S.SLIP)
+    P.mid_key = getattr(idea, "mid_key", None)
 
 
 def skew_cut(P):
@@ -127,7 +144,7 @@ def skew_cut(P):
 def points(idea, P, setting):
     """(day, minute, side) of every signal inside trading hours; side 0 = call, 1 = put (selling: 0)."""
     k = P.candles[setting[1]]
-    sg = idea.signal(setting, k)
+    sg = idea.signal(setting, k, P) if hasattr(idea, "prepare") else idea.signal(setting, k)
     where = np.full(len(P.all_days), -1)
     where[P.index] = np.arange(len(P.index))
     d, t = where[k["day"]], k["end"]
@@ -146,7 +163,8 @@ def outcome(P, setting, sells, exit_, d, t, side, on):
     if sells:
         net, x = P.snet[exit_][pd, t], P.sx[exit_][pd, t]
     else:
-        e = f"mid{setting[1]}" if exit_ == "mid" else exit_
+        own = getattr(P, "mid_key", None)
+        e = (own(setting) if own else f"mid{setting[1]}") if exit_ == "mid" else exit_
         net, x = P.bnet[e][pd, t, side], P.bx[e][pd, t, side]
     return np.where(P.expiry[pd] & (t + 1 >= S.EXPIRY_BLOCK), np.nan, net), x
 
@@ -288,8 +306,12 @@ def without_bands(idea, P, setting, partners, exit_, allow=None):
 
 def rule_name(idea, setting, partners, exit_):
     sells = setting[0] in idea.SELL
-    e = {"mid": "exit at the middle band", "trail20": "20% trailing stop", "1510": "hold to 15:10", "30m": "hold 30 min", "60m": "hold 60 min"}[exit_]
+    e = {"mid": getattr(idea, "MID_EXIT", "exit at the middle band"), "trail20": "20% trailing stop", "1510": "hold to 15:10", "30m": "hold 30 min", "60m": "hold 60 min"}[exit_]
     return ("SELL straddle: " if sells else "BUY: ") + idea.label(setting) + "".join(f" + {p}" for p in partners) + f"; {e}"
+
+
+def adds(idea):
+    return f"{getattr(idea, 'WORD', 'bands')} add something"
 
 
 def conditions_2025(idea, P, key, s, allow, bar):
@@ -299,12 +321,13 @@ def conditions_2025(idea, P, key, s, allow, bar):
     c = {"40+ trades": s["n"] >= MIN_TRADES, "t 2.0 or more": s["t"] >= MIN_T, "7+ months up": s["months_up"] >= MIN_MONTHS,
          "profit without best 5 days": s["net"] > 0 and s["without_best5"] > 0,
          "similar settings profitable": sum(v > 0 for v in near) * 2 > len(near)}
-    return c, near, w, {"beats luck": s["t"] > bar, "bands add something": s["per_trade"] > w["per_trade"]}
+    return c, near, w, {"beats luck": s["t"] > bar, adds(idea): s["per_trade"] > w["per_trade"]}
 
 
 def find(idea, shuffles=SHUFFLES, P=None, save=True):
     t0 = time.time()
-    P = P or load(*FIND)
+    P = P or load(*FIND, idea)
+    P.mid_key = getattr(idea, "mid_key", None)
     P.skew_cut = skew_cut(P)
     allow = allowed(idea, P)
     pts = {st: points(idea, P, st) for st in idea.SETTINGS}
@@ -320,7 +343,7 @@ def find(idea, shuffles=SHUFFLES, P=None, save=True):
         s = detail(idea, P, *k, allow)[0]
         c, near, w, more = conditions_2025(idea, P, k, s, allow, bar)
         full.append((k, s, c, near, w, more))
-    full.sort(key=lambda r: (-(all(r[2].values()) and r[5]["bands add something"]), -r[1]["t"]))   # those that meet the 2025 conditions first
+    full.sort(key=lambda r: (-(all(r[2].values()) and r[5][adds(idea)]), -r[1]["t"]))   # those that meet the 2025 conditions first
     out, count, seen = [], {}, set()
     for k, s, c, near, w, more in full:
         same = (k[0][0], k[1])
@@ -334,7 +357,7 @@ def find(idea, shuffles=SHUFFLES, P=None, save=True):
             break
     r = dict(idea=idea.NAME, days_2025=len(P.days), combinations=len(res), with_40=len(ranked),
              profitable=sum(res[k][1] > 0 for k in ranked), t2=sum(res[k][3] >= 2 for k in ranked),
-             met_all=sum(all(x[2].values()) and x[5]["bands add something"] for x in full), shuffles=shuffles, luck_bar=bar, luck_median=float(np.median(L[:, 0])),
+             met_all=sum(all(x[2].values()) and x[5][adds(idea)] for x in full), shuffles=shuffles, luck_bar=bar, luck_median=float(np.median(L[:, 0])),
              luck_buy=float(np.quantile(L[:, 1], .95)), luck_sell=float(np.quantile(L[:, 2], .95)),
              best_buy=best_t({k: v for k, v in res.items() if k[0][0] not in idea.SELL}),
              best_sell=best_t({k: v for k, v in res.items() if k[0][0] in idea.SELL}), skew_cut=P.skew_cut,
@@ -350,6 +373,7 @@ def find(idea, shuffles=SHUFFLES, P=None, save=True):
 
 
 def show(r):
+    word = "AVWAP lines" if r["idea"] == "avwap" else "bands"
     print(f"\n{r['with_40']} combinations with 40+ trades: {r['profitable']} profitable, {r['t2']} with t 2 or more; "
           f"{r['met_all']} meet the 2025 conditions before the luck check")
     for s, v in r["by_signal"].items():
@@ -357,7 +381,7 @@ def show(r):
     for i, f in enumerate(r["finalists"], 1):
         s = f["y2025"]
         print(f"\n{i}. {f['rule']}\n   2025: {s['n']} trades, {s['won']:.0%} won, net {s['net']:+,.0f}, t {s['t']:.2f}, months up {s['months_up']}, "
-              f"without best 5 days {s['without_best5']:+,.0f}, deepest fall {s['fall']:,.0f}; without the bands {f['control_2025']['per_trade']:+,.0f} a trade "
+              f"without best 5 days {s['without_best5']:+,.0f}, deepest fall {s['fall']:,.0f}; without the {word} {f['control_2025']['per_trade']:+,.0f} a trade "
               f"(rule {s['per_trade']:+,.0f})\n   missed: {', '.join(k for k, v in f['conditions'].items() if not v) or 'nothing'}")
 
 
@@ -368,7 +392,8 @@ def check(idea):
     with open(f"{HERE}/opened_2026.log", "a") as log:
         log.write(f"{dt.datetime.now():%Y-%m-%d %H:%M} {idea.NAME}: " + " | ".join(x["rule"] for x in r["finalists"]) + "\n")
     os.environ["FINDER_2026"] = os.environ["R_UNLOCK_2026"] = "1"
-    P = load(*CHECK)
+    P = load(*CHECK, idea)
+    P.mid_key = getattr(idea, "mid_key", None)
     P.skew_cut = r["skew_cut"]
     allow = allowed(idea, P)
     r["days_2026"] = len(P.days)
@@ -381,7 +406,7 @@ def check(idea):
         twice = detail(idea, P, *key, allow)[0]
         x.update(y2026=s, control_2026=w, double_slippage_2026=twice["net"])
         x["conditions_2026"] = {"t 2.3 or more": s["net"] > 0 and s["t"] >= MIN_T_2026, "profit without best 5 days": s["without_best5"] > 0,
-                                "profit at double slippage": twice["net"] > 0, "bands add something": s["per_trade"] > w["per_trade"]}
+                                "profit at double slippage": twice["net"] > 0, adds(idea): s["per_trade"] > w["per_trade"]}
         x["verdict"] = ("FAIL" if s["net"] <= 0 or x["y2025"]["net"] <= 0 else
                         "PASS" if all(x["conditions"].values()) and all(x["conditions_2026"].values()) else "WATCH")
         print(f"{x['verdict']:5} {x['rule']}\n      2026: {s['n']} trades, {s['won']:.0%} won, net {s['net']:+,.0f}, t {s['t']:.2f}, months up {s['months_up']}, "

@@ -1,0 +1,339 @@
+{
+ "idea": "avwap",
+ "days_2025": 247,
+ "combinations": 9358,
+ "with_40": 5989,
+ "profitable": 1979,
+ "t2": 35,
+ "met_all": 9,
+ "shuffles": 200,
+ "luck_bar": 3.2954232893698507,
+ "luck_median": 2.5518374075074677,
+ "luck_buy": 2.98806402285903,
+ "luck_sell": 3.067183936913961,
+ "best_buy": 3.2866263956154063,
+ "best_sell": 2.3226264367005918,
+ "skew_cut": [
+  0.3185157775878905,
+  1.4992872873942056
+ ],
+ "by_signal": {
+  "pullback": {
+   "tried": 2301,
+   "profitable": 911,
+   "average": -315.9898582714467,
+   "alone": -918.0229025388203
+  },
+  "reclaim": {
+   "tried": 2297,
+   "profitable": 543,
+   "average": -1882.447159381734,
+   "alone": -3151.8958712754757
+  },
+  "failed reclaim": {
+   "tried": 427,
+   "profitable": 195,
+   "average": -216.78367918156948,
+   "alone": -980.7502603678876
+  },
+  "stretch": {
+   "tried": 873,
+   "profitable": 281,
+   "average": -829.3330696329979,
+   "alone": -2494.9407054627454
+  },
+  "pinned": {
+   "tried": 91,
+   "profitable": 49,
+   "average": 490.18059189861884,
+   "alone": 235.22779138078164
+  }
+ },
+ "finalists": [
+  {
+   "rule": "BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend + 09:20-10:59; hold 30 min",
+   "setting": [
+    "reclaim",
+    3,
+    "expiry"
+   ],
+   "partners": [
+    "EMA 20/50 trend",
+    "09:20-10:59"
+   ],
+   "exit": "30m",
+   "y2025": {
+    "n": 41,
+    "net": 321925.4274804176,
+    "per_trade": 7851.83969464433,
+    "won": 0.6097560975609756,
+    "t": 2.6215561868998467,
+    "without_best5": 102562.5955563573,
+    "months": {
+     "2025-01": 8493.073304450922,
+     "2025-02": 37790.72211399101,
+     "2025-03": 16088.648920463567,
+     "2025-04": 59518.55336240518,
+     "2025-05": 60521.95493465199,
+     "2025-06": 33363.58200307519,
+     "2025-07": 61083.451748567684,
+     "2025-08": 3951.916924540196,
+     "2025-09": 6585.0653036368085,
+     "2025-10": 2238.6515231900576,
+     "2025-11": 195.55788195986133,
+     "2025-12": 32094.24945948512
+    },
+    "months_up": 12,
+    "worst_day": -18974.724123129217,
+    "fall": 36214.7258309141
+   },
+   "conditions": {
+    "40+ trades": true,
+    "t 2.0 or more": true,
+    "7+ months up": true,
+    "profit without best 5 days": true,
+    "similar settings profitable": true,
+    "beats luck": false,
+    "AVWAP lines add something": true
+   },
+   "neighbours": [
+    222515.2183999163,
+    181335.07485907164
+   ],
+   "control_2025": {
+    "n": 550,
+    "net": -390023.56107061554,
+    "per_trade": -709.1337474011192
+   },
+   "seen_2026": []
+  },
+  {
+   "rule": "BUY: pullback to the AVWAP from the start of the expiry week, 15-min candles + EMA 20/50 trend; hold 60 min",
+   "setting": [
+    "pullback",
+    15,
+    "expiry"
+   ],
+   "partners": [
+    "EMA 20/50 trend"
+   ],
+   "exit": "60m",
+   "y2025": {
+    "n": 73,
+    "net": 353963.25035269023,
+    "per_trade": 4848.81164866699,
+    "won": 0.5342465753424658,
+    "t": 2.5638778142070873,
+    "without_best5": 174988.28022379056,
+    "months": {
+     "2025-01": 49068.44260390003,
+     "2025-02": -9780.496693450514,
+     "2025-03": 36901.42926838221,
+     "2025-04": 70031.25717419208,
+     "2025-05": 36059.37029389398,
+     "2025-06": 22222.425744772594,
+     "2025-07": 20335.121118262265,
+     "2025-08": -24021.788967129654,
+     "2025-09": -6219.1302349082125,
+     "2025-10": 46437.04859643614,
+     "2025-11": 41729.72853002631,
+     "2025-12": 71199.84291831293
+    },
+    "months_up": 9,
+    "worst_day": -33662.01728282452,
+    "fall": 49363.336508123786
+   },
+   "conditions": {
+    "40+ trades": true,
+    "t 2.0 or more": true,
+    "7+ months up": true,
+    "profit without best 5 days": true,
+    "similar settings profitable": true,
+    "beats luck": false,
+    "AVWAP lines add something": true
+   },
+   "neighbours": [
+    30751.553918013502,
+    30544.536380633388
+   ],
+   "control_2025": {
+    "n": 727,
+    "net": 425888.06530043157,
+    "per_trade": 585.8157707021066
+   },
+   "seen_2026": []
+  },
+  {
+   "rule": "SELL straddle: pinned within 0.10% of the AVWAP from today's open for 6 candles, 3-min candles + ADX under 20 + 11:00-13:29; hold to 15:10",
+   "setting": [
+    "pinned",
+    3,
+    0.001
+   ],
+   "partners": [
+    "ADX under 20",
+    "11:00-13:29"
+   ],
+   "exit": "1510",
+   "y2025": {
+    "n": 113,
+    "net": 377387.61477040045,
+    "per_trade": 3339.713405047792,
+    "won": 0.584070796460177,
+    "t": 2.3226264367005918,
+    "without_best5": 173304.6226898639,
+    "months": {
+     "2025-01": 71509.5942235741,
+     "2025-02": -29558.7657489107,
+     "2025-03": -8784.851218816362,
+     "2025-04": 5067.249097956381,
+     "2025-05": 179448.194808391,
+     "2025-06": 46576.42087134901,
+     "2025-07": 46514.48411643837,
+     "2025-08": 36473.14153877545,
+     "2025-09": 63212.21319427975,
+     "2025-10": -9032.368101045071,
+     "2025-11": -27875.37363650804,
+     "2025-12": 3837.6756249165983
+    },
+    "months_up": 8,
+    "worst_day": -47047.888373143025,
+    "fall": 67520.07705231482
+   },
+   "conditions": {
+    "40+ trades": true,
+    "t 2.0 or more": true,
+    "7+ months up": true,
+    "profit without best 5 days": true,
+    "similar settings profitable": true,
+    "beats luck": false,
+    "AVWAP lines add something": true
+   },
+   "neighbours": [
+    355140.88614262885,
+    184891.78325924336
+   ],
+   "control_2025": {
+    "n": 149,
+    "net": 190042.6930452558,
+    "per_trade": 1275.4543157399717
+   },
+   "seen_2026": []
+  },
+  {
+   "rule": "BUY: 2 deviations away from the AVWAP from today's open, 5-min candles + ADX over 25 + IV skew; hold 30 min",
+   "setting": [
+    "stretch",
+    5,
+    "day"
+   ],
+   "partners": [
+    "ADX over 25",
+    "IV skew"
+   ],
+   "exit": "30m",
+   "y2025": {
+    "n": 59,
+    "net": 254761.33238074815,
+    "per_trade": 4317.988684419461,
+    "won": 0.5932203389830508,
+    "t": 2.1102929805621025,
+    "without_best5": 41069.11581455724,
+    "months": {
+     "2025-01": 23358.4585654383,
+     "2025-02": 105313.36589070407,
+     "2025-03": 25357.79191717691,
+     "2025-04": 11497.207106025013,
+     "2025-05": 43477.50990137453,
+     "2025-06": 30582.20215545013,
+     "2025-07": -16124.217741870347,
+     "2025-08": 7660.910001236809,
+     "2025-09": 819.884433359859,
+     "2025-10": 17768.95169201991,
+     "2025-11": 9005.58244945811,
+     "2025-12": -3956.3139896251505
+    },
+    "months_up": 10,
+    "worst_day": -23778.81090694846,
+    "fall": 26244.67882089509
+   },
+   "conditions": {
+    "40+ trades": true,
+    "t 2.0 or more": true,
+    "7+ months up": true,
+    "profit without best 5 days": true,
+    "similar settings profitable": true,
+    "beats luck": false,
+    "AVWAP lines add something": true
+   },
+   "neighbours": [
+    127648.24895814384,
+    211724.59553175844
+   ],
+   "control_2025": {
+    "n": 591,
+    "net": -210803.93708094477,
+    "per_trade": -356.69024886792687
+   },
+   "seen_2026": [
+    "IV skew was looked at on 2026 on 21 Dec"
+   ]
+  },
+  {
+   "rule": "BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend; hold 30 min",
+   "setting": [
+    "reclaim",
+    3,
+    "expiry"
+   ],
+   "partners": [
+    "EMA 20/50 trend"
+   ],
+   "exit": "30m",
+   "y2025": {
+    "n": 87,
+    "net": 311099.0445217582,
+    "per_trade": 3575.851086456991,
+    "won": 0.5287356321839081,
+    "t": 2.0734786016654807,
+    "without_best5": 74971.35691846022,
+    "months": {
+     "2025-01": 8933.865997938306,
+     "2025-02": 1425.0004119399166,
+     "2025-03": -23345.603293778084,
+     "2025-04": 98652.19589759444,
+     "2025-05": 25968.36087618635,
+     "2025-06": 40914.00032362689,
+     "2025-07": 110274.30332805243,
+     "2025-08": 18548.73653362201,
+     "2025-09": -690.9672854388446,
+     "2025-10": 16472.504120624464,
+     "2025-11": 2655.9528036097354,
+     "2025-12": 11290.694807780666
+    },
+    "months_up": 10,
+    "worst_day": -22203.66700063698,
+    "fall": 36905.69311635301
+   },
+   "conditions": {
+    "40+ trades": true,
+    "t 2.0 or more": true,
+    "7+ months up": true,
+    "profit without best 5 days": true,
+    "similar settings profitable": true,
+    "beats luck": false,
+    "AVWAP lines add something": true
+   },
+   "neighbours": [
+    287031.0161093237,
+    41927.53296195742
+   ],
+   "control_2025": {
+    "n": 999,
+    "net": -916712.1667509408,
+    "per_trade": -917.6297965474884
+   },
+   "seen_2026": []
+  }
+ ]
+}

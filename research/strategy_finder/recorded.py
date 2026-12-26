@@ -63,18 +63,19 @@ def recorded_day(snap_path, tick_path):
     return z, get
 
 
-def period():
+def period(idea=None):
     from run import files
     sn, tk = files("snapshots", ".jsonl"), files("ticks", ".csv.gz")
-    P = F.frame(FIRST, LAST, "2026-11-01", lambda x: x in sn and x in tk)
+    P = F.frame(FIRST, LAST, "2026-11-01", lambda x: x in sn and x in tk, idea)
     rows = []
     for i, x in enumerate(P.days):
         z, get = recorded_day(sn[x], tk[x])
-        out = S.price_day(get, P.close[i], {tf: P.mid_sign[tf][i] for tf in D.TFS})
+        out = S.price_day(get, P.close[i], F.mids(P, i))
         out["flow"], out["wall"], out["skew"] = D.option_reads(z, P.close[i])
         out["expiry"] = z.exp == x
         rows.append(out)
     F.attach(P, rows)
+    F.finish(P, idea)
     return P
 
 
@@ -82,7 +83,7 @@ def main(idea):
     f = f"{F.HERE}/results-{idea.NAME}.json"
     r = json.load(open(f))                                              # written by `check`: December comes last
     os.environ["FINDER_2026"] = os.environ["R_UNLOCK_2026"] = "1"
-    P, H = period(), F.load(FIRST, "2026-12-15")
+    P, H = period(idea), F.load(FIRST, "2026-12-15", idea)
     F.price(P, 0.0); F.price(H, S.SLIP)
     P.skew_cut = H.skew_cut = r["skew_cut"]
     r["recorded_days"], hm = len(P.days), lambda m: f"{(m + 555) // 60:02d}:{(m + 555) % 60:02d}"

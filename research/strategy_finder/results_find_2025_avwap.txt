@@ -1,0 +1,31 @@
+2025: 247 days, 53 expiry days (0 s)
+9358 combinations with trades (0 s)
+shuffled days: best t of a search is 2.55 typically, 95% are below 3.30 (5 s)
+
+5989 combinations with 40+ trades: 1979 profitable, 35 with t 2 or more; 9 meet the 2025 conditions before the luck check
+  pullback           2301 tried,  911 profitable, average trade    -316, without partner    -918
+  reclaim            2297 tried,  543 profitable, average trade   -1882, without partner   -3152
+  failed reclaim      427 tried,  195 profitable, average trade    -217, without partner    -981
+  stretch             873 tried,  281 profitable, average trade    -829, without partner   -2495
+  pinned               91 tried,   49 profitable, average trade    +490, without partner    +235
+
+1. BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend + 09:20-10:59; hold 30 min
+   2025: 41 trades, 61% won, net +321,925, t 2.62, months up 12, without best 5 days +102,563, deepest fall 36,215; without the AVWAP lines -709 a trade (rule +7,852)
+   missed: beats luck
+
+2. BUY: pullback to the AVWAP from the start of the expiry week, 15-min candles + EMA 20/50 trend; hold 60 min
+   2025: 73 trades, 53% won, net +353,963, t 2.56, months up 9, without best 5 days +174,988, deepest fall 49,363; without the AVWAP lines +586 a trade (rule +4,849)
+   missed: beats luck
+
+3. SELL straddle: pinned within 0.10% of the AVWAP from today's open for 6 candles, 3-min candles + ADX under 20 + 11:00-13:29; hold to 15:10
+   2025: 113 trades, 58% won, net +377,388, t 2.32, months up 8, without best 5 days +173,305, deepest fall 67,520; without the AVWAP lines +1,275 a trade (rule +3,340)
+   missed: beats luck
+
+4. BUY: 2 deviations away from the AVWAP from today's open, 5-min candles + ADX over 25 + IV skew; hold 30 min
+   2025: 59 trades, 59% won, net +254,761, t 2.11, months up 10, without best 5 days +41,069, deepest fall 26,245; without the AVWAP lines -357 a trade (rule +4,318)
+   missed: beats luck
+
+5. BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend; hold 30 min
+   2025: 87 trades, 53% won, net +311,099, t 2.07, months up 10, without best 5 days +74,971, deepest fall 36,906; without the AVWAP lines -918 a trade (rule +3,576)
+   missed: beats luck
+done in 6 s
