@@ -16,3 +16,13 @@ The user's idea after the 23 Dec paper trade: the server built 22 Dec's high fro
 - Today's opening-range levels lose with every rule in 2025, most of them heavily.
 
 Nothing built. `days.pkl` (77 MB) is rebuilt by the script and not committed.
+
+## Second round: levels from price movement and liquidity (26 Dec, the user: "not timing .. based on levels movement and liquidity combinations check it")
+
+`research/level_variants_2026-12-26/levels2.py`, `results2.txt`. 26 level definitions × the same 4 rules = 104 versions. Resistance = nearest candidate at least 5 points above NIFTY's 09:15 close, support = nearest below; first touch traded as A4 V6. (The baseline row therefore differs a little from A4 V6 as built.)
+
+- Movement: turning points of yesterday (15 / 30 min either side), of 3 days, prices that turned 2+ / 3+ times, pivot points, yesterday's close.
+- Liquidity: biggest OI strike each side, 3 biggest, most traded strikes, volume area (POC, VAH, VAL: option volume at each NIFTY price), high-volume prices, round 100s.
+- Combinations: yesterday's high/low at / away from a big OI strike, turning point at a big OI strike / the biggest / a high-volume price / the volume area edge, big OI strike also most traded / at a turning point, turned 2+ times at a big OI strike, high/low at a high-volume price, turning point + big OI + high volume.
+
+**Result: nothing passed.** 8 of 104 up in both years, 0 without the best 5 days, 0 with t above 2 in both years. V6 rule: up in both years on no level. 2025 vs 2026 result across the 104 versions: correlation 0.01 (ranking on 2025 says nothing about 2026). Best on 2025 (A4 rule, 3-day turning points, +7.43 lakh) lost 6.44 lakh in 2026. Largest "up in both": A4 rule on yesterday's high/low at a high-volume price, +70k / +1.70 lakh on 24 and 31 trades. Nothing built.

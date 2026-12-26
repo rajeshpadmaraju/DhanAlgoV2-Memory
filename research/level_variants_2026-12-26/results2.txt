@@ -1,0 +1,141 @@
+484 days, 10 lots, after charges. w/o5 = net without the 5 best days; mo+ = months up; t = t-value of the daily result
+
+V6 (wall bounce / no wall break)
+  level                                          |    n  won  2025 net      w/o5   mo+     t |    n  won  2026 net      w/o5   mo+     t
+  yesterday high/low (A4 V6 as built)            |  134  44%    -28005   -304969  5/12 -0.10 |  131  33%   -483125   -814539  3/12 -1.84
+  MOVE turning points, yesterday (15 min)        |  241  35%  -1154758  -1535977  3/12 -2.73 |  228  42%    -35834   -661041  5/12 -0.08
+  MOVE turning points, yesterday (30 min)        |  203  38%   -741656  -1105876  2/12 -2.12 |  199  43%   -208264   -641173  5/12 -0.52
+  MOVE turning points, 3 days                    |  286  37%  -1051581  -1530586  2/12 -2.20 |  283  42%     78408   -575130  7/12  0.15
+  MOVE price turned 3+ times, 3 days             |  208  39%   -790954  -1170633  2/12 -2.05 |  187  42%   -247304   -740581  3/12 -0.60
+  MOVE price turned 2+ times, yesterday          |  191  37%   -493332   -924320  3/12 -1.33 |  164  40%   -356395   -852130  3/12 -1.00
+  MOVE pivot points (P, R1, S1, R2, S2)          |  216  37%   -592285   -924904  3/12 -1.81 |  216  44%    -72065   -575184  7/12 -0.18
+  MOVE yesterday close                           |  114  40%   -193460   -530516  2/12 -0.71 |   96  41%    -52530   -421942  6/12 -0.19
+  LIQ biggest OI strike each side                |   82  38%     83148   -242992  6/12  0.41 |  106  41%   -100914   -414965  6/12 -0.44
+  LIQ 3 biggest OI strikes each side             |  182  34%   -603483  -1004359  2/12 -2.06 |  191  37%   -318801   -748683  3/12 -0.91
+  LIQ most traded strikes (top 4)                |  211  42%   -150331   -619682  6/12 -0.37 |  198  40%    138929   -384152  6/12  0.36
+  LIQ volume area (POC, VAH, VAL)                |  178  42%     46196   -391778  5/12  0.13 |  158  42%   -322841   -711132  5/12 -1.00
+  LIQ volume area edges (VAH, VAL)               |  163  44%    196557   -241417  6/12  0.59 |  149  44%   -233171   -636692  5/12 -0.75
+  LIQ high-volume prices                         |  154  38%   -614378   -951959  2/12 -2.09 |  128  41%   -307395   -644370  5/12 -1.10
+  LIQ round 100s                                 |  231  36%   -512538   -981561  7/12 -1.31 |  247  40%   -305378   -900798  3/12 -0.71
+  BOTH high/low at a big OI strike (25 pts)      |   48  33%   -249198   -440453  3/12 -1.27 |   53  36%   -126040   -398837  6/12 -0.69
+  BOTH high/low away from big OI (25 pts)        |   86  50%    221193    -40523  6/12  1.13 |   79  32%   -343970   -598798  3/12 -1.73
+  BOTH turning point at a big OI strike          |  185  40%   -258577   -626148  5/12 -0.75 |  175  45%     59972   -339656  5/12  0.18
+  BOTH turning point at the biggest OI strike    |   96  42%     -3787   -409927  5/12 -0.01 |   87  47%    255476    -42085  5/12  1.20
+  BOTH turning point at a high-volume price      |  182  34%   -574416   -984558  3/12 -1.58 |  145  42%   -210609   -635745  5/12 -0.66
+  BOTH turning point at volume area edge         |  173  35%   -498868   -877857  4/12 -1.56 |  158  45%    177552   -221267  5/12  0.56
+  BOTH big OI strike that is also most traded    |  131  31%   -394543   -748225  5/12 -1.49 |  119  40%    -98036   -481826  4/12 -0.35
+  BOTH big OI strike at a turning point          |  135  33%   -434229   -787911  4/12 -1.69 |  133  40%    -53425   -486812  5/12 -0.17
+  BOTH turned 2+ times at a big OI strike        |  149  33%   -628440   -983850  3/12 -2.20 |  136  42%   -235229   -684266  4/12 -0.71
+  BOTH high/low at a high-volume price           |   27  41%    -55662   -204261  4/11 -0.52 |   25  16%   -189044   -326001  3/10 -1.61
+  ALL turning point + big OI + high volume       |  128  38%   -151732   -541809  6/12 -0.48 |  113  45%    -23690   -400501  7/12 -0.08
+
+A4 (wall break / no wall bounce)
+  level                                          |    n  won  2025 net      w/o5   mo+     t |    n  won  2026 net      w/o5   mo+     t
+  yesterday high/low (A4 V6 as built)            |  132  45%    172888   -273525  6/12  0.53 |  138  50%    235771   -146569  6/12  0.83
+  MOVE turning points, yesterday (15 min)        |  242  49%    466373   -128687  9/12  1.02 |  223  43%   -442828   -964803  4/12 -1.04
+  MOVE turning points, yesterday (30 min)        |  209  45%   -114030   -537042  7/12 -0.31 |  193  46%    -75181   -502130  4/12 -0.21
+  MOVE turning points, 3 days                    |  285  48%    743379    107257 10/12  1.55 |  278  44%   -644131  -1321513  5/12 -1.28
+  MOVE price turned 3+ times, 3 days             |  207  45%    -81351   -531120  5/12 -0.22 |  189  49%    234928   -285213  7/12  0.60
+  MOVE price turned 2+ times, yesterday          |  194  41%   -577820   -916169  4/12 -1.82 |  165  46%    -70316   -370317  5/12 -0.25
+  MOVE pivot points (P, R1, S1, R2, S2)          |  226  40%    -92596   -546780  5/12 -0.26 |  216  44%    -88758   -557056  4/12 -0.25
+  MOVE yesterday close                           |  114  46%   -101850   -446442  7/12 -0.37 |   92  46%    -34516   -305581  6/12 -0.16
+  LIQ biggest OI strike each side                |   96  42%    -81295   -431950  5/12 -0.31 |  103  45%   -321197   -557787  5/12 -1.34
+  LIQ 3 biggest OI strikes each side             |  196  45%    -96358   -605823  7/12 -0.24 |  197  47%   -121393   -505802  5/12 -0.35
+  LIQ most traded strikes (top 4)                |  224  43%   -249271   -862079  4/12 -0.54 |  204  45%   -493510   -866333  4/12 -1.46
+  LIQ volume area (POC, VAH, VAL)                |  172  38%   -800393  -1078720  4/12 -2.64 |  166  42%   -435640   -762377  3/12 -1.44
+  LIQ volume area edges (VAH, VAL)               |  152  38%   -687132   -955940  4/12 -2.47 |  150  45%   -162463   -514102  3/12 -0.56
+  LIQ high-volume prices                         |  153  35%   -517348   -813358  4/12 -1.85 |  116  40%   -257786   -596828  4/12 -0.96
+  LIQ round 100s                                 |  236  44%   -121627   -577435  7/12 -0.32 |  260  43%   -491222   -895384  4/12 -1.24
+  BOTH high/low at a big OI strike (25 pts)      |   55  55%    288316   -109594  6/12  1.07 |   54  50%      5662   -198748  6/12  0.04
+  BOTH high/low away from big OI (25 pts)        |   78  38%   -124428   -364708  6/12 -0.68 |   87  52%    284256    -86888  7/12  1.20
+  BOTH turning point at a big OI strike          |  188  44%   -115463   -436978  5/12 -0.38 |  173  45%   -429386   -802746  4/12 -1.25
+  BOTH turning point at the biggest OI strike    |   95  47%     76904   -197425  4/12  0.34 |   81  40%   -479917   -660808  4/12 -2.45
+  BOTH turning point at a high-volume price      |  171  40%   -167416   -536256  5/12 -0.50 |  135  44%   -129962   -490760  3/12 -0.46
+  BOTH turning point at volume area edge         |  180  42%   -324169   -717700  4/12 -0.98 |  157  45%   -510244   -799039  3/12 -1.82
+  BOTH big OI strike that is also most traded    |  142  46%    -16078   -473582  6/12 -0.04 |  127  48%   -145692   -488033  5/12 -0.54
+  BOTH big OI strike at a turning point          |  150  44%    -49165   -506670  6/12 -0.13 |  146  48%   -254586   -617267  5/12 -0.82
+  BOTH turned 2+ times at a big OI strike        |  157  43%   -230663   -518543  4/12 -0.87 |  141  48%     11480   -341016  6/12  0.04
+  BOTH high/low at a high-volume price           |   24  54%     70398   -122022  5/11  0.58 |   31  61%    169534    -16706  7/10  1.60
+  ALL turning point + big OI + high volume       |  129  46%   -277951   -555668  5/12 -1.10 |  114  46%   -121079   -491200  7/12 -0.42
+
+always bounce
+  level                                          |    n  won  2025 net      w/o5   mo+     t |    n  won  2026 net      w/o5   mo+     t
+  yesterday high/low (A4 V6 as built)            |  122  43%    188458   -166505  9/12  0.73 |  131  36%    -40891   -455566  5/12 -0.15
+  MOVE turning points, yesterday (15 min)        |  231  39%   -238387   -570062  5/12 -0.75 |  221  45%    213174   -126391  7/12  0.76
+  MOVE turning points, yesterday (30 min)        |  195  40%   -414517   -715117  6/12 -1.36 |  193  45%    199030   -103786  6/12  0.73
+  MOVE turning points, 3 days                    |  281  41%     53860   -286920  5/12  0.16 |  274  45%     79315   -255269  7/12  0.27
+  MOVE price turned 3+ times, 3 days             |  200  43%   -325403   -656391  5/12 -1.08 |  177  42%     38196   -282395  6/12  0.14
+  MOVE price turned 2+ times, yesterday          |  186  38%   -609332   -928584  4/12 -2.11 |  158  44%   -267347   -568089  3/12 -1.06
+  MOVE pivot points (P, R1, S1, R2, S2)          |  217  36%   -207474   -598347  3/12 -0.67 |  223  44%    179323   -359787  7/12  0.48
+  MOVE yesterday close                           |  109  43%     55225   -278352  6/12  0.22 |   88  42%    -63830   -405517  5/12 -0.26
+  LIQ biggest OI strike each side                |   82  37%     37077   -289062  5/12  0.18 |  105  40%    -68269   -382320  7/12 -0.29
+  LIQ 3 biggest OI strikes each side             |  182  34%   -397808   -872520  2/12 -1.25 |  192  38%   -260207   -690089  5/12 -0.75
+  LIQ most traded strikes (top 4)                |  210  41%   -126581   -462727  4/12 -0.39 |  190  42%     60125   -304729  6/12  0.20
+  LIQ volume area (POC, VAH, VAL)                |  172  37%   -636738   -961814  2/12 -2.24 |  154  45%   -270357   -617580  5/12 -1.00
+  LIQ volume area edges (VAH, VAL)               |  154  36%   -577297   -897773  3/12 -2.14 |  145  46%   -125010   -518897  4/12 -0.45
+  LIQ high-volume prices                         |  147  41%   -193582   -487664  4/12 -0.76 |  120  38%   -341845   -625247  6/12 -1.43
+  LIQ round 100s                                 |  232  36%   -588688   -927973  4/12 -1.79 |  252  41%   -271563   -669917  4/12 -0.79
+  BOTH high/low at a big OI strike (25 pts)      |   44  41%     24745   -175926  6/12  0.19 |   50  30%   -144383   -417180  4/12 -0.83
+  BOTH high/low away from big OI (25 pts)        |   78  45%    163713   -158271  7/12  0.73 |   82  40%    116607   -235421  7/12  0.51
+  BOTH turning point at a big OI strike          |  190  41%     10494   -323862  6/12  0.04 |  172  46%     45704   -274207  7/12  0.17
+  BOTH turning point at the biggest OI strike    |   95  37%   -202718   -443851  3/12 -1.04 |   85  45%    250015    -50037  6/12  1.20
+  BOTH turning point at a high-volume price      |  173  40%     57615   -285077  7/12  0.19 |  136  43%   -193980   -466813  5/12 -0.80
+  BOTH turning point at volume area edge         |  172  33%   -722423  -1045298  2/12 -2.57 |  157  40%   -333591   -656475  3/12 -1.23
+  BOTH big OI strike that is also most traded    |  132  33%   -106684   -557135  6/12 -0.36 |  120  40%   -105607   -489397  4/12 -0.37
+  BOTH big OI strike at a turning point          |  137  35%   -166201   -616653  5/12 -0.58 |  135  41%    -41244   -474631  5/12 -0.13
+  BOTH turned 2+ times at a big OI strike        |  146  37%   -346087   -615969  4/12 -1.46 |  132  43%   -129107   -461833  6/12 -0.48
+  BOTH high/low at a high-volume price           |   25  40%   -121182   -232422  4/11 -1.25 |   26  27%   -104653   -226951  2/10 -1.13
+  ALL turning point + big OI + high volume       |  130  38%   -174401   -481216  4/12 -0.72 |  111  44%    -66279   -348967  8/12 -0.29
+
+always break
+  level                                          |    n  won  2025 net      w/o5   mo+     t |    n  won  2026 net      w/o5   mo+     t
+  yesterday high/low (A4 V6 as built)            |  144  46%    -43575   -330519  7/12 -0.16 |  138  47%   -206463   -504179  4/12 -0.77
+  MOVE turning points, yesterday (15 min)        |  251  45%   -412833   -752158  5/12 -1.14 |  231  42%   -591862   -961334  1/12 -1.82
+  MOVE turning points, yesterday (30 min)        |  217  43%   -498517   -895270  3/12 -1.45 |  200  44%   -386545   -695584  3/12 -1.25
+  MOVE turning points, 3 days                    |  290  44%   -343276   -682601  5/12 -0.92 |  287  43%   -461359   -830843  3/12 -1.27
+  MOVE price turned 3+ times, 3 days             |  213  40%   -564577   -964301  4/12 -1.61 |  199  49%    112465   -253453  6/12  0.35
+  MOVE price turned 2+ times, yesterday          |  200  40%   -474588   -882624  4/12 -1.39 |  171  42%   -159001   -487056  3/12 -0.55
+  MOVE pivot points (P, R1, S1, R2, S2)          |  224  40%   -411287   -792180  3/12 -1.18 |  209  46%   -187646   -639721  4/12 -0.49
+  MOVE yesterday close                           |  119  44%   -350535   -698607  6/12 -1.19 |  100  44%    -23216   -356270  7/12 -0.09
+  LIQ biggest OI strike each side                |   96  43%    -35224   -385880  5/12 -0.13 |  104  45%   -353842   -586011  4/12 -1.49
+  LIQ 3 biggest OI strikes each side             |  196  44%   -302032   -596062  6/12 -0.95 |  196  47%   -281929   -617243  4/12 -0.88
+  LIQ most traded strikes (top 4)                |  225  44%   -315627   -653817  3/12 -0.93 |  211  45%   -371653   -731277  4/12 -1.12
+  LIQ volume area (POC, VAH, VAL)                |  178  43%   -107063   -518056  6/12 -0.33 |  169  43%   -272143   -639217  4/12 -0.80
+  LIQ volume area edges (VAH, VAL)               |  161  45%     86722   -324271  8/12  0.27 |  154  44%   -245423   -595396  4/12 -0.77
+  LIQ high-volume prices                         |  161  33%   -905640  -1255959  1/12 -3.03 |  124  44%   -158259   -491001  6/12 -0.58
+  LIQ round 100s                                 |  235  45%     39912   -388953  6/12  0.11 |  256  43%   -478269   -874847  5/12 -1.27
+  BOTH high/low at a big OI strike (25 pts)      |   59  47%     14372   -201376  6/12  0.09 |   57  54%     24006   -180405  8/12  0.14
+  BOTH high/low away from big OI (25 pts)        |   86  44%    -66947   -345557  5/12 -0.31 |   84  44%   -176321   -444992  4/12 -0.82
+  BOTH turning point at a big OI strike          |  183  43%   -384534   -655484  3/12 -1.38 |  176  45%   -380470   -727162  3/12 -1.23
+  BOTH turning point at the biggest OI strike    |   96  52%    275834    -26558  7/12  1.29 |   84  43%   -441156   -603410  3/12 -2.45
+  BOTH turning point at a high-volume price      |  179  34%   -795421  -1170944  1/12 -2.47 |  144  43%   -146591   -494762  6/12 -0.54
+  BOTH turning point at volume area edge         |  180  44%    -92891   -516378  8/12 -0.28 |  158  50%    -36686   -378133  6/12 -0.12
+  BOTH big OI strike that is also most traded    |  141  44%   -303937   -540368  4/12 -1.15 |  126  49%   -123672   -466013  6/12 -0.47
+  BOTH big OI strike at a turning point          |  148  43%   -317192   -554666  4/12 -1.16 |  144  47%   -368709   -692007  4/12 -1.24
+  BOTH turned 2+ times at a big OI strike        |  161  39%   -492928   -814593  3/12 -1.81 |  145  47%    -90209   -437372  5/12 -0.33
+  BOTH high/low at a high-volume price           |   26  54%    135918    -62855  5/11  1.08 |   30  53%     85143   -133556  5/10  0.63
+  ALL turning point + big OI + high volume       |  126  46%   -247560   -566076  6/12 -0.93 |  117  48%    -75462   -402688  6/12 -0.30
+
+104 versions; up in both years: 8; also up in both without the best 5 days: 0; t above 2 in both years: 0
+  A4 (wall break / no wall bounce) | BOTH high/low at a big OI strike (25 pts): 2025 288316 (w/o5 -109594, n 55, t 1.07), 2026 5662 (w/o5 -198748, n 54, t 0.04)
+  A4 (wall break / no wall bounce) | yesterday high/low (A4 V6 as built): 2025 172888 (w/o5 -273525, n 132, t 0.53), 2026 235771 (w/o5 -146569, n 138, t 0.83)
+  always bounce | BOTH high/low away from big OI (25 pts): 2025 163713 (w/o5 -158271, n 78, t 0.73), 2026 116607 (w/o5 -235421, n 82, t 0.51)
+  always break | BOTH high/low at a high-volume price: 2025 135918 (w/o5 -62855, n 26, t 1.08), 2026 85143 (w/o5 -133556, n 30, t 0.63)
+  A4 (wall break / no wall bounce) | BOTH high/low at a high-volume price: 2025 70398 (w/o5 -122022, n 24, t 0.58), 2026 169534 (w/o5 -16706, n 31, t 1.60)
+  always bounce | MOVE turning points, 3 days: 2025 53860 (w/o5 -286920, n 281, t 0.16), 2026 79315 (w/o5 -255269, n 274, t 0.27)
+  always break | BOTH high/low at a big OI strike (25 pts): 2025 14372 (w/o5 -201376, n 59, t 0.09), 2026 24006 (w/o5 -180405, n 57, t 0.14)
+  always bounce | BOTH turning point at a big OI strike: 2025 10494 (w/o5 -323862, n 190, t 0.04), 2026 45704 (w/o5 -274207, n 172, t 0.17)
+
+Best 10 on 2025, and what they did in 2026
+  A4 (wall break / no wall bounce) | MOVE turning points, 3 days: 2025 743379, 2026 -644131
+  A4 (wall break / no wall bounce) | MOVE turning points, yesterday (15 min): 2025 466373, 2026 -442828
+  A4 (wall break / no wall bounce) | BOTH high/low at a big OI strike (25 pts): 2025 288316, 2026 5662
+  always break | BOTH turning point at the biggest OI strike: 2025 275834, 2026 -441156
+  V6 (wall bounce / no wall break) | BOTH high/low away from big OI (25 pts): 2025 221193, 2026 -343970
+  V6 (wall bounce / no wall break) | LIQ volume area edges (VAH, VAL): 2025 196557, 2026 -233171
+  always bounce | yesterday high/low (A4 V6 as built): 2025 188458, 2026 -40891
+  A4 (wall break / no wall bounce) | yesterday high/low (A4 V6 as built): 2025 172888, 2026 235771
+  always bounce | BOTH high/low away from big OI (25 pts): 2025 163713, 2026 116607
+  always break | BOTH high/low at a high-volume price: 2025 135918, 2026 85143
+
+2025 result vs 2026 result across the 104 versions: correlation 0.01
