@@ -86,3 +86,15 @@ expiry). The server's NIFTY history was completed on 26 Dec (scripts.nifty_histo
 -32,503 (an expiry-day put that went to 1.50: there is no stop, the most a trade can lose is its premium).
 So P3 lives on a few trend afternoons a year; most months are small either way.
 
+## P3 with a stop: none helps (p3_stops.py, results_p3_stops.txt; 26 Dec 2026)
+The user asked to lock P3 as the base and try versions with a stop loss. Same 273 trades (2022 to 24 Dec 2026), only the
+sale changes; 22 versions; stops watched on every minute's low, filled at the stop price or a minute late (same picture).
+- Base: +15.84 lakh, +5,802 a trade, t 3.82, 2026 +2.80 lakh, worst trade -51,797.
+- Stop on the option price: 10% +4.0 lakh, 20% +8.8, 30% +11.2, 40% +12.0, 50% +14.5, 60% +15.3 lakh. The tighter, the
+  worse; none beats the base in total, and no year is better with a stop of 40% or less. 2026: 20% stop 0, 30% +1.28 lakh.
+- Trailing stops 15-40%: +0.9 to +10.5 lakh. NIFTY-points stops 20-75: +3.9 to +14.0 lakh. Out at 30/60/90 minutes if
+  losing: +8.1 / +10.9 / +13.9 lakh. 30% stop with half sold at +50%, or moved to the buy price after +30%: +9.3 / +10.0.
+- The worst single trade hardly improves (30% stop: -34,960; 50% stop: -52,733) and the deepest fall of 2026 gets
+  bigger with tight stops (85k without, 150k with 30%), because winners are stopped out on the way.
+- Decision: P3's rule stays as built. Any change goes into a version (P3 V1...), never into the base.
+
