@@ -51,4 +51,30 @@ Code and results: `research/playbook_2026-12-26/` (build.py, rules.py, search.py
 ## Limits
 - Rules 1-3 were found using 2026 as well, so there is no untouched year left; only the six fresh December days.
 - Selling options: margin about Rs 1.3-1.6 lakh per lot, loss not capped, results depend on stops filling close to their price.
-- Rule 3 needs Dhan's IV per strike live; the history's IV and the live chain's IV have not been compared yet.
+- Rule 3 needs Dhan's IV per strike live. Compared on the recorded December days: the live chain's skew gives the same
+  side as the history in 23 of 25 readings (all 12:00 ones); the OI walls agree within a few points. Near expiry the
+  history's IV level is much higher than the live chain's (another time-to-expiry convention), the skew less so.
+- In robust.py the six fresh days carry a wrong days-to-expiry for 23 and 24 Dec (the calendar ended there); it changes
+  no rule 1 result (23 Dec was not busy enough anyway).
+
+## Built: P1-P3, the playbook (paper only), 26 Dec 2026
+Backend be8babc, website 038498f: committed on the Mac, NOT deployed and not pushed (auto mode blocked the deploy on
+26 Dec; it waits for the user's word). Once deployed and restarted, its first trading day is the next one; Mon 28 Dec
+2026 is a day before expiry. The server's NIFTY history was completed on 26 Dec (scripts.nifty_history download 2026).
+- `app/modules/strategies/playbook.py`: the facts (days_to_expiry, atr, range_squeeze, range_used, gap, drift,
+  long_trend, short_trend, wall_up, wall_down, walls_gap, iv_skew, skew_side), `judge`, entries and exits.
+  A play is data: `cfg.PLAYBOOK[id] = Play(code, kind, entry_from, entry_until, exit_minute, conditions, leg_stop_pct,
+  hold_minutes, direction)`. A new play = an id, one PLAYBOOK line, a registry entry, a `_detect_pN` hook.
+- **P1_EXPIRY_EVE_STRADDLE** (rule 1), **P2_BOXED_IN_STRADDLE** (rule 2): sell the ATM call and put with E1's mechanics
+  (e1_expiry_straddle functions now take strategy id, stop and exit time; E1 unchanged). Members of S6_FAMILY_IDS and
+  the new STRADDLE_SELLER_IDS. **P3_SKEW_TREND** (rule 3): a bought option, time exit only (120 min or 15:10).
+- Each play decides once a day at the first 30 s check in its 5-minute window; an unknown fact is tried again until the
+  window ends. The strategy page shows the rule and "Today: ..." (what it decided and why) from `rules.exit_text`.
+- Daily facts come from the NIFTY history; the short trend and today's range from b_bands.observe (5-minute candles,
+  earlier days in front). So the NIFTY history must be complete: `server.sh auto-stop` now runs `server.sh history`
+  (scripts.nifty_history download --anytime) after the 15:35 stop. 22 Dec 2026 had a half-recorded day; filled 26 Dec.
+- Tests: tests/test_playbook.py (33); 1,346 pass. Not in the live broker's SUPPORTED_STRATEGIES.
+- Real engine on the recordings (scripts.replay, 10 lots) against the study: 14 Dec P1 -39,184 (study -34,694), 21 Dec
+  P1 +5,151 (+5,040) and P3 +204 (+363), 10 Dec P3 +30,522 (+31,746), 24 Dec P3 +13,525 (+14,894); no trade on the
+  nine other days in both. 22 Dec: P3 -9,708 (the study had no NIFTY candles for that day).
+
