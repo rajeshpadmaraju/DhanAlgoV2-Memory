@@ -52,3 +52,10 @@ Nothing built. `days.pkl` (77 MB) is rebuilt by the script and not committed.
 **Recorded days 10-24 Dec, replay, 10 lots:** 10 Dec +15,755; 11 Dec +957 (2 trades); 15 Dec −22,708; 16 Dec +26,947; 18 Dec +40,510; 23 Dec PE 25400 bought 09:32 at 124.67, open at the recording's end (10:29); none on 14, 17, 21, 22, 24 Dec.
 
 Status: built and tested, NOT committed, NOT deployed (waiting for the user). Paper only; never live unasked.
+
+## A7 with 12:00 in place of 11:26 (27 Dec, the user: "after 12PM: do backtest")
+
+`after12.py`, `results_after12.txt`; rest as A7; 2022-2026, 10 lots. Both readings tested.
+- Level counted from 12:00: 2025 +2.46 lakh, 2026 +1.87 lakh (both a loss without the best 5 days), 2022-2024 −3.68 lakh; five years +65k, t 0.14. From 12:30: five years +1.15 lakh; from 13:00: −1.90 lakh. A7 (11:26): 2025-2026 +9.18 lakh, 2022-2024 −59k, five years +8.60 lakh, t 1.77. Moving the start 34 minutes halves the 2025-2026 result: the 11:26 result is fragile.
+- Only touches from 12:00 today: about 10 trades a year; 2025-2026 −1.09 lakh (11:26 levels), −1.68 lakh (12:00 levels). A7's 2025-2026 gain is all from touches before 12:00 (+10.15 lakh; 2022-2024 −1.86 lakh).
+Worse than A7 either way. Nothing changed in the build.
