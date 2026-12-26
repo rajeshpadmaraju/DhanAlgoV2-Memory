@@ -14,6 +14,7 @@ import numpy as np
 from data import TFS, bench
 
 NAME = "avwap"
+TITLE = "AVWAP (anchored VWAP)"
 WORD = "AVWAP lines"
 MID_EXIT = "exit on a close back across the AVWAP"
 TOUCH = 0.0002                # a pullback counts when the candle's low comes within 0.02% of the line (about 5 points)

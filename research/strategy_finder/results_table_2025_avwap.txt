@@ -1,0 +1,38 @@
+signal x anchor, no partner: versions (3 candle sizes x exits), profitable, trades, average trade, total, best t
+  pullback        today's open                    15   4   3365     -779    -174,820 +1.14
+  pullback        yesterday's open                15   3   2285    -1657    -252,386 +0.72
+  pullback        the week's open                 15   0   2298    -2618    -401,117 -0.48
+  pullback        the start of the expiry week    15   5   2077     -605     -83,835 +1.57
+  pullback        today's low / high              15   1   3960    -1373    -362,601 +0.05
+  pullback        yesterday's low / high          15   5   2688     -121     -21,653 +1.75
+  pullback        the 5-day low / high            15   6   2004     -422     -56,318 +1.13
+  reclaim         today's open                    15   0   3207    -2045    -437,173 -0.87
+  reclaim         yesterday's open                15   0   2726    -4403    -800,143 -1.91
+  reclaim         the week's open                 15   2   2737    -1328    -242,326 +0.10
+  reclaim         the start of the expiry week    15   0   2493    -3154    -524,222 -0.46
+  reclaim         today's low / high              15   0   3605    -1375    -330,489 -0.00
+  reclaim         yesterday's low / high          15   0   3152    -4546    -955,318 -2.04
+  reclaim         the 5-day low / high            15   0   2301    -3734    -572,803 -0.32
+  failed reclaim  today's open                    15   4   1366     -379     -34,479 +0.89
+  failed reclaim  yesterday's open                15   8   1084     -317     -22,923 +0.72
+  failed reclaim  the week's open                 15   5   1110    -1827    -135,174 +1.22
+  failed reclaim  the start of the expiry week    15   5    966    -1866    -120,154 +0.69
+  stretch         today's open                    15   0   3326    -1974    -437,719 -0.29
+  stretch         the week's open                 15   0   2629    -3184    -558,064 -0.89
+  stretch         the start of the expiry week    15   0   1978    -2014    -265,517 -0.13
+  pinned          0.0005                           6   4    573     +383     +36,555 +1.22
+  pinned          0.001                            6   3   1465      +20      +4,764 +0.90
+
+best rule of each signal (40+ trades), by t
+  BUY: pullback to the AVWAP from the start of the expiry week, 15-min candles + EMA 20/50 trend + not expiry day; hold 60 min: 67 trades, net +419,382, t 3.29
+  BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend + 09:20-10:59; hold 30 min: 41 trades, net +321,925, t 2.62
+  BUY: failed reclaim of the AVWAP from the start of the expiry week, 5-min candles + not expiry day + same side of the week's AVWAP; hold to 15:10: 40 trades, net +603,814, t 2.38
+  BUY: 2 deviations away from the AVWAP from today's open, 5-min candles + ADX over 25 + IV skew; hold 30 min: 59 trades, net +254,761, t 2.11
+  SELL straddle: pinned within 0.10% of the AVWAP from today's open for 6 candles, 3-min candles + ADX under 20 + 11:00-13:29; hold to 15:10: 113 trades, net +377,388, t 2.32
+
+buying rules by exit (40+ trades): versions, profitable, average trade
+  30m       1173   333     -800
+  60m       1200   337    -1290
+  mid       1136   473     -364
+  trail20   1125   329    -1120
+  1510      1264   458    -1351

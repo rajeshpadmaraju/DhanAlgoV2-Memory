@@ -1,0 +1,10 @@
+FAIL  BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend + 09:20-10:59; hold 30 min
+      2026: 37 trades, 46% won, net -41,105, t -0.59, months up 3, without best 5 days -120,571, double slippage -80,067, without the bands -1,316 a trade (rule -1,111)
+FAIL  BUY: pullback to the AVWAP from the start of the expiry week, 15-min candles + EMA 20/50 trend; hold 60 min
+      2026: 70 trades, 39% won, net -324,015, t -1.78, months up 2, without best 5 days -545,519, double slippage -377,061, without the bands -2,158 a trade (rule -4,629)
+FAIL  SELL straddle: pinned within 0.10% of the AVWAP from today's open for 6 candles, 3-min candles + ADX under 20 + 11:00-13:29; hold to 15:10
+      2026: 89 trades, 51% won, net -202,803, t -1.09, months up 4, without best 5 days -407,727, double slippage -335,040, without the bands -1,420 a trade (rule -2,279)
+WATCH BUY: 2 deviations away from the AVWAP from today's open, 5-min candles + ADX over 25 + IV skew; hold 30 min
+      2026: 77 trades, 52% won, net +147,380, t 1.00, months up 7, without best 5 days -97,605, double slippage +89,274, without the bands -695 a trade (rule +1,914)
+WATCH BUY: reclaim of the AVWAP from the start of the expiry week, 3-min candles + EMA 20/50 trend; hold 30 min
+      2026: 80 trades, 49% won, net +31,934, t 0.26, months up 7, without best 5 days -125,796, double slippage -46,072, without the bands -694 a trade (rule +399)

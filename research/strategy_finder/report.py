@@ -10,6 +10,7 @@ def main(idea):
     fin = r["finalists"]
     count = {v: sum(x["verdict"] == v for x in fin) for v in ("PASS", "WATCH", "FAIL")}
     best = max(x["y2025"]["t"] for x in fin)
+    word, title = getattr(idea, "WORD", "bands"), getattr(idea, "TITLE", idea.NAME.capitalize())
     o = [f"""---
 name: {idea.NAME}-finder-2026-12
 description: Strategy finder on {idea.NAME} rules, found on 2025, checked on 2026 — {count['PASS']} pass, {count['WATCH']} watch, {count['FAIL']} fail
@@ -17,13 +18,13 @@ metadata:
   type: research
 ---
 
-# {idea.NAME.capitalize()} rules: what the strategy finder found
+# {title} rules: what the strategy finder found
 
 **{'Something passed: see the table.' if count['PASS'] else 'Nothing passed.'}** {count['PASS']} PASS, {count['WATCH']} WATCH, {count['FAIL']} FAIL. All amounts: 10 lots, after charges and 0.5% slippage per fill.
 
 - {r['combinations']:,} combinations were tried on 2025 ({r['days_2025']} days); {r['with_40']:,} had 40 or more trades.
 - {r['profitable']} of those made money, {r['t2']} reached t 2.
-- **Luck check:** the best real rule has t {best:.2f}. The same search on shuffled days finds {r['luck_median']:.2f} on a typical run, and the bar is {r['luck_bar']:.2f} ({r['shuffles']} runs).
+- **Luck check:** the best real rule has t {max(best, r['best_buy'], r['best_sell']):.2f}. The same search on shuffled days finds {r['luck_median']:.2f} on a typical run, and the bar is {r['luck_bar']:.2f} ({r['shuffles']} runs).
 
 ## The finalists
 
@@ -40,8 +41,8 @@ metadata:
     o.append("""
 ## More numbers
 
-| # | Without best 5 days, 2025 / 2026 | Double slippage 2026 | Worst day 2025 / 2026 | Deepest fall 2025 / 2026 | Average trade 2025 / 2026 | Same without the bands |
-|---|---|---|---|---|---|---|""")
+| # | Without best 5 days, 2025 / 2026 | Double slippage 2026 | Worst day 2025 / 2026 | Deepest fall 2025 / 2026 | Average trade 2025 / 2026 | Same without the {word} |
+|---|---|---|---|---|---|---|""".replace("{word}", word))
     for i, x in enumerate(fin, 1):
         a, b = x["y2025"], x["y2026"]
         o.append(f"| {i} | {L(a['without_best5'])} / {L(b['without_best5'])} | {L(x['double_slippage_2026'])} | {L(a['worst_day'])} / {L(b['worst_day'])} | {L(-a['fall'])} / {L(-b['fall'])} "
@@ -56,7 +57,9 @@ metadata:
         o.append(f"| {s}{' (selling)' if s in idea.SELL else ''} | {v['tried']} | {v['profitable']} | {L(v['average'])} | {L(v['alone'])} |")
     o.append(f"\nBest t among buying rules {r['best_buy']:.2f} (shuffled bar {r['luck_buy']:.2f}), among selling rules {r['best_sell']:.2f} (shuffled bar {r['luck_sell']:.2f}).")
     if "recorded_days" in r:
-        o.append(f"\n## Our recorded days (3-21 Dec 2026, {r['recorded_days']} days, real bid/ask)\n\nA check of the fills, too few trades to prove anything.\n\n| # | Trades | Net | To 15 Dec: recorded | To 15 Dec: 1-minute history |\n|---|---|---|---|---|")
+        a, b = r.get("recorded_span", ["2026-12-03", "2026-12-21"])
+        span = f"{int(a[8:])}-{int(b[8:])} Dec 2026"
+        o.append(f"\n## Our recorded days ({span}, {r['recorded_days']} days, real bid/ask)\n\nA check of the fills, too few trades to prove anything.\n\n| # | Trades | Net | To 15 Dec: recorded | To 15 Dec: 1-minute history |\n|---|---|---|---|---|")
         for i, x in enumerate(fin, 1):
             c = x["recorded"]
             o.append(f"| {i} | {c['n']} | {L(c['net'])} | {c['same_days_recorded'][0]} trades, {L(c['same_days_recorded'][1])} | {c['same_days_history'][0]} trades, {L(c['same_days_history'][1])} |")

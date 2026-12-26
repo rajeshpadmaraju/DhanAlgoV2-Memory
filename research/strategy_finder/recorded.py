@@ -9,7 +9,7 @@ import simulate as S
 import finder as F
 
 sys.path.insert(0, os.path.join(os.path.dirname(D.HERE), "pdh_pdl_2026-12-22"))
-FIRST, LAST = "2026-12-03", "2026-12-21"
+FIRST, LAST = "2026-12-03", "2026-12-24"
 
 
 def minute(ts):
@@ -86,6 +86,7 @@ def main(idea):
     P, H = period(idea), F.load(FIRST, "2026-12-15", idea)
     F.price(P, 0.0); F.price(H, S.SLIP)
     P.skew_cut = H.skew_cut = r["skew_cut"]
+    r["recorded_span"] = [P.days[0], P.days[-1]]
     r["recorded_days"], hm = len(P.days), lambda m: f"{(m + 555) // 60:02d}:{(m + 555) % 60:02d}"
     print(f"recorded days: {len(P.days)} ({P.days[0]} to {P.days[-1]}); on the history: {len(H.days)}")
     for x in r["finalists"]:
