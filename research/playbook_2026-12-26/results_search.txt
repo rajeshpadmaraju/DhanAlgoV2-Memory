@@ -1,0 +1,133 @@
+2026: 235 days; rules with 30+ trades: 282,340 (0 s)
+luck check, 100 shuffles (3 s)
+  buying an option           best t in 2026 3.26 | luck gives 3.16 typically, 95% below 3.52 -> no better than luck
+  spreads with a direction   best t in 2026 3.81 | luck gives 3.74 typically, 95% below 4.35 -> no better than luck
+  selling both sides         best t in 2026 3.27 | luck gives 3.23 typically, 95% below 3.91 -> no better than luck
+
+Do rules that worked in 2026 work in 2022-2025?
+  direction trades   t 2.5 or more in 2026      145 rules: 2026  +9,784 a trade | 2022-2025    -793 a trade,  27% of them profitable
+  direction trades   t 2.0-2.5                  627 rules: 2026  +9,285 a trade | 2022-2025  -1,064 a trade,  25% of them profitable
+  direction trades   t 1.0-2.0               12,550 rules: 2026  +5,991 a trade | 2022-2025  -1,174 a trade,  24% of them profitable
+  direction trades   t -1 to 1              129,276 rules: 2026    -302 a trade | 2022-2025  -1,216 a trade,  22% of them profitable
+  direction trades   t under -2              26,904 rules: 2026  -5,840 a trade | 2022-2025  -1,312 a trade,  15% of them profitable
+  selling both sides t 2.5 or more in 2026        5 rules: 2026  +9,295 a trade | 2022-2025    +150 a trade,  40% of them profitable
+  selling both sides t 2.0-2.5                   23 rules: 2026  +6,463 a trade | 2022-2025    -211 a trade,  39% of them profitable
+  selling both sides t 1.0-2.0                  421 rules: 2026  +4,103 a trade | 2022-2025    -671 a trade,  35% of them profitable
+  selling both sides t -1 to 1                4,124 rules: 2026    -420 a trade | 2022-2025    -739 a trade,  31% of them profitable
+  selling both sides t under -2               2,847 rules: 2026  -4,517 a trade | 2022-2025  -2,084 a trade,   5% of them profitable
+
+== buying an option: the best of 2026, and the same rule in the earlier years ==
+FAILS  09:20 buy 30m: follow more room to the OI wall against put/call OI | OI walls far (300 points)
+     2026: 36 trades, 69% won, +299,012, t 3.26, 10/12 months up, without best 5 days +140,521
+     2022: 54 trades -198,884 | 2023: 41 trades -102,907 | 2024: 65 trades -218,359 | 2025: 53 trades -150,312 | 2022-25 t -2.46
+FAILS  11:00 buy 120m: fade gap and vs yesterday's close agree | long trend mixed
+     2026: 57 trades, 58% won, +740,800, t 3.18, 7/12 months up, without best 5 days +360,422
+     2022: 58 trades +105,421 | 2023: 39 trades -35,689 | 2024: 24 trades +98,888 | 2025: 38 trades -160,328 | 2022-25 t 0.03
+FAILS  11:00 buy 120m: fade gap and short trend agree | long trend mixed
+     2026: 61 trades, 57% won, +769,688, t 3.17, 8/12 months up, without best 5 days +389,309
+     2022: 64 trades +131,158 | 2023: 48 trades -59,496 | 2024: 30 trades +71,330 | 2025: 40 trades -255,488 | 2022-25 t -0.38
+FAILS  09:45 buy 1510: follow Bank Nifty from open | VIX up 3% today
+     2026: 37 trades, 65% won, +1,482,688, t 3.09, 9/12 months up, without best 5 days +661,957
+     2022: 37 trades -73,520 | 2023: 20 trades +20,477 | 2024: 23 trades +446,310 | 2025: 23 trades -148,138 | 2022-25 t 0.50
+FAILS  11:00 buy 120m: fade vs yesterday's close against put/call OI | OI walls far (300 points)
+     2026: 41 trades, 66% won, +882,463, t 3.07, 10/12 months up, without best 5 days +378,288
+     2022: 67 trades +61,329 | 2023: 14 trades -86,302 | 2024: 64 trades -212,948 | 2025: 41 trades -271,474 | 2022-25 t -1.31
+FAILS  11:00 buy 120m: fade short trend against put/call OI | OI walls far (300 points)
+     2026: 44 trades, 64% won, +856,177, t 2.97, 10/12 months up, without best 5 days +352,001
+     2022: 75 trades +188,256 | 2023: 17 trades -59,713 | 2024: 78 trades -290,170 | 2025: 50 trades -396,979 | 2022-25 t -1.41
+FAILS  11:00 buy 120m: fade vs yesterday's close against put/call OI | not expiry day
+     2026: 56 trades, 59% won, +903,014, t 2.92, 9/12 months up, without best 5 days +398,838
+     2022: 74 trades -45,921 | 2023: 50 trades -253,700 | 2024: 59 trades -308,799 | 2025: 53 trades -262,905 | 2022-25 t -2.43
+FAILS  11:00 buy 120m: follow put/call OI | OI walls far (300 points)
+     2026: 78 trades, 56% won, +1,047,565, t 2.85, 11/12 months up, without best 5 days +457,616
+     2022: 111 trades +132,749 | 2023: 32 trades -102,666 | 2024: 116 trades -246,333 | 2025: 72 trades -494,667 | 2022-25 t -1.50
+FAILS  12:00 buy 60m: fade gap | long trend mixed
+     2026: 69 trades, 52% won, +592,601, t 2.84, 8/12 months up, without best 5 days +248,488
+     2022: 76 trades +104,413 | 2023: 54 trades -92,888 | 2024: 39 trades -35,041 | 2025: 51 trades -193,313 | 2022-25 t -0.95
+PARTLY 14:00 buy 120m: follow drift from open and short trend agree | 1 day to expiry
+     2026: 30 trades, 77% won, +375,634, t 2.83, 8/12 months up, without best 5 days +111,877
+     2022: 31 trades +19,289 | 2023: 32 trades +33,453 | 2024: 26 trades +79,612 | 2025: 34 trades -87,584 | 2022-25 t 0.18
+FAILS  12:00 buy 60m: fade gap against put/call OI | not expiry day
+     2026: 49 trades, 55% won, +596,567, t 2.80, 11/12 months up, without best 5 days +226,076
+     2022: 67 trades -81,083 | 2023: 60 trades -186,379 | 2024: 46 trades -4,198 | 2025: 45 trades -70,514 | 2022-25 t -1.56
+FAILS  09:20 buy 30m: follow IV skew against put/call OI | long trend mixed
+     2026: 39 trades, 67% won, +265,444, t 2.78, 7/12 months up, without best 5 days +116,756
+     2022: 42 trades +16,163 | 2023: 25 trades -17,475 | 2024: 30 trades -217,314 | 2025: 17 trades +13,752 | 2022-25 t -1.28
+
+== spreads with a direction: the best of 2026, and the same rule in the earlier years ==
+PARTLY 10:00 credit spread hold: follow writer flow and Bank Nifty from open agree | VIX up 3% today
+     2026: 33 trades, 76% won, +481,089, t 3.81, 9/12 months up, without best 5 days +292,998
+     2022: 23 trades +139,565 | 2023: 20 trades +64,218 | 2024: 26 trades +47,816 | 2025: 15 trades -165,172 | 2022-25 t 0.40
+FAILS  10:00 credit spread hold: follow last 30 min and Bank Nifty from open agree | VIX up 3% today
+     2026: 37 trades, 76% won, +477,968, t 3.73, 10/12 months up, without best 5 days +290,701
+     2022: 17 trades +57,000 | 2023: 23 trades +83,884 | 2024: 23 trades +6,751 | 2025: 16 trades -230,785 | 2022-25 t -0.38
+FAILS  14:00 credit spread hold: follow drift from open and short trend agree | 1 day to expiry
+     2026: 30 trades, 77% won, +188,628, t 3.67, 9/12 months up, without best 5 days +96,009
+     2022: 31 trades +31,289 | 2023: 32 trades -70,280 | 2024: 26 trades +8,177 | 2025: 34 trades -43,173 | 2022-25 t -0.44
+FAILS  14:00 credit spread hold: follow drift from open and outside first 15 min agree | 1 day to expiry
+     2026: 30 trades, 77% won, +189,577, t 3.59, 9/12 months up, without best 5 days +96,959
+     2022: 35 trades +30,548 | 2023: 33 trades -64,578 | 2024: 30 trades -19,044 | 2025: 31 trades -36,881 | 2022-25 t -0.52
+PARTLY 10:00 credit spread hold: follow vs day average and Bank Nifty from open agree | daily ranges growing
+     2026: 37 trades, 65% won, +500,133, t 3.58, 7/12 months up, without best 5 days +302,866
+     2022: 16 trades +113,224 | 2023: 14 trades +48,705 | 2024: 32 trades +11,511 | 2025: 9 trades -6,197 | 2022-25 t 0.83
+PARTLY 10:00 credit spread hold: follow Bank Nifty from open | daily ranges growing
+     2026: 53 trades, 64% won, +542,545, t 3.40, 8/12 months up, without best 5 days +342,941
+     2022: 21 trades +163,683 | 2023: 20 trades +122,664 | 2024: 47 trades +75,259 | 2025: 15 trades +10,472 | 2022-25 t 1.56
+PARTLY 10:00 credit spread hold: follow last 30 min and Bank Nifty from open agree | daily ranges growing
+     2026: 31 trades, 71% won, +423,276, t 3.39, 7/12 months up, without best 5 days +234,963
+     2022: 13 trades +30,409 | 2023: 12 trades +91,272 | 2024: 30 trades +15,403 | 2025: 9 trades -4,352 | 2022-25 t 0.70
+FAILS  09:30 credit spread hold: fade short trend and vs day average agree | options expensive
+     2026: 32 trades, 78% won, +356,024, t 3.35, 10/12 months up, without best 5 days +183,240
+     2022: 26 trades -91,294 | 2023: 19 trades -184,190 | 2024: 19 trades -236,049 | 2025: 17 trades -119,840 | 2022-25 t -2.39
+FAILS  14:00 credit spread hold: follow drift from open | 1 day to expiry
+     2026: 33 trades, 73% won, +181,013, t 3.34, 9/12 months up, without best 5 days +88,394
+     2022: 37 trades +31,559 | 2023: 36 trades -76,527 | 2024: 30 trades -19,044 | 2025: 37 trades -34,614 | 2022-25 t -0.56
+FAILS  14:00 credit spread stop50: follow short trend and outside first 15 min agree | 1 day to expiry
+     2026: 30 trades, 73% won, +174,018, t 3.34, 9/12 months up, without best 5 days +81,400
+     2022: 34 trades +4,185 | 2023: 37 trades +35,958 | 2024: 36 trades -24,656 | 2025: 33 trades -16,921 | 2022-25 t -0.01
+FAILS  14:00 credit spread stop50: follow outside first 15 min | 1 day to expiry
+     2026: 32 trades, 72% won, +176,093, t 3.27, 9/12 months up, without best 5 days +83,474
+     2022: 41 trades +3,127 | 2023: 42 trades +26,492 | 2024: 41 trades -66,032 | 2025: 37 trades +158 | 2022-25 t -0.24
+FAILS  10:00 credit spread hold: follow outside first 15 min and Bank Nifty from open agree | VIX up 3% today
+     2026: 31 trades, 74% won, +386,598, t 3.23, 9/12 months up, without best 5 days +200,891
+     2022: 16 trades +77,425 | 2023: 22 trades +63,102 | 2024: 24 trades +9,098 | 2025: 15 trades -173,426 | 2022-25 t -0.11
+
+== selling both sides: the best of 2026, and the same rule in the earlier years ==
+HOLDS  12:00 sell both 1510: 1 day to expiry + busy so far
+     2026: 34 trades, 88% won, +355,719, t 3.27, 9/12 months up, without best 5 days +194,966
+     2022: 20 trades +187,509 | 2023: 24 trades +212,415 | 2024: 23 trades +201,920 | 2025: 27 trades +30,943 | 2022-25 t 3.23
+FAILS  10:30 sell both 1510: IV rising today
+     2026: 31 trades, 77% won, +346,122, t 2.58, 8/12 months up, without best 5 days +161,820
+     2022: 43 trades +167,260 | 2023: 30 trades +153,445 | 2024: 50 trades -479,765 | 2025: 36 trades -220,642 | 2022-25 t -0.93
+FAILS  10:30 sell both 1510: IV rising today
+     2026: 31 trades, 77% won, +346,122, t 2.58, 8/12 months up, without best 5 days +161,820
+     2022: 43 trades +167,260 | 2023: 30 trades +153,445 | 2024: 50 trades -479,765 | 2025: 36 trades -220,642 | 2022-25 t -0.93
+PARTLY 13:00 sell both 1510: Wednesday + busy so far
+     2026: 31 trades, 77% won, +201,196, t 2.57, 10/12 months up, without best 5 days +69,810
+     2022: 23 trades -62,380 | 2023: 31 trades +261,117 | 2024: 24 trades +226,707 | 2025: 30 trades +1,904 | 2022-25 t 2.30
+FAILS  09:20 sell both 1510: near the open price + options cheap
+     2026: 35 trades, 63% won, +400,233, t 2.36, 7/12 months up, without best 5 days +162,558
+     2022: 26 trades +136,443 | 2023: 50 trades -31,796 | 2024: 52 trades -240,633 | 2025: 47 trades -151,626 | 2022-25 t -0.86
+FAILS  10:30 sell both 1510: strong short trend (ADX 40+) + options expensive
+     2026: 31 trades, 74% won, +319,877, t 2.24, 8/12 months up, without best 5 days +124,236
+     2022: 17 trades -66,928 | 2023: 18 trades +100,519 | 2024: 18 trades -4,115 | 2025: 13 trades -54,749 | 2022-25 t -0.10
+PARTLY 11:00 sell both 1510: VIX up 3% today + busy so far
+     2026: 35 trades, 66% won, +298,191, t 2.14, 9/12 months up, without best 5 days +85,104
+     2022: 29 trades +68,432 | 2023: 33 trades +52,793 | 2024: 33 trades +397,587 | 2025: 30 trades -322,967 | 2022-25 t 0.62
+FAILS  09:45 sell both 120m: big gap + VIX up 3% today
+     2026: 32 trades, 78% won, +178,620, t 2.14, 8/12 months up, without best 5 days +32,399
+     2022: 30 trades -75,294 | 2023: 15 trades -43,200 | 2024: 13 trades -68,457 | 2025: 18 trades -32,173 | 2022-25 t -1.40
+FAILS  11:00 sell both 120m: strong short trend (ADX 40+) + far from the open price
+     2026: 30 trades, 70% won, +161,109, t 2.11, 8/12 months up, without best 5 days +26,139
+     2022: 21 trades +25,786 | 2023: 18 trades +13,554 | 2024: 24 trades -71,900 | 2025: 23 trades -4,937 | 2022-25 t -0.28
+FAILS  09:45 sell both 120m: not expiry day + big gap
+     2026: 64 trades, 73% won, +186,681, t 2.09, 9/12 months up, without best 5 days +56,184
+     2022: 85 trades -251,670 | 2023: 72 trades -151,501 | 2024: 44 trades +3,823 | 2025: 51 trades -98,965 | 2022-25 t -2.11
+PARTLY 12:00 sell both 1510: Tuesday
+     2026: 44 trades, 64% won, +287,448, t 2.07, 9/12 months up, without best 5 days +137,005
+     2022: 47 trades +194,006 | 2023: 46 trades -98,219 | 2024: 53 trades +272,810 | 2025: 50 trades +217,642 | 2022-25 t 2.29
+FAILS  12:00 sell both 1510: expiry day + Tuesday
+     2026: 44 trades, 64% won, +287,448, t 2.07, 9/12 months up, without best 5 days +137,005
+     2022: 0 trades +0 | 2023: 0 trades +0 | 2024: 0 trades +0 | 2025: 17 trades +15,663 | 2022-25 t 0.24
+
+done in 3 s

@@ -121,3 +121,4 @@
 | 2026-12-19 | `day-replay.md`: Replay tab built and tested, not yet committed or deployed |
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |
 | 2026-12-17 | `live-trading.md`: rule 9, USER MODE (one sell switch for the day), live trade section, Mac sounds |
+- `playbook-study-2026-12-26.md` — 26 Dec 2026: rules from many market facts (gap, trends, drift, OI walls, IV skew, Sensex, Bank Nifty, VIX). 2026 alone: nothing beats luck. Five years: three rules hold every year (day-before-expiry sell at 12:00; boxed-in sell at 10:30; IV skew direction buy at 12:00).

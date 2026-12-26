@@ -1,0 +1,18 @@
+Monthly expiry against weekly expiry, 2022-2026 (sell both, 25% stops, out 15:10; 10 lots)
+  09:20 monthly expiry day:   60 trades  +2,072 a trade t +0.66 won 48% | weekly expiry day:  198 trades  +5,709 a trade t +2.70 won 53% | 2026 monthly:   12 trades -10,030 a trade t -1.24 won 33%
+  09:45 monthly expiry day:   60 trades    +630 a trade t +0.19 won 47% | weekly expiry day:  198 trades  +3,273 a trade t +1.91 won 55% | 2026 monthly:   12 trades +13,061 a trade t +1.41 won 58%
+  10:00 monthly expiry day:   60 trades     +44 a trade t +0.01 won 48% | weekly expiry day:  198 trades  +4,049 a trade t +2.56 won 56% | 2026 monthly:   12 trades    +650 a trade t +0.07 won 50%
+  11:00 monthly expiry day:   60 trades  +2,495 a trade t +0.92 won 53% | weekly expiry day:  198 trades  +3,946 a trade t +2.49 won 57% | 2026 monthly:   12 trades  +3,252 a trade t +0.48 won 50%
+  12:00 monthly expiry day:   60 trades    -330 a trade t -0.13 won 47% | weekly expiry day:  198 trades  +1,883 a trade t +1.44 won 53% | 2026 monthly:   12 trades  +1,096 a trade t +0.17 won 50%
+  rule 1 (12:00, day before expiry, busy): before a monthly expiry   30 trades  +4,341 a trade t +1.52 won 73% | before a weekly expiry   98 trades  +8,758 a trade t +4.51 won 69%
+  any day of the monthly expiry week, 12:00:  276 trades     +20 a trade t +0.02 won 53% | other weeks:  940 trades    +759 a trade t +1.23 won 57%
+
+What Sensex, Bank Nifty and VIX added (best rule using each, five years, 100+ trades):
+  10:00 credit spread hold: follow Bank Nifty from open | daily ranges growing: t 3.18, 156 trades, +5,863 a trade, years up 5/5
+  10:00 credit spread hold: follow Bank Nifty stronger than NIFTY | VIX up 3% today: t 3.94, 158 trades, +6,748 a trade, years up 5/5
+  09:45 buy 1510: fade Sensex stronger than NIFTY | 3+ days to expiry: t 2.18, 157 trades, +7,935 a trade, years up 4/5
+  09:45 buy trail20: fade VIX falling | Monday: t 1.77, 147 trades, +4,428 a trade, years up 5/5
+  sell both, VIX high (top third of 60 days): best 12:00 sell both 1510: t 1.52, +1,740 a trade
+  sell both, VIX low (bottom third of 60 days): best 12:00 sell both 1510: t 0.24, +176 a trade
+  sell both, VIX up 3% today: best 11:00 sell both 1510: t 1.51, +2,273 a trade
+  sell both, VIX down 3% today: best 11:00 sell both 120m: t 0.88, +1,009 a trade

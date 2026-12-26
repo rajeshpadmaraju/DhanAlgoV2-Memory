@@ -1,0 +1,65 @@
+1222 days; fresh days: 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-23, 2026-12-24
+columns: trades, won, average, t, years with profit, 2022 2023 2024 2025 2026 (thousands), worst day, fresh days
+
+RULE 1  day before expiry + busy morning (range so far 0.65 of a normal day): sell both at 12:00, 25% stop per leg, out at 15:10
+  as found                                        128 trades  70% won  +7,723 a trade  t +4.41  years up 5/5   +188k  +212k  +202k   +31k  +356k  worst -35,476  | fresh 1: +5,040
+  at 11:30                                        112 trades  63% won  +3,787 a trade  t +1.75  years up 5/5    +53k   +66k   +39k   +23k  +242k  worst -51,917  | fresh 1: +469
+  at 11:45                                        119 trades  62% won  +3,354 a trade  t +1.72  years up 4/5    +96k   +36k   +90k   -42k  +220k  worst -58,249  | fresh 1: -919
+  at 12:15                                        135 trades  67% won  +3,904 a trade  t +2.24  years up 4/5    +36k  +219k  +164k   -11k  +119k  worst -65,848  | fresh 1: +6,138
+  at 12:30                                        145 trades  61% won  +1,387 a trade  t +0.84  years up 3/5    -43k   +94k   -15k   +64k  +101k  worst -69,244  | fresh 1: +6,590
+  busy limit 0.5                                  189 trades  65% won  +5,055 a trade  t +3.59  years up 5/5   +229k  +114k  +284k   +55k  +273k  worst -51,905  | fresh 2: +6,553
+  busy limit 0.8                                   69 trades  72% won  +8,735 a trade  t +3.36  years up 5/5   +157k   +67k  +124k   +36k  +219k  worst -35,476  | fresh 1: +5,040
+  no busy condition                               257 trades  63% won  +3,688 a trade  t +3.15  years up 5/5   +203k   +93k  +445k   +33k  +174k  worst -51,905  | fresh 2: +6,553
+  stop 15%                                        128 trades  62% won  +7,002 a trade  t +3.35  years up 5/5   +235k  +234k  +214k   +76k  +137k  worst -56,043  | fresh 1: -1,855
+  stop 20%                                        128 trades  70% won  +7,083 a trade  t +3.76  years up 5/5   +215k  +248k  +185k  +100k  +159k  worst -62,285  | fresh 1: -1,855
+  stop 30%                                        128 trades  67% won  +5,882 a trade  t +3.49  years up 5/5   +123k  +173k  +165k   +67k  +225k  worst -39,397  | fresh 1: +5,040
+  stop 40%                                        128 trades  61% won  +3,248 a trade  t +2.26  years up 4/5    +97k  +189k   +68k   -12k   +74k  worst -41,363  | fresh 1: +5,040
+  no stop                                         128 trades  57% won  -4,809 a trade  t -1.99  years up 1/5   -102k  -151k   -68k   +29k  -324k  worst -150,170  | fresh 1: +5,040
+  stops filled at the minute's worst price        128 trades  70% won  +5,402 a trade  t +3.04  years up 4/5   +128k  +195k  +135k   -51k  +285k  worst -45,272  | fresh 1: +5,040
+  double slippage                                 128 trades  70% won  +6,595 a trade  t +3.84  years up 5/5   +166k  +195k  +174k    +1k  +308k  worst -37,010  | fresh 1: +4,019
+  same rule, 0 days to expiry                     154 trades  51% won  +1,622 a trade  t +0.95  years up 3/5   +180k   -28k  -127k   +81k  +144k  worst -61,756  | fresh 1: +14,750
+  same rule, 2 days to expiry                     124 trades  57% won    +986 a trade  t +0.48  years up 3/5    +38k   -38k   +87k   +58k   -22k  worst -101,708  | fresh 1: +13,602
+
+RULE 2  boxed in (biggest call OI above + biggest put OI below within 100 points) + daily ranges shrinking: sell both at 10:30
+  as found                                        112 trades  70% won  +5,879 a trade  t +4.31  years up 5/5   +128k   +81k   +27k  +156k  +267k  worst -25,334  | fresh: none
+  at 10:00                                         93 trades  58% won  +1,382 a trade  t +0.70  years up 3/5   +119k   +54k   +42k   -14k   -72k  worst -93,955  | fresh: none
+  at 10:15                                        106 trades  58% won  +2,941 a trade  t +1.86  years up 5/5    +63k   +60k   +28k   +10k  +150k  worst -36,858  | fresh: none
+  at 10:45                                        116 trades  67% won  +4,686 a trade  t +3.53  years up 5/5    +98k  +132k   +32k  +134k  +147k  worst -38,500  | fresh: none
+  at 11:00                                        130 trades  60% won  +1,918 a trade  t +1.44  years up 5/5   +101k   +10k   +49k   +28k   +60k  worst -42,774  | fresh: none
+  at 12:00                                        113 trades  52% won  -1,653 a trade  t -1.25  years up 2/5    +52k  -212k   -56k   -35k   +64k  worst -48,116  | fresh: none
+  walls within 50 points                         too few trades
+  walls within 150 points                         114 trades  69% won  +5,682 a trade  t +4.19  years up 5/5   +128k   +70k   +27k  +156k  +267k  worst -25,334  | fresh: none
+  ranges shrinking a little (0.95)                179 trades  65% won  +3,462 a trade  t +2.95  years up 5/5   +132k  +222k    +0k  +176k   +90k  worst -55,472  | fresh 1: -11,816
+  no shrinking condition                          329 trades  64% won  +2,968 a trade  t +3.26  years up 5/5   +173k  +274k   +25k  +423k   +81k  worst -55,472  | fresh 1: -11,816
+  stop 15%                                        112 trades  60% won  +5,220 a trade  t +3.33  years up 5/5   +131k  +140k    +4k   +87k  +222k  worst -31,884  | fresh: none
+  stop 20%                                        112 trades  64% won  +5,032 a trade  t +3.25  years up 4/5   +120k  +123k    -6k   +86k  +241k  worst -33,150  | fresh: none
+  stop 30%                                        112 trades  63% won  +4,640 a trade  t +3.31  years up 5/5    +90k   +48k   +16k  +122k  +243k  worst -28,013  | fresh: none
+  stop 40%                                        112 trades  61% won  +3,766 a trade  t +2.74  years up 5/5    +98k   +49k   +11k   +76k  +187k  worst -30,537  | fresh: none
+  no stop                                         112 trades  59% won  -1,002 a trade  t -0.44  years up 1/5    -43k    -3k   -10k  +111k  -167k  worst -123,859  | fresh: none
+  stops filled at the minute's worst price        112 trades  67% won  +4,642 a trade  t +3.29  years up 5/5    +95k   +29k   +28k  +139k  +229k  worst -37,102  | fresh: none
+  double slippage                                 112 trades  69% won  +4,949 a trade  t +3.70  years up 5/5   +110k   +51k   +22k  +137k  +234k  worst -26,336  | fresh: none
+
+RULE 3  busy day, IV skew and the short trend point the same way: buy that option at 12:00, sell after 120 minutes
+  as found                                        271 trades  52% won  +5,789 a trade  t +3.71  years up 5/5   +450k  +131k  +328k  +394k  +264k  worst -51,797  | fresh 2: +15,257
+  at 11:00                                        191 trades  50% won  +7,253 a trade  t +3.42  years up 5/5   +339k   +56k  +568k  +259k  +163k  worst -40,327  | fresh 2: +8,642
+  at 11:30                                        237 trades  50% won  +4,924 a trade  t +2.74  years up 4/5   +381k   +72k  +405k  +321k   -13k  worst -50,235  | fresh 2: -1,201
+  at 11:45                                        259 trades  48% won  +5,589 a trade  t +3.23  years up 5/5   +400k   +91k  +370k  +388k  +199k  worst -48,603  | fresh 2: +20,516
+  at 12:15                                        279 trades  53% won  +5,957 a trade  t +3.41  years up 5/5   +410k  +294k  +288k  +276k  +395k  worst -59,112  | fresh 3: -4,869
+  at 12:30                                        288 trades  47% won  +3,581 a trade  t +2.16  years up 4/5   +142k  +330k  +528k  +263k  -232k  worst -101,533  | fresh 3: -9,330
+  hold 60 minutes                                 271 trades  46% won  +2,139 a trade  t +2.01  years up 5/5   +186k    +3k  +169k  +200k   +22k  worst -55,541  | fresh 2: +3,315
+  hold 90 minutes                                 271 trades  46% won  +3,442 a trade  t +2.69  years up 5/5   +226k   +73k  +197k  +273k  +163k  worst -52,249  | fresh 2: -10,563
+  hold 150 minutes                                271 trades  54% won  +6,191 a trade  t +3.40  years up 5/5   +477k  +157k  +475k  +331k  +238k  worst -55,864  | fresh 2: +13,643
+  hold to 15:10                                   271 trades  49% won  +6,311 a trade  t +2.83  years up 5/5   +546k   +59k  +357k  +266k  +482k  worst -65,740  | fresh 2: +10,190
+  busy limit 0.5                                  385 trades  50% won  +4,098 a trade  t +3.32  years up 5/5   +478k  +264k  +171k  +453k  +213k  worst -51,797  | fresh 3: +16,375
+  busy limit 0.8                                  167 trades  58% won  +9,594 a trade  t +4.40  years up 5/5   +494k  +117k  +299k  +421k  +272k  worst -39,435  | fresh 2: +15,257
+  no busy condition                               489 trades  46% won  +2,478 a trade  t +2.35  years up 5/5    +95k  +351k   +72k  +526k  +168k  worst -68,218  | fresh 3: +16,375
+  IV skew alone (no trend needed)                 462 trades  49% won  +4,199 a trade  t +3.21  years up 5/5   +523k  +115k  +538k  +353k  +411k  worst -70,006  | fresh 2: +15,257
+  skew limits 20% wider                           232 trades  52% won  +6,145 a trade  t +3.52  years up 5/5   +520k  +110k  +248k  +353k  +195k  worst -40,428  | fresh 2: +15,257
+  double slippage                                 271 trades  51% won  +5,187 a trade  t +3.36  years up 5/5   +414k  +109k  +297k  +360k  +226k  worst -52,570  | fresh 2: +13,989
+  the opposite trade (check)                      256 trades  26% won  -8,212 a trade  t -5.51  years up 0/5   -480k  -258k  -435k  -463k  -466k  worst -77,440  | fresh 2: -33,096
+
+ALL THREE TOGETHER (10 lots each)
+  days with at least one trade                    425 trades  61% won  +7,566 a trade  t +6.08  years up 5/5   +766k  +425k  +558k  +581k  +887k  worst -51,797  | fresh 2: +20,297
+  days with 2 trades: 78, with 3: 4, of 1216 days
+  2026 by month: 01: +86k  02: +80k  03: +138k  04: +20k  05: +128k  06: +89k  07: +20k  08: +70k  09: -36k  10: +73k  11: +249k  12: -8k
+  deepest fall from a peak, 2022-2026: 137,186; worst day -51,797; best day +152,583
