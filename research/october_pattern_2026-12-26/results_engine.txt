@@ -1,0 +1,31 @@
+Days run: 518 2022-01-05 2026-12-21 | trades 271
+ENGINE  Jan 2022 - Nov 2026, two Oct days out n  264 won  30% net    1,410,132 avg    5,341 t  2.44 | w/o best 5 days     630,993 w/o best 10     108,746 | worst   -38,296 deepest fall    354,062
+STUDY   same period                        n  265 won  32% net    1,499,560 avg    5,659 t  2.57 | w/o best 5 days     720,743 w/o best 10     198,239 | worst   -38,328 deepest fall    357,560
+  engine 2022                              n   54 won  43% net      669,171 avg   12,392 t  2.40 | w/o best 5 days     176,703 w/o best 10    -118,589 | worst   -20,048 deepest fall    133,998
+  study  2022                              n   56 won  45% net      683,354 avg   12,203 t  2.44 | w/o best 5 days     189,450 w/o best 10    -105,934 | worst   -19,990 deepest fall    134,207
+  engine 2023                              n   46 won  28% net       98,381 avg    2,139 t  0.61 | w/o best 5 days    -207,382 w/o best 10    -285,390 | worst   -20,564 deepest fall    103,351
+  study  2023                              n   46 won  33% net      119,513 avg    2,598 t  0.73 | w/o best 5 days    -187,128 w/o best 10    -277,436 | worst   -20,588 deepest fall     77,600
+  engine 2024                              n   50 won  28% net      440,984 avg    8,820 t  1.38 | w/o best 5 days    -190,608 w/o best 10    -422,127 | worst   -22,205 deepest fall    100,836
+  study  2024                              n   51 won  27% net      418,697 avg    8,210 t  1.30 | w/o best 5 days    -213,780 w/o best 10    -439,322 | worst   -22,234 deepest fall    120,306
+  engine 2025                              n   56 won  21% net     -219,603 avg   -3,921 t -1.46 | w/o best 5 days    -445,046 w/o best 10    -542,755 | worst   -34,877 deepest fall    264,180
+  study  2025                              n   54 won  22% net     -199,554 avg   -3,695 t -1.27 | w/o best 5 days    -438,891 w/o best 10    -546,171 | worst   -34,758 deepest fall    237,612
+  engine 2026                              n   58 won  29% net      421,198 avg    7,262 t  1.32 | w/o best 5 days    -160,930 w/o best 10    -441,845 | worst   -38,296 deepest fall    241,702
+  study  2026                              n   58 won  31% net      477,550 avg    8,234 t  1.47 | w/o best 5 days    -103,227 w/o best 10    -412,976 | worst   -38,328 deepest fall    281,776
+  engine expiry day                        n  132 won  23% net      828,673 avg    6,278 t  2.14 | w/o best 5 days     233,425 w/o best 10    -173,641 | worst   -18,041 deepest fall    140,954
+  engine day before                        n  132 won  37% net      581,459 avg    4,405 t  1.35 | w/o best 5 days    -124,679 w/o best 10    -516,820 | worst   -38,296 deepest fall    323,782
+  engine since Tuesday expiry (Sep 2025)   n   74 won  27% net      342,870 avg    4,633 t  1.05 | w/o best 5 days    -239,257 w/o best 10    -520,172 | worst   -38,296 deepest fall    241,702
+  engine buy CE                            n  119 won  32% net      658,957 avg    5,537 t  1.61 | w/o best 5 days     -29,523 w/o best 10    -415,055 | worst   -30,150 deepest fall    252,353
+  engine buy PE                            n  145 won  28% net      751,175 avg    5,181 t  1.83 | w/o best 5 days     143,478 w/o best 10    -271,719 | worst   -38,296 deepest fall    190,983
+exit reasons: {'sl_premium': 174, 'time_exit': 90}
+average win 46,167  average loss -12,092  median trade -7,707
+longest losing run: 11
+matched trades 230 of study 265 / engine 264; on matched: engine 1,145,771 study 1,154,569 = -38 a trade; study-only 35, engine-only 34
+the two October days:
+   2026-10-19 10:24:59-15:10:01 DOWN  23100   70.60 ->  241.59 time_exit      110,774
+   2026-10-26 11:16:01-15:10:01 UP    22600  141.30 ->  203.38 time_exit       40,010
+December 2026 (unseen):
+   2026-12-01 12:45:01-14:30:30 DOWN  25950   56.23 ->   39.16 sl_premium     -11,208
+   2026-12-08 12:05:59-12:21:30 UP    26050   49.14 ->   34.23 sl_premium      -9,796
+   2026-12-14 10:15:01-15:10:01 DOWN  25900   92.46 ->  107.96 time_exit        9,866
+   2026-12-15 10:53:59-11:27:30 DOWN  25900   62.11 ->   43.26 sl_premium     -12,372
+   2026-12-21 10:33:59-15:10:01 DOWN  25600   87.08 ->   85.92 time_exit         -934

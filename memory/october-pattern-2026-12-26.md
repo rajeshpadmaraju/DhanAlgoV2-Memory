@@ -27,4 +27,4 @@ Rule: expiry day or the day before; every 15 minutes from 10:15 the direction is
 - **Weak points:** since expiry moved to Tuesday (Sep 2025) +4.0 lakh, t 1.21, and -1.8 without the best 5 days. December 2026 (not used in the search): 4 trades, -7,245. Not run through the real engine yet; matched S11 trades are about 370 a trade worse in the engine.
 - The two October days are left out of every number above; the rule would have made +111,424 and +40,006 on them.
 
-Status: not built. If built: paper only.
+Status: built on 26 Dec 2026 as S18_EXPIRY_PULLBACK (paper only), and run through the real engine: 264 trades, +14.10 lakh, t 2.44 (this study: 265, +15.00). See `s18-expiry-pullback-2026-12-26.md`.
