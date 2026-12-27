@@ -1,0 +1,61 @@
+calls 1381, empty 14 | entries with prices 176 of 176 | early exits priced 350 , of them far 91
+minutes away from 09:21 (entry): max 2 | minute volume at entry, lots, median 252.1153846153846
+  check 20 days before, expiryCode 1: n 20, volatility in the price 12.4% (from 9.9% to 27.8%), future above NIFTY +0.45%
+  check 20 days before, expiryCode 2: n 38, volatility in the price 14.6% (from 10.0% to 25.7%), future above NIFTY +0.56%
+  check 15 days before, expiryCode 1: n 59, volatility in the price 13.9% (from 9.2% to 27.8%), future above NIFTY +0.30%
+  check 10 days before, expiryCode 1: n 59, volatility in the price 13.6% (from 9.1% to 25.5%), future above NIFTY +0.25%
+
+trade                              in > out (weeks before expiry)
+buy call                           4 > 3      n 58 won  45% avg  -12,088 t -0.6 worst   -361,166 |   +397k   +675k   -477k   -869k   -427k | without best 3:  -1747k
+buy call                           4 > 2      n 57 won  37% avg   -7,326 t -0.3 worst   -292,356 |   +225k  +1108k   -495k  -1291k    +35k | without best 3:  -2172k
+buy call                           4 > 1      n 58 won  40% avg   +6,535 t +0.2 worst   -332,308 |   +210k  +1420k   -895k   -786k   +429k | without best 3:  -2460k
+buy call                           4 > expiry n 58 won  38% avg  -17,917 t -0.4 worst   -388,481 |    -23k  +1169k   -719k   -797k   -670k | without best 3:  -3884k
+buy call                           3 > 2      n 59 won  41% avg   +8,494 t +0.4 worst   -273,339 |   -164k   +361k    +76k   -163k   +390k | without best 3:  -1217k
+buy call                           3 > 1      n 59 won  49% avg  +35,185 t +1.0 worst   -306,024 |   -128k   +697k   -181k   +576k  +1112k | without best 3:   -577k
+buy call                           3 > expiry n 59 won  36% avg  +13,637 t +0.3 worst   -314,860 |   -242k    +23k    -65k   +850k   +238k | without best 3:  -2290k
+buy call                           2 > 1      n 59 won  49% avg  +11,057 t +0.6 worst   -179,804 |   -240k   +287k    -69k   +599k    +75k | without best 3:   -400k
+buy call                           2 > expiry n 59 won  29% avg  -28,663 t -1.0 worst   -352,177 |   -332k   -264k   -154k   +296k  -1237k | without best 3:  -3294k
+buy call+put                       4 > 3      n 58 won  31% avg  -15,781 t -1.4 worst   -123,449 |   -269k   +395k   -134k   -902k     -5k | without best 3:  -1637k
+buy call+put                       4 > 2      n 57 won  28% avg  -37,764 t -1.4 worst   -297,026 |   -619k   +412k   -976k  -1601k   +631k | without best 3:  -3980k
+buy call+put                       4 > 1      n 58 won  31% avg  -40,684 t -1.1 worst   -364,687 |   -255k   +302k  -1418k  -1778k   +790k | without best 3:  -5147k
+buy call+put                       4 > expiry n 58 won  43% avg  -23,099 t -0.5 worst   -607,220 |   -147k  +1059k  -1542k  -1565k   +856k | without best 3:  -4943k
+buy call+put                       3 > 2      n 59 won  36% avg   -7,862 t -0.5 worst   -189,342 |   -171k    -31k   -568k   -200k   +506k | without best 3:  -1633k
+buy call+put                       3 > 1      n 59 won  36% avg   +9,412 t +0.4 worst   -220,579 |     -7k   -147k   -713k   +100k  +1322k | without best 3:  -1283k
+buy call+put                       3 > expiry n 59 won  47% avg  +41,925 t +1.0 worst   -495,856 |   +972k   -237k   -977k   +880k  +1836k | without best 3:   -325k
+buy call+put                       2 > 1      n 59 won  37% avg  -14,022 t -1.3 worst   -181,351 |   -396k   -201k   +211k    +24k   -465k | without best 3:  -1535k
+buy call+put                       2 > expiry n 59 won  41% avg  -17,278 t -0.6 worst   -373,664 |   +629k    -41k   -431k   -351k   -825k | without best 3:  -2493k
+buy put                            4 > 3      n 58 won  40% avg   -3,693 t -0.2 worst   -228,931 |   -666k   -280k   +343k    -33k   +422k | without best 3:  -1184k
+buy put                            4 > 2      n 57 won  33% avg  -30,438 t -1.1 worst   -268,716 |   -845k   -695k   -481k   -310k   +596k | without best 3:  -3649k
+buy put                            4 > 1      n 58 won  19% avg  -47,219 t -1.4 worst   -389,517 |   -465k  -1119k   -524k   -992k   +361k | without best 3:  -4998k
+buy put                            4 > expiry n 58 won  33% avg   -5,182 t -0.1 worst   -403,938 |   -125k   -110k   -824k   -767k  +1526k | without best 3:  -3614k
+buy put                            3 > 2      n 59 won  36% avg  -16,356 t -0.9 worst   -297,833 |     -7k   -393k   -644k    -37k   +116k | without best 3:  -2076k
+buy put                            3 > 1      n 59 won  34% avg  -25,774 t -1.1 worst   -383,941 |   +121k   -844k   -531k   -476k   +210k | without best 3:  -2875k
+buy put                            3 > expiry n 59 won  42% avg  +28,288 t +0.7 worst   -388,874 |  +1213k   -260k   -912k    +29k  +1599k | without best 3:   -946k
+buy put                            2 > 1      n 59 won  29% avg  -25,079 t -1.7 worst   -227,925 |   -156k   -489k   +281k   -575k   -541k | without best 3:  -2223k
+buy put                            2 > expiry n 59 won  34% avg  +11,385 t +0.4 worst   -260,583 |   +961k   +223k   -277k   -647k   +412k | without best 3:  -1157k
+buy with the 20-day trend          4 > 3      n 57 won  42% avg   +2,428 t +0.1 worst   -361,166 |   +583k   +381k   -532k   -975k   +682k | without best 3:  -1060k
+buy with the 20-day trend          4 > 2      n 56 won  32% avg  -10,683 t -0.3 worst   -266,398 |   +553k   +368k   -782k   -928k   +191k | without best 3:  -2672k
+buy with the 20-day trend          4 > 1      n 57 won  32% avg  -10,948 t -0.3 worst   -389,517 |    -40k   +718k   -284k   -780k   -238k | without best 3:  -3357k
+buy with the 20-day trend          4 > expiry n 57 won  37% avg   +2,574 t +0.1 worst   -403,938 |   -746k  +1214k   -636k   -248k   +562k | without best 3:  -3446k
+buy with the 20-day trend          3 > 2      n 58 won  34% avg  -21,993 t -1.0 worst   -297,833 |   -565k   +198k   -664k   -583k   +338k | without best 3:  -2915k
+buy with the 20-day trend          3 > 1      n 58 won  38% avg  -10,374 t -0.3 worst   -383,941 |   -489k   +241k   -726k   -163k   +536k | without best 3:  -3007k
+buy with the 20-day trend          3 > expiry n 58 won  38% avg   +3,656 t +0.1 worst   -388,874 |   -348k   +884k  -1228k   -716k  +1620k | without best 3:  -2938k
+buy with the 20-day trend          2 > 1      n 58 won  40% avg   -4,878 t -0.3 worst   -170,245 |   -211k    +19k   +209k   -530k   +231k | without best 3:  -1274k
+buy with the 20-day trend          2 > expiry n 58 won  38% avg  +11,159 t +0.4 worst   -220,945 |   -162k   +881k   -131k   -394k   +453k | without best 3:  -1098k
+sell call+put                      4 > 3      n 58 won  66% avg   +4,415 t +0.4 worst   -395,767 |   +136k   -497k    -14k   +768k   -137k | without best 3:    -49k
+sell call+put                      4 > 2      n 57 won  72% avg  +26,665 t +1.0 worst   -844,939 |   +501k   -515k   +838k  +1476k   -781k | without best 3:   +732k
+sell call+put                      4 > 1      n 58 won  67% avg  +29,619 t +0.8 worst -1,138,575 |   +121k   -402k  +1286k  +1656k   -942k | without best 3:   +726k
+sell call+put                      4 > expiry n 58 won  57% avg  +11,797 t +0.2 worst -1,626,085 |    +12k  -1169k  +1411k  +1439k  -1009k | without best 3:   -872k
+sell call+put                      3 > 2      n 59 won  58% avg   -1,915 t -0.1 worst   -634,244 |    +53k    -52k   +442k    +84k   -640k | without best 3:   -557k
+sell call+put                      3 > 1      n 59 won  64% avg  -19,408 t -0.7 worst -1,093,999 |   -113k    +65k   +589k   -220k  -1466k | without best 3:  -1719k
+sell call+put                      3 > expiry n 59 won  49% avg  -52,351 t -1.2 worst -1,159,517 |  -1104k   +156k   +856k  -1010k  -1987k | without best 3:  -4404k
+sell call+put                      2 > 1      n 59 won  61% avg   +6,249 t +0.6 worst   -288,133 |   +303k   +136k   -315k   -122k   +366k | without best 3:    -26k
+sell call+put                      2 > expiry n 59 won  59% avg   +9,506 t +0.3 worst   -543,942 |   -735k    -26k   +335k   +257k   +730k | without best 3:   -447k
+sell call+put, buy 400 away        4 > expiry n 51 won  27% avg  -16,268 t -1.6 worst    -86,052 |   -369k   -466k    +28k    -48k    +26k | without best 3:  -1346k
+sell call+put, buy 400 away        3 > expiry n 59 won  29% avg  -20,299 t -2.1 worst    -94,426 |   -650k   -199k   +360k   -353k   -357k | without best 3:  -1712k
+sell call+put, buy 400 away        2 > expiry n 59 won  41% avg   +2,652 t +0.2 worst   -107,932 |   -267k   +111k   +354k    -77k    +35k | without best 3:   -390k
+sell only the 400-away call+put    4 > expiry n 51 won  63% avg  +15,966 t +0.4 worst -1,578,008 |   +308k   -752k  +1314k  +1425k  -1482k | without best 3:   -138k
+sell only the 400-away call+put    3 > expiry n 59 won  58% avg  -37,349 t -1.0 worst -1,108,308 |   -519k   +328k   +432k   -724k  -1721k | without best 3:  -3093k
+sell only the 400-away call+put    2 > expiry n 59 won  68% avg   +3,626 t +0.2 worst   -471,594 |   -515k   -158k    -62k   +297k   +652k | without best 3:   -531k
+
+51 trades tried; best t 1.01; luck alone reaches 3.01 in 1 of 20 tries (median 2.03)

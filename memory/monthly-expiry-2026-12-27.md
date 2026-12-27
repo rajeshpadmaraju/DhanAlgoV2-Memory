@@ -1,6 +1,6 @@
 ---
 name: monthly-expiry-2026-12-27
-description: NIFTY monthly expiries against weekly ones, 59 monthly and 200 weekly expiries 2022-2026 - no proven profit, selling is weaker on monthly expiries
+description: NIFTY monthly expiries 2022-2026 (59) - no proven profit on expiry day, in the last week, or held for 2-4 weeks; selling is weaker than on weekly expiries
 metadata:
   type: strategy
   status: checked 27 Dec 2026, nothing built
@@ -29,6 +29,27 @@ Our strategies (saved backtests, all days of the week that ends in the monthly e
 - S18's rule 2022-2026: +6,290 (59 trades, t 1.4) against +5,376 (212, t 2.2): no real difference.
 - S1-S17 on 2025-26: only S1_FADE_V4 (+237, t 0.2) and S4 (+2,046, 23 trades, t 1.0) are above zero in monthly weeks; both are noise.
 
-**Not tested:** the monthly contract bought or sold EARLIER than its last week (e.g. 2-4 weeks before expiry). The download holds
-only the nearest expiry. It needs expiryFlag MONTH from Dhan's rollingoption API and a valid token (the Mac's expired 5 Dec 2026).
-No recorded day is a monthly expiry yet; the first one is Tue 29 Dec 2026.
+## The monthly contract held for 2-4 weeks (same day, after the user's yes)
+hold_jobs.py, hold_jobs_far.py, hold_download.py (server), hold.py, hold_check.py; results_hold*.txt. 1,381 read-only calls to Dhan
+(expiryFlag MONTH), about 17 minutes. In at 09:21, 20 / 15 / 10 trading days before each of the 59 expiries, nearest 100-strike;
+out 3, 2 or 1 week before expiry (09:21) or on expiry day 15:10. 10 lots, all costs, no stop.
+
+**Answer: no profit either.** 51 trades tried, best t 1.01; luck alone gives a best t of about 2.0 (3.0 in 1 of 20 tries).
+
+| Held to expiry, average per expiry | 4 weeks | 3 weeks | 2 weeks | worst single one |
+|--|--|--|--|--|
+| Buy ATM call+put | -23,099 | +41,925 (t 1.0) | -17,278 | -607k |
+| Buy ATM call | -17,917 | +13,637 | -28,663 | -388k |
+| Buy ATM put | -5,182 | +28,288 | +11,385 | -404k |
+| Buy with the 20-day trend | +2,574 | +3,656 | +11,159 | -404k |
+| Sell ATM call+put | +11,797 | -52,351 | +9,506 | **-1,626k** |
+| Sell ATM call+put, buy 400 away | -16,268 (51 expiries) | -20,299 (t -2.1) | +2,652 | -108k |
+
+- Buying at 3 weeks without its best 3 expiries: -325k. Out before the last week: best is sell 4 weeks > 2 weeks, +26,665, t 1.0, worst -845k.
+- Why: the price is fair. 4 weeks before expiry both options cost 3.31% of NIFTY and NIFTY then moved 3.20% on average; 2 weeks: 2.25% and 2.17%.
+- Checks: monthly prices identical to our nearest-expiry history on 5 last-week days (760 of 760 minutes); one trade by hand; buy + sell = minus costs.
+- Estimate: 91 of 350 early exits had a strike more than 500 points away, which Dhan does not serve; its price follows the curve of three real
+  strikes (straight-line version gives the same picture; setting it to zero makes "sell 4 > 3 weeks" look good, t 3.2: not real). Exits on expiry day need no estimate.
+- Not tested: stops while holding, calendar spreads. No reason to expect more from them; a stop does not work overnight on a gap.
+- API facts: expiryCode 1 = nearest monthly, 2 = the next one; on a monthly expiry day the next contract is code 2. Code 2 often has no strikes beyond
+  about 6 steps since Dec 2025. Dhan now refuses faster than about 1.4 calls a second.

@@ -112,7 +112,7 @@
 | 2026-12-17 | Added `scalping-study-2026-12-17.md` (short stop/short target: no version works) and the correction in `r-strategies-2026-12-16.md` |
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
-- `monthly-expiry-2026-12-27.md` — NIFTY monthly expiries against weekly ones, 2022-2026: no proven profit; E1's selling rule is weaker on monthly expiries (+4,046, t 1.2, against +7,094); the monthly contract before its last week is not tested (no data).
+- `monthly-expiry-2026-12-27.md` — NIFTY monthly expiries against weekly ones, 2022-2026: no proven profit; E1's selling rule is weaker on monthly expiries (+4,046, t 1.2, against +7,094); the monthly contract held for 2-4 weeks: 51 trades tried, best t 1.01, no profit either.
 - `s12-backtest-2026-12-27.md` — S12 as built on exact data: 2025 -3.43 lakh, 2026 to 24 Dec -3.54 lakh, 4 of 24 months up; our own recordings 1-24 Dec +87,996 (15 trades); loses under every fill assumption; stays paper.
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
 | 2026-12-24 | `b-strategies-2026-12-24.md`: B1-B9 as built on 2025 and 2026: 2025 -35.69 lakh (all nine lose), 2026 -16.64 lakh (4 of 12 months up); no edge, paper only |

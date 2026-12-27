@@ -1,0 +1,19 @@
+20 buy + sell, average: -11302
+15 buy + sell, average: -10426
+10 buy + sell, average: -7772
+by hand 2025-06-26 strike 24600 call 424.6 put 287.25 spot in 24631.5 | 15:10 on expiry day NIFTY 25552.6 call 952.5999999999985 put 0.0 | net buy both 149623 gross 156487
+20 days: NIFTY moved 3.20% on average (up 53% of the time, mean +0.51%); price of both options 3.31%
+15 days: NIFTY moved 3.13% on average (up 47% of the time, mean +0.25%); price of both options 2.81%
+10 days: NIFTY moved 2.17% on average (up 49% of the time, mean -0.06%); price of both options 2.25%
+far exits: 91 | steps beyond 500 points: median 5.0 max 41.0 | price at 500 points: median 55.4 -> estimate 22.4
+straight line from 200 and 350 points out to 500 against the real price there: +0.7% (half between -1.8% and +3.2%)
+cross-check 2022-04-26 CALL exp 2022-04-28 : 76 minutes, identical 76
+cross-check 2022-04-26 PUT exp 2022-04-28 : 76 minutes, identical 76
+cross-check 2023-04-25 CALL exp 2023-04-27 : 76 minutes, identical 76
+cross-check 2023-04-25 PUT exp 2023-04-27 : 76 minutes, identical 76
+cross-check 2024-04-23 CALL exp 2024-04-25 : 76 minutes, identical 76
+cross-check 2024-04-23 PUT exp 2024-04-25 : 76 minutes, identical 76
+cross-check 2025-04-28 CALL exp 2025-04-30 : 76 minutes, identical 76
+cross-check 2025-04-28 PUT exp 2025-04-30 : 76 minutes, identical 76
+cross-check 2026-04-24 CALL exp 2026-04-28 : 76 minutes, identical 76
+cross-check 2026-04-24 PUT exp 2026-04-28 : 76 minutes, identical 76
