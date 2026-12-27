@@ -131,6 +131,7 @@
 | 2026-12-19 | `day-replay.md`: Replay tab built and tested, not yet committed or deployed |
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |
 | 2026-12-17 | `live-trading.md`: rule 9, USER MODE (one sell switch for the day), live trade section, Mac sounds |
+| 2026-12-27 | Crypto paper trader built and tested in `/Users/rajesh/Developer/crypto-paper-trader` (own folder, separate from NAlgo): equal mix of the 16 trend rules, BTC + ETH, Binance.US prices, no order code; NOT yet installed on the server; review after 6 months |
 | 2026-12-27 | `research/crypto_trend_2026-12-27/`: BTC/ETH daily trend, rule chosen on 2018-2021, checked once on 2022-2026: 5.4% a year after tax against -5.7% holding, but luck test 12.4% (limit 5%): not passed; nothing live |
 | 2026-12-27 | `avwap-finder-2026-12.md`: AVWAP (weighted by option volume) in the strategy finder, 9,358 combinations on 2025 then 2026: 0 pass, 2 watch, 3 fail; best 2025 rule t 3.29 against a luck bar of 3.30; nothing built |
 | 2026-12-27 | `avwap-strategies-2026-12-27.md`: AV1-AV5 committed, pushed and deployed (backend b9dac9d, website afeb576); first trading day 28 Dec |
