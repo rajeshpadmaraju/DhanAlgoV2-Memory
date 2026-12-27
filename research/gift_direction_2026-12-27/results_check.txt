@@ -1,0 +1,33 @@
+GIFT overnight move minus NIFTY opening gap, the 12 largest differences (a contract roll-over would show as a jump):
+  2026-03-02  GIFT -0.87%  gap -2.08%
+  2025-04-07  GIFT -4.37%  gap -5.04%
+  2026-02-03  GIFT +4.25%  gap +4.90%
+  2025-03-17  GIFT +0.43%  gap -0.13%
+  2026-03-30  GIFT -0.74%  gap -1.27%
+  2026-08-27  GIFT -0.23%  gap +0.29%
+  2026-03-19  GIFT -1.88%  gap -2.38%
+  2025-04-15  GIFT +1.80%  gap +2.29%
+  2026-03-09  GIFT -2.93%  gap -2.46%
+  2026-04-23  GIFT -1.13%  gap -0.68%
+  2026-11-06  GIFT -0.44%  gap +0.01%
+  2026-04-06  GIFT -0.10%  gap +0.35%
+  difference under 0.10% on 246 of 485 days
+  days where G1 and G3 disagree: 57; of them GIFT move under 0.10%: 30
+
+All 17 strategies together (trades, total, per trade):
+  2025 as built      7208 trades    -10024k  -1,391 a trade, won 44%
+  2025 WITH G1       4999 trades     -6890k  -1,378 a trade, won 47%
+  2025 AGAINST G1    5264 trades     -7324k  -1,391 a trade, won 45%
+  2026 as built     10425 trades     -8982k    -862 a trade, won 43%
+  2026 WITH G1       7818 trades     -9025k  -1,154 a trade, won 42%
+  2026 AGAINST G1    7595 trades     -3758k    -495 a trade, won 44%
+
+Call buys and put buys by the day's G1 direction, all strategies (per trade):
+  2025 GIFT UP   day, call buys:  2543 trades  -1,453 a trade
+  2025 GIFT UP   day, put  buys:  2721 trades  -1,052 a trade
+  2025 GIFT DOWN day, call buys:  2543 trades  -1,754 a trade
+  2025 GIFT DOWN day, put  buys:  2456 trades  -1,301 a trade
+  2026 GIFT UP   day, call buys:  3654 trades  -1,751 a trade
+  2026 GIFT UP   day, put  buys:  3641 trades     +61 a trade
+  2026 GIFT DOWN day, call buys:  3954 trades  -1,007 a trade
+  2026 GIFT DOWN day, put  buys:  4164 trades    -630 a trade

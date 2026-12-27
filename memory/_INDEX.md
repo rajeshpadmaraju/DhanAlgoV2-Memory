@@ -92,6 +92,7 @@
 
 | Date | Change |
 |------|--------|
+| 2026-12-27 | `gift-direction-2026-12-27.md`: GIFT Nifty direction gate on 17 strategies, 2025 + 2026: 0 pass; GIFT Nifty history downloaded (2024-2026) |
 | 2026-12-26 | `s18-expiry-pullback-2026-12-26.md`: S18 committed, pushed and deployed (backend 9dccfb1, website ca2054e); first trading day 28 Dec |
 | 2026-12-26 | `s18-expiry-pullback-2026-12-26.md`: S18 Near-Expiry Pullback built as a paper strategy and run through the real engine (264 trades, +14.10 lakh, study +15.00); not committed or deployed |
 | 2026-11-29 | Initial memory repo seeded from DhanAlgoBackendV2 + DhanAlgoV2 @ main (Jul 2026 S6 release). |
@@ -113,6 +114,7 @@
 | 2026-12-17 | Added `stop-target-limits-2026-12-17.md`: fixed stop/target on this week's and the last 10 days' trades; 5%/10% hurts 18 of 19 strategies, no pair helps |
 | 2026-12-17 | Added `s8-calm-exit-test-2026-12-17.md`: calmer wall exit for S8 on recorded days; no proven gain |
 - `monthly-expiry-2026-12-27.md` — NIFTY monthly expiries against weekly ones, 2022-2026: no proven profit; E1's selling rule is weaker on monthly expiries (+4,046, t 1.2, against +7,094); the monthly contract held for 2-4 weeks: 51 trades tried, best t 1.01, no profit either.
+- `gift-direction-2026-12-27.md` — signals only in GIFT Nifty's overnight direction (2025 + 2026, 17 strategies, real engine): no strategy passes; NIFTY goes on the same way on only 53% of days; Dhan has GIFT Nifty 1-minute history (security 5024), with a contract roll-over jump each month.
 - `s12-backtest-2026-12-27.md` — S12 as built on exact data: 2025 -3.43 lakh, 2026 to 24 Dec -3.54 lakh, 4 of 24 months up; our own recordings 1-24 Dec +87,996 (15 trades); loses under every fill assumption; stays paper.
 - `s12-recorded-days-2026-12-17.md` — S12 Snap Back on all 13 recorded days: +87,314 net, 12 trades, 7 won; 3 new-day trades all won; two-year test still says it loses; stays paper.
 | 2026-12-24 | `b-strategies-2026-12-24.md`: B1-B9 as built on 2025 and 2026: 2025 -35.69 lakh (all nine lose), 2026 -16.64 lakh (4 of 12 months up); no edge, paper only |

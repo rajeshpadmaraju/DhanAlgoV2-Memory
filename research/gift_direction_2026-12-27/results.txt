@@ -1,0 +1,254 @@
+days: 489 (2025-01-01 to 2026-12-24); GIFT Nifty unknown at 09:10 or at the previous 15:30 on 4
+
+== 0. CONTRACT ROLL-OVERS: 19 mornings where the GIFT Nifty series changed contract (premium jump); NIFTY's opening gap used ==
+  2025-01-31: premium over NIFTY rose +0.64% overnight; GIFT series +0.76%, NIFTY gap -0.01%
+  2025-02-28: premium over NIFTY rose +0.58% overnight; GIFT series -0.17%, NIFTY gap -0.34%
+  2025-03-28: premium over NIFTY rose +0.55% overnight; GIFT series +0.62%, NIFTY gap -0.00%
+  2025-04-25: premium over NIFTY rose +0.59% overnight; GIFT series +0.88%, NIFTY gap +0.18%
+  2025-05-30: premium over NIFTY rose +0.53% overnight; GIFT series +0.46%, NIFTY gap -0.27%
+  2025-06-27: premium over NIFTY rose +0.46% overnight; GIFT series +0.59%, NIFTY gap +0.18%
+  2025-08-29: premium over NIFTY rose +0.52% overnight; GIFT series +0.58%, NIFTY gap -0.27%
+  2025-10-01: premium over NIFTY rose +0.44% overnight; GIFT series +0.43%, NIFTY gap -0.05%
+  2025-10-29: premium over NIFTY rose +0.70% overnight; GIFT series +0.81%, NIFTY gap +0.06%
+  2025-11-26: premium over NIFTY rose +0.70% overnight; GIFT series +0.94%, NIFTY gap -0.07%
+  2025-12-31: premium over NIFTY rose +0.56% overnight; GIFT series +0.67%, NIFTY gap +0.00%
+  2026-01-28: premium over NIFTY rose +0.73% overnight; GIFT series +1.07%, NIFTY gap +0.10%
+  2026-02-25: premium over NIFTY rose +0.64% overnight; GIFT series +0.94%, NIFTY gap +0.21%
+  2026-04-01: premium over NIFTY rose +0.44% overnight; GIFT series +2.48%, NIFTY gap +2.32%
+  2026-07-01: premium over NIFTY rose +0.35% overnight; GIFT series +0.36%, NIFTY gap -0.08%
+  2026-07-29: premium over NIFTY rose +0.33% overnight; GIFT series +1.07%, NIFTY gap +0.79%
+  2026-08-26: premium over NIFTY rose +0.48% overnight; GIFT series +0.85%, NIFTY gap +0.03%
+  2026-09-30: premium over NIFTY rose +0.54% overnight; GIFT series +0.30%, NIFTY gap -0.23%
+  2026-11-25: premium over NIFTY rose +0.44% overnight; GIFT series +1.70%, NIFTY gap +1.15%
+
+== 1. DOES THE MORNING DIRECTION TELL WHERE NIFTY GOES AFTER THE OPEN? ==
+(move = NIFTY's 09:15 open to the close, counted in the direction's favour; a coin toss gives 50% and 0.00%)
+  G1 2025: 245 days (128 up, 117 down) | went on the same way  53% | average +0.004% a day, t +0.1
+  G1 2026: 240 days (114 up, 126 down) | went on the same way  53% | average +0.016% a day, t +0.4
+  G1 both: 485 days (242 up, 243 down) | went on the same way  53% | average +0.010% a day, t +0.3
+  G2 2025:  94 days (52 up, 42 down) | went on the same way  55% | average +0.024% a day, t +0.4
+  G2 2026: 134 days (58 up, 76 down) | went on the same way  57% | average +0.039% a day, t +0.6
+  G2 both: 228 days (110 up, 118 down) | went on the same way  57% | average +0.033% a day, t +0.7
+  G3 2025: 246 days (140 up, 106 down) | went on the same way  48% | average -0.034% a day, t -0.9
+  G3 2026: 242 days (123 up, 119 down) | went on the same way  53% | average +0.012% a day, t +0.3
+  G3 both: 488 days (263 up, 225 down) | went on the same way  51% | average -0.011% a day, t -0.4
+  G4 2025: 196 days (110 up, 86 down) | went on the same way  56% | average +0.029% a day, t +0.8
+  G4 2026: 184 days (90 up, 94 down) | went on the same way  52% | average -0.008% a day, t -0.2
+  G4 both: 380 days (200 up, 180 down) | went on the same way  54% | average +0.011% a day, t +0.4
+  GIFT Nifty direction (G1) = opening gap direction (G3) on 428 of 484 days
+  GIFT move 0.00-0.10%: 103 days, same way  49%, average -0.053%
+  GIFT move 0.10-0.25%: 154 days, same way  51%, average +0.018%
+  GIFT move 0.25-0.50%: 129 days, same way  61%, average +0.085%
+  GIFT move 0.50-9.00%:  99 days, same way  51%, average -0.035%
+
+== 2. G1: EVERY STRATEGY, 10 lots, after charges (trades, total, per trade, won, t by day) ==
+-- 2025 (247 days; direction given on 245) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   577     -650k  -1,127  37% t -2.9 |   335     -420k  -1,255  40% t -3.0 |   334     -298k    -893  35% t -1.6 |  66%
+S11_TWO_HOUR_TREND   |   149     -266k  -1,787  34% t -2.7 |    87      -74k    -848  40% t -0.9 |    62     -193k  -3,106  26% t -4.4 |  13%
+S12_SNAP_BACK        |   194     -356k  -1,833  41% t -3.2 |   107     -196k  -1,831  42% t -2.4 |    84     -188k  -2,237  38% t -2.3 |  47%
+S13_WRITER_FLOW      |   783     -847k  -1,082  39% t -3.6 |   507     -575k  -1,134  41% t -3.3 |   476     -531k  -1,116  38% t -2.4 |  57%
+S14_SURGE_FLOW       |   474     -342k    -722  38% t -2.2 |   276     -307k  -1,114  37% t -2.9 |   276     -209k    -758  36% t -1.6 |  70%
+S15_HYBRID           |   530     -401k    -757  38% t -1.1 |   331     -407k  -1,229  38% t -1.5 |   367     -410k  -1,116  36% t -1.3 |  43%
+S16_HYBRID_GROWTH    |   482      -77k    -159  38% t -0.3 |   269      +89k    +330  40% t +0.4 |   302     -505k  -1,672  34% t -1.9 |   5%
+S17_STEADY_WALL      |   372    -1206k  -3,241  38% t -3.3 |   327     -817k  -2,498  39% t -2.6 |   359     -645k  -1,797  40% t -2.0 |  53%
+S1_FADE              |   368    -1003k  -2,725  36% t -2.9 |   344     -716k  -2,082  39% t -2.2 |   382     -755k  -1,978  37% t -2.2 |  40%
+S1_FADE_V2           |   371    -1089k  -2,935  38% t -3.0 |   333     -797k  -2,393  38% t -2.5 |   366     -659k  -1,800  39% t -2.0 |  54%
+S1_FADE_V3           |   371    -1091k  -2,942  38% t -3.0 |   333     -800k  -2,401  38% t -2.5 |   366     -659k  -1,800  39% t -2.0 |  52%
+S1_FADE_V4           |   293     -225k    -769  42% t -0.6 |   207     -223k  -1,079  38% t -0.8 |   235     -394k  -1,676  42% t -1.3 |  29%
+S1_FADE_V5           |   937    -1135k  -1,212  80% t -4.9 |   782    -1014k  -1,297  80% t -4.7 |   821     -846k  -1,031  80% t -4.1 |  69%
+S4_OI_BUILDUP        |    71      -97k  -1,365  39% t -1.5 |    38      -34k    -898  42% t -0.8 |    38      -77k  -2,014  34% t -1.8 |  28%
+S7_EXPIRY_SCALP      |   311     -201k    -646  35% t -1.8 |   161      -56k    -345  39% t -0.6 |   189     -118k    -626  34% t -1.3 |  30%
+S8_ADAPTIVE          |   641     -798k  -1,244  49% t -2.6 |   402     -395k    -982  53% t -1.6 |   446     -681k  -1,527  50% t -2.5 |  22%
+S9_OI_SURGE          |   284     -240k    -847  39% t -1.8 |   160     -148k    -925  41% t -1.7 |   161     -155k    -965  33% t -1.4 |  44%
+ALL STRATEGIES       |         -10024k                    |          -6890k                    |          -7324k
+-- 2026 (242 days; direction given on 240) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   593      +35k     +60  42% t +0.1 |   314     -343k  -1,092  35% t -1.4 |   370     +170k    +460  45% t +0.8 |  95%
+S11_TWO_HOUR_TREND   |   171     -195k  -1,139  37% t -1.4 |    92     -222k  -2,408  36% t -3.2 |    76      +46k    +601  38% t +0.4 |  96%
+S12_SNAP_BACK        |   185     -357k  -1,931  40% t -2.8 |   114     -229k  -2,005  40% t -2.1 |    67     -140k  -2,087  37% t -2.3 |  78%
+S13_WRITER_FLOW      |   764    -1077k  -1,410  38% t -4.0 |   488     -909k  -1,862  35% t -3.8 |   516     -234k    -453  43% t -1.0 |  98%
+S14_SURGE_FLOW       |   576     -617k  -1,071  37% t -2.8 |   355     -558k  -1,570  35% t -3.8 |   382     -154k    -404  42% t -0.9 |  98%
+S15_HYBRID           |   716     -797k  -1,114  39% t -2.5 |   492     -672k  -1,365  38% t -2.4 |   464     -120k    -258  40% t -0.4 |  90%
+S16_HYBRID_GROWTH    |   520     -400k    -770  38% t -1.3 |   316     -193k    -612  38% t -0.7 |   316     -190k    -602  40% t -0.8 |  59%
+S17_STEADY_WALL      |   895     -541k    -605  44% t -1.6 |   771     -839k  -1,088  43% t -2.6 |   721     -336k    -466  42% t -1.0 |  82%
+S1_FADE              |   913     -661k    -724  38% t -1.9 |   841    -1007k  -1,197  36% t -3.0 |   846     -589k    -696  38% t -1.7 |  77%
+S1_FADE_V2           |   908     -577k    -636  40% t -1.7 |   794     -800k  -1,007  39% t -2.4 |   747     -384k    -514  39% t -1.1 |  78%
+S1_FADE_V3           |   900     -524k    -582  45% t -1.5 |   779     -784k  -1,006  42% t -2.4 |   744     -331k    -445  43% t -1.0 |  77%
+S1_FADE_V4           |   552     -642k  -1,163  43% t -2.0 |   376     -406k  -1,080  40% t -1.3 |   388     -117k    -301  41% t -0.4 |  70%
+S1_FADE_V5           |  1246    -1131k    -908  58% t -4.8 |  1098    -1003k    -914  59% t -4.8 |  1027     -876k    -853  59% t -4.1 |  70%
+S4_OI_BUILDUP        |    43      -87k  -2,020  44% t -1.7 |    26      -18k    -692  46% t -0.5 |    20      -43k  -2,137  45% t -1.1 |  18%
+S7_EXPIRY_SCALP      |   266     -330k  -1,242  36% t -2.8 |   171     -193k  -1,129  37% t -2.2 |   157     -150k    -956  38% t -1.7 |  63%
+S8_ADAPTIVE          |   794    -1017k  -1,280  43% t -3.4 |   561     -623k  -1,111  48% t -2.8 |   520     -241k    -463  46% t -0.8 |  85%
+S9_OI_SURGE          |   383      -63k    -166  43% t -0.3 |   230     -228k    -993  37% t -1.7 |   234      -70k    -297  46% t -0.5 |  90%
+ALL STRATEGIES       |          -8982k                    |          -9025k                    |          -3758k
+
+== 2. G2: EVERY STRATEGY, 10 lots, after charges (trades, total, per trade, won, t by day) ==
+-- 2025 (247 days; direction given on 94) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   577     -650k  -1,127  37% t -2.9 |   133     -218k  -1,636  36% t -2.2 |   132     -181k  -1,368  35% t -1.6 |  75%
+S11_TWO_HOUR_TREND   |   149     -266k  -1,787  34% t -2.7 |    31      -16k    -506  45% t -0.3 |    23      -86k  -3,733  26% t -2.9 |  22%
+S12_SNAP_BACK        |   194     -356k  -1,833  41% t -3.2 |    41      -50k  -1,215  44% t -1.0 |    36      -40k  -1,098  47% t -0.9 |  27%
+S13_WRITER_FLOW      |   783     -847k  -1,082  39% t -3.6 |   185     -339k  -1,835  37% t -3.2 |   191     -242k  -1,269  40% t -1.8 |  87%
+S14_SURGE_FLOW       |   474     -342k    -722  38% t -2.2 |    87     -202k  -2,317  31% t -3.5 |   101     -101k    -995  41% t -1.7 |  91%
+S15_HYBRID           |   530     -401k    -757  38% t -1.1 |   114     -266k  -2,335  39% t -1.5 |   125     -221k  -1,764  37% t -1.1 |  74%
+S16_HYBRID_GROWTH    |   482      -77k    -159  38% t -0.3 |    88     +135k  +1,536  45% t +0.9 |    99     -377k  -3,804  31% t -2.4 |   7%
+S17_STEADY_WALL      |   372    -1206k  -3,241  38% t -3.3 |   113     -405k  -3,588  42% t -2.2 |   139     -196k  -1,409  44% t -0.9 |  72%
+S1_FADE              |   368    -1003k  -2,725  36% t -2.9 |   119     -321k  -2,698  41% t -1.6 |   152     -292k  -1,922  39% t -1.3 |  59%
+S1_FADE_V2           |   371    -1089k  -2,935  38% t -3.0 |   114     -329k  -2,885  42% t -1.7 |   143     -191k  -1,332  43% t -0.9 |  52%
+S1_FADE_V3           |   371    -1091k  -2,942  38% t -3.0 |   114     -332k  -2,909  42% t -1.7 |   143     -191k  -1,332  43% t -0.9 |  59%
+S1_FADE_V4           |   293     -225k    -769  42% t -0.6 |    70     -290k  -4,145  34% t -1.7 |    91     -178k  -1,953  44% t -0.8 |  78%
+S1_FADE_V5           |   937    -1135k  -1,212  80% t -4.9 |   250     -452k  -1,807  76% t -3.4 |   305     -247k    -808  80% t -1.8 |  74%
+S4_OI_BUILDUP        |    71      -97k  -1,365  39% t -1.5 |    16      -44k  -2,765  31% t -1.8 |    11      -22k  -1,987  45% t -1.0 |  85%
+S7_EXPIRY_SCALP      |   311     -201k    -646  35% t -1.8 |    45      -54k  -1,198  38% t -2.3 |    51      -32k    -624  35% t -0.8 |  65%
+S8_ADAPTIVE          |   641     -798k  -1,244  49% t -2.6 |   136     -208k  -1,526  54% t -1.2 |   159     -442k  -2,777  52% t -2.8 |  43%
+S9_OI_SURGE          |   284     -240k    -847  39% t -1.8 |    44      -92k  -2,081  34% t -1.9 |    61     -136k  -2,230  28% t -2.7 |  71%
+ALL STRATEGIES       |         -10024k                    |          -3481k                    |          -3171k
+-- 2026 (242 days; direction given on 134) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   593      +35k     +60  42% t +0.1 |   185     -220k  -1,191  36% t -1.0 |   207     +135k    +651  47% t +0.8 |  88%
+S11_TWO_HOUR_TREND   |   171     -195k  -1,139  37% t -1.4 |    54      -94k  -1,733  37% t -1.8 |    48      +54k  +1,135  35% t +0.6 |  75%
+S12_SNAP_BACK        |   185     -357k  -1,931  40% t -2.8 |    61     -120k  -1,972  46% t -1.4 |    34      -51k  -1,498  38% t -1.2 |  62%
+S13_WRITER_FLOW      |   764    -1077k  -1,410  38% t -4.0 |   271     -660k  -2,436  32% t -3.3 |   294     -124k    -421  44% t -0.7 | 100%
+S14_SURGE_FLOW       |   576     -617k  -1,071  37% t -2.8 |   189     -312k  -1,652  35% t -2.7 |   203     -123k    -607  41% t -0.9 |  86%
+S15_HYBRID           |   716     -797k  -1,114  39% t -2.5 |   272     -510k  -1,877  37% t -2.2 |   251     -120k    -479  37% t -0.5 |  94%
+S16_HYBRID_GROWTH    |   520     -400k    -770  38% t -1.3 |   173     -228k  -1,319  35% t -1.1 |   175     -245k  -1,397  36% t -1.2 |  84%
+S17_STEADY_WALL      |   895     -541k    -605  44% t -1.6 |   417     -322k    -772  45% t -1.2 |   367     -219k    -597  41% t -0.8 |  55%
+S1_FADE              |   913     -661k    -724  38% t -1.9 |   465     -366k    -786  38% t -1.3 |   441     -404k    -916  39% t -1.5 |  30%
+S1_FADE_V2           |   908     -577k    -636  40% t -1.7 |   422     -246k    -583  40% t -0.9 |   380     -249k    -655  40% t -1.0 |  38%
+S1_FADE_V3           |   900     -524k    -582  45% t -1.5 |   414     -262k    -634  44% t -0.9 |   381     -247k    -648  42% t -0.9 |  48%
+S1_FADE_V4           |   552     -642k  -1,163  43% t -2.0 |   217     -204k    -940  41% t -0.8 |   223       -3k     -14  41% t -0.0 |  54%
+S1_FADE_V5           |  1246    -1131k    -908  58% t -4.8 |   557     -606k  -1,087  58% t -3.6 |   530     -601k  -1,134  59% t -3.6 |  83%
+S4_OI_BUILDUP        |    43      -87k  -2,020  44% t -1.7 |    16      -42k  -2,626  31% t -1.5 |    12      -50k  -4,149  33% t -1.7 |  74%
+S7_EXPIRY_SCALP      |   266     -330k  -1,242  36% t -2.8 |   101     -177k  -1,755  39% t -2.7 |    85     -199k  -2,339  33% t -3.0 |  91%
+S8_ADAPTIVE          |   794    -1017k  -1,280  43% t -3.4 |   309     -560k  -1,812  47% t -3.1 |   293     -184k    -626  47% t -0.8 |  97%
+S9_OI_SURGE          |   383      -63k    -166  43% t -0.3 |   126     -188k  -1,495  33% t -1.8 |   132     -159k  -1,203  38% t -1.3 |  94%
+ALL STRATEGIES       |          -8982k                    |          -5118k                    |          -2788k
+
+== 2. G3: EVERY STRATEGY, 10 lots, after charges (trades, total, per trade, won, t by day) ==
+-- 2025 (247 days; direction given on 246) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   577     -650k  -1,127  37% t -2.9 |   345     -448k  -1,299  37% t -3.1 |   327     -315k    -963  38% t -1.7 |  66%
+S11_TWO_HOUR_TREND   |   149     -266k  -1,787  34% t -2.7 |    77      -57k    -743  42% t -0.7 |    72     -209k  -2,904  26% t -4.1 |   4%
+S12_SNAP_BACK        |   194     -356k  -1,833  41% t -3.2 |   103     -188k  -1,821  43% t -2.2 |    90     -212k  -2,355  37% t -2.6 |  37%
+S13_WRITER_FLOW      |   783     -847k  -1,082  39% t -3.6 |   502     -544k  -1,084  40% t -3.3 |   480     -609k  -1,268  38% t -2.7 |  46%
+S14_SURGE_FLOW       |   474     -342k    -722  38% t -2.2 |   270     -312k  -1,154  36% t -2.9 |   280     -211k    -753  37% t -1.7 |  69%
+S15_HYBRID           |   530     -401k    -757  38% t -1.1 |   335     -433k  -1,294  38% t -1.5 |   365     -445k  -1,218  36% t -1.4 |  50%
+S16_HYBRID_GROWTH    |   482      -77k    -159  38% t -0.3 |   271      +59k    +217  40% t +0.2 |   300     -467k  -1,556  35% t -1.8 |   7%
+S17_STEADY_WALL      |   372    -1206k  -3,241  38% t -3.3 |   328     -964k  -2,938  38% t -3.0 |   360     -555k  -1,543  41% t -1.7 |  70%
+S1_FADE              |   368    -1003k  -2,725  36% t -2.9 |   341     -825k  -2,418  38% t -2.5 |   386     -705k  -1,826  38% t -2.0 |  55%
+S1_FADE_V2           |   371    -1089k  -2,935  38% t -3.0 |   332     -941k  -2,834  37% t -3.0 |   369     -573k  -1,552  40% t -1.7 |  71%
+S1_FADE_V3           |   371    -1091k  -2,942  38% t -3.0 |   332     -944k  -2,842  37% t -3.0 |   369     -573k  -1,552  40% t -1.7 |  71%
+S1_FADE_V4           |   293     -225k    -769  42% t -0.6 |   203     -286k  -1,407  38% t -1.0 |   241     -391k  -1,622  41% t -1.2 |  36%
+S1_FADE_V5           |   937    -1135k  -1,212  80% t -4.9 |   783    -1054k  -1,346  80% t -5.0 |   833     -786k    -943  80% t -3.7 |  74%
+S4_OI_BUILDUP        |    71      -97k  -1,365  39% t -1.5 |    40      -43k  -1,069  40% t -0.9 |    35      -58k  -1,648  37% t -1.5 |  36%
+S7_EXPIRY_SCALP      |   311     -201k    -646  35% t -1.8 |   166      -20k    -121  38% t -0.2 |   184     -154k    -836  35% t -1.8 |  16%
+S8_ADAPTIVE          |   641     -798k  -1,244  49% t -2.6 |   409     -467k  -1,143  53% t -1.9 |   443     -637k  -1,439  50% t -2.4 |  31%
+S9_OI_SURGE          |   284     -240k    -847  39% t -1.8 |   157     -138k    -876  39% t -1.6 |   163     -179k  -1,100  34% t -1.6 |  37%
+ALL STRATEGIES       |         -10024k                    |          -7604k                    |          -7077k
+-- 2026 (242 days; direction given on 242) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   593      +35k     +60  42% t +0.1 |   324     -345k  -1,065  36% t -1.4 |   368     +202k    +549  45% t +0.9 |  95%
+S11_TWO_HOUR_TREND   |   171     -195k  -1,139  37% t -1.4 |    96     -262k  -2,734  34% t -3.4 |    75      +68k    +902  40% t +0.6 |  99%
+S12_SNAP_BACK        |   185     -357k  -1,931  40% t -2.8 |   110     -201k  -1,828  42% t -1.9 |    76     -169k  -2,230  37% t -2.5 |  63%
+S13_WRITER_FLOW      |   764    -1077k  -1,410  38% t -4.0 |   509     -847k  -1,665  36% t -3.5 |   508     -291k    -573  43% t -1.3 |  95%
+S14_SURGE_FLOW       |   576     -617k  -1,071  37% t -2.8 |   370     -521k  -1,409  36% t -3.4 |   374     -107k    -285  41% t -0.5 |  92%
+S15_HYBRID           |   716     -797k  -1,114  39% t -2.5 |   499     -804k  -1,610  39% t -2.9 |   466      +46k     +98  40% t +0.1 |  95%
+S16_HYBRID_GROWTH    |   520     -400k    -770  38% t -1.3 |   324     -268k    -828  39% t -1.1 |   316      -47k    -147  40% t -0.2 |  66%
+S17_STEADY_WALL      |   895     -541k    -605  44% t -1.6 |   776     -741k    -956  43% t -2.3 |   721     -519k    -720  42% t -1.6 |  67%
+S1_FADE              |   913     -661k    -724  38% t -1.9 |   859     -838k    -976  37% t -2.5 |   834     -848k  -1,017  36% t -2.5 |  52%
+S1_FADE_V2           |   908     -577k    -636  40% t -1.7 |   805     -663k    -823  39% t -2.0 |   741     -607k    -820  39% t -1.8 |  53%
+S1_FADE_V3           |   900     -524k    -582  45% t -1.5 |   788     -666k    -845  43% t -2.0 |   740     -535k    -722  42% t -1.6 |  59%
+S1_FADE_V4           |   552     -642k  -1,163  43% t -2.0 |   382     -562k  -1,472  40% t -1.9 |   387      -49k    -126  41% t -0.1 |  82%
+S1_FADE_V5           |  1246    -1131k    -908  58% t -4.8 |  1119     -829k    -741  60% t -3.9 |  1024    -1028k  -1,004  59% t -4.8 |  24%
+S4_OI_BUILDUP        |    43      -87k  -2,020  44% t -1.7 |    29      -43k  -1,466  41% t -1.0 |    19      -49k  -2,584  47% t -1.3 |  47%
+S7_EXPIRY_SCALP      |   266     -330k  -1,242  36% t -2.8 |   173     -152k    -881  38% t -1.6 |   162     -200k  -1,232  38% t -2.4 |  32%
+S8_ADAPTIVE          |   794    -1017k  -1,280  43% t -3.4 |   565     -606k  -1,073  48% t -2.5 |   526     -221k    -421  46% t -0.8 |  79%
+S9_OI_SURGE          |   383      -63k    -166  43% t -0.3 |   237     -225k    -948  37% t -1.6 |   237      +82k    +345  46% t +0.4 |  90%
+ALL STRATEGIES       |          -8982k                    |          -8575k                    |          -4273k
+
+== 2. G4: EVERY STRATEGY, 10 lots, after charges (trades, total, per trade, won, t by day) ==
+-- 2025 (247 days; direction given on 196) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   577     -650k  -1,127  37% t -2.9 |   271     -328k  -1,211  40% t -2.4 |   258     -309k  -1,197  35% t -2.0 |  59%
+S11_TWO_HOUR_TREND   |   149     -266k  -1,787  34% t -2.7 |    79      -50k    -634  42% t -0.6 |    49     -134k  -2,739  29% t -3.4 |  12%
+S12_SNAP_BACK        |   194     -356k  -1,833  41% t -3.2 |    74     -122k  -1,649  45% t -1.6 |    69     -193k  -2,800  38% t -3.0 |  22%
+S13_WRITER_FLOW      |   783     -847k  -1,082  39% t -3.6 |   398     -368k    -924  42% t -2.3 |   373     -508k  -1,361  37% t -2.4 |  30%
+S14_SURGE_FLOW       |   474     -342k    -722  38% t -2.2 |   206     -238k  -1,155  35% t -2.5 |   212     -170k    -802  37% t -1.7 |  60%
+S15_HYBRID           |   530     -401k    -757  38% t -1.1 |   253     -318k  -1,257  38% t -1.3 |   280     -350k  -1,249  37% t -1.2 |  40%
+S16_HYBRID_GROWTH    |   482      -77k    -159  38% t -0.3 |   208     +142k    +685  41% t +0.7 |   233     -468k  -2,007  36% t -2.1 |   6%
+S17_STEADY_WALL      |   372    -1206k  -3,241  38% t -3.3 |   246     -697k  -2,835  39% t -2.5 |   284     -606k  -2,135  39% t -2.1 |  54%
+S1_FADE              |   368    -1003k  -2,725  36% t -2.9 |   264     -604k  -2,288  39% t -2.1 |   311     -714k  -2,296  36% t -2.3 |  46%
+S1_FADE_V2           |   371    -1089k  -2,935  38% t -3.0 |   248     -687k  -2,769  38% t -2.4 |   291     -596k  -2,047  38% t -2.0 |  59%
+S1_FADE_V3           |   371    -1091k  -2,942  38% t -3.0 |   248     -689k  -2,780  38% t -2.4 |   291     -596k  -2,047  38% t -2.0 |  58%
+S1_FADE_V4           |   293     -225k    -769  42% t -0.6 |   152     -339k  -2,232  37% t -1.3 |   185     -302k  -1,630  41% t -1.1 |  57%
+S1_FADE_V5           |   937    -1135k  -1,212  80% t -4.9 |   616     -783k  -1,272  79% t -4.0 |   645     -672k  -1,042  80% t -3.7 |  56%
+S4_OI_BUILDUP        |    71      -97k  -1,365  39% t -1.5 |    34      -28k    -814  41% t -0.6 |    29      -45k  -1,549  38% t -1.1 |  35%
+S7_EXPIRY_SCALP      |   311     -201k    -646  35% t -1.8 |   123      -15k    -120  38% t -0.2 |   141      -72k    -508  37% t -0.9 |  17%
+S8_ADAPTIVE          |   641     -798k  -1,244  49% t -2.6 |   315     -357k  -1,132  54% t -1.6 |   340     -487k  -1,433  51% t -2.0 |  32%
+S9_OI_SURGE          |   284     -240k    -847  39% t -1.8 |   114     -118k  -1,035  39% t -1.5 |   117     -217k  -1,853  27% t -2.4 |  41%
+ALL STRATEGIES       |         -10024k                    |          -5599k                    |          -6437k
+-- 2026 (242 days; direction given on 184) --
+                     |              as built              |         WITH the direction         |             AGAINST it             | luck
+S10_CANDLE_BREAK     |   593      +35k     +60  42% t +0.1 |   240     -316k  -1,316  35% t -1.4 |   273     +151k    +554  46% t +0.8 |  93%
+S11_TWO_HOUR_TREND   |   171     -195k  -1,139  37% t -1.4 |    83     -217k  -2,615  34% t -3.2 |    49      +11k    +223  33% t +0.1 |  98%
+S12_SNAP_BACK        |   185     -357k  -1,931  40% t -2.8 |    84     -144k  -1,709  43% t -1.4 |    44     -117k  -2,661  36% t -2.4 |  53%
+S13_WRITER_FLOW      |   764    -1077k  -1,410  38% t -4.0 |   378     -753k  -1,992  34% t -3.4 |   392     -227k    -580  43% t -1.1 |  99%
+S14_SURGE_FLOW       |   576     -617k  -1,071  37% t -2.8 |   262     -399k  -1,524  36% t -3.0 |   272      -93k    -344  42% t -0.6 |  91%
+S15_HYBRID           |   716     -797k  -1,114  39% t -2.5 |   375     -633k  -1,688  39% t -2.5 |   344      -81k    -236  40% t -0.3 |  92%
+S16_HYBRID_GROWTH    |   520     -400k    -770  38% t -1.3 |   240     -317k  -1,320  38% t -1.4 |   226     -209k    -925  38% t -0.9 |  85%
+S17_STEADY_WALL      |   895     -541k    -605  44% t -1.6 |   583     -573k    -982  43% t -2.0 |   522     -298k    -570  42% t -1.0 |  65%
+S1_FADE              |   913     -661k    -724  38% t -1.9 |   642     -657k  -1,024  36% t -2.2 |   615     -604k    -981  36% t -1.9 |  56%
+S1_FADE_V2           |   908     -577k    -636  40% t -1.7 |   603     -483k    -800  39% t -1.6 |   538     -380k    -707  38% t -1.3 |  54%
+S1_FADE_V3           |   900     -524k    -582  45% t -1.5 |   592     -494k    -834  43% t -1.6 |   537     -347k    -647  42% t -1.1 |  56%
+S1_FADE_V4           |   552     -642k  -1,163  43% t -2.0 |   282     -449k  -1,593  39% t -1.7 |   287      -13k     -46  41% t -0.0 |  81%
+S1_FADE_V5           |  1246    -1131k    -908  58% t -4.8 |   840     -701k    -834  60% t -3.6 |   750     -714k    -952  59% t -3.6 |  49%
+S4_OI_BUILDUP        |    43      -87k  -2,020  44% t -1.7 |    17      -30k  -1,750  41% t -1.0 |    14      -47k  -3,354  43% t -1.4 |  48%
+S7_EXPIRY_SCALP      |   266     -330k  -1,242  36% t -2.8 |   127     -189k  -1,491  39% t -2.6 |   104     -154k  -1,485  37% t -2.2 |  84%
+S8_ADAPTIVE          |   794    -1017k  -1,280  43% t -3.4 |   429     -575k  -1,340  49% t -2.8 |   392     -154k    -392  47% t -0.6 |  89%
+S9_OI_SURGE          |   383      -63k    -166  43% t -0.3 |   168     -217k  -1,291  34% t -1.7 |   167      -87k    -522  45% t -0.7 |  93%
+ALL STRATEGIES       |          -8982k                    |          -7145k                    |          -3365k
+
+== 3. PASS MARK (G1: profit in 2025 and 2026, t at least 2 over both years, beats 95% of random directions each year) ==
+  S10_CANDLE_BREAK     2025    -420k  2026    -343k  t both years  -2.7  luck  66% /  95%  no
+  S11_TWO_HOUR_TREND   2025     -74k  2026    -222k  t both years  -2.6  luck  13% /  96%  no
+  S12_SNAP_BACK        2025    -196k  2026    -229k  t both years  -3.1  luck  47% /  78%  no
+  S13_WRITER_FLOW      2025    -575k  2026    -909k  t both years  -5.0  luck  57% /  98%  no
+  S14_SURGE_FLOW       2025    -307k  2026    -558k  t both years  -4.8  luck  70% /  98%  no
+  S15_HYBRID           2025    -407k  2026    -672k  t both years  -2.7  luck  43% /  90%  no
+  S16_HYBRID_GROWTH    2025     +89k  2026    -193k  t both years  -0.3  luck   5% /  59%  no
+  S17_STEADY_WALL      2025    -817k  2026    -839k  t both years  -3.7  luck  53% /  82%  no
+  S1_FADE              2025    -716k  2026   -1007k  t both years  -3.7  luck  40% /  77%  no
+  S1_FADE_V2           2025    -797k  2026    -800k  t both years  -3.5  luck  54% /  78%  no
+  S1_FADE_V3           2025    -800k  2026    -784k  t both years  -3.4  luck  52% /  77%  no
+  S1_FADE_V4           2025    -223k  2026    -406k  t both years  -1.5  luck  29% /  70%  no
+  S1_FADE_V5           2025   -1014k  2026   -1003k  t both years  -6.7  luck  69% /  70%  no
+  S4_OI_BUILDUP        2025     -34k  2026     -18k  t both years  -0.9  luck  28% /  18%  no
+  S7_EXPIRY_SCALP      2025     -56k  2026    -193k  t both years  -2.0  luck  30% /  63%  no
+  S8_ADAPTIVE          2025    -395k  2026    -623k  t both years  -3.0  luck  22% /  85%  no
+  S9_OI_SURGE          2025    -148k  2026    -228k  t both years  -2.3  luck  44% /  90%  no
+  G1: passed 0 of 17: none
+  G2: passed 0 of 17: none
+  G3: passed 0 of 17: none
+  G4: passed 0 of 17: none
+
+G1: 'with' did better per trade than 'against' in 10 of 34 strategy-years (a coin toss gives 17)
+
+== 4. DECEMBER 2026 ALONE (3-24 Dec: the days the strategies were tuned on) ==
+S10_CANDLE_BREAK     |    41       -0k     -11  54% t -0.0 |    23      -24k  -1,043  39% t -0.5 |    26      -51k  -1,956  50% t -1.2
+S11_TWO_HOUR_TREND   |    19       -6k    -308  37% t -0.1 |     7      -28k  -4,034  29% t -1.4 |    12      +22k  +1,866  42% t +0.4
+S12_SNAP_BACK        |    14      +21k  +1,494  43% t +0.7 |     6      +35k  +5,765  67% t +1.7 |     8      -14k  -1,708  25% t -0.9
+S13_WRITER_FLOW      |    49       +0k      +2  47% t +0.0 |    31      -53k  -1,712  39% t -1.3 |    30      +47k  +1,565  57% t +0.9
+S14_SURGE_FLOW       |    38      -17k    -447  34% t -0.4 |    26      -29k  -1,100  31% t -0.7 |    25      +37k  +1,482  44% t +0.7
+S15_HYBRID           |    62      +30k    +478  52% t +0.5 |    43      +13k    +296  47% t +0.3 |    40      -24k    -589  55% t -0.6
+S16_HYBRID_GROWTH    |    43      +30k    +703  51% t +0.7 |    25      +13k    +517  52% t +0.3 |    26      +30k  +1,166  58% t +1.2
+S17_STEADY_WALL      |    90      -54k    -601  46% t -0.8 |    76      -31k    -402  51% t -0.5 |    61      -40k    -653  46% t -0.7
+S1_FADE              |    84      -97k  -1,160  39% t -1.5 |    74      -55k    -738  35% t -0.8 |    65      -98k  -1,503  40% t -1.5
+S1_FADE_V2           |    84      -77k    -917  43% t -1.3 |    70     -108k  -1,542  36% t -2.3 |    59      -76k  -1,281  44% t -1.3
+S1_FADE_V3           |    84      -90k  -1,067  44% t -1.3 |    71      -87k  -1,224  46% t -1.5 |    59      -70k  -1,190  47% t -1.2
+S1_FADE_V4           |    64      -41k    -643  50% t -0.6 |    43       -5k    -117  44% t -0.1 |    41      -69k  -1,671  44% t -1.2
+S1_FADE_V5           |    96      -86k    -897  51% t -1.6 |    78      -71k    -904  53% t -1.4 |    63     -106k  -1,686  51% t -2.7
+S4_OI_BUILDUP        |     1       +2k  +2,289 100% t +0.0 |     0       +0k      +0   0% t +0.0 |     1       +2k  +2,289 100% t +0.0
+S7_EXPIRY_SCALP      |    15      +25k  +1,661  33% t +0.7 |     9      +17k  +1,864  33% t +0.8 |    11      +34k  +3,082  55% t +5.3
+S8_ADAPTIVE          |    62       -9k    -151  40% t -0.2 |    44      +12k    +281  48% t +0.4 |    40      -22k    -558  42% t -0.6
+S9_OI_SURGE          |    26      +42k  +1,615  38% t +0.6 |    18      -29k  -1,591  17% t -0.8 |    18      +48k  +2,672  50% t +0.8
