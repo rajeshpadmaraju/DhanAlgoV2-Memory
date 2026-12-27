@@ -1,0 +1,48 @@
+2026-12-01 recorded 10:41:34-12:17:15 ticks no  | replay 0 trades        +0 | server paper not running | 1-minute history 0 trades        +0
+2026-12-02 recorded 10:51:54-15:29:31 ticks no  | replay 0 trades        +0 | server paper not running | 1-minute history 0 trades        +0
+2026-12-03 recorded 09:15:16-15:29:58 ticks yes | replay 3 trades   +46,648 | server paper not running | 1-minute history 2 trades   +14,949
+      10:48:37 25550CE  221.55 -> 11:19:05  268.65 hold_time_exceeded   net   +30,168
+      12:07:49 25550CE  203.81 -> 12:38:16  194.92 hold_time_exceeded   net    -6,129
+      12:53:29 25500CE  213.79 -> 13:23:56  249.22 hold_time_exceeded   net   +22,609
+2026-12-04 recorded 09:15:05-15:29:33 ticks yes | replay 1 trades      -666 | server paper not running | 1-minute history 1 trades   -11,731
+      10:50:28 25750PE  136.65 -> 11:06:52  136.02 trailing_stop_exit   net      -666
+2026-12-07 recorded 09:15:17-15:29:37 ticks yes | replay 0 trades        +0 | server paper not running | 1-minute history 0 trades        +0
+2026-12-08 recorded 09:15:17-15:29:37 ticks yes | replay 3 trades    -5,846 | server paper not running | 1-minute history 3 trades    +4,413
+      10:31:51 26100PE   50.25 -> 10:35:41   54.73 trailing_stop_exit   net    +2,782
+      10:56:41 26100PE   51.38 -> 11:05:51   44.97 sl_premium           net    -4,285
+      11:27:12 26100PE   38.52 -> 11:28:16   31.99 sl_premium           net    -4,343
+2026-12-09 recorded 09:15:18-15:29:35 ticks yes | replay 0 trades        +0 | server paper not running | 1-minute history 1 trades    +5,553
+2026-12-10 recorded 09:15:21-15:29:44 ticks yes | replay 0 trades        +0 | server paper not running | 1-minute history 1 trades   -14,804
+2026-12-11 recorded 09:15:20-15:29:44 ticks yes | replay 1 trades   -10,280 | server paper not running | 1-minute history 1 trades   -10,776
+      12:42:28 25800PE  123.54 -> 12:48:22  108.06 sl_premium           net   -10,280
+2026-12-14 recorded 09:15:12-15:29:56 ticks yes | replay 1 trades   +27,065 | server paper not running | 1-minute history 1 trades   +12,327
+      12:17:39 25800CE  108.89 -> 12:41:56  150.94 trailing_stop_exit   net   +27,065
+2026-12-15 recorded 09:15:17-15:29:55 ticks yes | replay 0 trades        +0 | server paper 0 trades        +0 | 1-minute history 0 trades        +0
+2026-12-16 recorded 09:15:23-15:29:29 ticks yes | replay 1 trades   +10,130 | server paper 1 trades   +10,130 | 1-minute history 1 trades    -1,763
+      12:37:51 25700CE  186.18 -> 13:08:20  202.31 hold_time_exceeded   net   +10,130
+      paper 12:37:51 25700CE 186.18 -> 202.31 net +10,130
+2026-12-17 recorded 09:15:23-15:29:50 ticks yes | replay 2 trades   +20,264 | server paper 2 trades   +20,264 | 1-minute history 1 trades    +8,623
+      12:12:06 25650PE  136.43 -> 12:42:09  148.73 hold_time_exceeded   net    +7,722
+      12:57:24 25650PE  132.81 -> 13:10:30  152.53 trailing_stop_exit   net   +12,542
+      paper 12:12:06 25650PE 136.43 -> 148.73 net +7,722
+      paper 12:57:24 25650PE 132.81 -> 152.53 net +12,542
+2026-12-18 recorded 09:15:20-15:29:33 ticks yes | replay 2 trades    -9,575 | server paper 2 trades    -9,575 | 1-minute history 2 trades   -10,140
+      10:53:46 25700PE  110.55 -> 11:05:01   96.61 sl_premium           net    -9,261
+      11:20:42 25750PE  114.12 -> 11:38:52  113.98 trailing_stop_exit   net      -314
+      paper 10:53:46 25700PE 110.55 -> 96.61 net -9,261
+      paper 11:20:42 25750PE 114.12 -> 113.98 net -314
+2026-12-21 recorded 09:15:09-15:29:50 ticks yes | replay 0 trades        +0 | server paper 0 trades        +0 | 1-minute history 0 trades        +0
+2026-12-22 recorded 11:26:45-15:29:59 ticks yes | replay 0 trades        +0 | server paper 0 trades        +0 | 1-minute history 3 trades    +2,340
+2026-12-23 recorded 09:15:19-10:29:55 ticks yes | replay 0 trades        +0 | server paper 0 trades        +0 | 1-minute history 1 trades   +14,925
+2026-12-24 recorded 09:05:46-15:29:55 ticks yes | replay 1 trades   +10,257 | server paper 1 trades   +10,257 | 1-minute history 1 trades    +9,699
+      11:02:04 25300CE  150.17 -> 11:29:49  166.41 trailing_stop_exit   net   +10,257
+      paper 11:02:04 25300CE 150.17 -> 166.41 net +10,257
+TOTAL 15 trades, 8 won, net +87,996; days with a trade 9, up 5; three best trades +79,841
+from 15 Dec (after the rules were fixed): 6 trades 4 won 31076
+30 s check moved by base s: 15 trades 8 won 87996
+30 s check moved by 5 s: 14 trades 9 won 81302
+30 s check moved by 10 s: 14 trades 7 won 48174
+30 s check moved by 15 s: 14 trades 7 won 48702
+30 s check moved by 20 s: 15 trades 7 won 61305
+30 s check moved by 25 s: 15 trades 9 won 80360
+same 14 fully recorded days: recording 87996 | 1-minute history 6349 15 trades

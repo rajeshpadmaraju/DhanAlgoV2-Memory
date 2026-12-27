@@ -1,0 +1,7281 @@
+{
+ "2025-01-01": [
+  {
+   "day": "2025-01-01",
+   "e": "10:56:00",
+   "x": "11:26:00",
+   "k": 23750.0,
+   "ot": "PE",
+   "ep": 125.45,
+   "xp": 128.67,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1848.45,
+   "gross": 2093.0,
+   "spot": 23736.15,
+   "note": [
+    "Spot 23736.2 is 104 pts above the session average 23631.8 (need 63) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-01-01",
+   "e": "12:27:00",
+   "x": "12:57:00",
+   "k": 23750.0,
+   "ot": "PE",
+   "ep": 119.11,
+   "xp": 131.26,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 7651.58,
+   "gross": 7897.5,
+   "spot": 23756.2,
+   "note": [
+    "Spot 23756.2 is 77 pts above the session average 23679.0 (need 63) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-02": [
+  {
+   "day": "2025-01-02",
+   "e": "10:56:00",
+   "x": "10:57:26",
+   "k": 23900.0,
+   "ot": "PE",
+   "ep": 83.06,
+   "xp": 72.36,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7116.84,
+   "gross": -6955.0,
+   "spot": 23914.2,
+   "note": [
+    "Spot 23914.2 is 75 pts above the session average 23839.5 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-01-02",
+   "e": "11:15:00",
+   "x": "11:25:34",
+   "k": 23950.0,
+   "ot": "PE",
+   "ep": 85.98,
+   "xp": 75.12,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7225.14,
+   "gross": -7059.0,
+   "spot": 23943.65,
+   "note": [
+    "Spot 23943.7 is 89 pts above the session average 23854.6 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-03": [],
+ "2025-01-06": [
+  {
+   "day": "2025-01-06",
+   "e": "11:01:00",
+   "x": "11:10:34",
+   "k": 23850.0,
+   "ot": "CE",
+   "ep": 150.09,
+   "xp": 130.49,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12994.03,
+   "gross": -12740.0,
+   "spot": 23828.6,
+   "note": [
+    "Spot 23828.6 is 140 pts below the session average 23968.4 (need 84) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-07": [],
+ "2025-01-08": [],
+ "2025-01-09": [],
+ "2025-01-10": [
+  {
+   "day": "2025-01-10",
+   "e": "11:21:00",
+   "x": "11:30:00",
+   "k": 23550.0,
+   "ot": "PE",
+   "ep": 152.1,
+   "xp": 155.77,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2099.32,
+   "gross": 2385.5,
+   "spot": 23566.8,
+   "note": [
+    "Spot 23566.8 is 107 pts above the session average 23459.8 (need 84) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-13": [
+  {
+   "day": "2025-01-13",
+   "e": "13:55:00",
+   "x": "14:25:00",
+   "k": 23150.0,
+   "ot": "CE",
+   "ep": 134.45,
+   "xp": 126.89,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5158.96,
+   "gross": -4914.0,
+   "spot": 23131.2,
+   "note": [
+    "Spot 23131.2 is 101 pts below the session average 23232.2 (need 87) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-14": [],
+ "2025-01-15": [],
+ "2025-01-16": [],
+ "2025-01-17": [
+  {
+   "day": "2025-01-17",
+   "e": "10:56:00",
+   "x": "11:26:00",
+   "k": 23150.0,
+   "ot": "CE",
+   "ep": 182.72,
+   "xp": 191.07,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5088.29,
+   "gross": 5427.5,
+   "spot": 23132.0,
+   "note": [
+    "Spot 23132.0 is 78 pts below the session average 23210.1 (need 67) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-20": [
+  {
+   "day": "2025-01-20",
+   "e": "11:25:00",
+   "x": "11:32:34",
+   "k": 23300.0,
+   "ot": "PE",
+   "ep": 128.11,
+   "xp": 112.13,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10611.68,
+   "gross": -10387.0,
+   "spot": 23315.85,
+   "note": [
+    "Spot 23315.8 is 74 pts above the session average 23241.7 (need 65) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-21": [
+  {
+   "day": "2025-01-21",
+   "e": "10:33:00",
+   "x": "10:57:12",
+   "k": 23150.0,
+   "ot": "CE",
+   "ep": 186.29,
+   "xp": 190.06,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2111.51,
+   "gross": 2450.5,
+   "spot": 23166.6,
+   "note": [
+    "Spot 23166.6 is 141 pts below the session average 23307.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-01-21",
+   "e": "11:13:00",
+   "x": "11:43:00",
+   "k": 23150.0,
+   "ot": "CE",
+   "ep": 174.62,
+   "xp": 179.79,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3037.75,
+   "gross": 3360.5,
+   "spot": 23159.75,
+   "note": [
+    "Spot 23159.8 is 105 pts below the session average 23264.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-01-21",
+   "e": "11:58:00",
+   "x": "12:09:38",
+   "k": 23350.0,
+   "ot": "PE",
+   "ep": 137.26,
+   "xp": 153.4,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10212.13,
+   "gross": 10491.0,
+   "spot": 23366.1,
+   "note": [
+    "Spot 23366.1 is 113 pts above the session average 23252.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-01-21",
+   "e": "12:30:00",
+   "x": "12:59:40",
+   "k": 23150.0,
+   "ot": "CE",
+   "ep": 163.11,
+   "xp": 199.55,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 23341.95,
+   "gross": 23686.0,
+   "spot": 23138.55,
+   "note": [
+    "Spot 23138.5 is 116 pts below the session average 23254.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-22": [],
+ "2025-01-23": [],
+ "2025-01-24": [
+  {
+   "day": "2025-01-24",
+   "e": "11:59:00",
+   "x": "12:29:00",
+   "k": 23350.0,
+   "ot": "PE",
+   "ep": 164.57,
+   "xp": 177.2,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 7892.92,
+   "gross": 8209.5,
+   "spot": 23327.55,
+   "note": [
+    "Spot 23327.5 is 101 pts above the session average 23226.8 (need 79) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-27": [
+  {
+   "day": "2025-01-27",
+   "e": "10:36:00",
+   "x": "11:06:00",
+   "k": 22850.0,
+   "ot": "CE",
+   "ep": 179.6,
+   "xp": 175.46,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -3009.81,
+   "gross": -2691.0,
+   "spot": 22854.5,
+   "note": [
+    "Spot 22854.5 is 97 pts below the session average 22951.6 (need 86) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-01-29": [],
+ "2025-01-30": [],
+ "2025-01-31": [
+  {
+   "day": "2025-01-31",
+   "e": "13:23:00",
+   "x": "13:53:00",
+   "k": 23500.0,
+   "ot": "PE",
+   "ep": 231.74,
+   "xp": 238.26,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3825.53,
+   "gross": 4238.0,
+   "spot": 23505.7,
+   "note": [
+    "Spot 23505.7 is 95 pts above the session average 23410.5 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-01": [
+  {
+   "day": "2025-02-01",
+   "e": "11:57:00",
+   "x": "12:05:32",
+   "k": 23400.0,
+   "ot": "CE",
+   "ep": 256.43,
+   "xp": 254.99,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -1376.58,
+   "gross": -936.0,
+   "spot": 23416.4,
+   "note": [
+    "Spot 23416.4 is 146 pts below the session average 23562.2 (need 84) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-02-01",
+   "e": "12:41:00",
+   "x": "13:06:04",
+   "k": 23450.0,
+   "ot": "CE",
+   "ep": 172.36,
+   "xp": 150.92,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14222.05,
+   "gross": -13936.0,
+   "spot": 23426.2,
+   "note": [
+    "Spot 23426.2 is 113 pts below the session average 23539.2 (need 84) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-03": [],
+ "2025-02-04": [
+  {
+   "day": "2025-02-04",
+   "e": "13:19:00",
+   "x": "13:34:38",
+   "k": 23650.0,
+   "ot": "PE",
+   "ep": 147.12,
+   "xp": 127.25,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13164.62,
+   "gross": -12915.5,
+   "spot": 23636.45,
+   "note": [
+    "Spot 23636.5 is 93 pts above the session average 23543.7 (need 80) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-05": [],
+ "2025-02-06": [],
+ "2025-02-07": [
+  {
+   "day": "2025-02-07",
+   "e": "11:34:00",
+   "x": "12:04:00",
+   "k": 23700.0,
+   "ot": "PE",
+   "ep": 148.33,
+   "xp": 180.48,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 20581.58,
+   "gross": 20897.5,
+   "spot": 23675.4,
+   "note": [
+    "Spot 23675.4 is 81 pts above the session average 23594.6 (need 74) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-02-07",
+   "e": "13:58:00",
+   "x": "14:12:38",
+   "k": 23500.0,
+   "ot": "CE",
+   "ep": 175.88,
+   "xp": 153.95,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14545.37,
+   "gross": -14254.5,
+   "spot": 23509.85,
+   "note": [
+    "Spot 23509.8 is 82 pts below the session average 23592.0 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-10": [],
+ "2025-02-11": [
+  {
+   "day": "2025-02-11",
+   "e": "13:17:00",
+   "x": "13:27:32",
+   "k": 23100.0,
+   "ot": "CE",
+   "ep": 123.79,
+   "xp": 108.06,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10442.83,
+   "gross": -10224.5,
+   "spot": 23082.3,
+   "note": [
+    "Spot 23082.3 is 179 pts below the session average 23261.4 (need 67) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-12": [
+  {
+   "day": "2025-02-12",
+   "e": "11:50:00",
+   "x": "11:55:34",
+   "k": 23000.0,
+   "ot": "PE",
+   "ep": 90.66,
+   "xp": 78.53,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8056.27,
+   "gross": -7884.5,
+   "spot": 23004.6,
+   "note": [
+    "Spot 23004.6 is 93 pts above the session average 22911.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-02-12",
+   "e": "12:12:00",
+   "x": "12:26:04",
+   "k": 23050.0,
+   "ot": "PE",
+   "ep": 105.34,
+   "xp": 107.87,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1431.81,
+   "gross": 1644.5,
+   "spot": 23037.75,
+   "note": [
+    "Spot 23037.8 is 110 pts above the session average 22927.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-02-12",
+   "e": "12:42:00",
+   "x": "12:46:08",
+   "k": 23050.0,
+   "ot": "PE",
+   "ep": 100.31,
+   "xp": 87.42,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8564.19,
+   "gross": -8378.5,
+   "spot": 23053.95,
+   "note": [
+    "Spot 23054.0 is 111 pts above the session average 22943.4 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-13": [],
+ "2025-02-14": [
+  {
+   "day": "2025-02-14",
+   "e": "10:54:00",
+   "x": "11:05:28",
+   "k": 22900.0,
+   "ot": "CE",
+   "ep": 208.16,
+   "xp": 181.86,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -17430.16,
+   "gross": -17095.0,
+   "spot": 22908.65,
+   "note": [
+    "Spot 22908.7 is 124 pts below the session average 23032.8 (need 81) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-17": [
+  {
+   "day": "2025-02-17",
+   "e": "10:50:00",
+   "x": "11:20:00",
+   "k": 22900.0,
+   "ot": "PE",
+   "ep": 141.79,
+   "xp": 192.72,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 32775.22,
+   "gross": 33104.5,
+   "spot": 22903.75,
+   "note": [
+    "Spot 22903.8 is 99 pts above the session average 22804.9 (need 87) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-02-18": [],
+ "2025-02-19": [],
+ "2025-02-20": [],
+ "2025-02-21": [],
+ "2025-02-24": [],
+ "2025-02-25": [],
+ "2025-02-27": [],
+ "2025-02-28": [
+  {
+   "day": "2025-02-28",
+   "e": "12:49:00",
+   "x": "12:55:34",
+   "k": 22200.0,
+   "ot": "CE",
+   "ep": 150.34,
+   "xp": 130.96,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12851.69,
+   "gross": -12597.0,
+   "spot": 22175.85,
+   "note": [
+    "Spot 22175.8 is 79 pts below the session average 22255.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-03": [
+  {
+   "day": "2025-03-03",
+   "e": "11:11:00",
+   "x": "11:41:00",
+   "k": 22000.0,
+   "ot": "CE",
+   "ep": 167.23,
+   "xp": 157.91,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -6351.28,
+   "gross": -6058.0,
+   "spot": 22024.9,
+   "note": [
+    "Spot 22024.9 is 64 pts below the session average 22089.0 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-03",
+   "e": "12:52:00",
+   "x": "13:05:34",
+   "k": 22150.0,
+   "ot": "PE",
+   "ep": 115.75,
+   "xp": 116.42,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 209.09,
+   "gross": 435.5,
+   "spot": 22130.05,
+   "note": [
+    "Spot 22130.0 is 60 pts above the session average 22069.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-03",
+   "e": "13:21:00",
+   "x": "13:35:38",
+   "k": 22150.0,
+   "ot": "PE",
+   "ep": 108.15,
+   "xp": 120.21,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 7610.08,
+   "gross": 7839.0,
+   "spot": 22137.8,
+   "note": [
+    "Spot 22137.8 is 61 pts above the session average 22077.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-04": [],
+ "2025-03-05": [
+  {
+   "day": "2025-03-05",
+   "e": "11:56:00",
+   "x": "12:26:00",
+   "k": 22350.0,
+   "ot": "PE",
+   "ep": 79.9,
+   "xp": 80.59,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 277.31,
+   "gross": 448.5,
+   "spot": 22359.1,
+   "note": [
+    "Spot 22359.1 is 100 pts above the session average 22259.0 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-05",
+   "e": "12:44:00",
+   "x": "13:01:38",
+   "k": 22400.0,
+   "ot": "PE",
+   "ep": 92.62,
+   "xp": 98.52,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 3637.7,
+   "gross": 3835.0,
+   "spot": 22375.95,
+   "note": [
+    "Spot 22376.0 is 92 pts above the session average 22283.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-05",
+   "e": "13:29:00",
+   "x": "13:33:40",
+   "k": 22350.0,
+   "ot": "PE",
+   "ep": 79.14,
+   "xp": 86.12,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 4359.13,
+   "gross": 4537.0,
+   "spot": 22357.85,
+   "note": [
+    "Spot 22357.8 is 61 pts above the session average 22296.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-06": [
+  {
+   "day": "2025-03-06",
+   "e": "11:12:00",
+   "x": "11:13:34",
+   "k": 22400.0,
+   "ot": "PE",
+   "ep": 36.91,
+   "xp": 31.75,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3451.64,
+   "gross": -3354.0,
+   "spot": 22416.9,
+   "note": [
+    "Spot 22416.9 is 66 pts above the session average 22350.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-06",
+   "e": "12:38:00",
+   "x": "12:39:28",
+   "k": 22450.0,
+   "ot": "PE",
+   "ep": 56.21,
+   "xp": 49.13,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4726.99,
+   "gross": -4602.0,
+   "spot": 22433.2,
+   "note": [
+    "Spot 22433.2 is 61 pts above the session average 22372.0 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-06",
+   "e": "12:56:00",
+   "x": "13:00:36",
+   "k": 22450.0,
+   "ot": "PE",
+   "ep": 35.6,
+   "xp": 45.31,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 6197.32,
+   "gross": 6311.5,
+   "spot": 22466.0,
+   "note": [
+    "Spot 22466.0 is 87 pts above the session average 22378.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-07": [],
+ "2025-03-10": [],
+ "2025-03-11": [],
+ "2025-03-12": [
+  {
+   "day": "2025-03-12",
+   "e": "11:46:00",
+   "x": "12:16:00",
+   "k": 22350.0,
+   "ot": "CE",
+   "ep": 74.16,
+   "xp": 80.59,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 4009.99,
+   "gross": 4179.5,
+   "spot": 22347.9,
+   "note": [
+    "Spot 22347.9 is 91 pts below the session average 22438.6 (need 70) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-13": [
+  {
+   "day": "2025-03-13",
+   "e": "11:46:00",
+   "x": "11:46:34",
+   "k": 22450.0,
+   "ot": "CE",
+   "ep": 24.8,
+   "xp": 21.64,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -2135.47,
+   "gross": -2054.0,
+   "spot": 22425.3,
+   "note": [
+    "Spot 22425.3 is 79 pts below the session average 22504.0 (need 72) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-17": [],
+ "2025-03-18": [],
+ "2025-03-19": [],
+ "2025-03-20": [],
+ "2025-03-21": [
+  {
+   "day": "2025-03-21",
+   "e": "10:46:00",
+   "x": "10:50:18",
+   "k": 23300.0,
+   "ot": "PE",
+   "ep": 120.67,
+   "xp": 105.63,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9990.39,
+   "gross": -9776.0,
+   "spot": 23311.55,
+   "note": [
+    "Spot 23311.5 is 61 pts above the session average 23250.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-21",
+   "e": "11:10:00",
+   "x": "11:33:28",
+   "k": 23350.0,
+   "ot": "PE",
+   "ep": 137.46,
+   "xp": 119.8,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11715.99,
+   "gross": -11479.0,
+   "spot": 23338.35,
+   "note": [
+    "Spot 23338.3 is 69 pts above the session average 23269.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-24": [
+  {
+   "day": "2025-03-24",
+   "e": "11:09:00",
+   "x": "11:39:00",
+   "k": 23600.0,
+   "ot": "PE",
+   "ep": 125.95,
+   "xp": 131.96,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3657.7,
+   "gross": 3906.5,
+   "spot": 23621.6,
+   "note": [
+    "Spot 23621.6 is 79 pts above the session average 23542.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-24",
+   "e": "12:23:00",
+   "x": "12:53:00",
+   "k": 23650.0,
+   "ot": "PE",
+   "ep": 135.55,
+   "xp": 134.99,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -619.39,
+   "gross": -364.0,
+   "spot": 23632.75,
+   "note": [
+    "Spot 23632.8 is 61 pts above the session average 23571.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-24",
+   "e": "13:20:00",
+   "x": "13:50:00",
+   "k": 23650.0,
+   "ot": "PE",
+   "ep": 132.34,
+   "xp": 135.94,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2084.36,
+   "gross": 2340.0,
+   "spot": 23650.9,
+   "note": [
+    "Spot 23650.9 is 64 pts above the session average 23587.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-25": [
+  {
+   "day": "2025-03-25",
+   "e": "11:01:00",
+   "x": "11:24:38",
+   "k": 23700.0,
+   "ot": "CE",
+   "ep": 145.46,
+   "xp": 126.79,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12383.56,
+   "gross": -12135.5,
+   "spot": 23693.3,
+   "note": [
+    "Spot 23693.3 is 81 pts below the session average 23774.4 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-26": [
+  {
+   "day": "2025-03-26",
+   "e": "12:07:00",
+   "x": "12:19:00",
+   "k": 23600.0,
+   "ot": "CE",
+   "ep": 103.22,
+   "xp": 102.62,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -595.52,
+   "gross": -390.0,
+   "spot": 23592.15,
+   "note": [
+    "Spot 23592.2 is 70 pts below the session average 23662.0 (need 63) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-26",
+   "e": "13:14:00",
+   "x": "13:18:34",
+   "k": 23550.0,
+   "ot": "CE",
+   "ep": 121.88,
+   "xp": 106.15,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10439.89,
+   "gross": -10224.5,
+   "spot": 23568.9,
+   "note": [
+    "Spot 23568.9 is 77 pts below the session average 23646.1 (need 63) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-03-27": [],
+ "2025-03-28": [
+  {
+   "day": "2025-03-28",
+   "e": "10:40:00",
+   "x": "11:10:00",
+   "k": 23650.0,
+   "ot": "PE",
+   "ep": 136.51,
+   "xp": 140.46,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2305.0,
+   "gross": 2567.5,
+   "spot": 23625.45,
+   "note": [
+    "Spot 23625.5 is 71 pts above the session average 23554.2 (need 67) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-03-28",
+   "e": "12:38:00",
+   "x": "13:04:02",
+   "k": 23500.0,
+   "ot": "CE",
+   "ep": 159.09,
+   "xp": 138.7,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13520.42,
+   "gross": -13253.5,
+   "spot": 23503.55,
+   "note": [
+    "Spot 23503.5 is 69 pts below the session average 23572.7 (need 67) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-01": [
+  {
+   "day": "2025-04-01",
+   "e": "10:36:00",
+   "x": "10:49:36",
+   "k": 23300.0,
+   "ot": "CE",
+   "ep": 129.37,
+   "xp": 134.16,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2860.95,
+   "gross": 3113.5,
+   "spot": 23303.95,
+   "note": [
+    "Spot 23304.0 is 157 pts below the session average 23460.8 (need 70) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-01",
+   "e": "11:12:00",
+   "x": "11:36:30",
+   "k": 23250.0,
+   "ot": "CE",
+   "ep": 119.66,
+   "xp": 103.63,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10631.09,
+   "gross": -10419.5,
+   "spot": 23238.75,
+   "note": [
+    "Spot 23238.8 is 166 pts below the session average 23404.9 (need 70) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-01",
+   "e": "11:51:30",
+   "x": "12:21:30",
+   "k": 23200.0,
+   "ot": "CE",
+   "ep": 126.4,
+   "xp": 144.24,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 11331.74,
+   "gross": 11596.0,
+   "spot": 23202.3,
+   "note": [
+    "Spot 23202.3 is 157 pts below the session average 23359.8 (need 70) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-01",
+   "e": "12:36:30",
+   "x": "12:46:38",
+   "k": 23250.0,
+   "ot": "CE",
+   "ep": 116.65,
+   "xp": 101.82,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9847.95,
+   "gross": -9639.5,
+   "spot": 23237.6,
+   "note": [
+    "Spot 23237.6 is 89 pts below the session average 23326.1 (need 70) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-01",
+   "e": "13:06:00",
+   "x": "13:22:40",
+   "k": 23200.0,
+   "ot": "CE",
+   "ep": 117.91,
+   "xp": 102.53,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10206.71,
+   "gross": -9997.0,
+   "spot": 23183.8,
+   "note": [
+    "Spot 23183.8 is 128 pts below the session average 23311.6 (need 70) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-02": [],
+ "2025-04-03": [],
+ "2025-04-04": [
+  {
+   "day": "2025-04-04",
+   "e": "10:30:00",
+   "x": "11:00:00",
+   "k": 22950.0,
+   "ot": "CE",
+   "ep": 135.15,
+   "xp": 161.14,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 16605.58,
+   "gross": 16893.5,
+   "spot": 22933.45,
+   "note": [
+    "Spot 22933.5 is 90 pts below the session average 23023.2 (need 62) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-04",
+   "e": "13:51:00",
+   "x": "14:21:00",
+   "k": 22900.0,
+   "ot": "CE",
+   "ep": 114.84,
+   "xp": 109.19,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -3889.62,
+   "gross": -3672.5,
+   "spot": 22904.35,
+   "note": [
+    "Spot 22904.3 is 77 pts below the session average 22981.5 (need 62) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-07": [
+  {
+   "day": "2025-04-07",
+   "e": "12:11:00",
+   "x": "12:41:00",
+   "k": 21950.0,
+   "ot": "CE",
+   "ep": 297.2,
+   "xp": 283.41,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -9451.49,
+   "gross": -8963.5,
+   "spot": 21926.55,
+   "note": [
+    "Spot 21926.5 is 68 pts below the session average 21995.0 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-07",
+   "e": "13:10:00",
+   "x": "13:40:00",
+   "k": 21900.0,
+   "ot": "CE",
+   "ep": 313.95,
+   "xp": 331.88,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 11101.1,
+   "gross": 11654.5,
+   "spot": 21879.85,
+   "note": [
+    "Spot 21879.8 is 85 pts below the session average 21964.5 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-08": [
+  {
+   "day": "2025-04-08",
+   "e": "10:48:00",
+   "x": "10:56:40",
+   "k": 22300.0,
+   "ot": "CE",
+   "ep": 186.49,
+   "xp": 225.37,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 24888.87,
+   "gross": 25272.0,
+   "spot": 22301.05,
+   "note": [
+    "Spot 22301.0 is 132 pts below the session average 22433.5 (need 88) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-08",
+   "e": "12:19:00",
+   "x": "12:25:34",
+   "k": 22500.0,
+   "ot": "PE",
+   "ep": 166.33,
+   "xp": 145.46,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13842.97,
+   "gross": -13565.5,
+   "spot": 22523.05,
+   "note": [
+    "Spot 22523.0 is 102 pts above the session average 22420.7 (need 88) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-08",
+   "e": "12:41:00",
+   "x": "13:11:00",
+   "k": 22600.0,
+   "ot": "PE",
+   "ep": 168.84,
+   "xp": 157.41,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -7722.63,
+   "gross": -7429.5,
+   "spot": 22612.6,
+   "note": [
+    "Spot 22612.6 is 174 pts above the session average 22438.5 (need 88) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-08",
+   "e": "13:34:00",
+   "x": "13:38:38",
+   "k": 22650.0,
+   "ot": "PE",
+   "ep": 172.86,
+   "xp": 184.98,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 7549.28,
+   "gross": 7878.0,
+   "spot": 22674.55,
+   "note": [
+    "Spot 22674.5 is 193 pts above the session average 22481.8 (need 88) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-09": [],
+ "2025-04-11": [],
+ "2025-04-15": [],
+ "2025-04-16": [],
+ "2025-04-17": [
+  {
+   "day": "2025-04-17",
+   "e": "11:25:00",
+   "x": "11:27:36",
+   "k": 23500.0,
+   "ot": "PE",
+   "ep": 104.63,
+   "xp": 91.03,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9031.46,
+   "gross": -8840.0,
+   "spot": 23480.2,
+   "note": [
+    "Spot 23480.2 is 87 pts above the session average 23393.5 (need 82) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-17",
+   "e": "11:49:00",
+   "x": "11:51:02",
+   "k": 23600.0,
+   "ot": "PE",
+   "ep": 101.92,
+   "xp": 88.94,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8625.06,
+   "gross": -8437.0,
+   "spot": 23598.25,
+   "note": [
+    "Spot 23598.2 is 180 pts above the session average 23417.9 (need 82) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-21": [
+  {
+   "day": "2025-04-21",
+   "e": "11:02:00",
+   "x": "11:17:38",
+   "k": 24100.0,
+   "ot": "PE",
+   "ep": 140.38,
+   "xp": 122.88,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11616.69,
+   "gross": -11375.0,
+   "spot": 24093.2,
+   "note": [
+    "Spot 24093.2 is 68 pts above the session average 24025.6 (need 67) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-22": [],
+ "2025-04-23": [
+  {
+   "day": "2025-04-23",
+   "e": "10:41:00",
+   "x": "10:44:40",
+   "k": 24200.0,
+   "ot": "CE",
+   "ep": 83.97,
+   "xp": 73.43,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7014.45,
+   "gross": -6851.0,
+   "spot": 24197.2,
+   "note": [
+    "Spot 24197.2 is 75 pts below the session average 24272.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-23",
+   "e": "11:00:00",
+   "x": "11:04:40",
+   "k": 24150.0,
+   "ot": "CE",
+   "ep": 87.38,
+   "xp": 90.69,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1965.51,
+   "gross": 2151.5,
+   "spot": 24152.45,
+   "note": [
+    "Spot 24152.5 is 100 pts below the session average 24252.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-24": [],
+ "2025-04-25": [
+  {
+   "day": "2025-04-25",
+   "e": "10:33:00",
+   "x": "11:03:00",
+   "k": 23950.0,
+   "ot": "CE",
+   "ep": 213.69,
+   "xp": 190.33,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -15531.35,
+   "gross": -15184.0,
+   "spot": 23961.65,
+   "note": [
+    "Spot 23961.7 is 177 pts below the session average 24138.2 (need 65) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-28": [
+  {
+   "day": "2025-04-28",
+   "e": "12:25:00",
+   "x": "12:55:00",
+   "k": 24300.0,
+   "ot": "PE",
+   "ep": 92.77,
+   "xp": 88.4,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -3025.21,
+   "gross": -2840.5,
+   "spot": 24321.3,
+   "note": [
+    "Spot 24321.3 is 79 pts above the session average 24241.9 (need 66) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-04-28",
+   "e": "13:16:00",
+   "x": "13:36:36",
+   "k": 24350.0,
+   "ot": "PE",
+   "ep": 110.87,
+   "xp": 96.37,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9624.96,
+   "gross": -9425.0,
+   "spot": 24337.25,
+   "note": [
+    "Spot 24337.2 is 75 pts above the session average 24262.2 (need 66) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-04-29": [],
+ "2025-04-30": [],
+ "2025-05-02": [
+  {
+   "day": "2025-05-02",
+   "e": "11:00:00",
+   "x": "11:23:38",
+   "k": 24450.0,
+   "ot": "CE",
+   "ep": 186.19,
+   "xp": 161.88,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -16105.29,
+   "gross": -15801.5,
+   "spot": 24432.0,
+   "note": [
+    "Spot 24432.0 is 82 pts below the session average 24513.8 (need 64) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-05": [],
+ "2025-05-06": [],
+ "2025-05-07": [],
+ "2025-05-08": [],
+ "2025-05-09": [],
+ "2025-05-12": [
+  {
+   "day": "2025-05-12",
+   "e": "10:32:00",
+   "x": "11:02:00",
+   "k": 24700.0,
+   "ot": "PE",
+   "ep": 165.22,
+   "xp": 176.56,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 7055.03,
+   "gross": 7371.0,
+   "spot": 24709.5,
+   "note": [
+    "Spot 24709.5 is 63 pts above the session average 24646.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-05-12",
+   "e": "11:31:00",
+   "x": "12:01:00",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 184.53,
+   "xp": 194.01,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5818.59,
+   "gross": 6162.0,
+   "spot": 24735.5,
+   "note": [
+    "Spot 24735.5 is 66 pts above the session average 24669.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-05-12",
+   "e": "12:43:00",
+   "x": "13:13:00",
+   "k": 24800.0,
+   "ot": "PE",
+   "ep": 189.81,
+   "xp": 195.1,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3092.19,
+   "gross": 3438.5,
+   "spot": 24781.15,
+   "note": [
+    "Spot 24781.2 is 90 pts above the session average 24690.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-05-12",
+   "e": "13:38:00",
+   "x": "14:08:00",
+   "k": 24850.0,
+   "ot": "PE",
+   "ep": 211.18,
+   "xp": 203.3,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5484.81,
+   "gross": -5122.0,
+   "spot": 24833.3,
+   "note": [
+    "Spot 24833.3 is 120 pts above the session average 24713.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-13": [
+  {
+   "day": "2025-05-13",
+   "e": "10:35:00",
+   "x": "10:46:02",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 201.82,
+   "xp": 210.69,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5396.21,
+   "gross": 5765.5,
+   "spot": 24665.55,
+   "note": [
+    "Spot 24665.5 is 92 pts below the session average 24757.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-05-13",
+   "e": "12:39:00",
+   "x": "12:54:40",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 185.73,
+   "xp": 161.99,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15734.79,
+   "gross": -15431.0,
+   "spot": 24671.0,
+   "note": [
+    "Spot 24671.0 is 75 pts below the session average 24745.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-14": [
+  {
+   "day": "2025-05-14",
+   "e": "11:55:00",
+   "x": "12:25:00",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 91.61,
+   "xp": 100.73,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5728.24,
+   "gross": 5928.0,
+   "spot": 24641.05,
+   "note": [
+    "Spot 24641.0 is 71 pts below the session average 24712.2 (need 67) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-05-14",
+   "e": "12:45:00",
+   "x": "12:49:38",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 79.29,
+   "xp": 68.54,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7143.47,
+   "gross": -6987.5,
+   "spot": 24629.7,
+   "note": [
+    "Spot 24629.7 is 70 pts below the session average 24699.6 (need 67) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-05-14",
+   "e": "13:05:00",
+   "x": "13:18:28",
+   "k": 24600.0,
+   "ot": "CE",
+   "ep": 95.03,
+   "xp": 101.24,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 3835.1,
+   "gross": 4036.5,
+   "spot": 24619.55,
+   "note": [
+    "Spot 24619.5 is 71 pts below the session average 24690.3 (need 67) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-15": [
+  {
+   "day": "2025-05-15",
+   "e": "10:46:00",
+   "x": "10:46:18",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 122.43,
+   "xp": 106.3,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10700.24,
+   "gross": -10484.5,
+   "spot": 24733.95,
+   "note": [
+    "Spot 24734.0 is 146 pts above the session average 24588.2 (need 69) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-16": [],
+ "2025-05-19": [],
+ "2025-05-20": [
+  {
+   "day": "2025-05-20",
+   "e": "13:04:00",
+   "x": "13:16:38",
+   "k": 24800.0,
+   "ot": "CE",
+   "ep": 146.01,
+   "xp": 127.34,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12384.41,
+   "gross": -12135.5,
+   "spot": 24794.95,
+   "note": [
+    "Spot 24795.0 is 98 pts below the session average 24893.1 (need 83) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-21": [
+  {
+   "day": "2025-05-21",
+   "e": "10:30:00",
+   "x": "10:35:32",
+   "k": 24900.0,
+   "ot": "PE",
+   "ep": 123.89,
+   "xp": 107.97,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10566.25,
+   "gross": -10348.0,
+   "spot": 24893.65,
+   "note": [
+    "Spot 24893.7 is 79 pts above the session average 24814.7 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-22": [],
+ "2025-05-23": [
+  {
+   "day": "2025-05-23",
+   "e": "11:02:00",
+   "x": "11:32:00",
+   "k": 24900.0,
+   "ot": "PE",
+   "ep": 196.74,
+   "xp": 199.58,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1492.07,
+   "gross": 1846.0,
+   "spot": 24892.65,
+   "note": [
+    "Spot 24892.7 is 109 pts above the session average 24784.1 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-26": [
+  {
+   "day": "2025-05-26",
+   "e": "10:41:00",
+   "x": "11:11:00",
+   "k": 24950.0,
+   "ot": "CE",
+   "ep": 231.74,
+   "xp": 243.43,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 7179.58,
+   "gross": 7598.5,
+   "spot": 24936.9,
+   "note": [
+    "Spot 24936.9 is 89 pts below the session average 25025.9 (need 77) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-27": [
+  {
+   "day": "2025-05-27",
+   "e": "11:21:00",
+   "x": "11:25:26",
+   "k": 24900.0,
+   "ot": "PE",
+   "ep": 192.52,
+   "xp": 168.53,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15907.44,
+   "gross": -15593.5,
+   "spot": 24900.55,
+   "note": [
+    "Spot 24900.5 is 101 pts above the session average 24800.0 (need 79) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-05-28": [],
+ "2025-05-29": [],
+ "2025-05-30": [],
+ "2025-06-02": [
+  {
+   "day": "2025-06-02",
+   "e": "12:41:00",
+   "x": "13:11:00",
+   "k": 24700.0,
+   "ot": "PE",
+   "ep": 207.76,
+   "xp": 214.49,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3998.73,
+   "gross": 4374.5,
+   "spot": 24722.15,
+   "note": [
+    "Spot 24722.2 is 104 pts above the session average 24618.1 (need 66) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-02",
+   "e": "13:28:00",
+   "x": "13:58:00",
+   "k": 24700.0,
+   "ot": "PE",
+   "ep": 209.16,
+   "xp": 201.37,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5423.3,
+   "gross": -5063.5,
+   "spot": 24713.35,
+   "note": [
+    "Spot 24713.3 is 78 pts above the session average 24635.5 (need 66) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-03": [
+  {
+   "day": "2025-06-03",
+   "e": "10:32:00",
+   "x": "10:45:38",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 200.67,
+   "xp": 248.93,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 30952.31,
+   "gross": 31369.0,
+   "spot": 24738.6,
+   "note": [
+    "Spot 24738.6 is 67 pts above the session average 24671.4 (need 66) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-03",
+   "e": "12:57:00",
+   "x": "13:23:38",
+   "k": 24550.0,
+   "ot": "CE",
+   "ep": 212.83,
+   "xp": 185.08,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -18378.04,
+   "gross": -18037.5,
+   "spot": 24536.25,
+   "note": [
+    "Spot 24536.2 is 103 pts below the session average 24639.5 (need 66) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-03",
+   "e": "13:48:00",
+   "x": "14:18:00",
+   "k": 24550.0,
+   "ot": "CE",
+   "ep": 164.62,
+   "xp": 178.84,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 8924.36,
+   "gross": 9243.0,
+   "spot": 24546.7,
+   "note": [
+    "Spot 24546.7 is 74 pts below the session average 24621.0 (need 66) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-04": [],
+ "2025-06-05": [
+  {
+   "day": "2025-06-05",
+   "e": "12:19:00",
+   "x": "12:28:16",
+   "k": 24850.0,
+   "ot": "PE",
+   "ep": 62.45,
+   "xp": 76.87,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 9211.56,
+   "gross": 9373.0,
+   "spot": 24856.9,
+   "note": [
+    "Spot 24856.9 is 125 pts above the session average 24731.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-05",
+   "e": "12:47:00",
+   "x": "12:54:24",
+   "k": 24800.0,
+   "ot": "PE",
+   "ep": 47.01,
+   "xp": 49.68,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1612.52,
+   "gross": 1735.5,
+   "spot": 24823.75,
+   "note": [
+    "Spot 24823.8 is 79 pts above the session average 24744.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-06": [
+  {
+   "day": "2025-06-06",
+   "e": "10:53:00",
+   "x": "11:03:36",
+   "k": 24950.0,
+   "ot": "PE",
+   "ep": 179.85,
+   "xp": 157.07,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15102.92,
+   "gross": -14807.0,
+   "spot": 24931.45,
+   "note": [
+    "Spot 24931.5 is 160 pts above the session average 24771.5 (need 63) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-09": [],
+ "2025-06-10": [],
+ "2025-06-11": [],
+ "2025-06-12": [],
+ "2025-06-13": [
+  {
+   "day": "2025-06-13",
+   "e": "13:52:00",
+   "x": "14:22:00",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 186.69,
+   "xp": 192.47,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3414.88,
+   "gross": 3757.0,
+   "spot": 24737.25,
+   "note": [
+    "Spot 24737.2 is 66 pts above the session average 24671.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-16": [
+  {
+   "day": "2025-06-16",
+   "e": "10:37:00",
+   "x": "11:01:34",
+   "k": 24850.0,
+   "ot": "PE",
+   "ep": 137.51,
+   "xp": 119.71,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11806.89,
+   "gross": -11570.0,
+   "spot": 24846.45,
+   "note": [
+    "Spot 24846.5 is 72 pts above the session average 24774.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-17": [],
+ "2025-06-18": [
+  {
+   "day": "2025-06-18",
+   "e": "11:39:00",
+   "x": "12:09:00",
+   "k": 24800.0,
+   "ot": "CE",
+   "ep": 85.47,
+   "xp": 98.3,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 8144.57,
+   "gross": 8339.5,
+   "spot": 24791.65,
+   "note": [
+    "Spot 24791.7 is 79 pts below the session average 24870.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-18",
+   "e": "12:36:00",
+   "x": "12:49:36",
+   "k": 24800.0,
+   "ot": "CE",
+   "ep": 82.86,
+   "xp": 72.24,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7064.64,
+   "gross": -6903.0,
+   "spot": 24787.45,
+   "note": [
+    "Spot 24787.5 is 63 pts below the session average 24850.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-18",
+   "e": "13:58:00",
+   "x": "14:21:30",
+   "k": 24750.0,
+   "ot": "CE",
+   "ep": 101.16,
+   "xp": 101.41,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -40.91,
+   "gross": 162.5,
+   "spot": 24768.65,
+   "note": [
+    "Spot 24768.7 is 64 pts below the session average 24832.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-19": [],
+ "2025-06-20": [
+  {
+   "day": "2025-06-20",
+   "e": "10:36:00",
+   "x": "11:06:00",
+   "k": 25000.0,
+   "ot": "PE",
+   "ep": 144.0,
+   "xp": 138.57,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -3791.84,
+   "gross": -3529.5,
+   "spot": 25022.5,
+   "note": [
+    "Spot 25022.5 is 127 pts above the session average 24895.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-20",
+   "e": "11:21:00",
+   "x": "11:39:40",
+   "k": 25000.0,
+   "ot": "PE",
+   "ep": 141.54,
+   "xp": 123.48,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11981.78,
+   "gross": -11739.0,
+   "spot": 25009.0,
+   "note": [
+    "Spot 25009.0 is 73 pts above the session average 24936.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-23": [
+  {
+   "day": "2025-06-23",
+   "e": "13:34:00",
+   "x": "14:02:38",
+   "k": 25050.0,
+   "ot": "PE",
+   "ep": 149.28,
+   "xp": 130.68,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12344.03,
+   "gross": -12090.0,
+   "spot": 25026.85,
+   "note": [
+    "Spot 25026.8 is 101 pts above the session average 24926.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-24": [
+  {
+   "day": "2025-06-24",
+   "e": "11:42:00",
+   "x": "12:06:34",
+   "k": 25300.0,
+   "ot": "PE",
+   "ep": 118.36,
+   "xp": 103.56,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9831.13,
+   "gross": -9620.0,
+   "spot": 25282.1,
+   "note": [
+    "Spot 25282.1 is 61 pts above the session average 25220.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-06-24",
+   "e": "13:23:00",
+   "x": "13:24:32",
+   "k": 25150.0,
+   "ot": "CE",
+   "ep": 150.24,
+   "xp": 131.27,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12585.55,
+   "gross": -12330.5,
+   "spot": 25174.55,
+   "note": [
+    "Spot 25174.5 is 61 pts below the session average 25235.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-06-25": [],
+ "2025-06-26": [],
+ "2025-06-27": [],
+ "2025-06-30": [
+  {
+   "day": "2025-06-30",
+   "e": "13:58:00",
+   "x": "14:28:00",
+   "k": 25500.0,
+   "ot": "CE",
+   "ep": 129.72,
+   "xp": 129.92,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -117.36,
+   "gross": 130.0,
+   "spot": 25486.5,
+   "note": [
+    "Spot 25486.5 is 70 pts below the session average 25556.4 (need 66) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-01": [],
+ "2025-07-02": [
+  {
+   "day": "2025-07-02",
+   "e": "13:33:00",
+   "x": "13:41:36",
+   "k": 25400.0,
+   "ot": "CE",
+   "ep": 84.57,
+   "xp": 73.23,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7534.37,
+   "gross": -7371.0,
+   "spot": 25411.85,
+   "note": [
+    "Spot 25411.8 is 89 pts below the session average 25500.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-02",
+   "e": "13:58:00",
+   "x": "14:21:34",
+   "k": 25400.0,
+   "ot": "CE",
+   "ep": 76.48,
+   "xp": 78.94,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1430.87,
+   "gross": 1599.0,
+   "spot": 25403.35,
+   "note": [
+    "Spot 25403.3 is 88 pts below the session average 25491.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-03": [],
+ "2025-07-04": [
+  {
+   "day": "2025-07-04",
+   "e": "12:01:00",
+   "x": "12:31:00",
+   "k": 25350.0,
+   "ot": "CE",
+   "ep": 145.76,
+   "xp": 153.14,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 4515.96,
+   "gross": 4797.0,
+   "spot": 25341.1,
+   "note": [
+    "Spot 25341.1 is 61 pts below the session average 25401.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-07": [],
+ "2025-07-08": [],
+ "2025-07-09": [],
+ "2025-07-10": [],
+ "2025-07-11": [
+  {
+   "day": "2025-07-11",
+   "e": "10:51:00",
+   "x": "11:04:00",
+   "k": 25200.0,
+   "ot": "CE",
+   "ep": 143.9,
+   "xp": 125.94,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11920.54,
+   "gross": -11674.0,
+   "spot": 25199.0,
+   "note": [
+    "Spot 25199.0 is 68 pts below the session average 25266.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-14": [],
+ "2025-07-15": [
+  {
+   "day": "2025-07-15",
+   "e": "11:11:00",
+   "x": "11:41:00",
+   "k": 25200.0,
+   "ot": "PE",
+   "ep": 67.98,
+   "xp": 62.74,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -3551.42,
+   "gross": -3406.0,
+   "spot": 25221.9,
+   "note": [
+    "Spot 25221.9 is 80 pts above the session average 25142.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-16": [],
+ "2025-07-17": [],
+ "2025-07-18": [
+  {
+   "day": "2025-07-18",
+   "e": "10:36:00",
+   "x": "11:06:00",
+   "k": 24950.0,
+   "ot": "CE",
+   "ep": 152.35,
+   "xp": 153.68,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 580.86,
+   "gross": 864.5,
+   "spot": 24949.9,
+   "note": [
+    "Spot 24949.9 is 79 pts below the session average 25028.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-21": [
+  {
+   "day": "2025-07-21",
+   "e": "10:37:00",
+   "x": "10:56:40",
+   "k": 25050.0,
+   "ot": "PE",
+   "ep": 92.97,
+   "xp": 91.99,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -826.25,
+   "gross": -637.0,
+   "spot": 25054.4,
+   "note": [
+    "Spot 25054.4 is 60 pts above the session average 24994.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-22": [],
+ "2025-07-23": [],
+ "2025-07-24": [
+  {
+   "day": "2025-07-24",
+   "e": "11:40:00",
+   "x": "11:50:28",
+   "k": 25100.0,
+   "ot": "CE",
+   "ep": 35.35,
+   "xp": 35.1,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -263.86,
+   "gross": -162.5,
+   "spot": 25102.2,
+   "note": [
+    "Spot 25102.2 is 63 pts below the session average 25165.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-24",
+   "e": "12:10:00",
+   "x": "12:20:32",
+   "k": 25050.0,
+   "ot": "CE",
+   "ep": 33.99,
+   "xp": 43.13,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5830.01,
+   "gross": 5941.0,
+   "spot": 25038.4,
+   "note": [
+    "Spot 25038.4 is 112 pts below the session average 25150.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-24",
+   "e": "12:42:00",
+   "x": "12:47:26",
+   "k": 25050.0,
+   "ot": "CE",
+   "ep": 49.88,
+   "xp": 49.77,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -195.43,
+   "gross": -71.5,
+   "spot": 25074.95,
+   "note": [
+    "Spot 25075.0 is 62 pts below the session average 25137.2 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-25": [
+  {
+   "day": "2025-07-25",
+   "e": "12:29:00",
+   "x": "12:59:00",
+   "k": 24800.0,
+   "ot": "CE",
+   "ep": 154.76,
+   "xp": 163.68,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5501.17,
+   "gross": 5798.0,
+   "spot": 24823.35,
+   "note": [
+    "Spot 24823.3 is 61 pts below the session average 24883.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-28": [
+  {
+   "day": "2025-07-28",
+   "e": "12:55:00",
+   "x": "13:02:28",
+   "k": 24750.0,
+   "ot": "CE",
+   "ep": 117.15,
+   "xp": 102.14,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9965.5,
+   "gross": -9756.5,
+   "spot": 24746.65,
+   "note": [
+    "Spot 24746.7 is 61 pts below the session average 24808.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-28",
+   "e": "13:23:00",
+   "x": "13:33:32",
+   "k": 24700.0,
+   "ot": "CE",
+   "ep": 123.54,
+   "xp": 107.98,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10332.16,
+   "gross": -10114.0,
+   "spot": 24707.5,
+   "note": [
+    "Spot 24707.5 is 90 pts below the session average 24798.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-29": [
+  {
+   "day": "2025-07-29",
+   "e": "13:40:00",
+   "x": "13:53:26",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 70.39,
+   "xp": 61.44,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -5962.0,
+   "gross": -5817.5,
+   "spot": 24758.4,
+   "note": [
+    "Spot 24758.4 is 73 pts above the session average 24685.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-07-30": [],
+ "2025-07-31": [
+  {
+   "day": "2025-07-31",
+   "e": "11:10:00",
+   "x": "11:16:40",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 46.91,
+   "xp": 46.37,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -469.82,
+   "gross": -351.0,
+   "spot": 24758.8,
+   "note": [
+    "Spot 24758.8 is 61 pts above the session average 24697.4 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-31",
+   "e": "11:39:00",
+   "x": "11:42:26",
+   "k": 24800.0,
+   "ot": "PE",
+   "ep": 53.3,
+   "xp": 46.28,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4683.58,
+   "gross": -4563.0,
+   "spot": 24790.55,
+   "note": [
+    "Spot 24790.5 is 78 pts above the session average 24712.9 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-31",
+   "e": "11:57:30",
+   "x": "12:10:32",
+   "k": 24800.0,
+   "ot": "PE",
+   "ep": 43.74,
+   "xp": 58.28,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 9318.24,
+   "gross": 9451.0,
+   "spot": 24804.6,
+   "note": [
+    "Spot 24804.6 is 81 pts above the session average 24723.7 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-31",
+   "e": "12:26:00",
+   "x": "12:33:36",
+   "k": 24850.0,
+   "ot": "PE",
+   "ep": 52.39,
+   "xp": 45.51,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4591.35,
+   "gross": -4472.0,
+   "spot": 24841.55,
+   "note": [
+    "Spot 24841.5 is 106 pts above the session average 24735.8 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-07-31",
+   "e": "12:56:00",
+   "x": "12:57:28",
+   "k": 24850.0,
+   "ot": "PE",
+   "ep": 32.29,
+   "xp": 27.85,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -2977.42,
+   "gross": -2886.0,
+   "spot": 24874.15,
+   "note": [
+    "Spot 24874.2 is 122 pts above the session average 24752.1 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-08-01": [],
+ "2025-08-04": [],
+ "2025-08-05": [],
+ "2025-08-06": [],
+ "2025-08-07": [],
+ "2025-08-08": [],
+ "2025-08-11": [
+  {
+   "day": "2025-08-11",
+   "e": "13:46:00",
+   "x": "14:05:34",
+   "k": 24500.0,
+   "ot": "PE",
+   "ep": 94.73,
+   "xp": 82.86,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7893.87,
+   "gross": -7715.5,
+   "spot": 24505.1,
+   "note": [
+    "Spot 24505.1 is 65 pts above the session average 24440.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-08-12": [
+  {
+   "day": "2025-08-12",
+   "e": "11:14:00",
+   "x": "11:20:30",
+   "k": 24550.0,
+   "ot": "CE",
+   "ep": 103.47,
+   "xp": 116.07,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 7967.62,
+   "gross": 8190.0,
+   "spot": 24547.15,
+   "note": [
+    "Spot 24547.2 is 73 pts below the session average 24620.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-08-13": [],
+ "2025-08-14": [],
+ "2025-08-18": [
+  {
+   "day": "2025-08-18",
+   "e": "12:20:00",
+   "x": "12:50:00",
+   "k": 24900.0,
+   "ot": "CE",
+   "ep": 131.48,
+   "xp": 137.52,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3668.64,
+   "gross": 3926.0,
+   "spot": 24884.65,
+   "note": [
+    "Spot 24884.7 is 78 pts below the session average 24962.2 (need 62) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-08-19": [
+  {
+   "day": "2025-08-19",
+   "e": "12:26:00",
+   "x": "12:56:00",
+   "k": 25000.0,
+   "ot": "PE",
+   "ep": 81.1,
+   "xp": 77.76,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -2339.01,
+   "gross": -2171.0,
+   "spot": 24992.05,
+   "note": [
+    "Spot 24992.0 is 63 pts above the session average 24929.5 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-08-20": [],
+ "2025-08-21": [],
+ "2025-08-22": [],
+ "2025-08-25": [],
+ "2025-08-26": [],
+ "2025-08-28": [
+  {
+   "day": "2025-08-28",
+   "e": "11:04:00",
+   "x": "11:05:36",
+   "k": 24650.0,
+   "ot": "PE",
+   "ep": 40.98,
+   "xp": 35.36,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3756.34,
+   "gross": -3653.0,
+   "spot": 24655.85,
+   "note": [
+    "Spot 24655.8 is 69 pts above the session average 24586.4 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-08-29": [],
+ "2025-09-01": [],
+ "2025-09-02": [],
+ "2025-09-03": [],
+ "2025-09-04": [
+  {
+   "day": "2025-09-04",
+   "e": "12:29:00",
+   "x": "12:50:36",
+   "k": 24800.0,
+   "ot": "CE",
+   "ep": 109.61,
+   "xp": 126.09,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10475.31,
+   "gross": 10712.0,
+   "spot": 24777.05,
+   "note": [
+    "Spot 24777.0 is 67 pts below the session average 24843.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-09-05": [
+  {
+   "day": "2025-09-05",
+   "e": "10:39:00",
+   "x": "10:41:18",
+   "k": 24700.0,
+   "ot": "CE",
+   "ep": 95.83,
+   "xp": 95.54,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -383.02,
+   "gross": -188.5,
+   "spot": 24693.9,
+   "note": [
+    "Spot 24693.9 is 61 pts below the session average 24754.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-09-05",
+   "e": "10:58:00",
+   "x": "11:09:34",
+   "k": 24700.0,
+   "ot": "CE",
+   "ep": 93.02,
+   "xp": 93.01,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -197.04,
+   "gross": -6.5,
+   "spot": 24681.75,
+   "note": [
+    "Spot 24681.8 is 61 pts below the session average 24743.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-09-05",
+   "e": "12:21:00",
+   "x": "12:34:40",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 102.47,
+   "xp": 89.55,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8586.99,
+   "gross": -8398.0,
+   "spot": 24651.55,
+   "note": [
+    "Spot 24651.5 is 62 pts below the session average 24713.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-09-05",
+   "e": "12:55:00",
+   "x": "13:02:36",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 92.92,
+   "xp": 94.72,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 977.36,
+   "gross": 1170.0,
+   "spot": 24634.3,
+   "note": [
+    "Spot 24634.3 is 69 pts below the session average 24702.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-09-08": [],
+ "2025-09-09": [],
+ "2025-09-10": [],
+ "2025-09-11": [],
+ "2025-09-12": [],
+ "2025-09-15": [],
+ "2025-09-16": [],
+ "2025-09-17": [],
+ "2025-09-18": [],
+ "2025-09-19": [],
+ "2025-09-22": [],
+ "2025-09-23": [
+  {
+   "day": "2025-09-23",
+   "e": "12:42:00",
+   "x": "12:46:28",
+   "k": 25200.0,
+   "ot": "PE",
+   "ep": 27.11,
+   "xp": 33.47,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 4037.08,
+   "gross": 4134.0,
+   "spot": 25205.5,
+   "note": [
+    "Spot 25205.5 is 68 pts above the session average 25137.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-09-24": [],
+ "2025-09-25": [],
+ "2025-09-26": [
+  {
+   "day": "2025-09-26",
+   "e": "13:39:00",
+   "x": "13:50:40",
+   "k": 24700.0,
+   "ot": "CE",
+   "ep": 120.82,
+   "xp": 104.97,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10516.11,
+   "gross": -10302.5,
+   "spot": 24714.3,
+   "note": [
+    "Spot 24714.3 is 60 pts below the session average 24774.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-09-29": [
+  {
+   "day": "2025-09-29",
+   "e": "11:45:00",
+   "x": "11:46:40",
+   "k": 24650.0,
+   "ot": "CE",
+   "ep": 120.37,
+   "xp": 104.77,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10353.22,
+   "gross": -10140.0,
+   "spot": 24672.25,
+   "note": [
+    "Spot 24672.2 is 68 pts below the session average 24740.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-09-30": [],
+ "2025-10-01": [
+  {
+   "day": "2025-10-01",
+   "e": "11:39:00",
+   "x": "11:44:38",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 93.52,
+   "xp": 81.59,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7930.93,
+   "gross": -7754.5,
+   "spot": 24742.1,
+   "note": [
+    "Spot 24742.1 is 66 pts above the session average 24676.3 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-01",
+   "e": "12:02:00",
+   "x": "12:32:00",
+   "k": 24800.0,
+   "ot": "PE",
+   "ep": 96.64,
+   "xp": 101.18,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2749.2,
+   "gross": 2951.0,
+   "spot": 24790.75,
+   "note": [
+    "Spot 24790.8 is 101 pts above the session average 24690.0 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-01",
+   "e": "13:36:00",
+   "x": "14:06:00",
+   "k": 24800.0,
+   "ot": "PE",
+   "ep": 91.66,
+   "xp": 89.15,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1816.82,
+   "gross": -1631.5,
+   "spot": 24783.1,
+   "note": [
+    "Spot 24783.1 is 62 pts above the session average 24720.9 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-03": [],
+ "2025-10-06": [
+  {
+   "day": "2025-10-06",
+   "e": "13:14:00",
+   "x": "13:29:38",
+   "k": 25050.0,
+   "ot": "PE",
+   "ep": 48.72,
+   "xp": 42.05,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4449.45,
+   "gross": -4335.5,
+   "spot": 25054.65,
+   "note": [
+    "Spot 25054.7 is 70 pts above the session average 24984.9 (need 66) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-06",
+   "e": "13:45:00",
+   "x": "13:53:26",
+   "k": 25050.0,
+   "ot": "PE",
+   "ep": 40.23,
+   "xp": 46.13,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 3718.44,
+   "gross": 3835.0,
+   "spot": 25074.3,
+   "note": [
+    "Spot 25074.3 is 80 pts above the session average 24994.3 (need 66) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-07": [],
+ "2025-10-08": [
+  {
+   "day": "2025-10-08",
+   "e": "11:12:00",
+   "x": "11:18:38",
+   "k": 25050.0,
+   "ot": "CE",
+   "ep": 126.81,
+   "xp": 109.83,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11258.43,
+   "gross": -11037.0,
+   "spot": 25060.3,
+   "note": [
+    "Spot 25060.3 is 77 pts below the session average 25137.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-09": [
+  {
+   "day": "2025-10-09",
+   "e": "11:16:00",
+   "x": "11:35:40",
+   "k": 25150.0,
+   "ot": "PE",
+   "ep": 73.96,
+   "xp": 64.67,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6188.08,
+   "gross": -6038.5,
+   "spot": 25149.1,
+   "note": [
+    "Spot 25149.1 is 66 pts above the session average 25082.7 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-10": [],
+ "2025-10-13": [],
+ "2025-10-14": [
+  {
+   "day": "2025-10-14",
+   "e": "11:30:00",
+   "x": "11:32:02",
+   "k": 25150.0,
+   "ot": "CE",
+   "ep": 45.45,
+   "xp": 39.49,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3983.8,
+   "gross": -3874.0,
+   "spot": 25141.55,
+   "note": [
+    "Spot 25141.5 is 72 pts below the session average 25213.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-14",
+   "e": "11:51:00",
+   "x": "11:57:26",
+   "k": 25150.0,
+   "ot": "CE",
+   "ep": 44.8,
+   "xp": 46.38,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 908.79,
+   "gross": 1027.0,
+   "spot": 25143.75,
+   "note": [
+    "Spot 25143.8 is 60 pts below the session average 25203.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-14",
+   "e": "12:15:00",
+   "x": "12:21:38",
+   "k": 25100.0,
+   "ot": "CE",
+   "ep": 54.86,
+   "xp": 47.71,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4770.32,
+   "gross": -4647.5,
+   "spot": 25118.35,
+   "note": [
+    "Spot 25118.3 is 77 pts below the session average 25195.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-14",
+   "e": "12:37:00",
+   "x": "12:39:32",
+   "k": 25100.0,
+   "ot": "CE",
+   "ep": 39.22,
+   "xp": 33.84,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3597.92,
+   "gross": -3497.0,
+   "spot": 25100.3,
+   "note": [
+    "Spot 25100.3 is 86 pts below the session average 25186.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-15": [
+  {
+   "day": "2025-10-15",
+   "e": "13:34:00",
+   "x": "14:04:00",
+   "k": 25350.0,
+   "ot": "PE",
+   "ep": 76.83,
+   "xp": 88.35,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 7308.02,
+   "gross": 7488.0,
+   "spot": 25355.0,
+   "note": [
+    "Spot 25355.0 is 66 pts above the session average 25288.7 (need 63) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-16": [
+  {
+   "day": "2025-10-16",
+   "e": "13:40:00",
+   "x": "14:07:28",
+   "k": 25550.0,
+   "ot": "PE",
+   "ep": 81.86,
+   "xp": 71.44,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6933.34,
+   "gross": -6773.0,
+   "spot": 25527.4,
+   "note": [
+    "Spot 25527.4 is 60 pts above the session average 25467.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-17": [
+  {
+   "day": "2025-10-17",
+   "e": "10:38:00",
+   "x": "10:51:36",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 91.01,
+   "xp": 79.49,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7661.07,
+   "gross": -7488.0,
+   "spot": 25683.8,
+   "note": [
+    "Spot 25683.8 is 60 pts above the session average 25623.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-17",
+   "e": "11:07:00",
+   "x": "11:22:40",
+   "k": 25750.0,
+   "ot": "PE",
+   "ep": 82.16,
+   "xp": 71.59,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7031.12,
+   "gross": -6870.5,
+   "spot": 25744.6,
+   "note": [
+    "Spot 25744.6 is 99 pts above the session average 25645.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-20": [],
+ "2025-10-23": [],
+ "2025-10-24": [
+  {
+   "day": "2025-10-24",
+   "e": "13:38:00",
+   "x": "13:39:38",
+   "k": 25750.0,
+   "ot": "CE",
+   "ep": 118.86,
+   "xp": 103.32,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10311.97,
+   "gross": -10101.0,
+   "spot": 25765.3,
+   "note": [
+    "Spot 25765.3 is 73 pts below the session average 25837.9 (need 62) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-27": [],
+ "2025-10-28": [
+  {
+   "day": "2025-10-28",
+   "e": "10:37:00",
+   "x": "10:39:40",
+   "k": 25900.0,
+   "ot": "CE",
+   "ep": 59.28,
+   "xp": 51.64,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -5095.02,
+   "gross": -4966.0,
+   "spot": 25884.05,
+   "note": [
+    "Spot 25884.0 is 71 pts below the session average 25955.2 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-10-28",
+   "e": "11:00:00",
+   "x": "11:03:36",
+   "k": 25850.0,
+   "ot": "CE",
+   "ep": 69.38,
+   "xp": 59.41,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6622.17,
+   "gross": -6480.5,
+   "spot": 25862.5,
+   "note": [
+    "Spot 25862.5 is 76 pts below the session average 25938.1 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-10-29": [],
+ "2025-10-30": [],
+ "2025-10-31": [
+  {
+   "day": "2025-10-31",
+   "e": "10:42:00",
+   "x": "11:00:38",
+   "k": 25800.0,
+   "ot": "CE",
+   "ep": 136.06,
+   "xp": 119.1,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11259.71,
+   "gross": -11024.0,
+   "spot": 25803.55,
+   "note": [
+    "Spot 25803.5 is 78 pts below the session average 25881.6 (need 64) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-03": [],
+ "2025-11-04": [],
+ "2025-11-06": [
+  {
+   "day": "2025-11-06",
+   "e": "10:43:00",
+   "x": "11:10:40",
+   "k": 25550.0,
+   "ot": "CE",
+   "ep": 130.03,
+   "xp": 137.31,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 4475.33,
+   "gross": 4732.0,
+   "spot": 25527.55,
+   "note": [
+    "Spot 25527.5 is 65 pts below the session average 25593.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-07": [
+  {
+   "day": "2025-11-07",
+   "e": "11:37:00",
+   "x": "12:02:36",
+   "k": 25450.0,
+   "ot": "PE",
+   "ep": 81.05,
+   "xp": 82.52,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 781.56,
+   "gross": 955.5,
+   "spot": 25455.35,
+   "note": [
+    "Spot 25455.3 is 87 pts above the session average 25368.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-11-07",
+   "e": "12:24:00",
+   "x": "12:37:30",
+   "k": 25450.0,
+   "ot": "PE",
+   "ep": 84.42,
+   "xp": 73.91,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6995.68,
+   "gross": -6831.5,
+   "spot": 25450.15,
+   "note": [
+    "Spot 25450.2 is 62 pts above the session average 25387.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-11-07",
+   "e": "12:55:00",
+   "x": "13:25:00",
+   "k": 25500.0,
+   "ot": "PE",
+   "ep": 94.93,
+   "xp": 87.5,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5013.72,
+   "gross": -4829.5,
+   "spot": 25477.7,
+   "note": [
+    "Spot 25477.7 is 78 pts above the session average 25399.4 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-10": [],
+ "2025-11-11": [
+  {
+   "day": "2025-11-11",
+   "e": "12:38:00",
+   "x": "12:43:34",
+   "k": 25600.0,
+   "ot": "PE",
+   "ep": 46.11,
+   "xp": 49.58,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2132.91,
+   "gross": 2255.5,
+   "spot": 25579.4,
+   "note": [
+    "Spot 25579.4 is 72 pts above the session average 25507.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-12": [],
+ "2025-11-13": [
+  {
+   "day": "2025-11-13",
+   "e": "11:11:00",
+   "x": "11:41:00",
+   "k": 25950.0,
+   "ot": "PE",
+   "ep": 96.94,
+   "xp": 98.84,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1036.04,
+   "gross": 1235.0,
+   "spot": 25966.0,
+   "note": [
+    "Spot 25966.0 is 69 pts above the session average 25896.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-14": [],
+ "2025-11-17": [],
+ "2025-11-18": [],
+ "2025-11-19": [
+  {
+   "day": "2025-11-19",
+   "e": "12:38:00",
+   "x": "13:08:00",
+   "k": 26000.0,
+   "ot": "PE",
+   "ep": 121.98,
+   "xp": 117.14,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -3375.14,
+   "gross": -3146.0,
+   "spot": 26018.15,
+   "note": [
+    "Spot 26018.2 is 67 pts above the session average 25951.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-20": [
+  {
+   "day": "2025-11-20",
+   "e": "13:35:00",
+   "x": "13:52:38",
+   "k": 26200.0,
+   "ot": "PE",
+   "ep": 111.77,
+   "xp": 97.85,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9250.07,
+   "gross": -9048.0,
+   "spot": 26200.05,
+   "note": [
+    "Spot 26200.0 is 65 pts above the session average 26135.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-21": [
+  {
+   "day": "2025-11-21",
+   "e": "12:57:00",
+   "x": "13:27:00",
+   "k": 26150.0,
+   "ot": "PE",
+   "ep": 84.02,
+   "xp": 119.43,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 22795.62,
+   "gross": 23016.5,
+   "spot": 26174.45,
+   "note": [
+    "Spot 26174.5 is 66 pts above the session average 26108.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-24": [],
+ "2025-11-25": [],
+ "2025-11-26": [
+  {
+   "day": "2025-11-26",
+   "e": "10:53:00",
+   "x": "11:23:00",
+   "k": 26100.0,
+   "ot": "PE",
+   "ep": 107.25,
+   "xp": 103.47,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -2664.76,
+   "gross": -2457.0,
+   "spot": 26115.4,
+   "note": [
+    "Spot 26115.4 is 63 pts above the session average 26052.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-11-26",
+   "e": "12:15:00",
+   "x": "12:45:00",
+   "k": 26150.0,
+   "ot": "PE",
+   "ep": 113.13,
+   "xp": 110.93,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1648.79,
+   "gross": -1430.0,
+   "spot": 26156.95,
+   "note": [
+    "Spot 26157.0 is 69 pts above the session average 26087.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-11-26",
+   "e": "13:14:00",
+   "x": "13:41:36",
+   "k": 26200.0,
+   "ot": "PE",
+   "ep": 127.16,
+   "xp": 126.13,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -911.38,
+   "gross": -669.5,
+   "spot": 26183.25,
+   "note": [
+    "Spot 26183.2 is 76 pts above the session average 26107.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-27": [
+  {
+   "day": "2025-11-27",
+   "e": "13:20:00",
+   "x": "13:24:34",
+   "k": 26200.0,
+   "ot": "CE",
+   "ep": 115.14,
+   "xp": 100.58,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9670.46,
+   "gross": -9464.0,
+   "spot": 26183.95,
+   "note": [
+    "Spot 26184.0 is 76 pts below the session average 26259.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-11-27",
+   "e": "13:47:00",
+   "x": "14:02:38",
+   "k": 26150.0,
+   "ot": "CE",
+   "ep": 134.45,
+   "xp": 137.0,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1399.92,
+   "gross": 1657.5,
+   "spot": 26158.3,
+   "note": [
+    "Spot 26158.3 is 91 pts below the session average 26249.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-11-28": [],
+ "2025-12-01": [
+  {
+   "day": "2025-12-01",
+   "e": "11:52:00",
+   "x": "12:03:36",
+   "k": 26200.0,
+   "ot": "CE",
+   "ep": 76.32,
+   "xp": 76.91,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 217.95,
+   "gross": 383.5,
+   "spot": 26195.6,
+   "note": [
+    "Spot 26195.6 is 67 pts below the session average 26263.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-01",
+   "e": "12:22:00",
+   "x": "12:43:02",
+   "k": 26150.0,
+   "ot": "CE",
+   "ep": 93.07,
+   "xp": 80.27,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8494.65,
+   "gross": -8320.0,
+   "spot": 26169.95,
+   "note": [
+    "Spot 26170.0 is 81 pts below the session average 26251.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-01",
+   "e": "12:58:30",
+   "x": "13:21:36",
+   "k": 26150.0,
+   "ot": "CE",
+   "ep": 92.01,
+   "xp": 93.05,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 485.71,
+   "gross": 676.0,
+   "spot": 26171.2,
+   "note": [
+    "Spot 26171.2 is 67 pts below the session average 26237.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-02": [],
+ "2025-12-03": [],
+ "2025-12-04": [
+  {
+   "day": "2025-12-04",
+   "e": "10:43:00",
+   "x": "11:13:00",
+   "k": 26100.0,
+   "ot": "PE",
+   "ep": 100.16,
+   "xp": 108.94,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5494.49,
+   "gross": 5707.0,
+   "spot": 26093.55,
+   "note": [
+    "Spot 26093.5 is 66 pts above the session average 26027.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-05": [
+  {
+   "day": "2025-12-05",
+   "e": "11:01:00",
+   "x": "11:11:40",
+   "k": 26150.0,
+   "ot": "PE",
+   "ep": 88.24,
+   "xp": 77.01,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7468.67,
+   "gross": -7299.5,
+   "spot": 26128.2,
+   "note": [
+    "Spot 26128.2 is 62 pts above the session average 26065.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-05",
+   "e": "11:28:00",
+   "x": "11:58:00",
+   "k": 26150.0,
+   "ot": "PE",
+   "ep": 78.84,
+   "xp": 76.92,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1414.3,
+   "gross": -1248.0,
+   "spot": 26142.0,
+   "note": [
+    "Spot 26142.0 is 61 pts above the session average 26080.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-05",
+   "e": "12:43:00",
+   "x": "13:13:00",
+   "k": 26200.0,
+   "ot": "PE",
+   "ep": 79.9,
+   "xp": 78.56,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1039.66,
+   "gross": -871.0,
+   "spot": 26184.5,
+   "note": [
+    "Spot 26184.5 is 80 pts above the session average 26104.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-05",
+   "e": "13:31:00",
+   "x": "14:01:00",
+   "k": 26200.0,
+   "ot": "PE",
+   "ep": 75.07,
+   "xp": 83.53,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5325.55,
+   "gross": 5499.0,
+   "spot": 26191.95,
+   "note": [
+    "Spot 26192.0 is 71 pts above the session average 26120.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-08": [
+  {
+   "day": "2025-12-08",
+   "e": "12:36:00",
+   "x": "13:06:00",
+   "k": 26000.0,
+   "ot": "CE",
+   "ep": 102.72,
+   "xp": 108.99,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3862.18,
+   "gross": 4075.5,
+   "spot": 26017.7,
+   "note": [
+    "Spot 26017.7 is 64 pts below the session average 26081.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-08",
+   "e": "13:39:00",
+   "x": "14:03:34",
+   "k": 25900.0,
+   "ot": "CE",
+   "ep": 102.67,
+   "xp": 89.84,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8528.91,
+   "gross": -8339.5,
+   "spot": 25917.2,
+   "note": [
+    "Spot 25917.2 is 144 pts below the session average 26061.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-09": [
+  {
+   "day": "2025-12-09",
+   "e": "11:26:00",
+   "x": "11:28:30",
+   "k": 25850.0,
+   "ot": "PE",
+   "ep": 36.46,
+   "xp": 40.1,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2258.07,
+   "gross": 2366.0,
+   "spot": 25864.55,
+   "note": [
+    "Spot 25864.5 is 62 pts above the session average 25802.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-09",
+   "e": "12:12:00",
+   "x": "12:22:30",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 41.13,
+   "xp": 35.52,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3750.08,
+   "gross": -3646.5,
+   "spot": 25887.8,
+   "note": [
+    "Spot 25887.8 is 71 pts above the session average 25816.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-09",
+   "e": "12:37:30",
+   "x": "12:40:30",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 35.1,
+   "xp": 44.4,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5932.1,
+   "gross": 6045.0,
+   "spot": 25898.15,
+   "note": [
+    "Spot 25898.2 is 71 pts above the session average 25827.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-10": [
+  {
+   "day": "2025-12-10",
+   "e": "12:44:00",
+   "x": "13:14:00",
+   "k": 25750.0,
+   "ot": "CE",
+   "ep": 158.83,
+   "xp": 175.76,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 10691.4,
+   "gross": 11004.5,
+   "spot": 25772.4,
+   "note": [
+    "Spot 25772.4 is 97 pts below the session average 25868.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-11": [
+  {
+   "day": "2025-12-11",
+   "e": "10:38:00",
+   "x": "11:07:32",
+   "k": 25850.0,
+   "ot": "PE",
+   "ep": 103.42,
+   "xp": 126.62,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 14844.46,
+   "gross": 15080.0,
+   "spot": 25830.35,
+   "note": [
+    "Spot 25830.3 is 62 pts above the session average 25767.9 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-11",
+   "e": "12:11:00",
+   "x": "12:27:40",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 103.02,
+   "xp": 89.95,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8685.15,
+   "gross": -8495.5,
+   "spot": 25877.05,
+   "note": [
+    "Spot 25877.0 is 79 pts above the session average 25798.2 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-11",
+   "e": "12:43:00",
+   "x": "13:13:00",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 97.65,
+   "xp": 116.54,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 12057.24,
+   "gross": 12278.5,
+   "spot": 25891.1,
+   "note": [
+    "Spot 25891.1 is 79 pts above the session average 25812.3 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-11",
+   "e": "13:55:00",
+   "x": "14:09:18",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 95.33,
+   "xp": 99.71,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2647.42,
+   "gross": 2847.0,
+   "spot": 25890.9,
+   "note": [
+    "Spot 25890.9 is 62 pts above the session average 25828.7 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-12": [],
+ "2025-12-15": [],
+ "2025-12-16": [],
+ "2025-12-17": [],
+ "2025-12-18": [
+  {
+   "day": "2025-12-18",
+   "e": "10:41:00",
+   "x": "11:11:00",
+   "k": 25850.0,
+   "ot": "PE",
+   "ep": 91.51,
+   "xp": 95.96,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2698.72,
+   "gross": 2892.5,
+   "spot": 25846.1,
+   "note": [
+    "Spot 25846.1 is 61 pts above the session average 25785.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-18",
+   "e": "12:44:00",
+   "x": "13:14:00",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 90.61,
+   "xp": 92.98,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1350.71,
+   "gross": 1540.5,
+   "spot": 25892.05,
+   "note": [
+    "Spot 25892.0 is 64 pts above the session average 25828.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2025-12-19": [],
+ "2025-12-22": [],
+ "2025-12-23": [],
+ "2025-12-24": [],
+ "2025-12-26": [],
+ "2025-12-29": [],
+ "2025-12-30": [],
+ "2025-12-31": [
+  {
+   "day": "2025-12-31",
+   "e": "12:30:00",
+   "x": "12:48:28",
+   "k": 26100.0,
+   "ot": "PE",
+   "ep": 83.97,
+   "xp": 73.49,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6975.52,
+   "gross": -6812.0,
+   "spot": 26095.55,
+   "note": [
+    "Spot 26095.5 is 60 pts above the session average 26035.2 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-31",
+   "e": "13:03:30",
+   "x": "13:33:30",
+   "k": 26150.0,
+   "ot": "PE",
+   "ep": 88.7,
+   "xp": 85.47,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -2279.36,
+   "gross": -2099.5,
+   "spot": 26147.4,
+   "note": [
+    "Spot 26147.4 is 99 pts above the session average 26048.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2025-12-31",
+   "e": "13:56:00",
+   "x": "14:26:00",
+   "k": 26150.0,
+   "ot": "PE",
+   "ep": 85.37,
+   "xp": 84.28,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -885.9,
+   "gross": -708.5,
+   "spot": 26157.6,
+   "note": [
+    "Spot 26157.6 is 90 pts above the session average 26067.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-01": [],
+ "2026-01-02": [],
+ "2026-01-05": [
+  {
+   "day": "2026-01-05",
+   "e": "13:56:00",
+   "x": "14:00:38",
+   "k": 26250.0,
+   "ot": "CE",
+   "ep": 51.94,
+   "xp": 45.36,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4396.03,
+   "gross": -4277.0,
+   "spot": 26261.9,
+   "note": [
+    "Spot 26261.9 is 63 pts below the session average 26324.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-06": [
+  {
+   "day": "2026-01-06",
+   "e": "11:26:00",
+   "x": "11:45:40",
+   "k": 26150.0,
+   "ot": "CE",
+   "ep": 31.98,
+   "xp": 47.51,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 9978.63,
+   "gross": 10094.5,
+   "spot": 26150.65,
+   "note": [
+    "Spot 26150.7 is 63 pts below the session average 26214.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-07": [],
+ "2026-01-08": [
+  {
+   "day": "2026-01-08",
+   "e": "11:30:00",
+   "x": "11:58:28",
+   "k": 26000.0,
+   "ot": "CE",
+   "ep": 105.44,
+   "xp": 91.8,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9058.66,
+   "gross": -8866.0,
+   "spot": 25975.6,
+   "note": [
+    "Spot 25975.6 is 70 pts below the session average 26045.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-08",
+   "e": "12:13:30",
+   "x": "12:43:30",
+   "k": 25900.0,
+   "ot": "CE",
+   "ep": 139.78,
+   "xp": 140.46,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 178.54,
+   "gross": 442.0,
+   "spot": 25922.5,
+   "note": [
+    "Spot 25922.5 is 101 pts below the session average 26023.2 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-08",
+   "e": "12:58:30",
+   "x": "13:28:30",
+   "k": 25900.0,
+   "ot": "CE",
+   "ep": 139.63,
+   "xp": 129.37,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -6918.57,
+   "gross": -6669.0,
+   "spot": 25914.8,
+   "note": [
+    "Spot 25914.8 is 88 pts below the session average 26003.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-09": [
+  {
+   "day": "2026-01-09",
+   "e": "11:43:00",
+   "x": "11:47:18",
+   "k": 25750.0,
+   "ot": "CE",
+   "ep": 121.12,
+   "xp": 105.8,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10172.73,
+   "gross": -9958.0,
+   "spot": 25764.3,
+   "note": [
+    "Spot 25764.3 is 80 pts below the session average 25844.4 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-12": [
+  {
+   "day": "2026-01-12",
+   "e": "11:39:00",
+   "x": "12:09:00",
+   "k": 25500.0,
+   "ot": "CE",
+   "ep": 77.43,
+   "xp": 88.15,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 6788.09,
+   "gross": 6968.0,
+   "spot": 25482.95,
+   "note": [
+    "Spot 25483.0 is 75 pts below the session average 25557.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-12",
+   "e": "12:39:00",
+   "x": "12:42:24",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 86.73,
+   "xp": 74.64,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8024.26,
+   "gross": -7858.5,
+   "spot": 25682.5,
+   "note": [
+    "Spot 25682.5 is 124 pts above the session average 25558.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-12",
+   "e": "12:58:00",
+   "x": "13:03:36",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 71.6,
+   "xp": 80.39,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5544.99,
+   "gross": 5713.5,
+   "spot": 25717.75,
+   "note": [
+    "Spot 25717.8 is 146 pts above the session average 25572.0 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-12",
+   "e": "13:19:00",
+   "x": "13:30:34",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 71.09,
+   "xp": 71.47,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 89.77,
+   "gross": 247.0,
+   "spot": 25712.5,
+   "note": [
+    "Spot 25712.5 is 129 pts above the session average 25583.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-12",
+   "e": "13:46:00",
+   "x": "14:16:00",
+   "k": 25750.0,
+   "ot": "PE",
+   "ep": 77.03,
+   "xp": 76.97,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -204.83,
+   "gross": -39.0,
+   "spot": 25739.05,
+   "note": [
+    "Spot 25739.0 is 142 pts above the session average 25597.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-13": [
+  {
+   "day": "2026-01-13",
+   "e": "12:48:00",
+   "x": "12:49:02",
+   "k": 25700.0,
+   "ot": "CE",
+   "ep": 34.14,
+   "xp": 28.99,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3440.88,
+   "gross": -3347.5,
+   "spot": 25696.95,
+   "note": [
+    "Spot 25697.0 is 67 pts below the session average 25763.5 (need 63) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-14": [
+  {
+   "day": "2026-01-14",
+   "e": "13:52:00",
+   "x": "14:22:00",
+   "k": 25650.0,
+   "ot": "CE",
+   "ep": 133.64,
+   "xp": 125.3,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5663.74,
+   "gross": -5421.0,
+   "spot": 25658.6,
+   "note": [
+    "Spot 25658.6 is 71 pts below the session average 25729.5 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-16": [
+  {
+   "day": "2026-01-16",
+   "e": "10:32:00",
+   "x": "11:02:00",
+   "k": 25850.0,
+   "ot": "PE",
+   "ep": 93.62,
+   "xp": 93.08,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -541.8,
+   "gross": -351.0,
+   "spot": 25848.0,
+   "note": [
+    "Spot 25848.0 is 92 pts above the session average 25756.5 (need 74) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-16",
+   "e": "13:19:00",
+   "x": "13:25:28",
+   "k": 25700.0,
+   "ot": "CE",
+   "ep": 128.16,
+   "xp": 111.36,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11143.73,
+   "gross": -10920.0,
+   "spot": 25709.55,
+   "note": [
+    "Spot 25709.5 is 74 pts below the session average 25783.9 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-19": [],
+ "2026-01-20": [],
+ "2026-01-21": [
+  {
+   "day": "2026-01-21",
+   "e": "10:36:00",
+   "x": "10:42:30",
+   "k": 25100.0,
+   "ot": "CE",
+   "ep": 176.48,
+   "xp": 152.95,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15584.29,
+   "gross": -15294.5,
+   "spot": 25094.5,
+   "note": [
+    "Spot 25094.5 is 80 pts below the session average 25174.2 (need 73) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-22": [
+  {
+   "day": "2026-01-22",
+   "e": "11:05:00",
+   "x": "11:27:38",
+   "k": 25250.0,
+   "ot": "CE",
+   "ep": 144.3,
+   "xp": 159.51,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 9597.94,
+   "gross": 9886.5,
+   "spot": 25230.65,
+   "note": [
+    "Spot 25230.7 is 113 pts below the session average 25344.1 (need 83) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-22",
+   "e": "11:50:00",
+   "x": "12:20:00",
+   "k": 25200.0,
+   "ot": "CE",
+   "ep": 167.94,
+   "xp": 177.55,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5928.5,
+   "gross": 6246.5,
+   "spot": 25211.8,
+   "note": [
+    "Spot 25211.8 is 99 pts below the session average 25310.5 (need 83) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-01-22",
+   "e": "13:21:00",
+   "x": "13:37:40",
+   "k": 25200.0,
+   "ot": "CE",
+   "ep": 154.01,
+   "xp": 156.61,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1402.22,
+   "gross": 1690.0,
+   "spot": 25195.0,
+   "note": [
+    "Spot 25195.0 is 83 pts below the session average 25278.4 (need 83) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-23": [
+  {
+   "day": "2026-01-23",
+   "e": "13:41:00",
+   "x": "13:44:36",
+   "k": 25100.0,
+   "ot": "CE",
+   "ep": 115.29,
+   "xp": 100.74,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9664.21,
+   "gross": -9457.5,
+   "spot": 25076.35,
+   "note": [
+    "Spot 25076.3 is 164 pts below the session average 25240.4 (need 89) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-27": [],
+ "2026-01-28": [],
+ "2026-01-29": [
+  {
+   "day": "2026-01-29",
+   "e": "13:13:00",
+   "x": "13:39:40",
+   "k": 25350.0,
+   "ot": "PE",
+   "ep": 173.72,
+   "xp": 151.89,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14477.16,
+   "gross": -14189.5,
+   "spot": 25351.8,
+   "note": [
+    "Spot 25351.8 is 98 pts above the session average 25253.6 (need 98) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-01-30": [],
+ "2026-02-01": [
+  {
+   "day": "2026-02-01",
+   "e": "12:36:00",
+   "x": "12:38:20",
+   "k": 24850.0,
+   "ot": "CE",
+   "ep": 243.15,
+   "xp": 252.23,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5468.76,
+   "gross": 5902.0,
+   "spot": 24868.8,
+   "note": [
+    "Spot 24868.8 is 437 pts below the session average 25305.8 (need 83) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-01",
+   "e": "12:54:00",
+   "x": "13:11:32",
+   "k": 25000.0,
+   "ot": "CE",
+   "ep": 197.6,
+   "xp": 221.33,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 15043.16,
+   "gross": 15424.5,
+   "spot": 25008.15,
+   "note": [
+    "Spot 25008.2 is 272 pts below the session average 25280.3 (need 83) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-01",
+   "e": "13:35:00",
+   "x": "13:42:08",
+   "k": 25100.0,
+   "ot": "CE",
+   "ep": 165.82,
+   "xp": 145.12,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13731.9,
+   "gross": -13455.0,
+   "spot": 25090.65,
+   "note": [
+    "Spot 25090.7 is 160 pts below the session average 25250.7 (need 83) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-01",
+   "e": "13:58:00",
+   "x": "14:10:40",
+   "k": 25050.0,
+   "ot": "CE",
+   "ep": 154.71,
+   "xp": 135.32,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12864.91,
+   "gross": -12603.5,
+   "spot": 25028.15,
+   "note": [
+    "Spot 25028.2 is 207 pts below the session average 25234.8 (need 83) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-02": [
+  {
+   "day": "2026-02-02",
+   "e": "11:14:00",
+   "x": "11:22:36",
+   "k": 24750.0,
+   "ot": "CE",
+   "ep": 120.32,
+   "xp": 105.33,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9957.41,
+   "gross": -9743.5,
+   "spot": 24734.1,
+   "note": [
+    "Spot 24734.1 is 103 pts below the session average 24836.6 (need 96) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-02",
+   "e": "13:13:00",
+   "x": "13:27:40",
+   "k": 24950.0,
+   "ot": "PE",
+   "ep": 114.74,
+   "xp": 147.26,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 20873.38,
+   "gross": 21138.0,
+   "spot": 24943.55,
+   "note": [
+    "Spot 24943.5 is 96 pts above the session average 24847.3 (need 96) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-02",
+   "e": "13:49:00",
+   "x": "14:01:38",
+   "k": 24950.0,
+   "ot": "PE",
+   "ep": 103.12,
+   "xp": 105.06,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1052.46,
+   "gross": 1261.0,
+   "spot": 24957.9,
+   "note": [
+    "Spot 24957.9 is 103 pts above the session average 24855.1 (need 96) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-03": [],
+ "2026-02-04": [],
+ "2026-02-05": [],
+ "2026-02-06": [],
+ "2026-02-09": [],
+ "2026-02-10": [],
+ "2026-02-11": [],
+ "2026-02-12": [],
+ "2026-02-13": [],
+ "2026-02-16": [],
+ "2026-02-17": [
+  {
+   "day": "2026-02-17",
+   "e": "10:34:00",
+   "x": "10:49:08",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 42.64,
+   "xp": 72.48,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 19245.84,
+   "gross": 19396.0,
+   "spot": 25718.75,
+   "note": [
+    "Spot 25718.8 is 72 pts above the session average 25646.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-17",
+   "e": "11:42:00",
+   "x": "11:43:34",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 26.1,
+   "xp": 30.37,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2682.75,
+   "gross": 2775.5,
+   "spot": 25723.8,
+   "note": [
+    "Spot 25723.8 is 60 pts above the session average 25663.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-17",
+   "e": "12:02:00",
+   "x": "12:05:40",
+   "k": 25750.0,
+   "ot": "PE",
+   "ep": 45.25,
+   "xp": 45.77,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 220.42,
+   "gross": 338.0,
+   "spot": 25734.6,
+   "note": [
+    "Spot 25734.6 is 63 pts above the session average 25671.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-18": [],
+ "2026-02-19": [
+  {
+   "day": "2026-02-19",
+   "e": "11:29:00",
+   "x": "11:59:00",
+   "k": 25700.0,
+   "ot": "CE",
+   "ep": 130.53,
+   "xp": 123.11,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5062.09,
+   "gross": -4823.0,
+   "spot": 25690.3,
+   "note": [
+    "Spot 25690.3 is 72 pts below the session average 25762.2 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-02-19",
+   "e": "12:19:00",
+   "x": "12:41:38",
+   "k": 25600.0,
+   "ot": "CE",
+   "ep": 160.24,
+   "xp": 140.06,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13385.95,
+   "gross": -13117.0,
+   "spot": 25610.5,
+   "note": [
+    "Spot 25610.5 is 123 pts below the session average 25733.4 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-20": [
+  {
+   "day": "2026-02-20",
+   "e": "10:32:00",
+   "x": "10:41:18",
+   "k": 25550.0,
+   "ot": "PE",
+   "ep": 121.78,
+   "xp": 106.45,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10180.23,
+   "gross": -9964.5,
+   "spot": 25569.35,
+   "note": [
+    "Spot 25569.3 is 80 pts above the session average 25489.5 (need 66) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-23": [],
+ "2026-02-24": [
+  {
+   "day": "2026-02-24",
+   "e": "12:53:00",
+   "x": "12:58:36",
+   "k": 25400.0,
+   "ot": "CE",
+   "ep": 43.44,
+   "xp": 43.06,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -360.67,
+   "gross": -247.0,
+   "spot": 25394.4,
+   "note": [
+    "Spot 25394.4 is 96 pts below the session average 25490.3 (need 73) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-25": [
+  {
+   "day": "2026-02-25",
+   "e": "12:43:00",
+   "x": "12:49:28",
+   "k": 25500.0,
+   "ot": "CE",
+   "ep": 168.04,
+   "xp": 146.66,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14176.47,
+   "gross": -13897.0,
+   "spot": 25518.6,
+   "note": [
+    "Spot 25518.6 is 83 pts below the session average 25602.1 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-26": [
+  {
+   "day": "2026-02-26",
+   "e": "12:29:00",
+   "x": "12:59:00",
+   "k": 25450.0,
+   "ot": "CE",
+   "ep": 126.25,
+   "xp": 123.11,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -2278.84,
+   "gross": -2041.0,
+   "spot": 25432.55,
+   "note": [
+    "Spot 25432.5 is 82 pts below the session average 25514.4 (need 80) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-02-27": [],
+ "2026-03-02": [
+  {
+   "day": "2026-03-02",
+   "e": "10:50:00",
+   "x": "11:00:36",
+   "k": 24800.0,
+   "ot": "CE",
+   "ep": 68.38,
+   "xp": 86.62,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 11680.65,
+   "gross": 11856.0,
+   "spot": 24818.8,
+   "note": [
+    "Spot 24818.8 is 77 pts below the session average 24896.1 (need 75) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-03-02",
+   "e": "12:08:00",
+   "x": "12:14:30",
+   "k": 24750.0,
+   "ot": "CE",
+   "ep": 56.92,
+   "xp": 49.45,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4981.09,
+   "gross": -4855.5,
+   "spot": 24774.55,
+   "note": [
+    "Spot 24774.5 is 88 pts below the session average 24862.4 (need 75) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-03-02",
+   "e": "12:30:00",
+   "x": "12:30:40",
+   "k": 24750.0,
+   "ot": "CE",
+   "ep": 39.52,
+   "xp": 34.33,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3475.12,
+   "gross": -3373.5,
+   "spot": 24735.65,
+   "note": [
+    "Spot 24735.7 is 113 pts below the session average 24848.8 (need 75) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-03-02",
+   "e": "12:48:00",
+   "x": "12:53:40",
+   "k": 24700.0,
+   "ot": "CE",
+   "ep": 45.6,
+   "xp": 45.32,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -299.12,
+   "gross": -182.0,
+   "spot": 24693.7,
+   "note": [
+    "Spot 24693.7 is 144 pts below the session average 24837.2 (need 75) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-04": [],
+ "2026-03-05": [],
+ "2026-03-06": [],
+ "2026-03-09": [
+  {
+   "day": "2026-03-09",
+   "e": "11:44:00",
+   "x": "12:14:00",
+   "k": 23900.0,
+   "ot": "PE",
+   "ep": 200.01,
+   "xp": 218.47,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 11620.53,
+   "gross": 11999.0,
+   "spot": 23894.6,
+   "note": [
+    "Spot 23894.6 is 94 pts above the session average 23800.8 (need 83) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-10": [],
+ "2026-03-11": [
+  {
+   "day": "2026-03-11",
+   "e": "11:28:00",
+   "x": "11:58:00",
+   "k": 24050.0,
+   "ot": "CE",
+   "ep": 293.63,
+   "xp": 279.72,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -9523.84,
+   "gross": -9041.5,
+   "spot": 24031.55,
+   "note": [
+    "Spot 24031.5 is 104 pts below the session average 24135.5 (need 93) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-03-11",
+   "e": "12:14:00",
+   "x": "12:44:00",
+   "k": 24000.0,
+   "ot": "CE",
+   "ep": 318.52,
+   "xp": 308.26,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -7194.25,
+   "gross": -6669.0,
+   "spot": 24006.55,
+   "note": [
+    "Spot 24006.5 is 95 pts below the session average 24101.6 (need 93) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-12": [
+  {
+   "day": "2026-03-12",
+   "e": "11:07:00",
+   "x": "11:27:20",
+   "k": 23750.0,
+   "ot": "PE",
+   "ep": 256.43,
+   "xp": 272.53,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10002.53,
+   "gross": 10465.0,
+   "spot": 23746.55,
+   "note": [
+    "Spot 23746.5 is 100 pts above the session average 23647.0 (need 95) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-03-12",
+   "e": "13:39:00",
+   "x": "14:09:00",
+   "k": 23800.0,
+   "ot": "PE",
+   "ep": 225.0,
+   "xp": 260.78,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 22818.4,
+   "gross": 23257.0,
+   "spot": 23808.15,
+   "note": [
+    "Spot 23808.2 is 118 pts above the session average 23690.4 (need 95) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-13": [
+  {
+   "day": "2026-03-13",
+   "e": "12:44:00",
+   "x": "13:14:00",
+   "k": 23200.0,
+   "ot": "CE",
+   "ep": 270.1,
+   "xp": 245.52,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -16409.76,
+   "gross": -15977.0,
+   "spot": 23214.9,
+   "note": [
+    "Spot 23214.9 is 141 pts below the session average 23355.7 (need 99) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-16": [
+  {
+   "day": "2026-03-16",
+   "e": "10:34:00",
+   "x": "10:52:40",
+   "k": 23050.0,
+   "ot": "CE",
+   "ep": 187.99,
+   "xp": 164.13,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15816.12,
+   "gross": -15509.0,
+   "spot": 23046.75,
+   "note": [
+    "Spot 23046.8 is 123 pts below the session average 23169.8 (need 109) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-17": [],
+ "2026-03-18": [],
+ "2026-03-19": [],
+ "2026-03-20": [],
+ "2026-03-23": [],
+ "2026-03-24": [
+  {
+   "day": "2026-03-24",
+   "e": "12:31:00",
+   "x": "12:32:26",
+   "k": 22850.0,
+   "ot": "PE",
+   "ep": 69.13,
+   "xp": 60.01,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6070.35,
+   "gross": -5928.0,
+   "spot": 22864.15,
+   "note": [
+    "Spot 22864.2 is 121 pts above the session average 22743.6 (need 102) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-03-24",
+   "e": "12:56:00",
+   "x": "13:06:38",
+   "k": 23000.0,
+   "ot": "PE",
+   "ep": 103.52,
+   "xp": 120.06,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10523.62,
+   "gross": 10751.0,
+   "spot": 22975.5,
+   "note": [
+    "Spot 22975.5 is 208 pts above the session average 22767.9 (need 102) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-25": [
+  {
+   "day": "2026-03-25",
+   "e": "11:14:00",
+   "x": "11:44:00",
+   "k": 23400.0,
+   "ot": "PE",
+   "ep": 291.17,
+   "xp": 314.78,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 14821.12,
+   "gross": 15346.5,
+   "spot": 23417.55,
+   "note": [
+    "Spot 23417.5 is 123 pts above the session average 23294.3 (need 109) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-03-27": [],
+ "2026-03-30": [],
+ "2026-04-01": [
+  {
+   "day": "2026-04-01",
+   "e": "13:47:00",
+   "x": "14:17:00",
+   "k": 22700.0,
+   "ot": "CE",
+   "ep": 317.57,
+   "xp": 329.05,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 6911.07,
+   "gross": 7462.0,
+   "spot": 22689.4,
+   "note": [
+    "Spot 22689.4 is 136 pts below the session average 22825.8 (need 121) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-02": [
+  {
+   "day": "2026-04-02",
+   "e": "13:36:00",
+   "x": "13:45:38",
+   "k": 22450.0,
+   "ot": "PE",
+   "ep": 286.09,
+   "xp": 250.21,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -23765.29,
+   "gross": -23322.0,
+   "spot": 22466.1,
+   "note": [
+    "Spot 22466.1 is 196 pts above the session average 22270.5 (need 123) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-06": [
+  {
+   "day": "2026-04-06",
+   "e": "13:04:00",
+   "x": "13:10:34",
+   "k": 22750.0,
+   "ot": "PE",
+   "ep": 184.68,
+   "xp": 161.62,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15292.02,
+   "gross": -14989.0,
+   "spot": 22766.4,
+   "note": [
+    "Spot 22766.4 is 117 pts above the session average 22649.4 (need 109) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-07": [],
+ "2026-04-08": [],
+ "2026-04-09": [],
+ "2026-04-10": [],
+ "2026-04-13": [
+  {
+   "day": "2026-04-13",
+   "e": "12:34:00",
+   "x": "12:39:20",
+   "k": 23850.0,
+   "ot": "PE",
+   "ep": 65.62,
+   "xp": 57.31,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -5539.45,
+   "gross": -5401.5,
+   "spot": 23830.6,
+   "note": [
+    "Spot 23830.6 is 113 pts above the session average 23717.5 (need 99) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-15": [],
+ "2026-04-16": [
+  {
+   "day": "2026-04-16",
+   "e": "11:56:00",
+   "x": "12:00:40",
+   "k": 24250.0,
+   "ot": "CE",
+   "ep": 175.28,
+   "xp": 153.13,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14687.17,
+   "gross": -14397.5,
+   "spot": 24227.0,
+   "note": [
+    "Spot 24227.0 is 84 pts below the session average 24311.2 (need 81) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-17": [],
+ "2026-04-20": [],
+ "2026-04-21": [],
+ "2026-04-22": [],
+ "2026-04-23": [],
+ "2026-04-24": [
+  {
+   "day": "2026-04-24",
+   "e": "11:59:00",
+   "x": "12:23:38",
+   "k": 23900.0,
+   "ot": "CE",
+   "ep": 182.22,
+   "xp": 181.52,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -782.14,
+   "gross": -455.0,
+   "spot": 23899.2,
+   "note": [
+    "Spot 23899.2 is 66 pts below the session average 23964.8 (need 65) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-04-24",
+   "e": "13:19:00",
+   "x": "13:49:00",
+   "k": 23850.0,
+   "ot": "CE",
+   "ep": 189.11,
+   "xp": 180.23,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -6099.55,
+   "gross": -5772.0,
+   "spot": 23865.65,
+   "note": [
+    "Spot 23865.7 is 77 pts below the session average 23942.8 (need 65) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-27": [],
+ "2026-04-28": [
+  {
+   "day": "2026-04-28",
+   "e": "11:35:00",
+   "x": "11:38:14",
+   "k": 24050.0,
+   "ot": "CE",
+   "ep": 45.45,
+   "xp": 49.06,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2224.75,
+   "gross": 2346.5,
+   "spot": 24059.25,
+   "note": [
+    "Spot 24059.2 is 74 pts below the session average 24133.1 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-04-28",
+   "e": "12:11:00",
+   "x": "12:19:28",
+   "k": 24050.0,
+   "ot": "CE",
+   "ep": 30.68,
+   "xp": 29.97,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -555.09,
+   "gross": -461.5,
+   "spot": 24041.2,
+   "note": [
+    "Spot 24041.2 is 78 pts below the session average 24119.7 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-04-28",
+   "e": "12:36:00",
+   "x": "12:39:40",
+   "k": 24000.0,
+   "ot": "CE",
+   "ep": 42.54,
+   "xp": 37.16,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3603.04,
+   "gross": -3497.0,
+   "spot": 24018.15,
+   "note": [
+    "Spot 24018.2 is 90 pts below the session average 24107.9 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-29": [
+  {
+   "day": "2026-04-29",
+   "e": "10:32:00",
+   "x": "11:02:00",
+   "k": 24250.0,
+   "ot": "PE",
+   "ep": 170.65,
+   "xp": 162.68,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5480.73,
+   "gross": -5180.5,
+   "spot": 24271.6,
+   "note": [
+    "Spot 24271.6 is 100 pts above the session average 24172.0 (need 73) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-04-29",
+   "e": "12:43:00",
+   "x": "13:13:00",
+   "k": 24300.0,
+   "ot": "PE",
+   "ep": 159.89,
+   "xp": 163.53,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2067.86,
+   "gross": 2366.0,
+   "spot": 24322.2,
+   "note": [
+    "Spot 24322.2 is 78 pts above the session average 24243.7 (need 73) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-04-30": [
+  {
+   "day": "2026-04-30",
+   "e": "13:17:00",
+   "x": "13:28:20",
+   "k": 23950.0,
+   "ot": "PE",
+   "ep": 180.31,
+   "xp": 157.71,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14986.86,
+   "gross": -14690.0,
+   "spot": 23943.55,
+   "note": [
+    "Spot 23943.5 is 74 pts above the session average 23869.4 (need 71) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-04": [
+  {
+   "day": "2026-05-04",
+   "e": "12:19:00",
+   "x": "12:48:32",
+   "k": 24150.0,
+   "ot": "CE",
+   "ep": 122.94,
+   "xp": 107.05,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10545.32,
+   "gross": -10328.5,
+   "spot": 24128.4,
+   "note": [
+    "Spot 24128.4 is 86 pts below the session average 24214.3 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-05": [],
+ "2026-05-06": [
+  {
+   "day": "2026-05-06",
+   "e": "12:52:00",
+   "x": "13:22:00",
+   "k": 24000.0,
+   "ot": "CE",
+   "ep": 234.86,
+   "xp": 267.4,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 20701.25,
+   "gross": 21151.0,
+   "spot": 24022.1,
+   "note": [
+    "Spot 24022.1 is 87 pts below the session average 24108.7 (need 80) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-07": [
+  {
+   "day": "2026-05-07",
+   "e": "12:47:00",
+   "x": "13:06:32",
+   "k": 24450.0,
+   "ot": "PE",
+   "ep": 172.06,
+   "xp": 188.79,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10541.26,
+   "gross": 10874.5,
+   "spot": 24445.95,
+   "note": [
+    "Spot 24446.0 is 98 pts above the session average 24348.4 (need 80) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-08": [],
+ "2026-05-11": [],
+ "2026-05-12": [
+  {
+   "day": "2026-05-12",
+   "e": "12:42:00",
+   "x": "12:48:02",
+   "k": 23500.0,
+   "ot": "CE",
+   "ep": 72.3,
+   "xp": 62.98,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6204.98,
+   "gross": -6058.0,
+   "spot": 23523.95,
+   "note": [
+    "Spot 23524.0 is 85 pts below the session average 23609.2 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-13": [
+  {
+   "day": "2026-05-13",
+   "e": "11:48:00",
+   "x": "12:18:00",
+   "k": 23500.0,
+   "ot": "PE",
+   "ep": 215.05,
+   "xp": 221.15,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3578.78,
+   "gross": 3965.0,
+   "spot": 23489.45,
+   "note": [
+    "Spot 23489.5 is 84 pts above the session average 23405.7 (need 75) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-05-13",
+   "e": "13:03:00",
+   "x": "13:32:30",
+   "k": 23550.0,
+   "ot": "PE",
+   "ep": 201.17,
+   "xp": 217.61,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10308.26,
+   "gross": 10686.0,
+   "spot": 23555.85,
+   "note": [
+    "Spot 23555.8 is 122 pts above the session average 23433.5 (need 75) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-05-13",
+   "e": "13:48:00",
+   "x": "14:09:36",
+   "k": 23550.0,
+   "ot": "PE",
+   "ep": 215.65,
+   "xp": 226.95,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 6951.36,
+   "gross": 7345.0,
+   "spot": 23529.95,
+   "note": [
+    "Spot 23530.0 is 81 pts above the session average 23448.7 (need 75) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-14": [
+  {
+   "day": "2026-05-14",
+   "e": "11:55:00",
+   "x": "12:25:00",
+   "k": 23650.0,
+   "ot": "PE",
+   "ep": 176.83,
+   "xp": 160.05,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -11205.76,
+   "gross": -10907.0,
+   "spot": 23673.75,
+   "note": [
+    "Spot 23673.8 is 152 pts above the session average 23522.2 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-15": [],
+ "2026-05-18": [
+  {
+   "day": "2026-05-18",
+   "e": "11:28:00",
+   "x": "11:32:38",
+   "k": 23500.0,
+   "ot": "PE",
+   "ep": 136.66,
+   "xp": 119.01,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11708.27,
+   "gross": -11472.5,
+   "spot": 23501.3,
+   "note": [
+    "Spot 23501.3 is 99 pts above the session average 23402.7 (need 82) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-19": [],
+ "2026-05-20": [
+  {
+   "day": "2026-05-20",
+   "e": "11:55:00",
+   "x": "12:22:40",
+   "k": 23650.0,
+   "ot": "PE",
+   "ep": 238.68,
+   "xp": 237.9,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -921.05,
+   "gross": -507.0,
+   "spot": 23626.9,
+   "note": [
+    "Spot 23626.9 is 88 pts above the session average 23539.0 (need 87) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-21": [
+  {
+   "day": "2026-05-21",
+   "e": "12:33:00",
+   "x": "12:41:36",
+   "k": 23650.0,
+   "ot": "CE",
+   "ep": 160.69,
+   "xp": 140.5,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13393.13,
+   "gross": -13123.5,
+   "spot": 23655.3,
+   "note": [
+    "Spot 23655.3 is 87 pts below the session average 23742.8 (need 82) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-05-22": [],
+ "2026-05-25": [],
+ "2026-05-26": [],
+ "2026-05-27": [],
+ "2026-05-29": [
+  {
+   "day": "2026-05-29",
+   "e": "12:20:00",
+   "x": "12:50:00",
+   "k": 23850.0,
+   "ot": "CE",
+   "ep": 160.09,
+   "xp": 161.74,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 776.53,
+   "gross": 1072.5,
+   "spot": 23839.0,
+   "note": [
+    "Spot 23839.0 is 65 pts below the session average 23903.7 (need 61) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-05-29",
+   "e": "13:19:00",
+   "x": "13:49:00",
+   "k": 23800.0,
+   "ot": "CE",
+   "ep": 160.74,
+   "xp": 146.97,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -9228.22,
+   "gross": -8950.5,
+   "spot": 23788.7,
+   "note": [
+    "Spot 23788.7 is 98 pts below the session average 23886.2 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-01": [
+  {
+   "day": "2026-06-01",
+   "e": "12:05:00",
+   "x": "12:35:00",
+   "k": 23500.0,
+   "ot": "CE",
+   "ep": 118.76,
+   "xp": 122.06,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1910.66,
+   "gross": 2145.0,
+   "spot": 23499.25,
+   "note": [
+    "Spot 23499.2 is 71 pts below the session average 23570.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-01",
+   "e": "13:17:00",
+   "x": "13:35:20",
+   "k": 23450.0,
+   "ot": "CE",
+   "ep": 122.79,
+   "xp": 125.62,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1599.54,
+   "gross": 1839.5,
+   "spot": 23471.7,
+   "note": [
+    "Spot 23471.7 is 81 pts below the session average 23552.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-01",
+   "e": "13:59:00",
+   "x": "14:02:40",
+   "k": 23450.0,
+   "ot": "CE",
+   "ep": 115.49,
+   "xp": 100.64,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9859.14,
+   "gross": -9652.5,
+   "spot": 23452.25,
+   "note": [
+    "Spot 23452.2 is 88 pts below the session average 23540.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-02": [
+  {
+   "day": "2026-06-02",
+   "e": "12:56:00",
+   "x": "12:57:30",
+   "k": 23450.0,
+   "ot": "PE",
+   "ep": 44.24,
+   "xp": 38.51,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3832.72,
+   "gross": -3724.5,
+   "spot": 23441.45,
+   "note": [
+    "Spot 23441.5 is 128 pts above the session average 23313.7 (need 61) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-03": [
+  {
+   "day": "2026-06-03",
+   "e": "12:45:00",
+   "x": "13:01:40",
+   "k": 23300.0,
+   "ot": "PE",
+   "ep": 156.52,
+   "xp": 164.82,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5096.23,
+   "gross": 5395.0,
+   "spot": 23323.0,
+   "note": [
+    "Spot 23323.0 is 83 pts above the session average 23239.8 (need 72) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-03",
+   "e": "13:31:00",
+   "x": "13:46:36",
+   "k": 23350.0,
+   "ot": "PE",
+   "ep": 177.44,
+   "xp": 153.71,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15715.52,
+   "gross": -15424.5,
+   "spot": 23334.7,
+   "note": [
+    "Spot 23334.7 is 83 pts above the session average 23251.5 (need 72) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-04": [],
+ "2026-06-05": [
+  {
+   "day": "2026-06-05",
+   "e": "10:49:00",
+   "x": "11:11:32",
+   "k": 23350.0,
+   "ot": "CE",
+   "ep": 179.3,
+   "xp": 238.85,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 38309.65,
+   "gross": 38707.5,
+   "spot": 23360.1,
+   "note": [
+    "Spot 23360.1 is 90 pts below the session average 23449.8 (need 86) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-05",
+   "e": "13:39:00",
+   "x": "14:09:00",
+   "k": 23300.0,
+   "ot": "CE",
+   "ep": 183.17,
+   "xp": 186.35,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1733.55,
+   "gross": 2067.0,
+   "spot": 23321.55,
+   "note": [
+    "Spot 23321.5 is 96 pts below the session average 23417.1 (need 86) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-08": [],
+ "2026-06-09": [],
+ "2026-06-10": [],
+ "2026-06-11": [
+  {
+   "day": "2026-06-11",
+   "e": "12:03:00",
+   "x": "12:33:00",
+   "k": 23300.0,
+   "ot": "PE",
+   "ep": 166.88,
+   "xp": 149.01,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -11897.57,
+   "gross": -11615.5,
+   "spot": 23283.7,
+   "note": [
+    "Spot 23283.7 is 103 pts above the session average 23181.2 (need 77) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-12": [
+  {
+   "day": "2026-06-12",
+   "e": "13:46:00",
+   "x": "14:03:40",
+   "k": 23450.0,
+   "ot": "PE",
+   "ep": 111.47,
+   "xp": 97.16,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9502.62,
+   "gross": -9301.5,
+   "spot": 23470.9,
+   "note": [
+    "Spot 23470.9 is 106 pts above the session average 23364.8 (need 77) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-15": [],
+ "2026-06-16": [],
+ "2026-06-17": [],
+ "2026-06-18": [],
+ "2026-06-19": [],
+ "2026-06-22": [],
+ "2026-06-23": [
+  {
+   "day": "2026-06-23",
+   "e": "12:16:00",
+   "x": "12:20:28",
+   "k": 23950.0,
+   "ot": "CE",
+   "ep": 57.62,
+   "xp": 49.91,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -5137.87,
+   "gross": -5011.5,
+   "spot": 23963.7,
+   "note": [
+    "Spot 23963.7 is 125 pts below the session average 24088.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-23",
+   "e": "12:38:00",
+   "x": "12:42:14",
+   "k": 23950.0,
+   "ot": "CE",
+   "ep": 42.99,
+   "xp": 44.38,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 788.31,
+   "gross": 903.5,
+   "spot": 23943.25,
+   "note": [
+    "Spot 23943.2 is 129 pts below the session average 24072.7 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-23",
+   "e": "12:58:00",
+   "x": "13:00:32",
+   "k": 23950.0,
+   "ot": "CE",
+   "ep": 32.34,
+   "xp": 28.31,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -2711.51,
+   "gross": -2619.5,
+   "spot": 23931.3,
+   "note": [
+    "Spot 23931.3 is 129 pts below the session average 24060.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-24": [
+  {
+   "day": "2026-06-24",
+   "e": "10:32:00",
+   "x": "11:02:00",
+   "k": 23950.0,
+   "ot": "PE",
+   "ep": 153.0,
+   "xp": 137.52,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -10325.66,
+   "gross": -10062.0,
+   "spot": 23948.45,
+   "note": [
+    "Spot 23948.5 is 65 pts above the session average 23883.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-25": [
+  {
+   "day": "2026-06-25",
+   "e": "12:14:00",
+   "x": "12:36:36",
+   "k": 24250.0,
+   "ot": "PE",
+   "ep": 106.19,
+   "xp": 123.01,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 10701.16,
+   "gross": 10933.0,
+   "spot": 24249.25,
+   "note": [
+    "Spot 24249.2 is 67 pts above the session average 24182.2 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-29": [
+  {
+   "day": "2026-06-29",
+   "e": "12:24:00",
+   "x": "12:31:40",
+   "k": 24000.0,
+   "ot": "CE",
+   "ep": 82.96,
+   "xp": 72.59,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6902.6,
+   "gross": -6740.5,
+   "spot": 23979.5,
+   "note": [
+    "Spot 23979.5 is 80 pts below the session average 24059.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-29",
+   "e": "12:47:00",
+   "x": "13:12:38",
+   "k": 23950.0,
+   "ot": "CE",
+   "ep": 96.39,
+   "xp": 95.82,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -565.53,
+   "gross": -370.5,
+   "spot": 23952.75,
+   "note": [
+    "Spot 23952.8 is 95 pts below the session average 24048.0 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-06-29",
+   "e": "13:28:00",
+   "x": "13:43:38",
+   "k": 23950.0,
+   "ot": "CE",
+   "ep": 99.35,
+   "xp": 86.79,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8348.63,
+   "gross": -8164.0,
+   "spot": 23961.75,
+   "note": [
+    "Spot 23961.8 is 71 pts below the session average 24033.2 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-06-30": [
+  {
+   "day": "2026-06-30",
+   "e": "11:30:00",
+   "x": "11:31:38",
+   "k": 24000.0,
+   "ot": "PE",
+   "ep": 53.5,
+   "xp": 62.06,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 5423.67,
+   "gross": 5564.0,
+   "spot": 23976.55,
+   "note": [
+    "Spot 23976.5 is 76 pts above the session average 23900.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-07-01": [],
+ "2026-07-02": [],
+ "2026-07-03": [],
+ "2026-07-06": [],
+ "2026-07-07": [],
+ "2026-07-08": [],
+ "2026-07-09": [],
+ "2026-07-10": [],
+ "2026-07-13": [
+  {
+   "day": "2026-07-13",
+   "e": "12:19:00",
+   "x": "12:39:34",
+   "k": 24200.0,
+   "ot": "PE",
+   "ep": 105.44,
+   "xp": 92.22,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8786.19,
+   "gross": -8593.0,
+   "spot": 24188.9,
+   "note": [
+    "Spot 24188.9 is 69 pts above the session average 24119.8 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-07-13",
+   "e": "12:58:00",
+   "x": "13:10:36",
+   "k": 24250.0,
+   "ot": "PE",
+   "ep": 109.61,
+   "xp": 109.6,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -222.6,
+   "gross": -6.5,
+   "spot": 24227.55,
+   "note": [
+    "Spot 24227.5 is 93 pts above the session average 24134.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-07-14": [],
+ "2026-07-15": [
+  {
+   "day": "2026-07-15",
+   "e": "13:02:00",
+   "x": "13:32:00",
+   "k": 24050.0,
+   "ot": "CE",
+   "ep": 159.49,
+   "xp": 160.7,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 492.01,
+   "gross": 786.5,
+   "spot": 24065.5,
+   "note": [
+    "Spot 24065.5 is 118 pts below the session average 24183.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-07-15",
+   "e": "13:47:00",
+   "x": "14:17:00",
+   "k": 24050.0,
+   "ot": "CE",
+   "ep": 156.12,
+   "xp": 167.71,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 7231.24,
+   "gross": 7533.5,
+   "spot": 24062.75,
+   "note": [
+    "Spot 24062.8 is 101 pts below the session average 24163.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-07-16": [
+  {
+   "day": "2026-07-16",
+   "e": "13:47:00",
+   "x": "14:17:00",
+   "k": 24050.0,
+   "ot": "CE",
+   "ep": 132.04,
+   "xp": 146.67,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 9240.56,
+   "gross": 9509.5,
+   "spot": 24063.0,
+   "note": [
+    "Spot 24063.0 is 70 pts below the session average 24132.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-07-17": [],
+ "2026-07-20": [],
+ "2026-07-21": [],
+ "2026-07-22": [],
+ "2026-07-23": [
+  {
+   "day": "2026-07-23",
+   "e": "12:49:00",
+   "x": "13:17:04",
+   "k": 23850.0,
+   "ot": "CE",
+   "ep": 133.04,
+   "xp": 116.3,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11112.33,
+   "gross": -10881.0,
+   "spot": 23861.75,
+   "note": [
+    "Spot 23861.8 is 80 pts below the session average 23942.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-07-24": [
+  {
+   "day": "2026-07-24",
+   "e": "12:34:00",
+   "x": "12:48:34",
+   "k": 23750.0,
+   "ot": "PE",
+   "ep": 100.56,
+   "xp": 87.73,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8525.65,
+   "gross": -8339.5,
+   "spot": 23773.45,
+   "note": [
+    "Spot 23773.5 is 106 pts above the session average 23667.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-07-24",
+   "e": "13:04:00",
+   "x": "13:34:00",
+   "k": 23800.0,
+   "ot": "PE",
+   "ep": 119.87,
+   "xp": 122.16,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1253.71,
+   "gross": 1488.5,
+   "spot": 23777.7,
+   "note": [
+    "Spot 23777.7 is 94 pts above the session average 23683.2 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-07-27": [],
+ "2026-07-28": [],
+ "2026-07-29": [],
+ "2026-07-30": [],
+ "2026-07-31": [],
+ "2026-08-03": [],
+ "2026-08-04": [
+  {
+   "day": "2026-08-04",
+   "e": "12:06:00",
+   "x": "12:10:32",
+   "k": 24500.0,
+   "ot": "CE",
+   "ep": 54.66,
+   "xp": 47.63,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4692.16,
+   "gross": -4569.5,
+   "spot": 24521.85,
+   "note": [
+    "Spot 24521.8 is 68 pts below the session average 24589.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-04",
+   "e": "12:27:00",
+   "x": "12:35:24",
+   "k": 24500.0,
+   "ot": "CE",
+   "ep": 52.34,
+   "xp": 45.58,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4513.42,
+   "gross": -4394.0,
+   "spot": 24518.05,
+   "note": [
+    "Spot 24518.0 is 63 pts below the session average 24581.1 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-04",
+   "e": "12:50:30",
+   "x": "12:55:36",
+   "k": 24500.0,
+   "ot": "CE",
+   "ep": 41.93,
+   "xp": 36.7,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3504.79,
+   "gross": -3399.5,
+   "spot": 24503.3,
+   "note": [
+    "Spot 24503.3 is 69 pts below the session average 24572.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-08-05": [
+  {
+   "day": "2026-08-05",
+   "e": "12:42:00",
+   "x": "13:12:00",
+   "k": 24550.0,
+   "ot": "CE",
+   "ep": 160.29,
+   "xp": 159.65,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -709.42,
+   "gross": -416.0,
+   "spot": 24537.6,
+   "note": [
+    "Spot 24537.6 is 63 pts below the session average 24600.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-05",
+   "e": "13:40:00",
+   "x": "14:10:00",
+   "k": 24500.0,
+   "ot": "CE",
+   "ep": 185.03,
+   "xp": 184.96,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -377.76,
+   "gross": -45.5,
+   "spot": 24520.1,
+   "note": [
+    "Spot 24520.1 is 65 pts below the session average 24584.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-08-06": [],
+ "2026-08-07": [],
+ "2026-08-10": [],
+ "2026-08-11": [],
+ "2026-08-12": [
+  {
+   "day": "2026-08-12",
+   "e": "11:08:00",
+   "x": "11:38:00",
+   "k": 24300.0,
+   "ot": "CE",
+   "ep": 171.1,
+   "xp": 163.23,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -5416.55,
+   "gross": -5115.5,
+   "spot": 24304.35,
+   "note": [
+    "Spot 24304.3 is 81 pts below the session average 24385.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-12",
+   "e": "12:10:00",
+   "x": "12:40:00",
+   "k": 24250.0,
+   "ot": "CE",
+   "ep": 188.75,
+   "xp": 194.26,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3236.55,
+   "gross": 3581.5,
+   "spot": 24272.7,
+   "note": [
+    "Spot 24272.7 is 80 pts below the session average 24352.5 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-08-13": [
+  {
+   "day": "2026-08-13",
+   "e": "12:09:00",
+   "x": "12:39:00",
+   "k": 24400.0,
+   "ot": "PE",
+   "ep": 79.09,
+   "xp": 83.48,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2678.94,
+   "gross": 2853.5,
+   "spot": 24406.45,
+   "note": [
+    "Spot 24406.5 is 64 pts above the session average 24342.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-08-14": [],
+ "2026-08-17": [
+  {
+   "day": "2026-08-17",
+   "e": "13:08:00",
+   "x": "13:30:14",
+   "k": 24350.0,
+   "ot": "PE",
+   "ep": 47.27,
+   "xp": 41.21,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4051.48,
+   "gross": -3939.0,
+   "spot": 24344.4,
+   "note": [
+    "Spot 24344.4 is 69 pts above the session average 24274.9 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-17",
+   "e": "13:48:00",
+   "x": "14:02:28",
+   "k": 24350.0,
+   "ot": "PE",
+   "ep": 44.14,
+   "xp": 44.64,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 209.15,
+   "gross": 325.0,
+   "spot": 24352.45,
+   "note": [
+    "Spot 24352.5 is 67 pts above the session average 24285.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-08-18": [],
+ "2026-08-19": [],
+ "2026-08-20": [],
+ "2026-08-21": [],
+ "2026-08-24": [
+  {
+   "day": "2026-08-24",
+   "e": "11:29:00",
+   "x": "11:31:32",
+   "k": 24200.0,
+   "ot": "CE",
+   "ep": 76.83,
+   "xp": 67.04,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6516.88,
+   "gross": -6363.5,
+   "spot": 24200.65,
+   "note": [
+    "Spot 24200.7 is 66 pts below the session average 24266.3 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-24",
+   "e": "11:47:00",
+   "x": "12:17:00",
+   "k": 24200.0,
+   "ot": "CE",
+   "ep": 70.09,
+   "xp": 67.42,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1887.38,
+   "gross": -1735.5,
+   "spot": 24196.05,
+   "note": [
+    "Spot 24196.0 is 61 pts below the session average 24256.6 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-08-24",
+   "e": "13:11:00",
+   "x": "13:41:00",
+   "k": 24150.0,
+   "ot": "CE",
+   "ep": 81.05,
+   "xp": 84.77,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2241.25,
+   "gross": 2418.0,
+   "spot": 24159.5,
+   "note": [
+    "Spot 24159.5 is 72 pts below the session average 24231.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-08-25": [],
+ "2026-08-26": [],
+ "2026-08-27": [],
+ "2026-08-28": [],
+ "2026-08-31": [],
+ "2026-09-01": [
+  {
+   "day": "2026-09-01",
+   "e": "11:25:00",
+   "x": "11:30:28",
+   "k": 24100.0,
+   "ot": "PE",
+   "ep": 27.26,
+   "xp": 23.7,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -2398.77,
+   "gross": -2314.0,
+   "spot": 24120.35,
+   "note": [
+    "Spot 24120.3 is 61 pts above the session average 24059.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-02": [],
+ "2026-09-03": [
+  {
+   "day": "2026-09-03",
+   "e": "12:30:00",
+   "x": "13:00:00",
+   "k": 23900.0,
+   "ot": "CE",
+   "ep": 140.48,
+   "xp": 144.29,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 2208.06,
+   "gross": 2476.5,
+   "spot": 23907.75,
+   "note": [
+    "Spot 23907.8 is 61 pts below the session average 23968.8 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-04": [],
+ "2026-09-07": [],
+ "2026-09-08": [],
+ "2026-09-09": [],
+ "2026-09-10": [],
+ "2026-09-11": [
+  {
+   "day": "2026-09-11",
+   "e": "11:23:00",
+   "x": "11:53:00",
+   "k": 23350.0,
+   "ot": "PE",
+   "ep": 101.16,
+   "xp": 101.98,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 328.88,
+   "gross": 533.0,
+   "spot": 23345.8,
+   "note": [
+    "Spot 23345.8 is 67 pts above the session average 23279.1 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-15": [
+  {
+   "day": "2026-09-15",
+   "e": "11:00:00",
+   "x": "11:07:26",
+   "k": 23350.0,
+   "ot": "CE",
+   "ep": 54.81,
+   "xp": 57.45,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 1581.04,
+   "gross": 1716.0,
+   "spot": 23338.45,
+   "note": [
+    "Spot 23338.5 is 64 pts below the session average 23402.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-09-15",
+   "e": "11:26:00",
+   "x": "11:43:14",
+   "k": 23300.0,
+   "ot": "CE",
+   "ep": 77.08,
+   "xp": 77.77,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 281.65,
+   "gross": 448.5,
+   "spot": 23322.25,
+   "note": [
+    "Spot 23322.2 is 68 pts below the session average 23389.9 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-16": [],
+ "2026-09-17": [
+  {
+   "day": "2026-09-17",
+   "e": "12:27:00",
+   "x": "12:57:00",
+   "k": 23350.0,
+   "ot": "PE",
+   "ep": 115.54,
+   "xp": 117.99,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1364.19,
+   "gross": 1592.5,
+   "spot": 23344.55,
+   "note": [
+    "Spot 23344.5 is 67 pts above the session average 23277.6 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-18": [],
+ "2026-09-21": [],
+ "2026-09-22": [
+  {
+   "day": "2026-09-22",
+   "e": "12:57:00",
+   "x": "13:00:32",
+   "k": 23350.0,
+   "ot": "CE",
+   "ep": 30.78,
+   "xp": 26.81,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -2670.18,
+   "gross": -2580.5,
+   "spot": 23338.25,
+   "note": [
+    "Spot 23338.2 is 60 pts below the session average 23398.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-23": [],
+ "2026-09-24": [
+  {
+   "day": "2026-09-24",
+   "e": "13:51:00",
+   "x": "14:21:00",
+   "k": 23100.0,
+   "ot": "CE",
+   "ep": 147.88,
+   "xp": 133.9,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -9344.64,
+   "gross": -9087.0,
+   "spot": 23100.25,
+   "note": [
+    "Spot 23100.2 is 104 pts below the session average 23204.7 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-25": [],
+ "2026-09-28": [],
+ "2026-09-29": [
+  {
+   "day": "2026-09-29",
+   "e": "11:19:00",
+   "x": "11:20:38",
+   "k": 22650.0,
+   "ot": "PE",
+   "ep": 42.13,
+   "xp": 36.7,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3634.85,
+   "gross": -3529.5,
+   "spot": 22674.0,
+   "note": [
+    "Spot 22674.0 is 61 pts above the session average 22612.5 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-09-29",
+   "e": "11:36:00",
+   "x": "11:40:30",
+   "k": 22700.0,
+   "ot": "PE",
+   "ep": 49.38,
+   "xp": 42.69,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4463.45,
+   "gross": -4348.5,
+   "spot": 22714.55,
+   "note": [
+    "Spot 22714.5 is 92 pts above the session average 22622.4 (need 60) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-09-29",
+   "e": "11:55:30",
+   "x": "11:56:38",
+   "k": 22700.0,
+   "ot": "PE",
+   "ep": 48.72,
+   "xp": 42.61,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4086.15,
+   "gross": -3971.5,
+   "spot": 22714.85,
+   "note": [
+    "Spot 22714.8 is 81 pts above the session average 22634.0 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-09-30": [
+  {
+   "day": "2026-09-30",
+   "e": "12:52:00",
+   "x": "13:22:00",
+   "k": 22800.0,
+   "ot": "PE",
+   "ep": 119.77,
+   "xp": 124.8,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 3031.45,
+   "gross": 3269.5,
+   "spot": 22795.55,
+   "note": [
+    "Spot 22795.5 is 71 pts above the session average 22724.3 (need 60) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-01": [
+  {
+   "day": "2026-10-01",
+   "e": "12:34:00",
+   "x": "12:43:38",
+   "k": 22500.0,
+   "ot": "CE",
+   "ep": 132.39,
+   "xp": 115.57,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11163.23,
+   "gross": -10933.0,
+   "spot": 22483.1,
+   "note": [
+    "Spot 22483.1 is 68 pts below the session average 22551.4 (need 63) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-05": [
+  {
+   "day": "2026-10-05",
+   "e": "12:05:00",
+   "x": "12:06:38",
+   "k": 22450.0,
+   "ot": "CE",
+   "ep": 115.54,
+   "xp": 100.55,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9950.04,
+   "gross": -9743.5,
+   "spot": 22449.75,
+   "note": [
+    "Spot 22449.8 is 69 pts below the session average 22518.4 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-10-05",
+   "e": "12:22:00",
+   "x": "12:52:00",
+   "k": 22450.0,
+   "ot": "CE",
+   "ep": 107.3,
+   "xp": 122.71,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 9784.71,
+   "gross": 10016.5,
+   "spot": 22437.95,
+   "note": [
+    "Spot 22438.0 is 72 pts below the session average 22509.8 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-06": [],
+ "2026-10-07": [
+  {
+   "day": "2026-10-07",
+   "e": "13:15:00",
+   "x": "13:45:00",
+   "k": 22600.0,
+   "ot": "CE",
+   "ep": 139.18,
+   "xp": 147.17,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 4921.84,
+   "gross": 5193.5,
+   "spot": 22578.0,
+   "note": [
+    "Spot 22578.0 is 76 pts below the session average 22653.8 (need 72) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-08": [
+  {
+   "day": "2026-10-08",
+   "e": "11:32:00",
+   "x": "12:02:00",
+   "k": 22350.0,
+   "ot": "CE",
+   "ep": 147.02,
+   "xp": 143.49,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -2563.86,
+   "gross": -2294.5,
+   "spot": 22362.55,
+   "note": [
+    "Spot 22362.5 is 99 pts below the session average 22461.2 (need 74) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-10-08",
+   "e": "12:28:00",
+   "x": "12:33:38",
+   "k": 22350.0,
+   "ot": "CE",
+   "ep": 133.74,
+   "xp": 116.97,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11132.87,
+   "gross": -10900.5,
+   "spot": 22326.85,
+   "note": [
+    "Spot 22326.8 is 103 pts below the session average 22429.9 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-09": [],
+ "2026-10-12": [
+  {
+   "day": "2026-10-12",
+   "e": "11:10:00",
+   "x": "11:13:34",
+   "k": 22400.0,
+   "ot": "CE",
+   "ep": 100.01,
+   "xp": 86.89,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -8712.94,
+   "gross": -8528.0,
+   "spot": 22413.2,
+   "note": [
+    "Spot 22413.2 is 83 pts below the session average 22496.5 (need 73) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-10-12",
+   "e": "11:33:00",
+   "x": "11:45:40",
+   "k": 22400.0,
+   "ot": "CE",
+   "ep": 86.78,
+   "xp": 75.32,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -7615.63,
+   "gross": -7449.0,
+   "spot": 22386.6,
+   "note": [
+    "Spot 22386.6 is 92 pts below the session average 22478.7 (need 73) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-13": [],
+ "2026-10-14": [
+  {
+   "day": "2026-10-14",
+   "e": "13:16:00",
+   "x": "13:46:00",
+   "k": 22600.0,
+   "ot": "CE",
+   "ep": 134.2,
+   "xp": 148.41,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 8964.75,
+   "gross": 9236.5,
+   "spot": 22583.4,
+   "note": [
+    "Spot 22583.4 is 120 pts below the session average 22703.5 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-15": [
+  {
+   "day": "2026-10-15",
+   "e": "10:31:00",
+   "x": "10:47:22",
+   "k": 22900.0,
+   "ot": "PE",
+   "ep": 133.09,
+   "xp": 116.45,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11047.53,
+   "gross": -10816.0,
+   "spot": 22901.8,
+   "note": [
+    "Spot 22901.8 is 88 pts above the session average 22814.0 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-16": [
+  {
+   "day": "2026-10-16",
+   "e": "10:34:00",
+   "x": "10:58:36",
+   "k": 23150.0,
+   "ot": "PE",
+   "ep": 123.04,
+   "xp": 143.17,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 12822.56,
+   "gross": 13084.5,
+   "spot": 23143.5,
+   "note": [
+    "Spot 23143.5 is 119 pts above the session average 23024.1 (need 69) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-19": [
+  {
+   "day": "2026-10-19",
+   "e": "11:44:00",
+   "x": "11:49:36",
+   "k": 23000.0,
+   "ot": "CE",
+   "ep": 51.69,
+   "xp": 51.1,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -509.62,
+   "gross": -383.5,
+   "spot": 23001.45,
+   "note": [
+    "Spot 23001.5 is 72 pts below the session average 23073.1 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-10-19",
+   "e": "12:10:00",
+   "x": "12:13:38",
+   "k": 22950.0,
+   "ot": "CE",
+   "ep": 51.59,
+   "xp": 44.96,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4427.93,
+   "gross": -4309.5,
+   "spot": 22960.8,
+   "note": [
+    "Spot 22960.8 is 99 pts below the session average 23060.3 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-10-19",
+   "e": "12:29:00",
+   "x": "12:39:30",
+   "k": 22950.0,
+   "ot": "CE",
+   "ep": 43.19,
+   "xp": 43.16,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -133.22,
+   "gross": -19.5,
+   "spot": 22944.55,
+   "note": [
+    "Spot 22944.5 is 104 pts below the session average 23048.7 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-21": [
+  {
+   "day": "2026-10-21",
+   "e": "10:30:00",
+   "x": "10:44:40",
+   "k": 22950.0,
+   "ot": "CE",
+   "ep": 180.76,
+   "xp": 184.87,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2340.61,
+   "gross": 2671.5,
+   "spot": 22954.9,
+   "note": [
+    "Spot 22954.9 is 73 pts below the session average 23027.8 (need 71) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-10-21",
+   "e": "11:30:00",
+   "x": "11:39:38",
+   "k": 22900.0,
+   "ot": "CE",
+   "ep": 174.72,
+   "xp": 152.89,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14478.7,
+   "gross": -14189.5,
+   "spot": 22885.15,
+   "note": [
+    "Spot 22885.2 is 109 pts below the session average 22994.4 (need 71) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-22": [
+  {
+   "day": "2026-10-22",
+   "e": "10:30:00",
+   "x": "10:32:36",
+   "k": 22700.0,
+   "ot": "PE",
+   "ep": 147.12,
+   "xp": 128.22,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12535.33,
+   "gross": -12285.0,
+   "spot": 22714.15,
+   "note": [
+    "Spot 22714.2 is 79 pts above the session average 22634.9 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-23": [
+  {
+   "day": "2026-10-23",
+   "e": "10:39:00",
+   "x": "10:56:40",
+   "k": 22500.0,
+   "ot": "CE",
+   "ep": 180.81,
+   "xp": 157.51,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -15441.75,
+   "gross": -15145.0,
+   "spot": 22494.95,
+   "note": [
+    "Spot 22495.0 is 117 pts below the session average 22612.1 (need 86) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-26": [
+  {
+   "day": "2026-10-26",
+   "e": "10:30:00",
+   "x": "10:40:32",
+   "k": 22650.0,
+   "ot": "PE",
+   "ep": 96.03,
+   "xp": 116.75,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 13246.95,
+   "gross": 13468.0,
+   "spot": 22648.25,
+   "note": [
+    "Spot 22648.2 is 100 pts above the session average 22548.4 (need 94) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-27": [],
+ "2026-10-28": [
+  {
+   "day": "2026-10-28",
+   "e": "12:51:00",
+   "x": "12:59:36",
+   "k": 22700.0,
+   "ot": "PE",
+   "ep": 175.98,
+   "xp": 153.42,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14954.24,
+   "gross": -14664.0,
+   "spot": 22708.75,
+   "note": [
+    "Spot 22708.8 is 108 pts above the session average 22600.3 (need 100) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-10-29": [],
+ "2026-10-30": [
+  {
+   "day": "2026-10-30",
+   "e": "11:54:00",
+   "x": "11:58:28",
+   "k": 23050.0,
+   "ot": "PE",
+   "ep": 129.52,
+   "xp": 112.99,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10970.66,
+   "gross": -10744.5,
+   "spot": 23065.5,
+   "note": [
+    "Spot 23065.5 is 88 pts above the session average 22978.0 (need 87) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-02": [],
+ "2026-11-03": [],
+ "2026-11-04": [
+  {
+   "day": "2026-11-04",
+   "e": "11:07:00",
+   "x": "11:25:38",
+   "k": 23800.0,
+   "ot": "CE",
+   "ep": 171.55,
+   "xp": 186.53,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 9406.73,
+   "gross": 9737.0,
+   "spot": 23795.05,
+   "note": [
+    "Spot 23795.0 is 84 pts below the session average 23879.4 (need 72) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-04",
+   "e": "12:02:00",
+   "x": "12:15:30",
+   "k": 23800.0,
+   "ot": "CE",
+   "ep": 155.57,
+   "xp": 136.12,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12905.16,
+   "gross": -12642.5,
+   "spot": 23779.55,
+   "note": [
+    "Spot 23779.5 is 74 pts below the session average 23853.9 (need 72) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-05": [
+  {
+   "day": "2026-11-05",
+   "e": "13:26:00",
+   "x": "13:38:32",
+   "k": 24500.0,
+   "ot": "PE",
+   "ep": 146.67,
+   "xp": 128.12,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -12307.57,
+   "gross": -12057.5,
+   "spot": 24486.95,
+   "note": [
+    "Spot 24487.0 is 86 pts above the session average 24401.3 (need 73) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-06": [
+  {
+   "day": "2026-11-06",
+   "e": "10:35:00",
+   "x": "10:47:36",
+   "k": 24650.0,
+   "ot": "PE",
+   "ep": 158.63,
+   "xp": 181.36,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 14454.47,
+   "gross": 14774.5,
+   "spot": 24674.4,
+   "note": [
+    "Spot 24674.4 is 76 pts above the session average 24598.7 (need 74) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-06",
+   "e": "12:32:00",
+   "x": "13:02:00",
+   "k": 24700.0,
+   "ot": "PE",
+   "ep": 161.4,
+   "xp": 183.62,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 14119.34,
+   "gross": 14443.0,
+   "spot": 24690.2,
+   "note": [
+    "Spot 24690.2 is 78 pts above the session average 24612.7 (need 74) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-06",
+   "e": "13:22:00",
+   "x": "13:43:36",
+   "k": 24750.0,
+   "ot": "PE",
+   "ep": 161.75,
+   "xp": 141.56,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -13394.76,
+   "gross": -13123.5,
+   "spot": 24731.9,
+   "note": [
+    "Spot 24731.9 is 104 pts above the session average 24628.3 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-09": [
+  {
+   "day": "2026-11-09",
+   "e": "11:42:00",
+   "x": "11:44:36",
+   "k": 25000.0,
+   "ot": "PE",
+   "ep": 65.82,
+   "xp": 72.18,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 3977.43,
+   "gross": 4134.0,
+   "spot": 25008.25,
+   "note": [
+    "Spot 25008.2 is 86 pts above the session average 24921.8 (need 79) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-11": [
+  {
+   "day": "2026-11-11",
+   "e": "13:40:00",
+   "x": "13:53:38",
+   "k": 25200.0,
+   "ot": "CE",
+   "ep": 255.17,
+   "xp": 223.3,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -21116.15,
+   "gross": -20715.5,
+   "spot": 25217.1,
+   "note": [
+    "Spot 25217.1 is 127 pts below the session average 25344.6 (need 87) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-12": [],
+ "2026-11-13": [],
+ "2026-11-16": [],
+ "2026-11-17": [
+  {
+   "day": "2026-11-17",
+   "e": "12:06:00",
+   "x": "12:07:36",
+   "k": 25500.0,
+   "ot": "PE",
+   "ep": 56.92,
+   "xp": 49.69,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4825.39,
+   "gross": -4699.5,
+   "spot": 25476.9,
+   "note": [
+    "Spot 25476.9 is 79 pts above the session average 25397.9 (need 78) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-17",
+   "e": "12:25:00",
+   "x": "12:31:38",
+   "k": 25500.0,
+   "ot": "PE",
+   "ep": 49.98,
+   "xp": 43.28,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4470.86,
+   "gross": -4355.0,
+   "spot": 25486.9,
+   "note": [
+    "Spot 25486.9 is 80 pts above the session average 25407.0 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-18": [
+  {
+   "day": "2026-11-18",
+   "e": "12:49:00",
+   "x": "13:08:36",
+   "k": 25200.0,
+   "ot": "CE",
+   "ep": 169.19,
+   "xp": 147.54,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14353.41,
+   "gross": -14072.5,
+   "spot": 25184.3,
+   "note": [
+    "Spot 25184.3 is 72 pts below the session average 25256.7 (need 71) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-19": [
+  {
+   "day": "2026-11-19",
+   "e": "11:53:00",
+   "x": "12:23:00",
+   "k": 25350.0,
+   "ot": "PE",
+   "ep": 128.87,
+   "xp": 127.58,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1082.69,
+   "gross": -838.5,
+   "spot": 25347.45,
+   "note": [
+    "Spot 25347.5 is 75 pts above the session average 25272.6 (need 73) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-19",
+   "e": "12:42:00",
+   "x": "13:12:00",
+   "k": 25350.0,
+   "ot": "PE",
+   "ep": 120.77,
+   "xp": 123.95,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 1829.72,
+   "gross": 2067.0,
+   "spot": 25367.95,
+   "note": [
+    "Spot 25368.0 is 75 pts above the session average 25293.3 (need 73) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-19",
+   "e": "13:48:00",
+   "x": "14:02:14",
+   "k": 25400.0,
+   "ot": "PE",
+   "ep": 122.33,
+   "xp": 107.1,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10116.21,
+   "gross": -9899.5,
+   "spot": 25393.4,
+   "note": [
+    "Spot 25393.4 is 82 pts above the session average 25311.1 (need 73) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-20": [
+  {
+   "day": "2026-11-20",
+   "e": "12:08:00",
+   "x": "12:22:36",
+   "k": 25650.0,
+   "ot": "PE",
+   "ep": 136.16,
+   "xp": 119.14,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11298.79,
+   "gross": -11063.0,
+   "spot": 25635.05,
+   "note": [
+    "Spot 25635.0 is 107 pts above the session average 25528.1 (need 72) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-23": [
+  {
+   "day": "2026-11-23",
+   "e": "10:57:00",
+   "x": "11:00:34",
+   "k": 25550.0,
+   "ot": "CE",
+   "ep": 79.75,
+   "xp": 69.66,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6716.0,
+   "gross": -6558.5,
+   "spot": 25565.85,
+   "note": [
+    "Spot 25565.8 is 86 pts below the session average 25652.0 (need 76) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-23",
+   "e": "12:08:00",
+   "x": "12:15:38",
+   "k": 25500.0,
+   "ot": "CE",
+   "ep": 74.11,
+   "xp": 78.75,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2848.8,
+   "gross": 3016.0,
+   "spot": 25510.35,
+   "note": [
+    "Spot 25510.3 is 107 pts below the session average 25617.3 (need 76) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-23",
+   "e": "12:34:00",
+   "x": "12:36:40",
+   "k": 25500.0,
+   "ot": "CE",
+   "ep": 74.16,
+   "xp": 64.43,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -6473.84,
+   "gross": -6324.5,
+   "spot": 25521.15,
+   "note": [
+    "Spot 25521.2 is 83 pts below the session average 25604.5 (need 76) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-25": [
+  {
+   "day": "2026-11-25",
+   "e": "11:12:00",
+   "x": "11:42:00",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 209.82,
+   "xp": 201.07,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -6047.12,
+   "gross": -5687.5,
+   "spot": 25910.25,
+   "note": [
+    "Spot 25910.2 is 116 pts above the session average 25794.5 (need 80) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-25",
+   "e": "11:57:00",
+   "x": "12:13:36",
+   "k": 25900.0,
+   "ot": "PE",
+   "ep": 202.93,
+   "xp": 215.46,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 7768.93,
+   "gross": 8144.5,
+   "spot": 25918.7,
+   "note": [
+    "Spot 25918.7 is 88 pts above the session average 25830.7 (need 80) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-25",
+   "e": "13:05:00",
+   "x": "13:06:40",
+   "k": 25700.0,
+   "ot": "CE",
+   "ep": 259.14,
+   "xp": 226.61,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -21550.44,
+   "gross": -21144.5,
+   "spot": 25715.95,
+   "note": [
+    "Spot 25716.0 is 115 pts below the session average 25831.0 (need 80) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-26": [
+  {
+   "day": "2026-11-26",
+   "e": "10:59:00",
+   "x": "11:29:00",
+   "k": 25950.0,
+   "ot": "PE",
+   "ep": 189.81,
+   "xp": 212.55,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 14412.9,
+   "gross": 14781.0,
+   "spot": 25955.05,
+   "note": [
+    "Spot 25955.0 is 100 pts above the session average 25854.6 (need 88) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-27": [
+  {
+   "day": "2026-11-27",
+   "e": "11:27:00",
+   "x": "11:57:00",
+   "k": 25700.0,
+   "ot": "CE",
+   "ep": 155.77,
+   "xp": 157.36,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 744.26,
+   "gross": 1033.5,
+   "spot": 25696.5,
+   "note": [
+    "Spot 25696.5 is 108 pts below the session average 25804.1 (need 94) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-11-27",
+   "e": "13:33:00",
+   "x": "13:48:40",
+   "k": 25650.0,
+   "ot": "CE",
+   "ep": 152.1,
+   "xp": 157.11,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 2968.65,
+   "gross": 3256.5,
+   "spot": 25656.8,
+   "note": [
+    "Spot 25656.8 is 94 pts below the session average 25751.2 (need 94) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-11-30": [],
+ "2026-12-01": [],
+ "2026-12-02": [],
+ "2026-12-03": [
+  {
+   "day": "2026-12-03",
+   "e": "12:08:00",
+   "x": "12:38:00",
+   "k": 25550.0,
+   "ot": "CE",
+   "ep": 205.65,
+   "xp": 195.35,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -7046.26,
+   "gross": -6695.0,
+   "spot": 25533.8,
+   "note": [
+    "Spot 25533.8 is 95 pts below the session average 25628.4 (need 85) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-12-03",
+   "e": "12:53:00",
+   "x": "13:23:00",
+   "k": 25500.0,
+   "ot": "CE",
+   "ep": 212.03,
+   "xp": 246.51,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 21995.01,
+   "gross": 22412.0,
+   "spot": 25494.0,
+   "note": [
+    "Spot 25494.0 is 112 pts below the session average 25605.8 (need 85) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-04": [
+  {
+   "day": "2026-12-04",
+   "e": "10:51:00",
+   "x": "11:12:40",
+   "k": 25750.0,
+   "ot": "PE",
+   "ep": 138.62,
+   "xp": 120.94,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -11730.75,
+   "gross": -11492.0,
+   "spot": 25755.15,
+   "note": [
+    "Spot 25755.2 is 99 pts above the session average 25656.1 (need 81) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-07": [],
+ "2026-12-08": [
+  {
+   "day": "2026-12-08",
+   "e": "10:32:00",
+   "x": "10:42:36",
+   "k": 26100.0,
+   "ot": "PE",
+   "ep": 51.89,
+   "xp": 71.42,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 12542.96,
+   "gross": 12694.5,
+   "spot": 26108.6,
+   "note": [
+    "Spot 26108.6 is 124 pts above the session average 25985.1 (need 76) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-12-08",
+   "e": "10:58:00",
+   "x": "11:00:40",
+   "k": 26100.0,
+   "ot": "PE",
+   "ep": 52.79,
+   "xp": 46.22,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -4390.85,
+   "gross": -4270.5,
+   "spot": 26089.0,
+   "note": [
+    "Spot 26089.0 is 79 pts above the session average 26010.2 (need 76) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-12-08",
+   "e": "11:26:00",
+   "x": "11:27:34",
+   "k": 26100.0,
+   "ot": "PE",
+   "ep": 42.18,
+   "xp": 36.59,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3738.72,
+   "gross": -3633.5,
+   "spot": 26105.65,
+   "note": [
+    "Spot 26105.7 is 76 pts above the session average 26029.6 (need 76) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-09": [
+  {
+   "day": "2026-12-09",
+   "e": "13:45:00",
+   "x": "14:15:00",
+   "k": 25850.0,
+   "ot": "CE",
+   "ep": 226.51,
+   "xp": 235.68,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 5552.79,
+   "gross": 5960.5,
+   "spot": 25861.35,
+   "note": [
+    "Spot 25861.3 is 76 pts below the session average 25937.4 (need 76) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-10": [
+  {
+   "day": "2026-12-10",
+   "e": "13:49:00",
+   "x": "14:00:36",
+   "k": 25800.0,
+   "ot": "CE",
+   "ep": 175.43,
+   "xp": 153.1,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -14804.17,
+   "gross": -14514.5,
+   "spot": 25792.55,
+   "note": [
+    "Spot 25792.5 is 78 pts below the session average 25870.3 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-11": [
+  {
+   "day": "2026-12-11",
+   "e": "12:43:00",
+   "x": "12:48:26",
+   "k": 25800.0,
+   "ot": "PE",
+   "ep": 125.4,
+   "xp": 109.16,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -10776.18,
+   "gross": -10556.0,
+   "spot": 25810.1,
+   "note": [
+    "Spot 25810.1 is 116 pts above the session average 25693.9 (need 72) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-14": [
+  {
+   "day": "2026-12-14",
+   "e": "12:18:00",
+   "x": "12:35:14",
+   "k": 25800.0,
+   "ot": "CE",
+   "ep": 108.05,
+   "xp": 127.38,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 12326.66,
+   "gross": 12564.5,
+   "spot": 25809.85,
+   "note": [
+    "Spot 25809.8 is 87 pts below the session average 25897.1 (need 74) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-15": [],
+ "2026-12-16": [
+  {
+   "day": "2026-12-16",
+   "e": "12:28:00",
+   "x": "12:58:00",
+   "k": 25700.0,
+   "ot": "CE",
+   "ep": 191.67,
+   "xp": 189.48,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": -1763.34,
+   "gross": -1423.5,
+   "spot": 25693.1,
+   "note": [
+    "Spot 25693.1 is 79 pts below the session average 25772.1 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-17": [
+  {
+   "day": "2026-12-17",
+   "e": "12:12:00",
+   "x": "12:42:00",
+   "k": 25650.0,
+   "ot": "PE",
+   "ep": 137.16,
+   "xp": 150.85,
+   "q": 650,
+   "why": "hold_time_exceeded",
+   "net": 8622.84,
+   "gross": 8898.5,
+   "spot": 25644.45,
+   "note": [
+    "Spot 25644.5 is 88 pts above the session average 25556.9 (need 78) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-18": [
+  {
+   "day": "2026-12-18",
+   "e": "10:54:00",
+   "x": "11:03:38",
+   "k": 25700.0,
+   "ot": "PE",
+   "ep": 114.34,
+   "xp": 100.02,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -9513.53,
+   "gross": -9308.0,
+   "spot": 25715.75,
+   "note": [
+    "Spot 25715.8 is 84 pts above the session average 25632.0 (need 80) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "e": "11:25:00",
+   "x": "11:38:38",
+   "k": 25750.0,
+   "ot": "PE",
+   "ep": 114.94,
+   "xp": 114.32,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": -626.56,
+   "gross": -403.0,
+   "spot": 25759.9,
+   "note": [
+    "Spot 25759.9 is 101 pts above the session average 25658.9 (need 80) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-21": [],
+ "2026-12-22": [
+  {
+   "day": "2026-12-22",
+   "e": "12:10:00",
+   "x": "12:11:38",
+   "k": 25350.0,
+   "ot": "CE",
+   "ep": 42.03,
+   "xp": 36.66,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -3595.77,
+   "gross": -3490.5,
+   "spot": 25355.45,
+   "note": [
+    "Spot 25355.5 is 69 pts below the session average 25424.1 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "e": "12:27:00",
+   "x": "12:27:38",
+   "k": 25350.0,
+   "ot": "CE",
+   "ep": 28.67,
+   "xp": 24.83,
+   "q": 650,
+   "why": "sl_premium",
+   "net": -2582.59,
+   "gross": -2496.0,
+   "spot": 25327.2,
+   "note": [
+    "Spot 25327.2 is 89 pts below the session average 25416.2 (need 68) and has not extended in 5 min"
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "e": "12:47:00",
+   "x": "12:52:40",
+   "k": 25250.0,
+   "ot": "CE",
+   "ep": 45.0,
+   "xp": 58.31,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 8518.34,
+   "gross": 8651.5,
+   "spot": 25253.85,
+   "note": [
+    "Spot 25253.8 is 150 pts below the session average 25403.8 (need 68) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-23": [
+  {
+   "day": "2026-12-23",
+   "e": "13:12:00",
+   "x": "13:39:38",
+   "k": 25450.0,
+   "ot": "PE",
+   "ep": 110.11,
+   "xp": 133.45,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 14924.98,
+   "gross": 15171.0,
+   "spot": 25461.95,
+   "note": [
+    "Spot 25462.0 is 72 pts above the session average 25389.5 (need 71) and has not extended in 5 min"
+   ]
+  }
+ ],
+ "2026-12-24": [
+  {
+   "day": "2026-12-24",
+   "e": "11:01:00",
+   "x": "11:29:40",
+   "k": 25300.0,
+   "ot": "CE",
+   "ep": 150.54,
+   "xp": 165.92,
+   "q": 650,
+   "why": "trailing_stop_exit",
+   "net": 9698.61,
+   "gross": 9997.0,
+   "spot": 25302.05,
+   "note": [
+    "Spot 25302.0 is 72 pts below the session average 25373.7 (need 71) and has not extended in 5 min"
+   ]
+  }
+ ]
+}

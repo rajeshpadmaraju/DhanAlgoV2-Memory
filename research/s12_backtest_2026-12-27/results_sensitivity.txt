@@ -1,0 +1,5 @@
+as built                       386 trades, 40% won, 2025 -342,640, 2026 -354,276, both -696,916, per trade -1,805 (t -3.9), months up 4/24
+good extreme first             385 trades, 40% won, 2025 -331,825, 2026 -352,998, both -684,823, per trade -1,779 (t -3.8), months up 4/24
+stops only at the 30 s check   367 trades, 41% won, 2025 -173,083, 2026 -274,227, both -447,310, per trade -1,219 (t -2.0), months up 6/24
+check only at the full minute  381 trades, 39% won, 2025 -331,236, 2026 -335,212, both -666,447, per trade -1,749 (t -3.6), months up 4/24
+check only at the half minute  383 trades, 40% won, 2025 -360,906, 2026 -340,965, both -701,871, per trade -1,833 (t -3.8), months up 4/24

@@ -1,0 +1,77 @@
+days in the option history: 489 | used: 489 | left out (no full exact candles): [] | last day 2026-12-24
+
+Month    days traded  up  trades won  win%        net | per trade | best day        worst day
+2025-01    22     11   6     16  10   62%    +20,993 |   +1,312 | 01-21  +38,703  01-02  -14,342
+2025-02    20      8   2     12   3   25%    -45,865 |   -3,822 | 02-17  +32,775  02-14  -17,430
+2025-03    19     10   4     21  10   48%    -41,583 |   -1,980 | 03-05   +8,274  03-21  -21,706
+2025-04    19      9   3     21   7   33%    -53,759 |   -2,560 | 04-04  +12,716  04-17  -17,657
+2025-05    21     10   4     16   8   50%    -54,430 |   -3,402 | 05-12  +10,481  05-02  -16,105
+2025-06    21     11   4     19   7   37%    -42,209 |   -2,222 | 06-03  +21,499  06-24  -22,417
+2025-07    23     11   4     19   6   32%    -36,097 |   -1,900 | 07-25   +5,501  07-28  -20,298
+2025-08    19      5   2      5   2   40%     -2,353 |     -471 | 08-12   +7,968  08-11   -7,894
+2025-09    22      5   2      8   3   38%    -14,547 |   -1,818 | 09-04  +10,475  09-26  -10,516
+2025-10    20     11   1     19   4   21%    -84,226 |   -4,433 | 10-15   +7,308  10-17  -14,692
+2025-11    19      9   4     14   6   43%     -6,909 |     -493 | 11-21  +22,796  11-07  -11,228
+2025-12    22      9   5     23  13   57%    +18,344 |     +798 | 12-11  +20,864  12-31  -10,141
+2026-01    20     12   3     21   8   38%    -59,782 |   -2,847 | 01-22  +16,929  01-08  -15,799
+2026-02    21      8   2     16   7   44%    -17,412 |   -1,088 | 02-17  +22,149  02-19  -18,448
+2026-03    19      8   5     14   6   43%    +17,697 |   +1,264 | 03-12  +32,821  03-11  -16,718
+2026-04    20      9   1     13   3   23%    -79,588 |   -6,122 | 04-01   +6,911  04-02  -23,765
+2026-05    19     10   3     13   6   46%    -10,349 |     -796 | 05-13  +20,838  05-21  -13,393
+2026-06    21     11   3     19   8   42%    -19,237 |   -1,012 | 06-05  +40,043  06-29  -15,817
+2026-07    23      5   2      8   4   50%    -10,429 |   -1,304 | 07-16   +9,241  07-23  -11,112
+2026-08    21      6   1     13   4   31%    -23,304 |   -1,793 | 08-13   +2,679  08-04  -12,710
+2026-09    21      9   5     12   6   50%    -17,803 |   -1,484 | 09-30   +3,031  09-29  -12,184
+2026-10    20     15   4     21   6   29%    -83,556 |   -3,979 | 10-26  +13,247  10-12  -16,329
+2026-11    19     13   4     24  10   42%    -74,127 |   -3,089 | 11-06  +15,179  11-11  -21,116
+2026-12    18     13   8     19   8   42%    +23,613 |   +1,243 | 12-03  +14,949  12-10  -14,804
+
+Year     days traded  up  trades won  win%        net | per trade | best day        worst day
+2025      247    109  41    193  79   41%   -342,640 |   -1,775 | 01-21  +38,703  06-24  -22,417
+2026      242    119  41    193  76   39%   -354,276 |   -1,836 | 06-05  +40,043  04-02  -23,765
+
+== 2025: 247 days, 109 with a trade (41 up), 193 trades, 79 won (41%), net -342,640, before charges -299,377, no spread/slippage/charges about -191,795
+   per trade -1,775 (t = -2.81) | average win +6,429, average loss -7,461 | best trade +32,775, worst -18,378 | largest fall from a high -393,537 | days at -10,000 or worse 41
+   exits: {'sl_premium': (80, 0, -749653), 'hold_time_exceeded': (65, 41, 182952), 'trailing_stop_exit': (48, 38, 224062)} (count, won, net)
+   side: {'CE': (86, -238886), 'PE': (107, -103754)}
+
+== 2026: 242 days, 119 with a trade (41 up), 193 trades, 76 won (39%), net -354,276, before charges -307,814, no spread/slippage/charges about -190,247
+   per trade -1,836 (t = -2.66) | average win +7,492, average loss -7,894 | best trade +38,310, worst -23,765 | largest fall from a high -401,598 | days at -10,000 or worse 45
+   exits: {'sl_premium': (82, 0, -774386), 'hold_time_exceeded': (59, 34, 79816), 'trailing_stop_exit': (52, 42, 340294)} (count, won, net)
+   side: {'CE': (111, -286361), 'PE': (82, -67915)}
+
+== 2026 before December: 224 days, 106 with a trade (33 up), 174 trades, 68 won (39%), net -377,890, before charges -335,881, no spread/slippage/charges about -229,235
+   per trade -2,172 (t = -3.03) | average win +6,988, average loss -8,048 | best trade +38,310, worst -23,765 | largest fall from a high -401,598 | days at -10,000 or worse 41
+   exits: {'sl_premium': (74, 0, -713253), 'hold_time_exceeded': (54, 31, 52455), 'trailing_stop_exit': (46, 37, 282909)} (count, won, net)
+   side: {'CE': (101, -314660), 'PE': (73, -63229)}
+
+== December 2026: 18 days, 13 with a trade (8 up), 19 trades, 8 won (42%), net +23,613, before charges +28,067, no spread/slippage/charges about +38,988
+   per trade +1,243 (t = 0.52) | average win +11,773, average loss -6,415 | best trade +21,995, worst -14,804 | largest fall from a high -27,345 | days at -10,000 or worse 4
+   exits: {'sl_premium': (8, 0, -61133), 'trailing_stop_exit': (6, 5, 57385), 'hold_time_exceeded': (5, 3, 27361)} (count, won, net)
+   side: {'CE': (10, 28299), 'PE': (9, -4686)}
+
+== Both years: 489 days, 228 with a trade (82 up), 386 trades, 155 won (40%), net -696,916, before charges -607,191, no spread/slippage/charges about -382,042
+   per trade -1,805 (t = -3.86) | average win +6,950, average loss -7,680 | best trade +38,310, worst -23,765 | largest fall from a high -759,648 | days at -10,000 or worse 86
+   exits: {'sl_premium': (162, 0, -1524039), 'hold_time_exceeded': (124, 75, 262768), 'trailing_stop_exit': (100, 80, 564356)} (count, won, net)
+   side: {'CE': (197, -525247), 'PE': (189, -171669)}
+
+December 2026, trade by trade:
+   2026-12-03 12:08:00 25550CE 205.65 -> 12:38:00 195.35 hold_time_exceeded -7046
+   2026-12-03 12:53:00 25500CE 212.03 -> 13:23:00 246.51 hold_time_exceeded 21995
+   2026-12-04 10:51:00 25750PE 138.62 -> 11:12:40 120.94 sl_premium -11731
+   2026-12-08 10:32:00 26100PE 51.89 -> 10:42:36 71.42 trailing_stop_exit 12543
+   2026-12-08 10:58:00 26100PE 52.79 -> 11:00:40 46.22 sl_premium -4391
+   2026-12-08 11:26:00 26100PE 42.18 -> 11:27:34 36.59 sl_premium -3739
+   2026-12-09 13:45:00 25850CE 226.51 -> 14:15:00 235.68 hold_time_exceeded 5553
+   2026-12-10 13:49:00 25800CE 175.43 -> 14:00:36 153.1 sl_premium -14804
+   2026-12-11 12:43:00 25800PE 125.4 -> 12:48:26 109.16 sl_premium -10776
+   2026-12-14 12:18:00 25800CE 108.05 -> 12:35:14 127.38 trailing_stop_exit 12327
+   2026-12-16 12:28:00 25700CE 191.67 -> 12:58:00 189.48 hold_time_exceeded -1763
+   2026-12-17 12:12:00 25650PE 137.16 -> 12:42:00 150.85 hold_time_exceeded 8623
+   2026-12-18 10:54:00 25700PE 114.34 -> 11:03:38 100.02 sl_premium -9514
+   2026-12-18 11:25:00 25750PE 114.94 -> 11:38:38 114.32 trailing_stop_exit -627
+   2026-12-22 12:10:00 25350CE 42.03 -> 12:11:38 36.66 sl_premium -3596
+   2026-12-22 12:27:00 25350CE 28.67 -> 12:27:38 24.83 sl_premium -2583
+   2026-12-22 12:47:00 25250CE 45.0 -> 12:52:40 58.31 trailing_stop_exit 8518
+   2026-12-23 13:12:00 25450PE 110.11 -> 13:39:38 133.45 trailing_stop_exit 14925
+   2026-12-24 11:01:00 25300CE 150.54 -> 11:29:40 165.92 trailing_stop_exit 9699
