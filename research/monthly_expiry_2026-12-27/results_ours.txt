@@ -1,0 +1,40 @@
+S8 (live) 2022-2026               | MONTHLY week n 685 won  47% avg    -737 t -1.5 total    -505,075 | WEEKLY weeks n2489 won  50% avg    -914 t -3.8 total  -2,274,931
+   on the expiry day only         | MONTHLY      n 340 won  35% avg    -480 t -2.0 total    -163,117 | WEEKLY       n1115 won  37% avg    -324 t -2.8 total    -361,155
+S18 rule 2022-2026                | MONTHLY week n  59 won  34% avg  +6,290 t +1.4 total    +371,131 | WEEKLY weeks n 212 won  31% avg  +5,376 t +2.2 total  +1,139,672
+   on the expiry day only         | MONTHLY      n  28 won  32% avg +12,382 t +1.7 total    +346,687 | WEEKLY       n 103 won  20% avg  +4,364 t +1.3 total    +449,457
+S12 2025-2026                     | MONTHLY week n  87 won  26% avg  -3,805 t -4.4 total    -331,036 | WEEKLY weeks n 299 won  44% avg  -1,224 t -2.2 total    -365,880
+   on the expiry day only         | MONTHLY      n  19 won  21% avg  -2,014 t -2.0 total     -38,273 | WEEKLY       n  59 won  36% avg    -637 t -0.8 total     -37,580
+S1_FADE_V4 2025-26                | MONTHLY week n 176 won  48% avg    +237 t +0.2 total     +41,706 | WEEKLY weeks n 642 won  41% avg  -1,340 t -2.0 total    -860,526
+   on the expiry day only         | MONTHLY      n  55 won  49% avg    +152 t +0.1 total      +8,358 | WEEKLY       n 152 won  41% avg    -515 t -0.6 total     -78,267
+S1_FADE_V3 2025-26                | MONTHLY week n 259 won  39% avg  -1,792 t -2.1 total    -464,160 | WEEKLY weeks n 980 won  44% avg  -1,083 t -2.4 total  -1,061,225
+   on the expiry day only         | MONTHLY      n  75 won  44% avg    -986 t -0.9 total     -73,931 | WEEKLY       n 269 won  42% avg    -713 t -1.3 total    -191,684
+S1_FADE_V2 2025-26                | MONTHLY week n 271 won  42% avg  -1,544 t -1.8 total    -418,532 | WEEKLY weeks n 978 won  39% avg  -1,207 t -2.7 total  -1,180,341
+   on the expiry day only         | MONTHLY      n  80 won  46% avg    -572 t -0.5 total     -45,785 | WEEKLY       n 268 won  40% avg    -761 t -1.4 total    -203,989
+S1_FADE 2025-26                   | MONTHLY week n 265 won  37% avg  -1,663 t -2.1 total    -440,566 | WEEKLY weeks n 986 won  38% avg  -1,191 t -2.5 total  -1,173,944
+   on the expiry day only         | MONTHLY      n  63 won  35% avg  -3,550 t -3.4 total    -223,651 | WEEKLY       n 253 won  40% avg    -903 t -1.5 total    -228,445
+S1_FADE_V5 2025-26                | MONTHLY week n 458 won  71% avg    -706 t -2.0 total    -323,265 | WEEKLY weeks n1687 won  68% avg  -1,109 t -5.9 total  -1,870,191
+   on the expiry day only         | MONTHLY      n 116 won  76% avg    -967 t -2.2 total    -112,182 | WEEKLY       n 479 won  77% avg    -579 t -3.2 total    -277,421
+S4_OI_BUILDUP 2025-26             | MONTHLY week n  23 won  57% avg  +2,046 t +1.0 total     +47,066 | WEEKLY weeks n  91 won  37% avg  -2,537 t -3.2 total    -230,826
+   on the expiry day only         | MONTHLY      n   7 won  29% avg  -3,148 t -1.8 total     -22,036 | WEEKLY       n  33 won  36% avg  -2,524 t -2.5 total     -83,306
+S7_EXPIRY_SCALP 2025-26           | MONTHLY week n 128 won  33% avg  -1,397 t -2.1 total    -178,774 | WEEKLY weeks n 445 won  37% avg    -745 t -2.1 total    -331,505
+   on the expiry day only         | MONTHLY      n 128 won  33% avg  -1,397 t -2.1 total    -178,774 | WEEKLY       n 445 won  37% avg    -745 t -2.1 total    -331,505
+S8_ADAPTIVE 2025-26               | MONTHLY week n 292 won  45% avg  -1,085 t -1.5 total    -316,761 | WEEKLY weeks n1120 won  46% avg  -1,261 t -3.5 total  -1,412,019
+   on the expiry day only         | MONTHLY      n 124 won  32% avg    -904 t -2.8 total    -112,052 | WEEKLY       n 442 won  36% avg    -386 t -2.1 total    -170,641
+S9_OI_SURGE 2025-26               | MONTHLY week n 146 won  46% avg     -35 t -0.1 total      -5,100 | WEEKLY weeks n 506 won  40% avg    -557 t -1.1 total    -281,757
+   on the expiry day only         | MONTHLY      n  79 won  39% avg  -1,034 t -1.6 total     -81,651 | WEEKLY       n 228 won  35% avg  -1,015 t -2.6 total    -231,321
+S10_CANDLE_BREAK 2025-26          | MONTHLY week n 232 won  38% avg    -871 t -1.2 total    -202,149 | WEEKLY weeks n 924 won  40% avg    -376 t -0.9 total    -347,481
+   on the expiry day only         | MONTHLY      n  56 won  34% avg    -673 t -0.9 total     -37,663 | WEEKLY       n 198 won  32% avg    -514 t -1.2 total    -101,850
+S11_TWO_HOUR_TREND 2025-26        | MONTHLY week n  64 won  39% avg    -188 t -0.2 total     -12,058 | WEEKLY weeks n 255 won  35% avg  -1,746 t -2.8 total    -445,118
+   on the expiry day only         | MONTHLY      n  13 won   8% avg  -2,171 t -1.7 total     -28,217 | WEEKLY       n  45 won  38% avg    +329 t +0.3 total     +14,818
+S12_SNAP_BACK 2025-26             | MONTHLY week n  83 won  25% avg  -4,284 t -5.0 total    -355,600 | WEEKLY weeks n 291 won  45% avg  -1,246 t -2.3 total    -362,472
+   on the expiry day only         | MONTHLY      n  19 won  21% avg  -1,889 t -1.8 total     -35,887 | WEEKLY       n  58 won  38% avg    -560 t -0.7 total     -32,457
+S13_WRITER_FLOW 2025-26           | MONTHLY week n 345 won  41% avg    -853 t -1.4 total    -294,259 | WEEKLY weeks n1178 won  37% avg  -1,364 t -4.9 total  -1,607,334
+   on the expiry day only         | MONTHLY      n 112 won  38% avg    -335 t -0.6 total     -37,549 | WEEKLY       n 328 won  34% avg    -897 t -2.8 total    -294,120
+S14_SURGE_FLOW 2025-26            | MONTHLY week n 224 won  43% avg    -341 t -0.6 total     -76,339 | WEEKLY weeks n 807 won  36% avg  -1,080 t -3.3 total    -871,203
+   on the expiry day only         | MONTHLY      n 104 won  33% avg  -1,173 t -2.2 total    -121,991 | WEEKLY       n 374 won  35% avg    -851 t -3.1 total    -318,366
+S15_HYBRID 2025-26                | MONTHLY week n 255 won  33% avg  -1,400 t -1.6 total    -356,891 | WEEKLY weeks n 969 won  40% avg    -805 t -1.8 total    -780,059
+   on the expiry day only         | MONTHLY      n 124 won  32% avg    -904 t -2.8 total    -112,052 | WEEKLY       n 442 won  36% avg    -386 t -2.1 total    -170,641
+S16_HYBRID_GROWTH 2025-26         | MONTHLY week n 202 won  35% avg    -916 t -1.0 total    -185,055 | WEEKLY weeks n 788 won  39% avg    -328 t -0.6 total    -258,553
+   on the expiry day only         | MONTHLY      n 124 won  32% avg    -904 t -2.8 total    -112,052 | WEEKLY       n 442 won  36% avg    -386 t -2.1 total    -170,641
+S17_STEADY_WALL 2025-26           | MONTHLY week n 263 won  42% avg  -1,544 t -1.8 total    -405,945 | WEEKLY weeks n 973 won  43% avg  -1,290 t -2.9 total  -1,255,438
+   on the expiry day only         | MONTHLY      n  78 won  49% avg    -580 t -0.5 total     -45,229 | WEEKLY       n 260 won  41% avg  -1,013 t -1.9 total    -263,455
