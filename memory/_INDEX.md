@@ -30,6 +30,7 @@
 | Bollinger Bands, strategy finder, test a new idea, luck check | `bollinger-finder-2026-12.md` (tool: `research/strategy_finder/`) |
 | AVWAP, anchored VWAP, option-volume average price, pullback / reclaim / stretch / pinned | `avwap-finder-2026-12.md` (idea file: `research/strategy_finder/ideas/avwap.py`) |
 | AV1-AV5, AVWAP strategies, avwap page, week line, option volume from recordings | `avwap-strategies-2026-12-27.md` |
+| crypto, Bitcoin, Ethereum, Binance.US, daily trend backtest (separate from NAlgo) | `research/crypto_trend_2026-12-27/README.md` |
 | plans, finalized plan, where plans live | `00-ai-instructions.md` (Plans section) |
 
 ## Files (canonical list)
@@ -130,6 +131,7 @@
 | 2026-12-19 | `day-replay.md`: Replay tab built and tested, not yet committed or deployed |
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |
 | 2026-12-17 | `live-trading.md`: rule 9, USER MODE (one sell switch for the day), live trade section, Mac sounds |
+| 2026-12-27 | `research/crypto_trend_2026-12-27/`: BTC/ETH daily trend, rule chosen on 2018-2021, checked once on 2022-2026: 5.4% a year after tax against -5.7% holding, but luck test 12.4% (limit 5%): not passed; nothing live |
 | 2026-12-27 | `avwap-finder-2026-12.md`: AVWAP (weighted by option volume) in the strategy finder, 9,358 combinations on 2025 then 2026: 0 pass, 2 watch, 3 fail; best 2025 rule t 3.29 against a luck bar of 3.30; nothing built |
 | 2026-12-27 | `avwap-strategies-2026-12-27.md`: AV1-AV5 committed, pushed and deployed (backend b9dac9d, website afeb576); first trading day 28 Dec |
 | 2026-12-27 | `avwap-strategies-2026-12-27.md`: AV1-AV5 AVWAP paper strategies + their own page built and tested (not committed or deployed); as built 2025 +16.44 lakh (the year they were chosen on), 2026 -2.78 lakh; no week line on 28-29 Dec |

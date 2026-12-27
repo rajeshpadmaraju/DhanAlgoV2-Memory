@@ -1,0 +1,20 @@
+1. DEPENDENCE ON A FEW TRADES (high20, BTC+ETH, checking years, before tax)
+   average win 14.9%, average loss -6.2%
+   without the best 1 of 84 trades: $10,000 -> $12,732
+   without the best 3 of 84 trades: $10,000 -> $7,674
+   without the best 5 of 84 trades: $10,000 -> $5,725
+   BTC: longest run of losing trades 6
+   ETH: longest run of losing trades 5
+   longest time below an earlier high: 500 days; last high on 2025-08-13
+
+2. ALL 16 RULES MIXED EQUALLY (thought of after seeing the check, so weak evidence)
+   $10,000 -> $17,695, sharpe 0.54, worst fall -28.3%; 4.1% of time-shifted copies had as good a sharpe
+
+3. BINANCE.US OWN PRICES
+   2035 days 2021-06-01 to 2026-12-26, missing 0
+   BTC: close differs by 0.03% typically, 0.50% at most; median traded per day, last 90 days: $7,286,178
+   ETH: close differs by 0.04% typically, 0.72% at most; median traded per day, last 90 days: $2,535,617
+   rule             12,803     5.1%    0.31   -38.5%      85     38%  before tax
+   hold              7,466    -5.7%    0.17   -68.9%       2     50%  before tax
+   rule             11,732     3.3%    0.26   -38.5%      85     38%  after US tax
+   hold              7,466    -5.7%    0.17   -68.9%       2     50%  after US tax

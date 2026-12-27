@@ -24,3 +24,39 @@ Separate from NAlgo. No live orders, no API keys. The money would be a US reside
 2. Better Sharpe ratio and smaller worst fall than holding.
 3. Luck test: fewer than 5% of time-shifted copies of the same trades do as well.
 4. At least 12 of the 16 rules also have a better Sharpe ratio than holding (so the result does not hang on one number).
+
+## Result (27 Dec 2026): does not pass
+
+Chosen on 2018-2021: `high20` (buy at a 20-day high close, sell at a 10-day low close).
+
+| Checking years, BTC + ETH, after costs and tax | Rule | Holding |
+|---|---|---|
+| $10,000 became | $12,994 | $7,464 |
+| A year | 5.4% | -5.7% |
+| Sharpe | 0.32 | 0.17 |
+| Worst fall | -38.5% | -68.9% |
+
+| Pass mark | Result |
+|---|---|
+| 1. More money than holding | yes |
+| 2. Better Sharpe, smaller worst fall | yes |
+| 3. Luck test under 5% | **no, 12.4%** |
+| 4. At least 12 of 16 rules beat holding on Sharpe | yes, 15 |
+
+- The profit comes from a few trades: without the best 3 of 84, $10,000 becomes $7,674 (before tax).
+- 500 days below its earlier high; the last high was 13 Aug 2025.
+- On Binance.US's own prices the rule makes $11,732 after tax (3.3% a year): one extra trade from tiny price differences.
+- ETH alone lost a little (-1.1% a year after tax). One day late cuts the result to 3.1% a year before tax.
+- All 16 rules mixed equally: $17,695 before tax, worst fall -28.3%, luck test 4.1%. This was thought of after seeing the check, so it is a lead for paper trading, not proof.
+
+## Files
+
+- `download.py RAW_DIR data`: candles with checksums. `test_backtest.py`: five tests.
+- `backtest.py find`, `backtest.py check high20`, `extra.py` (needs the internet for Binance.US). Run all with `python -I`.
+- Outputs: `results_find.txt`, `results_check.txt`, `results_extra.txt`.
+
+## Limits
+
+- Tax is a simple model with assumed rates; no state tax. Not tax advice.
+- Falls are measured on daily closes. Cash earns nothing.
+- Only two coins, both known winners today, so even the holding numbers are flattering.
