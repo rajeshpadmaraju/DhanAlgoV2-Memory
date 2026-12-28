@@ -21,6 +21,8 @@ Stack: Next.js 15 App Router, React 19, Tailwind 4, Zustand, TanStack Query (`ap
 
 Nav source: `components/layout/Sidebar.tsx` — keep in sync when adding pages.
 
+Scrolling: the window never scrolls; `components/layout/ScrollArea.tsx` (the `<main>` in `layout.tsx`) does. Going back from `/strategies/[id]` (the "All strategies" link or browser Back) returns to the exact spot of the list it was opened from; any other way in starts at the top (29 Dec 2026, `e90ba4a`).
+
 ## Data layer
 
 | File | Role |
