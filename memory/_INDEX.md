@@ -131,6 +131,7 @@
 | 2026-12-21 | `day-replay.md`: several strategies in one replay, side by side (one broker each); built, tested, committed and deployed 21 Dec |
 | 2026-12-20 | `nifty50-tab.md`: NIFTY 50 tab (12 months, indicators, 8 signal rules with analysis, drawing tools) built, committed and deployed 20 Dec (with the 18-19 Dec work) |
 | 2026-12-19 | `day-replay.md`: Replay tab built and tested, not yet committed or deployed |
+| 2026-12-29 | `live-trading.md`: S7_EXPIRY_SCALP is the live strategy (5 lots, algo buys and sells on 29 Dec only), S8 paper only; deployed 29 Dec 02:47 |
 | 2026-12-18 | `live-trading.md`: rule 11, BUY signals wait for the user; both switches start on the user every day |
 | 2026-12-17 | `live-trading.md`: rule 9, USER MODE (one sell switch for the day), live trade section, Mac sounds |
 | 2026-12-27 | Crypto work moved out of this repo into its own repo `crypto-paper-trader` (user rule: DhanAlgo and crypto are separate repos, managed separately; same server). Backtest did not pass (luck test 12.4%); 16-rule mix paper trader deployed on the server as `crypto-paper.timer`, day 1 = 27 Dec 2026 |

@@ -207,3 +207,16 @@ User's words: "instead of algo taking trades by itself, make it user mode by def
 - A signal is a separate record (`LiveSignal`), not a position, so no sell rule can act on it. Not bought = a NOT_ENTERED row with the reason.
 - Code: `broker.py` rule 11, `router.py` `/live/signals/{id}/buy[?price=]|cancel-order|skip` and `/live/user-buys`, page `BuySignalCard.tsx`, `OptionChart.tsx`; tests `tests/test_live_buy_signal.py` (4,000 extra random failure runs passed). Not yet seen on the real account: changing or cancelling a waiting BUY order.
 - S8's last 20 trades (11-17 Dec): median hold 5.6 min (0.5 to 14.3); price 60 s after the signal: mean -0.2%, single trades up to 11%.
+
+## 2026-12-29: S7_EXPIRY_SCALP becomes the live strategy, S8 paper only (user decision, 02:38 IST)
+User's words: "Tomorrow i want to make s7 as live trading strategy with 5 lots ... only s7 should trade live with 5 lots and make Algo as default for tomorrow.. no user intervention. s8 not required: so make it paper only." Written at 02:38 on 29 Dec, an expiry day; taken as the 29 Dec session (S7 trades on expiry days only; next: 5 Jan 2027).
+- Code (backend 143903f, deployed 29 Dec 02:47, restarted 02:48; server tests 1441 passed): `S7_EXPIRY_SCALP` added to `SUPPORTED_STRATEGIES`. S7's own rules are unchanged. `_entry_buffer`: signals `S7_BREAK_*` get the 5% momentum buy limit that `S8_MOMO_*` has (same kind of trade; told to the user, who can ask for 1%). S8 stays in `SUPPORTED_STRATEGIES`, as V2 did.
+- Server .env: `LIVE_STRATEGY_ID=S7_EXPIRY_SCALP` (backup `data/backup/env-before-s7-live-2026-12-29`). Unchanged: LIVE_LOTS=5, LIVE_MAX_LOTS=5, LIVE_MAX_DAILY_LOSS=5000, DAY_STOP_LOSS_PER_LOT=1000, paper 10 lots.
+- Live day stop stays ₹5,000 (₹1,000 per lot, the user's setting of 16 Dec). S7's ₹2,000 per lot is the paper amount only (`LiveConfig` does not read it). The user was not asked to change it; told that about two stopped trades end the live day.
+- Algo for the day: both switches set to Algo through the API (`/live/user-buys?on=false`, `/live/user-mode?on=false`) at 02:49, saved in `state-2026-12-29.json`, so a restart keeps them. `LIVE_USER_MODE_DEFAULT` was NOT changed: from 30 Dec both switches start on You again (rule 11).
+- Checks: preflight all PASS (token to 30 Dec 02:32, IP whitelisted, funds ₹2,76,169, no open positions); `/live/status`: S7_EXPIRY_SCALP, 5 lots, cap 5,000, user_mode false, user_buys false.
+- Tests: `tests/test_s7_expiry_scalp.py` now proves a breakout from the engine buys 5 lots and the stop sells them at the simulated Dhan with nobody pressing anything; S8 sends nothing while S7 is live.
+- Evidence told to the user again: S7 lost on all 50 expiry days of 2026 taken together (-2.98 lakh at 10 lots, `s7-expiry-days-2026.md`); 15 and 22 Dec were good days. S7's exits are judged every 30 seconds, so a real stop can sell below 20%.
+- Frontend af9998a: S7's exit text no longer says "Paper only".
+- Not decided: what is live from 30 Dec (S7 does nothing on non-expiry days). Ask.
+

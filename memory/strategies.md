@@ -21,8 +21,8 @@ description: Paper strategy registry S1–S8 and engine (S8 = context-aware pick
 | `S1_FADE_V3` | OI Wall Fade v3 = v2 entries + bounce exit (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
 | `S1_FADE_V4` | OI Wall Fade v4 = v2 setup + exits, two extra ENTRY rules (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
 | `S1_FADE_V5` | OI Wall Fade v5 = v2 setup + ONE limit target at +4.9% for the whole position (paper only, experiment of S1_FADE, compared with V2; built 2026-12-10) | Mean reversion |
-| `S7_EXPIRY_SCALP` | Expiry Momentum Scalp (paper only, expiry days only; built 2026-12-08) | Momentum |
-| `S8_ADAPTIVE` | Adaptive Picker: reads the market context, picks a playbook or stands aside (paper only, its own strategy; built 2026-12-10) | Context-aware |
+| `S7_EXPIRY_SCALP` | Expiry Momentum Scalp (expiry days only; built 2026-12-08; LIVE from 29 Dec 2026, 5 lots, user decision) | Momentum |
+| `S8_ADAPTIVE` | Adaptive Picker: reads the market context, picks a playbook or stands aside (its own strategy; built 2026-12-10; live 11-28 Dec, paper only from 29 Dec 2026) | Context-aware |
 
 ## Shared parameters (`StrategyParams`)
 
@@ -95,7 +95,8 @@ Entries stay on the 30s option-chain snapshot. **S1–S4 price exits also run on
 - **Can't be verified by replay** (recordings are 30s). Verify on live days: report "(live tick)" exits, and compare the exit price with the stop level.
 - Tests: `tests/test_tick_exits.py` (8). **120 tests passing.**
 
-## S7 Expiry Momentum Scalp (built 2026-12-08, user-approved; PAPER ONLY, expiry days only)
+## S7 Expiry Momentum Scalp (built 2026-12-08, user-approved; expiry days only; LIVE since 29 Dec 2026)
+- 29 Dec 2026: the user made it the live strategy (5 lots, algo buys and sells that day, S8 back to paper). It is now in `SUPPORTED_STRATEGIES`; rules unchanged; live day stop is the live one (₹1,000 per lot). Details: live-trading.md. The lines below about "paper only" describe 8-28 Dec.
 - Day stop: ₹2,000 per lot (`S7_DAY_STOP_LOSS_PER_LOT`; user decision 2026-12-11: "for expiries keep 2000 per lot ... only for S7 expiry scalp"); ₹20,000 at 10 lots. Every other strategy has ₹1,000. Why: one 20% stop here is about ₹1,000 per lot, so the common stop ended S7's day after its first loser. Test and data caveat: profit-target-study-2026-12-10.md.
 - User instruction 2026-12-08: "strictly it is paper only for now just like other strategies" and "should paper trade only on expiry days". Do not make it live or run it on other days without the user asking.
 - Code: `app/modules/strategies/s7_expiry_scalp.py` (`detect`, `evaluate_exit`, `breakout`); settings `S7_*` in `strategies/config.py`; engine hooks `_detect_s7`, dispatch in `_evaluate_exits`, `_price_exit` returns None for S7. Tests `tests/test_s7_expiry_scalp.py` (20).
