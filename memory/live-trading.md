@@ -230,3 +230,15 @@ User's words: "Tomorrow i want to make s7 as live trading strategy with 5 lots .
 - Earlier days with a hand sale (9, 10, 11, 15, 16, 17 Dec) were compared with Dhan's trade history per contract: all agree.
 - How to check a live day against Dhan (read-only): `GET /v2/ledger?from-date=&to-date=` gives the day's net after charges; `GET /v2/trades` is the trade book of the last session (until the next one starts); `GET /v2/trades/{from}/{to}/{page}` is the history, one row per order, and it has a day only from the next day.
 - 29 Dec by hand against the algo's own exits (paper S7, same trades): roughly ₹2,400 worse over the five hand sales; the last one cost most (a SELL @ 40 waiting in Dhan kept the algo from selling at about 29; it went at 22.60).
+
+## 2026-12-30: A4_OPPOSITE_V6 becomes the live strategy, S7 back to paper (user decision, 01:31 IST)
+User's words: "make A4V6 strategy live today with 5 lots" (asked after hearing that S7 trades expiry days only; next 5 Jan 2027).
+- Code (backend 64d8115, deployed 30 Dec 01:39, restarted 01:40; server tests 1449 passed): `A4_OPPOSITE_V6` added to `SUPPORTED_STRATEGIES`. Its rules are unchanged: first touch of yesterday's high or low, wall at the level → bounce, no wall → break, bought after a confirming 1-minute close within 15 minutes, sold 60 minutes after the buy or at 15:15 (live square-off 15:10). One trade per level per day. The other A strategies stay out of `SUPPORTED_STRATEGIES`.
+- Server .env: `LIVE_STRATEGY_ID=A4_OPPOSITE_V6`, `LIVE_MAX_DAILY_LOSS=5000` (was 10000 for S7); backup `data/backup/env-before-a4v6-live-2026-12-30`. Unchanged: LIVE_LOTS=5, LIVE_MAX_LOTS=5, DAY_STOP_LOSS_PER_LOT=1000, paper 10 lots. The user named no stop: the ₹1,000 per lot rule gives ₹5,000.
+- Switches: both left on You (the default): a buy signal waits 10 minutes for the user's press; the user decides the sell, with the safety sell at ₹1,000 per lot.
+- Told to the user: A4 V6 has **no stop-loss of its own**; with the switches on Algo nothing sells it before 60 minutes. Evidence: not proven (`pdh-pdl-recorded-days-2026-12-22.md`, `level-variants-2026-12-26.md`); on 29 Dec the paper trade made +7,117 at 10 lots, one trade.
+- Only one live position at a time: if both levels trade within 60 minutes of each other, the second buy is skipped live (paper takes both).
+- Levels for 30 Dec: high 25,428.85, low 25,141.90 of 29 Dec, from our own ticks (375 candles); Dhan's candles of 29 Dec were not out at 01:35.
+- Checks: preflight all PASS (token to 31 Dec 01:17, IP whitelisted, funds ₹2,77,705, no open positions); `/live/status`: A4_OPPOSITE_V6, 5 lots, cap 5,000.
+- Tests (`tests/test_a4_versions.py`): the engine's entry buys 5 lots at the simulated Dhan, 80 points against it nothing sells, the 60-minute exit sells; in user mode it only asks; A4 and V2 send nothing while V6 is live. Run the suite with `LIVE_STRATEGY_ID=A4_OPPOSITE_V6` too.
+- Not decided: whether it stays live after 30 Dec, and what is live on the 5 Jan expiry. Ask.
