@@ -221,3 +221,12 @@ User's words: "Tomorrow i want to make s7 as live trading strategy with 5 lots .
 - Frontend af9998a: S7's exit text no longer says "Paper only".
 - Not decided: what is live from 30 Dec (S7 does nothing on non-expiry days). Ask.
 
+
+## 2026-12-30: a second sale by hand of a contract got the average price (fixed, backend dd4f766)
+- Found when the user asked for the 29 Dec result: the day report said LIVE net −1,931, Dhan's ledger says **+1,474.41** (gross +2,008.50, charges 534.09). 7 trades of S7 at 5 lots; the user sold 5 of them from the Dhan app.
+- Cause: `_absorb_outside_sells` priced a hand sale as Dhan's day sell value of the contract minus the algo's own sells only. Earlier `OUTSIDE` sells of the same contract were left in, so the second hand sale got the average of both: 25300 PE 11:17 saved at 38.50 (Dhan 44.00), 25250 PE 12:07 saved at 33.00 (Dhan 38.00). The live day stop counts the same figure (`realized_today`), so it could have stopped too early.
+- Fix: every sale already booked is taken off, by hand or by the algo. Three tests in `tests/test_live_broker.py` (two trades of one contract both sold by hand; two part sales of one trade; a hand sale after the algo's own sale). Deployed 30 Dec 01:27, restarted 01:27; server tests 1444 passed. Not pushed to GitHub at writing.
+- 29 Dec record corrected on the server from Dhan's trade book: `data/live/state-2026-12-29.json` (two `avg_price` and two `sold_value` fields) and the live section of `data/reports/report-2026-12-29.md` (with a correction line). Originals: `data/backup/state-2026-12-29-before-sell-price-fix.json`, `data/backup/report-2026-12-29-before-sell-price-fix.md`. The events log and the Telegram messages of the day still carry the old figures.
+- Earlier days with a hand sale (9, 10, 11, 15, 16, 17 Dec) were compared with Dhan's trade history per contract: all agree.
+- How to check a live day against Dhan (read-only): `GET /v2/ledger?from-date=&to-date=` gives the day's net after charges; `GET /v2/trades` is the trade book of the last session (until the next one starts); `GET /v2/trades/{from}/{to}/{page}` is the history, one row per order, and it has a day only from the next day.
+- 29 Dec by hand against the algo's own exits (paper S7, same trades): roughly ₹2,400 worse over the five hand sales; the last one cost most (a SELL @ 40 waiting in Dhan kept the algo from selling at about 29; it went at 22.60).
