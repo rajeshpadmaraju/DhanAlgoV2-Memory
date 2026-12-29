@@ -242,3 +242,4 @@ User's words: "make A4V6 strategy live today with 5 lots" (asked after hearing t
 - Checks: preflight all PASS (token to 31 Dec 01:17, IP whitelisted, funds ₹2,77,705, no open positions); `/live/status`: A4_OPPOSITE_V6, 5 lots, cap 5,000.
 - Tests (`tests/test_a4_versions.py`): the engine's entry buys 5 lots at the simulated Dhan, 80 points against it nothing sells, the 60-minute exit sells; in user mode it only asks; A4 and V2 send nothing while V6 is live. Run the suite with `LIVE_STRATEGY_ID=A4_OPPOSITE_V6` too.
 - Not decided: whether it stays live after 30 Dec, and what is live on the 5 Jan expiry. Ask.
+- 30 Dec ~01:45, the user: both switches on Algo for today. Set through the API (`/live/user-buys?on=false`, `/live/user-mode?on=false`), saved in `state-2026-12-30.json`; `LIVE_USER_MODE_DEFAULT` untouched, so 31 Dec starts on You. With Algo there is no safety sell: nothing sells A4 V6 before its 60 minutes.
