@@ -259,3 +259,11 @@ User's words: "for tomorrow ... A4V6 5 lots with algo ... along with that the P3
 - Limits told to the user: tested on the simulated Dhan only, the first real two-strategy day would be 31 Dec; neither strategy has a stop-loss, so with Algo a trade can lose far more than the day stop, which only stops new buys; two day stops of 5,000; an order placed by hand in the Dhan app on an option both hold makes both trades stand aside (rule 8 reads the contract, not the trade): use the Live page's buttons.
 - Server at 21:26: A4_OPPOSITE_V6 live, 5 lots, cap 5,000; pre-flight all PASS, funds ₹2,92,529 (two 5-lot trades at ₹300 need about ₹1,95,000); token ends 31 Dec 01:17.
 - To go live on 31 Dec (waits for the user's yes): commit both repos, deploy, `.env` `LIVE_STRATEGY_ID=A4_OPPOSITE_V6,P3_SKEW_TREND` (with a backup), restart, pre-flight; both switches to Algo can only be saved after midnight (the day's state file).
+
+## 2026-12-31 (00:27 IST): A4 V6 + P3 both live, deployed (user: "yes, commit and deploy, set both switches to Algo")
+- Commits: backend d9deecc, website fa9b085 (not pushed to GitHub at writing). Deployed 00:30, server tests 1,479 passed, restarted 00:30.
+- Server .env: `LIVE_STRATEGY_ID=A4_OPPOSITE_V6,P3_SKEW_TREND`; backup `data/backup/env-before-two-live-2026-12-31`. Unchanged: LIVE_LOTS=5, LIVE_MAX_LOTS=5, LIVE_MAX_DAILY_LOSS=5000, DAY_STOP_LOSS_PER_LOT=1000.
+- Both switches on Algo for 31 Dec through the API, saved in `state-2026-12-31.json`; `LIVE_USER_MODE_DEFAULT` untouched, so the next day starts on You.
+- Checks: pre-flight all PASS (token to 1 Jan 00:29, IP whitelisted, funds ₹2,91,941, no open positions); `/live/status`: both strategies, 5 lots, cap 5,000 each, user_buys false, user_mode false.
+- The user asked whether any strategy logic changed: no. In `strategies/` only P3's texts changed; the engine is untouched.
+- Not decided: whether both stay live after 31 Dec, and what is live on the 5 Jan expiry. Ask.
