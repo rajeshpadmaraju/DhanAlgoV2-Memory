@@ -267,3 +267,12 @@ User's words: "for tomorrow ... A4V6 5 lots with algo ... along with that the P3
 - Checks: pre-flight all PASS (token to 1 Jan 00:29, IP whitelisted, funds ₹2,91,941, no open positions); `/live/status`: both strategies, 5 lots, cap 5,000 each, user_buys false, user_mode false.
 - The user asked whether any strategy logic changed: no. In `strategies/` only P3's texts changed; the engine is untouched.
 - Not decided: whether both stay live after 31 Dec, and what is live on the 5 Jan expiry. Ask.
+
+## 2026-12-31 (00:55 IST): a sale by hand of an option two trades hold: the user says whose it was
+User's words: "I will sell in the Dhan app if something goes wrong ... in the website show me the manual sells ... there I will select which strategy I sold ... without affecting main core logic: implement this", then "yes, commit and deploy and restart".
+- Backend fb3687f, website 198f758 (not pushed to GitHub at writing). Deployed 00:54, server tests 1,487 passed, restarted 00:55; pre-flight all PASS; status: both strategies, Algo for both switches kept, nothing held.
+- A hand sale is still booked at once to the oldest open trade of the contract (that is what keeps the algo from selling it twice). New: `/live/status` has `hand_sales` (each with `move_to`: the other OPEN trades of the same option that hold at least that quantity); an alert "Sold by hand: whose trade was it?" comes once; `POST /live/positions/{id}/hand-sale/{order}/move?to={id}` (`LiveBroker.move_hand_sale`) moves the booked OUTSIDE sale to the other trade. The first trade holds its quantity again (reopened if the sale had closed it; its strategy decides the sell; if its paper trade is already gone the next housekeeping sells it as `orphan_exit`); the other trade closes as `sold_outside` when nothing is left. Ledger only: no order to Dhan, the sum held is unchanged. It can be moved back.
+- Refused, nothing changed: the other trade holds less than was sold; an order of either trade is still waiting at Dhan.
+- The only edit in the old booking code: the tag of an OUTSIDE sale is now one above the highest the trade has (the same number as before unless a sale was moved away).
+- Website: an amber card on the Live page, only while there is another trade it could have been.
+- Tests: 8 more in `tests/test_live_two_strategies.py` (37 in all). Simulated Dhan only.
